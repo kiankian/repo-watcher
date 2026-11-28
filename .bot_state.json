@@ -171020,6 +171020,30 @@
       "chat_id": 7582459199,
       "seq": 13829,
       "identity": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155557|Honeywell|Software Engineer & Computer Science - Summer 2027 Intern - US Person Required|USA|Other#1"
+    },
+    "d0f70b8f9536": {
+      "company": "Pinterest",
+      "role": "Software Engineer Intern",
+      "location": "United States",
+      "term": "Nov 28",
+      "apply_url": "https://go.vansh.nyc/1M4?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16263,
+      "chat_id": 7582459199,
+      "seq": 13830,
+      "identity": "https://go.vansh.nyc/1M4?s=y|Pinterest|Software Engineer Intern|United States|Nov 28#1"
+    },
+    "d3d611683ed5": {
+      "company": "ASML",
+      "role": "Software Development Engineer in Test Intern",
+      "location": "San Diego, CA",
+      "term": "Oct 28",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16264,
+      "chat_id": 7582459199,
+      "seq": 13831,
+      "identity": "NOURL|ASML|Software Development Engineer in Test Intern|San Diego, CA|Oct 28#1"
     }
   },
   "applied": {
@@ -171387,10 +171411,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 13829,
+  "seq": 13831,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-11-28T21:15:19Z",
+    "last_ok_run": "2026-11-28T21:20:23Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -171398,9 +171422,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-11-28T09:20:20Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-11-28T21:20:20Z",
       "duplicate-hash": "2026-11-25T15:50:23Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-28T20:50:18Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-28T21:20:22Z"
     }
   }
 }
