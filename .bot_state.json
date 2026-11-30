@@ -171188,6 +171188,42 @@
       "chat_id": 7582459199,
       "seq": 13843,
       "identity": "NOURL|PricewaterhouseCoopers (PwC)|Software Engineering Intern, Tax Innovation Delivery Experience (TIDE)|United States|Nov 24#1"
+    },
+    "c636c65b1437": {
+      "company": "Trimble",
+      "role": "Software Engineering Intern",
+      "location": "Lake Oswego, OR",
+      "term": "Nov 29",
+      "apply_url": "https://go.vansh.nyc/1Mb?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16342,
+      "chat_id": 7582459199,
+      "seq": 13844,
+      "identity": "https://go.vansh.nyc/1Mb?s=y|Trimble|Software Engineering Intern|Lake Oswego, OR|Nov 29#1"
+    },
+    "0fb9fd337299": {
+      "company": "Micron Technology",
+      "role": "Product Development AI Intern",
+      "location": "Boise, ID",
+      "term": "Nov 28",
+      "apply_url": "https://go.vansh.nyc/1Ma?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16343,
+      "chat_id": 7582459199,
+      "seq": 13845,
+      "identity": "https://go.vansh.nyc/1Ma?s=y|Micron Technology|Product Development AI Intern|Boise, ID|Nov 28#1"
+    },
+    "c1d50e00f5b1": {
+      "company": "American Electric Power",
+      "role": "Cybersecurity Intern",
+      "location": "Columbus, OH",
+      "term": "Nov 12",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16344,
+      "chat_id": 7582459199,
+      "seq": 13846,
+      "identity": "NOURL|American Electric Power|Cybersecurity Intern|Columbus, OH|Nov 12#1"
     }
   },
   "applied": {
@@ -171555,10 +171591,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 13843,
+  "seq": 13846,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-11-30T05:10:18Z",
+    "last_ok_run": "2026-11-30T05:15:22Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -171566,7 +171602,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-11-29T21:15:18Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-11-30T05:15:20Z",
       "duplicate-hash": "2026-11-25T15:50:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-30T04:50:21Z"
     }
