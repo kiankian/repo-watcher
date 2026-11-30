@@ -171500,6 +171500,66 @@
       "chat_id": 7582459199,
       "seq": 13869,
       "identity": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01890492?s=gh-internships-2027|RTX|Software Development Intern (Summer 2027)|MA-TEWKSBURY-TB3|Summer 2027#1"
+    },
+    "aed245a723cd": {
+      "company": "RTX",
+      "role": "Software Development Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "Tewksbury, MA",
+      "term": "Nov 30",
+      "apply_url": "https://go.vansh.nyc/1Mf?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16396,
+      "chat_id": 7582459199,
+      "seq": 13870,
+      "identity": "https://go.vansh.nyc/1Mf?s=y|RTX|Software Development Intern \ud83c\uddfa\ud83c\uddf8|Tewksbury, MA|Nov 30#1"
+    },
+    "933d0c07b98d": {
+      "company": "TC Energy",
+      "role": "Intelligent Operations Technology Intern",
+      "location": "Spokane, WA",
+      "term": "Nov 12",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16397,
+      "chat_id": 7582459199,
+      "seq": 13871,
+      "identity": "NOURL|TC Energy|Intelligent Operations Technology Intern|Spokane, WA|Nov 12#1"
+    },
+    "ca76a7e40406": {
+      "company": "National Information Solutions Cooperative",
+      "role": "Software Development Intern",
+      "location": "Cedar Rapids, IA",
+      "term": "Nov 06",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16398,
+      "chat_id": 7582459199,
+      "seq": 13872,
+      "identity": "NOURL|National Information Solutions Cooperative|Software Development Intern|Cedar Rapids, IA|Nov 06#1"
+    },
+    "f553ab6eed6d": {
+      "company": "National Information Solutions Cooperative",
+      "role": "Software Development Intern",
+      "location": "Mandan, ND",
+      "term": "Nov 06",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16399,
+      "chat_id": 7582459199,
+      "seq": 13873,
+      "identity": "NOURL|National Information Solutions Cooperative|Software Development Intern|Mandan, ND|Nov 06#1"
+    },
+    "0e8dc5db0e93": {
+      "company": "Logiqal",
+      "role": "Quantum Error Correction and Architecture Intern",
+      "location": "Princeton, NJ",
+      "term": "Nov 03",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16400,
+      "chat_id": 7582459199,
+      "seq": 13874,
+      "identity": "NOURL|Logiqal|Quantum Error Correction and Architecture Intern|Princeton, NJ|Nov 03#1"
     }
   },
   "applied": {
@@ -171867,10 +171927,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 13869,
+  "seq": 13874,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-11-30T15:10:21Z",
+    "last_ok_run": "2026-11-30T15:15:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -171878,7 +171938,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-11-30T14:15:28Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-11-30T15:15:26Z",
       "duplicate-hash": "2026-11-25T15:50:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-30T15:05:20Z"
     }
