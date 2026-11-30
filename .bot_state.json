@@ -172520,6 +172520,66 @@
       "chat_id": 7582459199,
       "seq": 13954,
       "identity": "https://zapply.jobs/l/d/workday-jabil-jabil-careers-J2473081?s=gh-internships-2027|Jabil|Product Verification Test Engineering Intern|St. Petersburg/Tampa, FL|Summer 2027#1"
+    },
+    "47c086500f5f": {
+      "company": "University Corporation for Atmospheric Research",
+      "role": "Undergraduate Program for Engineering Research (SUPER) Intern, Benchmark Application Programming Interface (API) for Weather Radar Products",
+      "location": "Boulder, CO",
+      "term": "Nov 30",
+      "apply_url": "https://go.vansh.nyc/1ML?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16504,
+      "chat_id": 7582459199,
+      "seq": 13955,
+      "identity": "https://go.vansh.nyc/1ML?s=y|University Corporation for Atmospheric Research|Undergraduate Program for Engineering Research (SUPER) Intern, Benchmark Application Programming Interface (API) for Weather Radar Products|Boulder, CO|Nov 30#1"
+    },
+    "51021f20fa20": {
+      "company": "Mariner Finance",
+      "role": ".NET Developer Intern",
+      "location": "Nottingham, MD",
+      "term": "Nov 29",
+      "apply_url": "https://go.vansh.nyc/1MK?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16505,
+      "chat_id": 7582459199,
+      "seq": 13956,
+      "identity": "https://go.vansh.nyc/1MK?s=y|Mariner Finance|.NET Developer Intern|Nottingham, MD|Nov 29#1"
+    },
+    "56bb2d00806e": {
+      "company": "Micron Technology",
+      "role": "Advanced Modeling and AI Solutions Intern",
+      "location": "Boise, ID",
+      "term": "Nov 23",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16506,
+      "chat_id": 7582459199,
+      "seq": 13957,
+      "identity": "NOURL|Micron Technology|Advanced Modeling and AI Solutions Intern|Boise, ID|Nov 23#1"
+    },
+    "4f35b4ecd4b0": {
+      "company": "Garmin",
+      "role": "Software Engineering Intern",
+      "location": "Montgomery, TX",
+      "term": "Nov 22",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16507,
+      "chat_id": 7582459199,
+      "seq": 13958,
+      "identity": "NOURL|Garmin|Software Engineering Intern|Montgomery, TX|Nov 22#1"
+    },
+    "01a38c0c567c": {
+      "company": "Jane Street",
+      "role": "Sales and Trading Intern",
+      "location": "New York, NY",
+      "term": "Jul 24",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16508,
+      "chat_id": 7582459199,
+      "seq": 13959,
+      "identity": "NOURL|Jane Street|Sales and Trading Intern|New York, NY|Jul 24#1"
     }
   },
   "applied": {
@@ -172887,10 +172947,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 13954,
+  "seq": 13959,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-11-30T22:40:21Z",
+    "last_ok_run": "2026-11-30T22:45:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -172898,7 +172958,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-11-30T21:45:23Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-11-30T22:45:24Z",
       "duplicate-hash": "2026-11-25T15:50:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-30T22:20:18Z"
     }
