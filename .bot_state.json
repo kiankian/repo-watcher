@@ -172052,6 +172052,18 @@
       "chat_id": 7582459199,
       "seq": 13915,
       "identity": "https://zapply.jobs/l/d/oracle-texas-instruments-25016332?s=gh-internships-2027|Texas Instruments|Systems Engineering Intern - Edge AI|Dallas, TX, United States|Summer 2027#1"
+    },
+    "5ef2bff880c4": {
+      "company": "Wex",
+      "role": "Software Engineer Intern",
+      "location": "Georgia - Remote",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-wexinc-wexinc-R22553?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 16455,
+      "chat_id": 7582459199,
+      "seq": 13916,
+      "identity": "https://zapply.jobs/l/d/workday-wexinc-wexinc-R22553?s=gh-internships-2027|Wex|Software Engineer Intern|Georgia - Remote|Summer 2027#1"
     }
   },
   "applied": {
@@ -172419,10 +172431,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 13915,
+  "seq": 13916,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-11-30T19:10:21Z",
+    "last_ok_run": "2026-11-30T19:15:23Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
