@@ -172748,6 +172748,114 @@
       "chat_id": 7582459199,
       "seq": 13973,
       "identity": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Software-Engineer_R14137?utm_source=Simplify&ref=Simplify|CareSource|Software Engineer Intern|Remote in USA|Summer 2026#1"
+    },
+    "349b949b1562": {
+      "company": "Ralliant",
+      "role": "Software Platform Engineer Intern",
+      "location": "Beaverton, OR",
+      "term": "Nov 30",
+      "apply_url": "https://go.vansh.nyc/1MS?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16528,
+      "chat_id": 7582459199,
+      "seq": 13974,
+      "identity": "https://go.vansh.nyc/1MS?s=y|Ralliant|Software Platform Engineer Intern|Beaverton, OR|Nov 30#1"
+    },
+    "55152822adac": {
+      "company": "Qualcomm",
+      "role": "Embedded Software Engineering Intern, Systems",
+      "location": "Markham, Canada",
+      "term": "Nov 30",
+      "apply_url": "https://go.vansh.nyc/1MT?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16529,
+      "chat_id": 7582459199,
+      "seq": 13975,
+      "identity": "https://go.vansh.nyc/1MT?s=y|Qualcomm|Embedded Software Engineering Intern, Systems|Markham, Canada|Nov 30#1"
+    },
+    "5f493f6d3fa6": {
+      "company": "Paccar",
+      "role": "Advanced Controls Intern, Automated Vehicle Diagnostics",
+      "location": "Mount Vernon, WA",
+      "term": "Nov 30",
+      "apply_url": "https://go.vansh.nyc/1MU?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16530,
+      "chat_id": 7582459199,
+      "seq": 13976,
+      "identity": "https://go.vansh.nyc/1MU?s=y|Paccar|Advanced Controls Intern, Automated Vehicle Diagnostics|Mount Vernon, WA|Nov 30#1"
+    },
+    "330b11f03294": {
+      "company": "KPMG",
+      "role": "AI Builder Co-op",
+      "location": "**4 locations**Montreal, Canada Toronto, Canada Calgary, Canada Vancouver, Canada",
+      "term": "Nov 30",
+      "apply_url": "https://go.vansh.nyc/1MQ?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16531,
+      "chat_id": 7582459199,
+      "seq": 13977,
+      "identity": "https://go.vansh.nyc/1MQ?s=y|KPMG|AI Builder Co-op|**4 locations**Montreal, Canada Toronto, Canada Calgary, Canada Vancouver, Canada|Nov 30#1"
+    },
+    "dcc64ed94658": {
+      "company": "Keysight Technologies",
+      "role": "Applied AI Intern, RAG & Agents",
+      "location": "Santa Rosa, CA",
+      "term": "Nov 30",
+      "apply_url": "https://go.vansh.nyc/1MR?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16532,
+      "chat_id": 7582459199,
+      "seq": 13978,
+      "identity": "https://go.vansh.nyc/1MR?s=y|Keysight Technologies|Applied AI Intern, RAG & Agents|Santa Rosa, CA|Nov 30#1"
+    },
+    "06197d6f5d32": {
+      "company": "Member Solutions",
+      "role": "Software Engineer Intern",
+      "location": "Remote United States",
+      "term": "Nov 29",
+      "apply_url": "https://go.vansh.nyc/1MV?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16533,
+      "chat_id": 7582459199,
+      "seq": 13979,
+      "identity": "https://go.vansh.nyc/1MV?s=y|Member Solutions|Software Engineer Intern|Remote United States|Nov 29#1"
+    },
+    "c874216ad3b3": {
+      "company": "Siemens",
+      "role": "Software Engineer Intern",
+      "location": "United States",
+      "term": "Nov 25",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16534,
+      "chat_id": 7582459199,
+      "seq": 13980,
+      "identity": "NOURL|Siemens|Software Engineer Intern|United States|Nov 25#1"
+    },
+    "8825b064a87f": {
+      "company": "Siemens",
+      "role": "Agentic Analytics & Data Intern",
+      "location": "United States",
+      "term": "Nov 25",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16535,
+      "chat_id": 7582459199,
+      "seq": 13981,
+      "identity": "NOURL|Siemens|Agentic Analytics & Data Intern|United States|Nov 25#1"
+    },
+    "a314ea6bf145": {
+      "company": "Shield",
+      "role": "Software Test Automation Intern",
+      "location": "Dallas, TX",
+      "term": "Nov 06",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16536,
+      "chat_id": 7582459199,
+      "seq": 13982,
+      "identity": "NOURL|Shield|Software Test Automation Intern|Dallas, TX|Nov 06#1"
     }
   },
   "applied": {
@@ -173115,10 +173223,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 13973,
+  "seq": 13982,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-11-30T23:50:23Z",
+    "last_ok_run": "2026-11-30T23:55:31Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
