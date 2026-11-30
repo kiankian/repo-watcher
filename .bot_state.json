@@ -171560,6 +171560,54 @@
       "chat_id": 7582459199,
       "seq": 13874,
       "identity": "NOURL|Logiqal|Quantum Error Correction and Architecture Intern|Princeton, NJ|Nov 03#1"
+    },
+    "4286f60a1786": {
+      "company": "Johns Hopkins Applied Physics Laboratory",
+      "role": "Engineer/Analyst Intern, ISRT and BMC2 Applications",
+      "location": "Laurel, MD",
+      "term": "Nov 30",
+      "apply_url": "https://go.vansh.nyc/1Mg?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16403,
+      "chat_id": 7582459199,
+      "seq": 13875,
+      "identity": "https://go.vansh.nyc/1Mg?s=y|Johns Hopkins Applied Physics Laboratory|Engineer/Analyst Intern, ISRT and BMC2 Applications|Laurel, MD|Nov 30#1"
+    },
+    "e3a3c21e2ca9": {
+      "company": "Arcesium",
+      "role": "Software Engineer Intern",
+      "location": "New York, NY",
+      "term": "Oct 30",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16404,
+      "chat_id": 7582459199,
+      "seq": 13876,
+      "identity": "NOURL|Arcesium|Software Engineer Intern|New York, NY|Oct 30#1"
+    },
+    "2bf8b8f540cf": {
+      "company": "SOTI",
+      "role": "Software Developer Intern, Android",
+      "location": "Mississauga, Canada",
+      "term": "Oct 26",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16405,
+      "chat_id": 7582459199,
+      "seq": 13877,
+      "identity": "NOURL|SOTI|Software Developer Intern, Android|Mississauga, Canada|Oct 26#1"
+    },
+    "e66b80ad62e0": {
+      "company": "National Information Solutions Cooperative",
+      "role": "Software Development Intern",
+      "location": "Lake St Louis, MO",
+      "term": "Sep 02",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16406,
+      "chat_id": 7582459199,
+      "seq": 13878,
+      "identity": "NOURL|National Information Solutions Cooperative|Software Development Intern|Lake St Louis, MO|Sep 02#1"
     }
   },
   "applied": {
@@ -171927,10 +171975,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 13874,
+  "seq": 13878,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-11-30T15:40:22Z",
+    "last_ok_run": "2026-11-30T15:45:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -171938,7 +171986,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-11-30T15:15:26Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-11-30T15:45:27Z",
       "duplicate-hash": "2026-11-25T15:50:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-30T15:40:21Z"
     }
