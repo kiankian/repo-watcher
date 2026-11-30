@@ -171248,6 +171248,54 @@
       "chat_id": 7582459199,
       "seq": 13848,
       "identity": "NOURL|Northrop Grumman|AI/ML Engineering Intern \ud83c\uddfa\ud83c\uddf8|Morrisville, NC|Nov 19#1"
+    },
+    "db292b39834c": {
+      "company": "Idaho National Laboratory",
+      "role": "Electric Vehicle Charging Data Analysis Intern",
+      "location": "Idaho Falls, ID",
+      "term": "Nov 16",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16353,
+      "chat_id": 7582459199,
+      "seq": 13849,
+      "identity": "NOURL|Idaho National Laboratory|Electric Vehicle Charging Data Analysis Intern|Idaho Falls, ID|Nov 16#1"
+    },
+    "1e6ef294a816": {
+      "company": "TikTok",
+      "role": "Machine Learning Engineer Intern, Brand Ads",
+      "location": "San Jose, CA",
+      "term": "Nov 01",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16354,
+      "chat_id": 7582459199,
+      "seq": 13850,
+      "identity": "NOURL|TikTok|Machine Learning Engineer Intern, Brand Ads|San Jose, CA|Nov 01#1"
+    },
+    "e8c8982046f8": {
+      "company": "Manulife Financial",
+      "role": "Software Engineer Intern",
+      "location": "Waterloo, Canada",
+      "term": "Oct 13",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16355,
+      "chat_id": 7582459199,
+      "seq": 13851,
+      "identity": "NOURL|Manulife Financial|Software Engineer Intern|Waterloo, Canada|Oct 13#1"
+    },
+    "22f2099bc101": {
+      "company": "Manulife Financial",
+      "role": "Software Engineer Intern, Software Engineering",
+      "location": "Waterloo, Canada",
+      "term": "Oct 13",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16356,
+      "chat_id": 7582459199,
+      "seq": 13852,
+      "identity": "NOURL|Manulife Financial|Software Engineer Intern, Software Engineering|Waterloo, Canada|Oct 13#1"
     }
   },
   "applied": {
@@ -171615,10 +171663,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 13848,
+  "seq": 13852,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-11-30T07:10:21Z",
+    "last_ok_run": "2026-11-30T07:15:25Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -171626,7 +171674,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-11-30T06:15:18Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-11-30T07:15:23Z",
       "duplicate-hash": "2026-11-25T15:50:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-30T07:00:25Z"
     }
