@@ -172064,6 +172064,90 @@
       "chat_id": 7582459199,
       "seq": 13916,
       "identity": "https://zapply.jobs/l/d/workday-wexinc-wexinc-R22553?s=gh-internships-2027|Wex|Software Engineer Intern|Georgia - Remote|Summer 2027#1"
+    },
+    "cc7ccb86429c": {
+      "company": "Activision Blizzard",
+      "role": "Site Reliability Engineering Intern",
+      "location": "Irvine, CA",
+      "term": "Nov 30",
+      "apply_url": "https://go.vansh.nyc/1My?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16456,
+      "chat_id": 7582459199,
+      "seq": 13917,
+      "identity": "https://go.vansh.nyc/1My?s=y|Activision Blizzard|Site Reliability Engineering Intern|Irvine, CA|Nov 30#1"
+    },
+    "a9f92d3cd40a": {
+      "company": "Arkbluecross",
+      "role": "Federal Employee Program Developer Intern",
+      "location": "Little Rock, AR",
+      "term": "Nov 29",
+      "apply_url": "https://go.vansh.nyc/1Mx?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16457,
+      "chat_id": 7582459199,
+      "seq": 13918,
+      "identity": "https://go.vansh.nyc/1Mx?s=y|Arkbluecross|Federal Employee Program Developer Intern|Little Rock, AR|Nov 29#1"
+    },
+    "61693c504929": {
+      "company": "Nasdaq",
+      "role": "Technical Research Intern",
+      "location": "Richmond, VA",
+      "term": "Nov 09",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16458,
+      "chat_id": 7582459199,
+      "seq": 13919,
+      "identity": "NOURL|Nasdaq|Technical Research Intern|Richmond, VA|Nov 09#1"
+    },
+    "faf5015393e1": {
+      "company": "Mastercard",
+      "role": "Platform Engineering Intern",
+      "location": "O'Fallon, MO",
+      "term": "Oct 15",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16459,
+      "chat_id": 7582459199,
+      "seq": 13920,
+      "identity": "NOURL|Mastercard|Platform Engineering Intern|O'Fallon, MO|Oct 15#1"
+    },
+    "703495e31e18": {
+      "company": "Papa John's",
+      "role": "Data Science Intern",
+      "location": "Atlanta, GA",
+      "term": "Oct 08",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16460,
+      "chat_id": 7582459199,
+      "seq": 13921,
+      "identity": "NOURL|Papa John's|Data Science Intern|Atlanta, GA|Oct 08#1"
+    },
+    "4e52fb384082": {
+      "company": "Papa John's",
+      "role": "Digital Development Intern",
+      "location": "Atlanta, GA",
+      "term": "Oct 08",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16461,
+      "chat_id": 7582459199,
+      "seq": 13922,
+      "identity": "NOURL|Papa John's|Digital Development Intern|Atlanta, GA|Oct 08#1"
+    },
+    "dec92eeb6acb": {
+      "company": "Nelnet",
+      "role": "IT Software Engineer Intern",
+      "location": "Lincoln, NE",
+      "term": "Oct 01",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16462,
+      "chat_id": 7582459199,
+      "seq": 13923,
+      "identity": "NOURL|Nelnet|IT Software Engineer Intern|Lincoln, NE|Oct 01#1"
     }
   },
   "applied": {
@@ -172431,10 +172515,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 13916,
+  "seq": 13923,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-11-30T19:15:23Z",
+    "last_ok_run": "2026-11-30T19:20:33Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -172442,7 +172526,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-11-30T18:20:39Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-11-30T19:20:31Z",
       "duplicate-hash": "2026-11-25T15:50:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-30T19:00:29Z"
     }
