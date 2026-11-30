@@ -172508,6 +172508,18 @@
       "chat_id": 7582459199,
       "seq": 13953,
       "identity": "https://zapply.jobs/l/d/workday-talentmanagementsolution-jonassoftwareus-R55584?s=gh-internships-2027|Member Solutions|Software Engineer - Intern|Remote - USA|Summer 2027#1"
+    },
+    "ce75598f02dc": {
+      "company": "Jabil",
+      "role": "Product Verification Test Engineering Intern",
+      "location": "St. Petersburg/Tampa, FL",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-jabil-jabil-careers-J2473081?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 16503,
+      "chat_id": 7582459199,
+      "seq": 13954,
+      "identity": "https://zapply.jobs/l/d/workday-jabil-jabil-careers-J2473081?s=gh-internships-2027|Jabil|Product Verification Test Engineering Intern|St. Petersburg/Tampa, FL|Summer 2027#1"
     }
   },
   "applied": {
@@ -172875,10 +172887,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 13953,
+  "seq": 13954,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-11-30T22:35:18Z",
+    "last_ok_run": "2026-11-30T22:40:21Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
