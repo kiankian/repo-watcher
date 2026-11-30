@@ -171356,6 +171356,42 @@
       "chat_id": 7582459199,
       "seq": 13857,
       "identity": "NOURL|T-Mobile|Site Reliability Engineering (SRE) Intern, Database Platform Engineering \ud83c\uddfa\ud83c\uddf8|Atlanta, GA|Nov 23#1"
+    },
+    "223ff21a5128": {
+      "company": "Stantec",
+      "role": "Data Scientist Intern, Water",
+      "location": "San Diego, CA",
+      "term": "Nov 22",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16378,
+      "chat_id": 7582459199,
+      "seq": 13858,
+      "identity": "NOURL|Stantec|Data Scientist Intern, Water|San Diego, CA|Nov 22#1"
+    },
+    "73f12cd685b5": {
+      "company": "Rockwell Automation",
+      "role": "ISM, Cyber Security and AI Intern \ud83d\udec2",
+      "location": "Mayfield Heights, OH",
+      "term": "Nov 20",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16379,
+      "chat_id": 7582459199,
+      "seq": 13859,
+      "identity": "NOURL|Rockwell Automation|ISM, Cyber Security and AI Intern \ud83d\udec2|Mayfield Heights, OH|Nov 20#1"
+    },
+    "e7b3a573a3a8": {
+      "company": "ASML",
+      "role": "Artificial Intelligence Intern, Integrate GUI and LLM",
+      "location": "San Jose, CA",
+      "term": "Nov 15",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16380,
+      "chat_id": 7582459199,
+      "seq": 13860,
+      "identity": "NOURL|ASML|Artificial Intelligence Intern, Integrate GUI and LLM|San Jose, CA|Nov 15#1"
     }
   },
   "applied": {
@@ -171723,10 +171759,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 13857,
+  "seq": 13860,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-11-30T13:10:20Z",
+    "last_ok_run": "2026-11-30T13:15:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -171734,7 +171770,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-11-30T11:15:21Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-11-30T13:15:25Z",
       "duplicate-hash": "2026-11-25T15:50:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-30T12:55:19Z"
     }
