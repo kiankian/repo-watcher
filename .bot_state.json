@@ -172388,6 +172388,42 @@
       "chat_id": 7582459199,
       "seq": 13943,
       "identity": "NOURL|Trace3|Data and Analytics Engineer Intern|Irvine, CA|Oct 21#1"
+    },
+    "576de288b648": {
+      "company": "Thornton Tomasetti",
+      "role": "AI & Computer Vision Intern",
+      "location": "New York, NY",
+      "term": "Nov 30",
+      "apply_url": "https://go.vansh.nyc/1MI?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16490,
+      "chat_id": 7582459199,
+      "seq": 13944,
+      "identity": "https://go.vansh.nyc/1MI?s=y|Thornton Tomasetti|AI & Computer Vision Intern|New York, NY|Nov 30#1"
+    },
+    "e59deecf7efe": {
+      "company": "Johns Hopkins Applied Physics Laboratory",
+      "role": "Reverse Engineer Intern, Systems Exploitation",
+      "location": "United States",
+      "term": "Nov 11",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16491,
+      "chat_id": 7582459199,
+      "seq": 13945,
+      "identity": "NOURL|Johns Hopkins Applied Physics Laboratory|Reverse Engineer Intern, Systems Exploitation|United States|Nov 11#1"
+    },
+    "5c74bbaacef7": {
+      "company": "Wex",
+      "role": "Software Engineer Intern",
+      "location": "Illinois",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-wexinc-wexinc-R22545?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 16492,
+      "chat_id": 7582459199,
+      "seq": 13946,
+      "identity": "https://zapply.jobs/l/d/workday-wexinc-wexinc-R22545?s=gh-internships-2027|Wex|Software Engineer Intern|Illinois|Summer 2027#1"
     }
   },
   "applied": {
@@ -172755,10 +172791,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 13943,
+  "seq": 13946,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-11-30T21:10:21Z",
+    "last_ok_run": "2026-11-30T21:15:22Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
