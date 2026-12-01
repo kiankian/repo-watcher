@@ -172940,6 +172940,18 @@
       "chat_id": 7582459199,
       "seq": 13989,
       "identity": "https://zapply.jobs/l/d/sr-solidigm-744000164417609?s=gh-internships-2027|Solidigm|AI Software Engineer Intern|San Jose, CA|Summer 2027#1"
+    },
+    "d11d5b9c0f9b": {
+      "company": "Invesco",
+      "role": "Real Estate Intern, Data Science",
+      "location": "Dallas, TX",
+      "term": "Nov 06",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16544,
+      "chat_id": 7582459199,
+      "seq": 13990,
+      "identity": "NOURL|Invesco|Real Estate Intern, Data Science|Dallas, TX|Nov 06#1"
     }
   },
   "applied": {
@@ -173307,10 +173319,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 13989,
+  "seq": 13990,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-01T00:10:19Z",
+    "last_ok_run": "2026-12-01T00:15:22Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -173318,7 +173330,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-11-30T23:30:22Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-01T00:15:19Z",
       "duplicate-hash": "2026-11-25T15:50:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-30T23:50:22Z"
     }
