@@ -172856,6 +172856,78 @@
       "chat_id": 7582459199,
       "seq": 13982,
       "identity": "NOURL|Shield|Software Test Automation Intern|Dallas, TX|Nov 06#1"
+    },
+    "7b525e129fae": {
+      "company": "Gusto",
+      "role": "Software Engineer Intern",
+      "location": "SF NYC",
+      "term": "Summer 2026",
+      "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8415853?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 16537,
+      "chat_id": 7582459199,
+      "seq": 13983,
+      "identity": "https://job-boards.greenhouse.io/gusto/jobs/8415853?utm_source=Simplify&ref=Simplify|Gusto|Software Engineer Intern|SF NYC|Summer 2026#1"
+    },
+    "32ba5ddff52e": {
+      "company": "University Corporation for Atmospheric Research",
+      "role": "EOL Summer Undergraduate Program for Engineering Research Intern - Multiple Teams",
+      "location": "Boulder, CO",
+      "term": "Summer 2026",
+      "apply_url": "https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 16538,
+      "chat_id": 7582459199,
+      "seq": 13984,
+      "identity": "https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2?utm_source=Simplify&ref=Simplify|University Corporation for Atmospheric Research|EOL Summer Undergraduate Program for Engineering Research Intern - Multiple Teams|Boulder, CO|Summer 2026#1"
+    },
+    "61686e87d0bd": {
+      "company": "Stand Insurance",
+      "role": "Applied Science Software Engineer Intern",
+      "location": "SF",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.ashbyhq.com/standinsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58/application?embed=true&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 16539,
+      "chat_id": 7582459199,
+      "seq": 13985,
+      "identity": "https://jobs.ashbyhq.com/standinsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58/application?embed=true&utm_source=Simplify&ref=Simplify|Stand Insurance|Applied Science Software Engineer Intern|SF|Summer 2026#1"
+    },
+    "85a3d0645ecf": {
+      "company": "Signet Jewelers",
+      "role": "Developer Intern",
+      "location": "Dallas, TX",
+      "term": "Summer 2026",
+      "apply_url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 16540,
+      "chat_id": 7582459199,
+      "seq": 13986,
+      "identity": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731?utm_source=Simplify&ref=Simplify|Signet Jewelers|Developer Intern|Dallas, TX|Summer 2026#1"
+    },
+    "c6a7d6cbb9ed": {
+      "company": "Signet Jewelers",
+      "role": "AWS Developer Intern",
+      "location": "Dallas, TX",
+      "term": "Summer 2026",
+      "apply_url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/AWS-Developer-Intern_REQ_84730-1?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 16541,
+      "chat_id": 7582459199,
+      "seq": 13987,
+      "identity": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/AWS-Developer-Intern_REQ_84730-1?utm_source=Simplify&ref=Simplify|Signet Jewelers|AWS Developer Intern|Dallas, TX|Summer 2026#1"
+    },
+    "a1713de2cf3e": {
+      "company": "Netic",
+      "role": "Software Engineer Intern",
+      "location": "SF",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1/application?embed=true&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 16542,
+      "chat_id": 7582459199,
+      "seq": 13988,
+      "identity": "https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1/application?embed=true&utm_source=Simplify&ref=Simplify|Netic|Software Engineer Intern|SF|Summer 2026#1"
     }
   },
   "applied": {
@@ -173223,10 +173295,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 13982,
+  "seq": 13988,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-01T00:00:29Z",
+    "last_ok_run": "2026-12-01T00:05:24Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
