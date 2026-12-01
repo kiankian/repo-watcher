@@ -174836,6 +174836,54 @@
       "chat_id": 7582459199,
       "seq": 14147,
       "identity": "NOURL|Uber Freight|Software Engineer Intern|Chicago, IL|Nov 30#1"
+    },
+    "ddfe32be06e8": {
+      "company": "Formlabs",
+      "role": "Business Systems Engineer Intern",
+      "location": "Somerville, MA",
+      "term": "Summer 2026",
+      "apply_url": "https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 16769,
+      "chat_id": 7582459199,
+      "seq": 14148,
+      "identity": "https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896&utm_source=Simplify&ref=Simplify|Formlabs|Business Systems Engineer Intern|Somerville, MA|Summer 2026#1"
+    },
+    "8fcbf75ef2f1": {
+      "company": "Moloco",
+      "role": "Software Engineer Intern",
+      "location": "Seattle, WA Menlo Park, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://job-boards.greenhouse.io/moloco/jobs/8220100003?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 16770,
+      "chat_id": 7582459199,
+      "seq": 14149,
+      "identity": "https://job-boards.greenhouse.io/moloco/jobs/8220100003?utm_source=Simplify&ref=Simplify|Moloco|Software Engineer Intern|Seattle, WA Menlo Park, CA|Summer 2026#1"
+    },
+    "6b648e5febeb": {
+      "company": "PricewaterhouseCoopers (PwC)",
+      "role": "State and Local Tax Intern - Salt - Data Engineering",
+      "location": "6 locationsHouston, TX Washington, DC Dallas, TX Rosemont, IL Chicago, IL NYC",
+      "term": "Summer 2026",
+      "apply_url": "https://pwc.wd3.myworkdayjobs.com/en-US/US_Entry_Level_Careers/job/IL-Rosemont/State-and-Local-Tax--SALT----Data-Engineering---Intern---Summer-2027_756411WD?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 16771,
+      "chat_id": 7582459199,
+      "seq": 14150,
+      "identity": "https://pwc.wd3.myworkdayjobs.com/en-US/US_Entry_Level_Careers/job/IL-Rosemont/State-and-Local-Tax--SALT----Data-Engineering---Intern---Summer-2027_756411WD?utm_source=Simplify&ref=Simplify|PricewaterhouseCoopers (PwC)|State and Local Tax Intern - Salt - Data Engineering|6 locationsHouston, TX Washington, DC Dallas, TX Rosemont, IL Chicago, IL NYC|Summer 2026#1"
+    },
+    "c5e1a01d1d2c": {
+      "company": "Centene",
+      "role": "Software Engineer Intern - Undergraduate",
+      "location": "Missouri",
+      "term": "Summer 2026",
+      "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Software-Engineer-Intern--Undergraduate-_1667716-1?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 16772,
+      "chat_id": 7582459199,
+      "seq": 14151,
+      "identity": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Software-Engineer-Intern--Undergraduate-_1667716-1?utm_source=Simplify&ref=Simplify|Centene|Software Engineer Intern - Undergraduate|Missouri|Summer 2026#1"
     }
   },
   "applied": {
@@ -175203,10 +175251,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14147,
+  "seq": 14151,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-01T23:30:28Z",
+    "last_ok_run": "2026-12-01T23:35:24Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
