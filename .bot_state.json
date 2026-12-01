@@ -174188,6 +174188,90 @@
       "chat_id": 7582459199,
       "seq": 14093,
       "identity": "NOURL|Veolia|Field Engineering Intern \ud83d\udec2|Lincoln, NE|Oct 10#1"
+    },
+    "ca5bfdf227dd": {
+      "company": "CACI",
+      "role": "Digital Signal Processing Intern",
+      "location": "Sterling, VA",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1NI?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16700,
+      "chat_id": 7582459199,
+      "seq": 14094,
+      "identity": "https://go.vansh.nyc/1NI?s=y|CACI|Digital Signal Processing Intern|Sterling, VA|Dec 01#1"
+    },
+    "177a4218b259": {
+      "company": "Scout Motors Inc.",
+      "role": "Digital Products Intern",
+      "location": "Charlotte, NC",
+      "term": "Nov 09",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16701,
+      "chat_id": 7582459199,
+      "seq": 14095,
+      "identity": "NOURL|Scout Motors Inc.|Digital Products Intern|Charlotte, NC|Nov 09#1"
+    },
+    "5ddcd7281306": {
+      "company": "Scout Motors Inc.",
+      "role": "IT Intern",
+      "location": "Charlotte, NC",
+      "term": "Nov 09",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16702,
+      "chat_id": 7582459199,
+      "seq": 14096,
+      "identity": "NOURL|Scout Motors Inc.|IT Intern|Charlotte, NC|Nov 09#1"
+    },
+    "e8d2ae62999a": {
+      "company": "Bosch",
+      "role": "Software Engineering Co-op",
+      "location": "Fountain Inn, SC",
+      "term": "Oct 19",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16703,
+      "chat_id": 7582459199,
+      "seq": 14097,
+      "identity": "NOURL|Bosch|Software Engineering Co-op|Fountain Inn, SC|Oct 19#1"
+    },
+    "3ae845630d46": {
+      "company": "Bosch",
+      "role": "Embedded AI Software Engineering Co-op",
+      "location": "Fountain Inn, SC",
+      "term": "Oct 19",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16704,
+      "chat_id": 7582459199,
+      "seq": 14098,
+      "identity": "NOURL|Bosch|Embedded AI Software Engineering Co-op|Fountain Inn, SC|Oct 19#1"
+    },
+    "e7114c70c736": {
+      "company": "General Motors",
+      "role": "Embedded and Systems Engineering Intern, Digital Product",
+      "location": "**4 locations**Austin, TX Milford, MI Mountain View, CA Warren, MI",
+      "term": "Sep 20",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16705,
+      "chat_id": 7582459199,
+      "seq": 14099,
+      "identity": "NOURL|General Motors|Embedded and Systems Engineering Intern, Digital Product|**4 locations**Austin, TX Milford, MI Mountain View, CA Warren, MI|Sep 20#1"
+    },
+    "01505175eb4f": {
+      "company": "Belvedere Trading",
+      "role": "Quantitative Trading Intern",
+      "location": "Chicago, IL",
+      "term": "Aug 16",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16706,
+      "chat_id": 7582459199,
+      "seq": 14100,
+      "identity": "NOURL|Belvedere Trading|Quantitative Trading Intern|Chicago, IL|Aug 16#1"
     }
   },
   "applied": {
@@ -174555,10 +174639,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14093,
+  "seq": 14100,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-01T18:15:21Z",
+    "last_ok_run": "2026-12-01T18:20:35Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -174566,7 +174650,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-01T17:50:23Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-01T18:20:32Z",
       "duplicate-hash": "2026-11-25T15:50:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-01T18:15:21Z"
     }
