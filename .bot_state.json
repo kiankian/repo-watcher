@@ -174464,6 +174464,78 @@
       "chat_id": 7582459199,
       "seq": 14116,
       "identity": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR103013?s=gh-internships-2027|Crane Co.|Quality Engineering Intern- Summer of 2027|Fort Walton Beach, Florida|Summer 2027#1"
+    },
+    "3afad7d6c4a5": {
+      "company": "Moloco",
+      "role": "Software Engineer Intern",
+      "location": "Menlo Park, CA Seattle, WA",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1NT?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16728,
+      "chat_id": 7582459199,
+      "seq": 14117,
+      "identity": "https://go.vansh.nyc/1NT?s=y|Moloco|Software Engineer Intern|Menlo Park, CA Seattle, WA|Dec 01#1"
+    },
+    "fd7ad29b9305": {
+      "company": "Moloco",
+      "role": "Machine Learning Engineer Intern",
+      "location": "Menlo Park, CA Seattle, WA",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1NU?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16729,
+      "chat_id": 7582459199,
+      "seq": 14118,
+      "identity": "https://go.vansh.nyc/1NU?s=y|Moloco|Machine Learning Engineer Intern|Menlo Park, CA Seattle, WA|Dec 01#1"
+    },
+    "69e4382bd9c1": {
+      "company": "TikTok",
+      "role": "Data Scientist Intern, VOD Data",
+      "location": "San Jose, CA",
+      "term": "Nov 01",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16730,
+      "chat_id": 7582459199,
+      "seq": 14119,
+      "identity": "NOURL|TikTok|Data Scientist Intern, VOD Data|San Jose, CA|Nov 01#1"
+    },
+    "1e150a2d03d4": {
+      "company": "Crowe",
+      "role": "Cybersecurity Intern",
+      "location": "**4 locations**Chicago, IL Indianapolis, IN Dallas, TX New York, NY",
+      "term": "Oct 26",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16731,
+      "chat_id": 7582459199,
+      "seq": 14120,
+      "identity": "NOURL|Crowe|Cybersecurity Intern|**4 locations**Chicago, IL Indianapolis, IN Dallas, TX New York, NY|Oct 26#1"
+    },
+    "be3ad453b70d": {
+      "company": "Crowe",
+      "role": "Incident Response Intern",
+      "location": "Sarasota, FL",
+      "term": "Oct 26",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16732,
+      "chat_id": 7582459199,
+      "seq": 14121,
+      "identity": "NOURL|Crowe|Incident Response Intern|Sarasota, FL|Oct 26#1"
+    },
+    "d93f60659400": {
+      "company": "Honeywell",
+      "role": "Intern Software Engineer (Summer 2027)",
+      "location": "Des Moines, IA, United States",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/oracle-honeywell-158336?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 16734,
+      "chat_id": 7582459199,
+      "seq": 14122,
+      "identity": "https://zapply.jobs/l/d/oracle-honeywell-158336?s=gh-internships-2027|Honeywell|Intern Software Engineer (Summer 2027)|Des Moines, IA, United States|Summer 2027#1"
     }
   },
   "applied": {
@@ -174831,10 +174903,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14116,
+  "seq": 14122,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-01T20:15:22Z",
+    "last_ok_run": "2026-12-01T20:20:31Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -174842,7 +174914,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-01T19:20:29Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-01T20:20:29Z",
       "duplicate-hash": "2026-11-25T15:50:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-01T19:55:19Z"
     }
