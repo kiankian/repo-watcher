@@ -174752,6 +174752,90 @@
       "chat_id": 7582459199,
       "seq": 14140,
       "identity": "https://zapply.jobs/l/d/workday-tmobile-external-REQ383829?s=gh-internships-2027|T-Mobile|Summer 2027 AI Platform Engineering Internship|Atlanta Georgia|Summer 2027#1"
+    },
+    "272b2eb2d944": {
+      "company": "Proofpoint",
+      "role": "Software Engineer Intern",
+      "location": "Pittsburgh, PA",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1O6?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16760,
+      "chat_id": 7582459199,
+      "seq": 14141,
+      "identity": "https://go.vansh.nyc/1O6?s=y|Proofpoint|Software Engineer Intern|Pittsburgh, PA|Dec 01#1"
+    },
+    "f7789f85c884": {
+      "company": "Motorola",
+      "role": "SOC Analyst Intern",
+      "location": "San Antonio, TX",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1Oc?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16761,
+      "chat_id": 7582459199,
+      "seq": 14142,
+      "identity": "https://go.vansh.nyc/1Oc?s=y|Motorola|SOC Analyst Intern|San Antonio, TX|Dec 01#1"
+    },
+    "2e922411c127": {
+      "company": "Kudu Dynamics",
+      "role": "Aviation Software Engineer Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "Huntsville, AL",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1Oa?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16762,
+      "chat_id": 7582459199,
+      "seq": 14143,
+      "identity": "https://go.vansh.nyc/1Oa?s=y|Kudu Dynamics|Aviation Software Engineer Intern \ud83c\uddfa\ud83c\uddf8|Huntsville, AL|Dec 01#1"
+    },
+    "ebc047e1b09e": {
+      "company": "Centene Corporation",
+      "role": "Undergraduate Firewall Security Engineer Intern",
+      "location": "Remote United States",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1O7?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16763,
+      "chat_id": 7582459199,
+      "seq": 14144,
+      "identity": "https://go.vansh.nyc/1O7?s=y|Centene Corporation|Undergraduate Firewall Security Engineer Intern|Remote United States|Dec 01#1"
+    },
+    "560499c0a906": {
+      "company": "Centene Corporation",
+      "role": "Undergraduate AI Security & Security Architecture Intern",
+      "location": "Remote United States",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1O8?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16764,
+      "chat_id": 7582459199,
+      "seq": 14145,
+      "identity": "https://go.vansh.nyc/1O8?s=y|Centene Corporation|Undergraduate AI Security & Security Architecture Intern|Remote United States|Dec 01#1"
+    },
+    "5644da90650c": {
+      "company": "Centene Corporation",
+      "role": "Undergraduate Data Analyst Intern",
+      "location": "Remote United States",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1O9?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16765,
+      "chat_id": 7582459199,
+      "seq": 14146,
+      "identity": "https://go.vansh.nyc/1O9?s=y|Centene Corporation|Undergraduate Data Analyst Intern|Remote United States|Dec 01#1"
+    },
+    "bb4e1188b6c2": {
+      "company": "Uber Freight",
+      "role": "Software Engineer Intern",
+      "location": "Chicago, IL",
+      "term": "Nov 30",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16766,
+      "chat_id": 7582459199,
+      "seq": 14147,
+      "identity": "NOURL|Uber Freight|Software Engineer Intern|Chicago, IL|Nov 30#1"
     }
   },
   "applied": {
@@ -175119,10 +175203,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14140,
+  "seq": 14147,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-01T22:45:23Z",
+    "last_ok_run": "2026-12-01T22:50:30Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -175130,7 +175214,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-01T22:20:26Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-01T22:50:28Z",
       "duplicate-hash": "2026-11-25T15:50:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-01T22:35:22Z"
     }
