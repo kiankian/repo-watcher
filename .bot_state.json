@@ -173660,6 +173660,18 @@
       "chat_id": 7582459199,
       "seq": 14049,
       "identity": "https://boards.greenhouse.io/robinhood/jobs/8417735?utm_source=Simplify&ref=Simplify|\ud83d\udd25 Robinhood|Software Engineer Intern - iOS|Menlo Park, CA|Summer 2026#1"
+    },
+    "cbccbc56ea8f": {
+      "company": "\ud83d\udd25 Microsoft",
+      "role": "UX Engineer Intern",
+      "location": "Redmond, WA",
+      "term": "Summer 2026",
+      "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557078228?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 16635,
+      "chat_id": 7582459199,
+      "seq": 14050,
+      "identity": "https://apply.careers.microsoft.com/careers/job/1970393557078228?utm_source=Simplify&ref=Simplify|\ud83d\udd25 Microsoft|UX Engineer Intern|Redmond, WA|Summer 2026#1"
     }
   },
   "applied": {
@@ -174027,10 +174039,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14049,
+  "seq": 14050,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-01T11:30:25Z",
+    "last_ok_run": "2026-12-01T11:35:18Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
