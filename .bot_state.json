@@ -173516,6 +173516,66 @@
       "chat_id": 7582459199,
       "seq": 14037,
       "identity": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044?utm_source=Simplify&ref=Simplify|RaceTrac|Software Developer Intern|Atlanta, GA|Summer 2026#1"
+    },
+    "74971ed60c05": {
+      "company": "Microsoft",
+      "role": "Software Engineer Intern, Fullstack Product (Web + Services)",
+      "location": "Redmond, WA",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1No?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16614,
+      "chat_id": 7582459199,
+      "seq": 14038,
+      "identity": "https://go.vansh.nyc/1No?s=y|Microsoft|Software Engineer Intern, Fullstack Product (Web + Services)|Redmond, WA|Dec 01#1"
+    },
+    "04c8dfd5f7d2": {
+      "company": "Caterpillar",
+      "role": "Information Technology Intern",
+      "location": "Nashville, TN",
+      "term": "Nov 30",
+      "apply_url": "https://go.vansh.nyc/1Nn?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16615,
+      "chat_id": 7582459199,
+      "seq": 14039,
+      "identity": "https://go.vansh.nyc/1Nn?s=y|Caterpillar|Information Technology Intern|Nashville, TN|Nov 30#1"
+    },
+    "4b7c116f514e": {
+      "company": "Ameren",
+      "role": "Robotics, AI, OT, Software Development Intern",
+      "location": "St. Louis, MO",
+      "term": "Nov 24",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16616,
+      "chat_id": 7582459199,
+      "seq": 14040,
+      "identity": "NOURL|Ameren|Robotics, AI, OT, Software Development Intern|St. Louis, MO|Nov 24#1"
+    },
+    "26491b1832e4": {
+      "company": "State Street",
+      "role": "Data Scientist Intern",
+      "location": "Boston, MA",
+      "term": "Nov 17",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16617,
+      "chat_id": 7582459199,
+      "seq": 14041,
+      "identity": "NOURL|State Street|Data Scientist Intern|Boston, MA|Nov 17#1"
+    },
+    "d9fdedfe67cf": {
+      "company": "Shopify",
+      "role": "Data Intern",
+      "location": "**4 locations**Montreal, Canada Toronto, Canada New York, NY Ottawa, Canada",
+      "term": "Nov 16",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16618,
+      "chat_id": 7582459199,
+      "seq": 14042,
+      "identity": "NOURL|Shopify|Data Intern|**4 locations**Montreal, Canada Toronto, Canada New York, NY Ottawa, Canada|Nov 16#1"
     }
   },
   "applied": {
@@ -173883,10 +173943,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14037,
+  "seq": 14042,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-01T08:15:19Z",
+    "last_ok_run": "2026-12-01T08:20:32Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -173894,9 +173954,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-01T07:15:23Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-01T08:20:29Z",
       "duplicate-hash": "2026-11-25T15:50:23Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-01T07:50:20Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-01T08:20:31Z"
     }
   }
 }
