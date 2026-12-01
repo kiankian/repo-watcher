@@ -173960,6 +173960,18 @@
       "chat_id": 7582459199,
       "seq": 14074,
       "identity": "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Engineering---DevOps_R2026-2591?utm_source=Simplify&ref=Simplify|QTS|Software Engineering & DevOps Intern|Ashburn, VA|Summer 2026#1"
+    },
+    "67951aa8a389": {
+      "company": "Curtiss-Wright",
+      "role": "Systems Engineering Intern",
+      "location": "ID-Idaho Falls",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-curtisswright-cw-external-career-site-JR14355?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 16674,
+      "chat_id": 7582459199,
+      "seq": 14075,
+      "identity": "https://zapply.jobs/l/d/workday-curtisswright-cw-external-career-site-JR14355?s=gh-internships-2027|Curtiss-Wright|Systems Engineering Intern|ID-Idaho Falls|Summer 2027#1"
     }
   },
   "applied": {
@@ -174327,10 +174339,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14074,
+  "seq": 14075,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-01T16:05:33Z",
+    "last_ok_run": "2026-12-01T16:10:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
