@@ -174728,6 +174728,18 @@
       "chat_id": 7582459199,
       "seq": 14138,
       "identity": "NOURL|Philips|Embedded Software Development Intern, AI-Agentic|Bothell, WA|Nov 23#1"
+    },
+    "76d98eab2bd5": {
+      "company": "Proofpoint",
+      "role": "Software Engineer Intern",
+      "location": "Pittsburgh, PA",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-proofpoint-proofpointcareers-R15069?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 16757,
+      "chat_id": 7582459199,
+      "seq": 14139,
+      "identity": "https://zapply.jobs/l/d/workday-proofpoint-proofpointcareers-R15069?s=gh-internships-2027|Proofpoint|Software Engineer Intern|Pittsburgh, PA|Summer 2027#1"
     }
   },
   "applied": {
@@ -175095,10 +175107,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14138,
+  "seq": 14139,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-01T22:20:28Z",
+    "last_ok_run": "2026-12-01T22:25:18Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
