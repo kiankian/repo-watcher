@@ -174020,6 +174020,90 @@
       "chat_id": 7582459199,
       "seq": 14079,
       "identity": "NOURL|Altera|FPGA Software Engineer Intern|Toronto, Canada|Nov 19#1"
+    },
+    "678ae1ed1dab": {
+      "company": "Genworth",
+      "role": "Software Engineering Intern",
+      "location": "Raleigh, NC",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1NF?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16681,
+      "chat_id": 7582459199,
+      "seq": 14080,
+      "identity": "https://go.vansh.nyc/1NF?s=y|Genworth|Software Engineering Intern|Raleigh, NC|Dec 01#1"
+    },
+    "c577b1db7213": {
+      "company": "Federal Home Loan Bank of Indianapolis",
+      "role": "Analytics Engineer Intern",
+      "location": "Indianapolis, IN",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1NE?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16682,
+      "chat_id": 7582459199,
+      "seq": 14081,
+      "identity": "https://go.vansh.nyc/1NE?s=y|Federal Home Loan Bank of Indianapolis|Analytics Engineer Intern|Indianapolis, IN|Dec 01#1"
+    },
+    "98be6d1e922b": {
+      "company": "RTX",
+      "role": "Embedded System Engineering Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "Windsor Locks, CT",
+      "term": "Nov 24",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16683,
+      "chat_id": 7582459199,
+      "seq": 14082,
+      "identity": "NOURL|RTX|Embedded System Engineering Intern \ud83c\uddfa\ud83c\uddf8|Windsor Locks, CT|Nov 24#1"
+    },
+    "4a77129f9a01": {
+      "company": "Motorola Solutions",
+      "role": "RFIC Design Engineer Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "Plantation, FL Schaumburg, IL",
+      "term": "Nov 17",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16684,
+      "chat_id": 7582459199,
+      "seq": 14083,
+      "identity": "NOURL|Motorola Solutions|RFIC Design Engineer Intern \ud83c\uddfa\ud83c\uddf8|Plantation, FL Schaumburg, IL|Nov 17#1"
+    },
+    "ac8f41bb6308": {
+      "company": "Intercontinental Exchange",
+      "role": "Software Engineering Intern",
+      "location": "Jacksonville, FL",
+      "term": "Oct 30",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16685,
+      "chat_id": 7582459199,
+      "seq": 14084,
+      "identity": "NOURL|Intercontinental Exchange|Software Engineering Intern|Jacksonville, FL|Oct 30#1"
+    },
+    "8aefedddcc95": {
+      "company": "Intercontinental Exchange",
+      "role": "Software Engineer Intern",
+      "location": "Jacksonville, FL",
+      "term": "Oct 23",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16686,
+      "chat_id": 7582459199,
+      "seq": 14085,
+      "identity": "NOURL|Intercontinental Exchange|Software Engineer Intern|Jacksonville, FL|Oct 23#1"
+    },
+    "464b32882a91": {
+      "company": "Micron Technology",
+      "role": "Next-Generation HBM Architecture Intern",
+      "location": "Folsom, CA",
+      "term": "Oct 04",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16687,
+      "chat_id": 7582459199,
+      "seq": 14086,
+      "identity": "NOURL|Micron Technology|Next-Generation HBM Architecture Intern|Folsom, CA|Oct 04#1"
     }
   },
   "applied": {
@@ -174387,10 +174471,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14079,
+  "seq": 14086,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-01T16:45:28Z",
+    "last_ok_run": "2026-12-01T16:50:33Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -174398,7 +174482,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-01T16:20:26Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-01T16:50:31Z",
       "duplicate-hash": "2026-11-25T15:50:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-01T16:35:19Z"
     }
