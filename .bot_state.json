@@ -174344,6 +174344,78 @@
       "chat_id": 7582459199,
       "seq": 14106,
       "identity": "NOURL|POET|Data Engineer Intern|Sioux Falls, SD|Sep 27#1"
+    },
+    "4ee7cd620223": {
+      "company": "Rodriguez Services",
+      "role": "Full-Stack Software Engineer Intern",
+      "location": "Remote United States",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1NM?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16715,
+      "chat_id": 7582459199,
+      "seq": 14107,
+      "identity": "https://go.vansh.nyc/1NM?s=y|Rodriguez Services|Full-Stack Software Engineer Intern|Remote United States|Dec 01#1"
+    },
+    "3a959f63c8cb": {
+      "company": "RaceTrac",
+      "role": "Enterprise Analytics Intern",
+      "location": "Atlanta, GA",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1NO?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16716,
+      "chat_id": 7582459199,
+      "seq": 14108,
+      "identity": "https://go.vansh.nyc/1NO?s=y|RaceTrac|Enterprise Analytics Intern|Atlanta, GA|Dec 01#1"
+    },
+    "51497a07eaf4": {
+      "company": "ASML",
+      "role": "Firmware Engineer Intern",
+      "location": "San Jose, CA",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1NN?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16717,
+      "chat_id": 7582459199,
+      "seq": 14109,
+      "identity": "https://go.vansh.nyc/1NN?s=y|ASML|Firmware Engineer Intern|San Jose, CA|Dec 01#1"
+    },
+    "896aca9ce912": {
+      "company": "Oshkosh",
+      "role": "Cyber Security Intern",
+      "location": "Oshkosh, WI",
+      "term": "Sep 11",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16718,
+      "chat_id": 7582459199,
+      "seq": 14110,
+      "identity": "NOURL|Oshkosh|Cyber Security Intern|Oshkosh, WI|Sep 11#1"
+    },
+    "f1ec1ebed330": {
+      "company": "Stanley Black & Decker",
+      "role": "Embedded Software Engineering Intern",
+      "location": "Towson, MD",
+      "term": "Aug 31",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16719,
+      "chat_id": 7582459199,
+      "seq": 14111,
+      "identity": "NOURL|Stanley Black & Decker|Embedded Software Engineering Intern|Towson, MD|Aug 31#1"
+    },
+    "42c367ce49b8": {
+      "company": "Deepgram",
+      "role": "Software Engineering Intern",
+      "location": "Remote US",
+      "term": "Jul 24",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16720,
+      "chat_id": 7582459199,
+      "seq": 14112,
+      "identity": "NOURL|Deepgram|Software Engineering Intern|Remote US|Jul 24#1"
     }
   },
   "applied": {
@@ -174711,10 +174783,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14106,
+  "seq": 14112,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-01T19:15:22Z",
+    "last_ok_run": "2026-12-01T19:20:32Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -174722,9 +174794,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-01T18:20:32Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-01T19:20:29Z",
       "duplicate-hash": "2026-11-25T15:50:23Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-01T18:50:28Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-01T19:20:31Z"
     }
   }
 }
