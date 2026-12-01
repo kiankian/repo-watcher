@@ -174548,6 +174548,102 @@
       "chat_id": 7582459199,
       "seq": 14123,
       "identity": "https://zapply.jobs/l/d/eightfold-bostonscientific-563602813783098?s=gh-internships-2027|Boston Scientific|Quality Engineer Intern|Arden Hills US-MN, United...|Summer 2027#1"
+    },
+    "535a4dad6e9b": {
+      "company": "State of Wisconsin Investment Board",
+      "role": "Data Scientist Intern",
+      "location": "Madison, WI",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1NX?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16738,
+      "chat_id": 7582459199,
+      "seq": 14124,
+      "identity": "https://go.vansh.nyc/1NX?s=y|State of Wisconsin Investment Board|Data Scientist Intern|Madison, WI|Dec 01#1"
+    },
+    "7f3df9bda51c": {
+      "company": "RaceTrac",
+      "role": "Fuels and Energy Data and AI Intern",
+      "location": "Atlanta, GA",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1NV?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16739,
+      "chat_id": 7582459199,
+      "seq": 14125,
+      "identity": "https://go.vansh.nyc/1NV?s=y|RaceTrac|Fuels and Energy Data and AI Intern|Atlanta, GA|Dec 01#1"
+    },
+    "cb0f5bc8fcb0": {
+      "company": "RaceTrac",
+      "role": "Data Science Intern",
+      "location": "Atlanta, GA",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1NW?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16740,
+      "chat_id": 7582459199,
+      "seq": 14126,
+      "identity": "https://go.vansh.nyc/1NW?s=y|RaceTrac|Data Science Intern|Atlanta, GA|Dec 01#1"
+    },
+    "4e49ee396c7e": {
+      "company": "BMO",
+      "role": "Junior Cybersecurity Intern",
+      "location": "Toronto, Canada",
+      "term": "Nov 30",
+      "apply_url": "https://go.vansh.nyc/1NZ?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16741,
+      "chat_id": 7582459199,
+      "seq": 14127,
+      "identity": "https://go.vansh.nyc/1NZ?s=y|BMO|Junior Cybersecurity Intern|Toronto, Canada|Nov 30#1"
+    },
+    "a62f82ebd723": {
+      "company": "BMO",
+      "role": "Junior Software Developer Co-op",
+      "location": "Toronto, Canada",
+      "term": "Nov 30",
+      "apply_url": "https://go.vansh.nyc/1NY?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16742,
+      "chat_id": 7582459199,
+      "seq": 14128,
+      "identity": "https://go.vansh.nyc/1NY?s=y|BMO|Junior Software Developer Co-op|Toronto, Canada|Nov 30#1"
+    },
+    "54c05cec38e6": {
+      "company": "Aerospace Corporation",
+      "role": "Hardware Security Engineering Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "El Segundo, CA Chantilly, VA",
+      "term": "Oct 21",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16743,
+      "chat_id": 7582459199,
+      "seq": 14129,
+      "identity": "NOURL|Aerospace Corporation|Hardware Security Engineering Intern \ud83c\uddfa\ud83c\uddf8|El Segundo, CA Chantilly, VA|Oct 21#1"
+    },
+    "4f09667bc63f": {
+      "company": "T-Mobile",
+      "role": "Summer 2027 Site Reliability Engineering, Supply Chain Technology Internship",
+      "location": "Atlanta, Georgia",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-tmobile-external-REQ384368?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 16745,
+      "chat_id": 7582459199,
+      "seq": 14130,
+      "identity": "https://zapply.jobs/l/d/workday-tmobile-external-REQ384368?s=gh-internships-2027|T-Mobile|Summer 2027 Site Reliability Engineering, Supply Chain Technology Internship|Atlanta, Georgia|Summer 2027#1"
+    },
+    "f9d9ad167a5b": {
+      "company": "Formlabs",
+      "role": "Business Systems Engineer Intern (Summer 2027)",
+      "location": "Somerville, MA",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/greenhouse-formlabs-8434896?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 16746,
+      "chat_id": 7582459199,
+      "seq": 14131,
+      "identity": "https://zapply.jobs/l/d/greenhouse-formlabs-8434896?s=gh-internships-2027|Formlabs|Business Systems Engineer Intern (Summer 2027)|Somerville, MA|Summer 2027#1"
     }
   },
   "applied": {
@@ -174915,10 +175011,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14123,
+  "seq": 14131,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-01T21:15:21Z",
+    "last_ok_run": "2026-12-01T21:20:30Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -174926,7 +175022,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-01T20:20:29Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-01T21:20:26Z",
       "duplicate-hash": "2026-11-25T15:50:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-01T21:00:28Z"
     }
