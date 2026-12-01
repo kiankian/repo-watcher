@@ -173876,6 +173876,18 @@
       "chat_id": 7582459199,
       "seq": 14067,
       "identity": "https://zapply.jobs/l/d/eightfold-eaton-687240042962?s=gh-internships-2027|Eaton|Quality Engineer Intern|Davenport, Iowa, USA, 52804|Summer 2027#1"
+    },
+    "3dd93abda4dc": {
+      "company": "West Bend Insurance",
+      "role": "IT Intern - IT Software Engineer",
+      "location": "Madison, WI West Bend, WI",
+      "term": "Summer 2026",
+      "apply_url": "https://careers-thesilverlining.icims.com/jobs/3752/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 16666,
+      "chat_id": 7582459199,
+      "seq": 14068,
+      "identity": "https://careers-thesilverlining.icims.com/jobs/3752/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify|West Bend Insurance|IT Intern - IT Software Engineer|Madison, WI West Bend, WI|Summer 2026#1"
     }
   },
   "applied": {
@@ -174243,10 +174255,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14067,
+  "seq": 14068,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-01T15:30:35Z",
+    "last_ok_run": "2026-12-01T15:35:19Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
