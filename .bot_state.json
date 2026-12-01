@@ -173276,6 +173276,18 @@
       "chat_id": 7582459199,
       "seq": 14017,
       "identity": "https://job-boards.greenhouse.io/uberfreight/jobs/5476043008?utm_source=Simplify&ref=Simplify|Uber Freight|Software Engineer Intern - Summer 2027|Chicago, IL|Summer 2026#1"
+    },
+    "12eceb0c2514": {
+      "company": "ByteDance",
+      "role": "Software Engineer - Intern (CIS) - 2027 Start",
+      "location": "San Jose, California",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/bytedance-7713877957139810613?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 16580,
+      "chat_id": 7582459199,
+      "seq": 14018,
+      "identity": "https://zapply.jobs/l/d/bytedance-7713877957139810613?s=gh-internships-2027|ByteDance|Software Engineer - Intern (CIS) - 2027 Start|San Jose, California|Summer 2027#1"
     }
   },
   "applied": {
@@ -173643,10 +173655,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14017,
+  "seq": 14018,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-01T02:45:18Z",
+    "last_ok_run": "2026-12-01T02:50:19Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
