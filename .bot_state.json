@@ -174272,6 +174272,78 @@
       "chat_id": 7582459199,
       "seq": 14100,
       "identity": "NOURL|Belvedere Trading|Quantitative Trading Intern|Chicago, IL|Aug 16#1"
+    },
+    "fba5a505ddf9": {
+      "company": "Crane Co.",
+      "role": "Data Analytics Intern, IT Programs",
+      "location": "Lynnwood, WA",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1NJ?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16708,
+      "chat_id": 7582459199,
+      "seq": 14101,
+      "identity": "https://go.vansh.nyc/1NJ?s=y|Crane Co.|Data Analytics Intern, IT Programs|Lynnwood, WA|Dec 01#1"
+    },
+    "7425d639da89": {
+      "company": "Oceaneering",
+      "role": "Software Engineering Intern",
+      "location": "Hanover, MD",
+      "term": "Nov 30",
+      "apply_url": "https://go.vansh.nyc/1NK?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16709,
+      "chat_id": 7582459199,
+      "seq": 14102,
+      "identity": "https://go.vansh.nyc/1NK?s=y|Oceaneering|Software Engineering Intern|Hanover, MD|Nov 30#1"
+    },
+    "74d8a4acbdb3": {
+      "company": "NBCUniversal",
+      "role": "Data Science Intern, Advertising & Partnerships",
+      "location": "New York, NY",
+      "term": "Nov 09",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16710,
+      "chat_id": 7582459199,
+      "seq": 14103,
+      "identity": "NOURL|NBCUniversal|Data Science Intern, Advertising & Partnerships|New York, NY|Nov 09#1"
+    },
+    "9c17dff55e16": {
+      "company": "DreamWorks Animation",
+      "role": "Data Science Intern, Advertising & Partnerships",
+      "location": "New York, NY",
+      "term": "Nov 09",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16711,
+      "chat_id": 7582459199,
+      "seq": 14104,
+      "identity": "NOURL|DreamWorks Animation|Data Science Intern, Advertising & Partnerships|New York, NY|Nov 09#1"
+    },
+    "31551a1fd612": {
+      "company": "Oceaneering",
+      "role": "3D Subsea Simulator Software Intern",
+      "location": "Austin, TX",
+      "term": "Oct 05",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16712,
+      "chat_id": 7582459199,
+      "seq": 14105,
+      "identity": "NOURL|Oceaneering|3D Subsea Simulator Software Intern|Austin, TX|Oct 05#1"
+    },
+    "c5a304cecf68": {
+      "company": "POET",
+      "role": "Data Engineer Intern",
+      "location": "Sioux Falls, SD",
+      "term": "Sep 27",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16713,
+      "chat_id": 7582459199,
+      "seq": 14106,
+      "identity": "NOURL|POET|Data Engineer Intern|Sioux Falls, SD|Sep 27#1"
     }
   },
   "applied": {
@@ -174639,10 +174711,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14100,
+  "seq": 14106,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-01T18:45:21Z",
+    "last_ok_run": "2026-12-01T18:50:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -174652,7 +174724,7 @@
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-01T18:20:32Z",
       "duplicate-hash": "2026-11-25T15:50:23Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-01T18:15:21Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-01T18:50:28Z"
     }
   }
 }
