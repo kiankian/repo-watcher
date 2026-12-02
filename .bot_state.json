@@ -176564,6 +176564,42 @@
       "chat_id": 7582459199,
       "seq": 14291,
       "identity": "https://zapply.jobs/l/d/workday-tmobile-external-REQ383981?s=gh-internships-2027|T-Mobile|Summer 2027 Software Engineering Internship|Overland Park, Kansas|Summer 2027#1"
+    },
+    "0b2aebf45d75": {
+      "company": "Mariner Finance",
+      "role": ".NET Developer Intern",
+      "location": "Nottingham, MD",
+      "term": "Nov 29",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16966,
+      "chat_id": 7582459199,
+      "seq": 14292,
+      "identity": "NOURL|Mariner Finance|.NET Developer Intern|Nottingham, MD|Nov 29#1"
+    },
+    "59516081296a": {
+      "company": "Johns Hopkins Applied Physics Laboratory",
+      "role": "AI & Data Science Intern, Analytic Capabilities",
+      "location": "United States",
+      "term": "Nov 11",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16967,
+      "chat_id": 7582459199,
+      "seq": 14293,
+      "identity": "NOURL|Johns Hopkins Applied Physics Laboratory|AI & Data Science Intern, Analytic Capabilities|United States|Nov 11#1"
+    },
+    "8e0bc5a75107": {
+      "company": "Johns Hopkins APL",
+      "role": "AI & Data Science Intern, Analytic Capabilities",
+      "location": "Laurel, MD",
+      "term": "Nov 09",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16968,
+      "chat_id": 7582459199,
+      "seq": 14294,
+      "identity": "NOURL|Johns Hopkins APL|AI & Data Science Intern, Analytic Capabilities|Laurel, MD|Nov 09#1"
     }
   },
   "applied": {
@@ -176931,10 +176967,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14291,
+  "seq": 14294,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-02T19:10:30Z",
+    "last_ok_run": "2026-12-02T19:16:39Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -176942,7 +176978,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-02T17:45:20Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-02T19:16:36Z",
       "duplicate-hash": "2026-11-25T15:50:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-02T18:55:19Z"
     }
