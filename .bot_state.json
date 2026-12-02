@@ -175760,6 +175760,30 @@
       "chat_id": 7582459199,
       "seq": 14224,
       "identity": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1?utm_source=Simplify&ref=Simplify|\ud83d\udd25 NVIDIA|Deep Learning Software Engineer Intern|Toronto, ON, Canada Canada Remote in Canada|Summer 2026#1"
+    },
+    "0a99880f1015": {
+      "company": "NBCUniversal",
+      "role": "Digital Transformation AR/VR Intern",
+      "location": "Universal City, CA",
+      "term": "Nov 16",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16870,
+      "chat_id": 7582459199,
+      "seq": 14225,
+      "identity": "NOURL|NBCUniversal|Digital Transformation AR/VR Intern|Universal City, CA|Nov 16#1"
+    },
+    "99e65b0c22ea": {
+      "company": "NBCUniversal",
+      "role": "Digital Transformation AR/VR Intern",
+      "location": "North Hollywood, CA",
+      "term": "Nov 09",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16871,
+      "chat_id": 7582459199,
+      "seq": 14226,
+      "identity": "NOURL|NBCUniversal|Digital Transformation AR/VR Intern|North Hollywood, CA|Nov 09#1"
     }
   },
   "applied": {
@@ -176127,10 +176151,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14224,
+  "seq": 14226,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-02T08:05:18Z",
+    "last_ok_run": "2026-12-02T08:10:24Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -176138,7 +176162,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-02T07:15:42Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-02T08:10:21Z",
       "duplicate-hash": "2026-11-25T15:50:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-02T07:50:19Z"
     }
