@@ -176480,6 +176480,30 @@
       "chat_id": 7582459199,
       "seq": 14284,
       "identity": "https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71130?s=gh-internships-2027|Motorola Solutions|Presales Systems Engineer Intern (Summer 2027 Internship)|San Diego, CA, More...|Summer 2027#1"
+    },
+    "2cc1791ac7e8": {
+      "company": "RaceTrac",
+      "role": "Operation Data and Analytics Intern",
+      "location": "Atlanta, GA",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1Pk?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16955,
+      "chat_id": 7582459199,
+      "seq": 14285,
+      "identity": "https://go.vansh.nyc/1Pk?s=y|RaceTrac|Operation Data and Analytics Intern|Atlanta, GA|Dec 01#1"
+    },
+    "4bff50a72c4f": {
+      "company": "Filevine",
+      "role": "Security Specialist Intern",
+      "location": "Salt Lake City, UT",
+      "term": "Oct 27",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16956,
+      "chat_id": 7582459199,
+      "seq": 14286,
+      "identity": "NOURL|Filevine|Security Specialist Intern|Salt Lake City, UT|Oct 27#1"
     }
   },
   "applied": {
@@ -176847,10 +176871,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14284,
+  "seq": 14286,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-02T17:40:20Z",
+    "last_ok_run": "2026-12-02T17:45:23Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -176858,7 +176882,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-02T16:45:22Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-02T17:45:20Z",
       "duplicate-hash": "2026-11-25T15:50:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-02T17:20:19Z"
     }
