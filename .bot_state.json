@@ -175196,6 +175196,54 @@
       "chat_id": 7582459199,
       "seq": 14177,
       "identity": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262636?s=gh-internships-2027|Northrop Grumman|2027 Network Engineer Intern|3 Locations|Summer 2027#1"
+    },
+    "b28eb72ae081": {
+      "company": "Zynga",
+      "role": "Machine Learning Engineer Intern",
+      "location": "Toronto, Canada",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1Os?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16801,
+      "chat_id": 7582459199,
+      "seq": 14178,
+      "identity": "https://go.vansh.nyc/1Os?s=y|Zynga|Machine Learning Engineer Intern|Toronto, Canada|Dec 01#1"
+    },
+    "a3468fbae895": {
+      "company": "Tensordyne",
+      "role": "System Software Intern, Embedded",
+      "location": "Sunnyvale, CA",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1Ot?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16802,
+      "chat_id": 7582459199,
+      "seq": 14179,
+      "identity": "https://go.vansh.nyc/1Ot?s=y|Tensordyne|System Software Intern, Embedded|Sunnyvale, CA|Dec 01#1"
+    },
+    "69083686cd61": {
+      "company": "Breeze Airways",
+      "role": "Data Science Intern",
+      "location": "Cottonwood Heights, UT",
+      "term": "Nov 30",
+      "apply_url": "https://go.vansh.nyc/1Or?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16803,
+      "chat_id": 7582459199,
+      "seq": 14180,
+      "identity": "https://go.vansh.nyc/1Or?s=y|Breeze Airways|Data Science Intern|Cottonwood Heights, UT|Nov 30#1"
+    },
+    "fffd1dd2b381": {
+      "company": "Shield",
+      "role": "Perception Software Engineering Intern, Hardware Test",
+      "location": "Seattle, WA",
+      "term": "Nov 05",
+      "apply_url": "https://go.vansh.nyc/1Ou?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16804,
+      "chat_id": 7582459199,
+      "seq": 14181,
+      "identity": "https://go.vansh.nyc/1Ou?s=y|Shield|Perception Software Engineering Intern, Hardware Test|Seattle, WA|Nov 05#1"
     }
   },
   "applied": {
@@ -175563,10 +175611,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14177,
+  "seq": 14181,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-02T00:10:22Z",
+    "last_ok_run": "2026-12-02T00:15:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -175576,7 +175624,7 @@
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-01T23:50:37Z",
       "duplicate-hash": "2026-11-25T15:50:23Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-01T23:45:25Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-02T00:15:25Z"
     }
   }
 }
