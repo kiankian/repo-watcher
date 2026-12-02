@@ -176408,6 +176408,42 @@
       "chat_id": 7582459199,
       "seq": 14278,
       "identity": "https://go.vansh.nyc/1Ph?s=y|First PREMIER Bank|Software Development Intern|Sioux Falls, SD|Dec 01#1"
+    },
+    "a35ec2b35ba4": {
+      "company": "Gd Ais",
+      "role": "Network Developer Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "Scottsdale, AZ",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1Pj?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16946,
+      "chat_id": 7582459199,
+      "seq": 14279,
+      "identity": "https://go.vansh.nyc/1Pj?s=y|Gd Ais|Network Developer Intern \ud83c\uddfa\ud83c\uddf8|Scottsdale, AZ|Dec 01#1"
+    },
+    "9105550726ef": {
+      "company": "Emerson Electric",
+      "role": "Hardware Engineering Intern, Digital \ud83d\udec2",
+      "location": "Austin, TX",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1Pi?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16947,
+      "chat_id": 7582459199,
+      "seq": 14280,
+      "identity": "https://go.vansh.nyc/1Pi?s=y|Emerson Electric|Hardware Engineering Intern, Digital \ud83d\udec2|Austin, TX|Dec 01#1"
+    },
+    "393bec725e60": {
+      "company": "Tensordyne",
+      "role": "System Software Intern, Embedded",
+      "location": "Sunnyvale, CA",
+      "term": "Dec 01",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16948,
+      "chat_id": 7582459199,
+      "seq": 14281,
+      "identity": "NOURL|Tensordyne|System Software Intern, Embedded|Sunnyvale, CA|Dec 01#1"
     }
   },
   "applied": {
@@ -176775,10 +176811,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14278,
+  "seq": 14281,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-02T16:40:21Z",
+    "last_ok_run": "2026-12-02T16:45:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -176786,9 +176822,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-02T15:45:31Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-02T16:45:22Z",
       "duplicate-hash": "2026-11-25T15:50:23Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-02T16:10:24Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-02T16:45:25Z"
     }
   }
 }
