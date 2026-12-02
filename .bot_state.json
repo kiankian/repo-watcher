@@ -176912,6 +176912,54 @@
       "chat_id": 7582459199,
       "seq": 14320,
       "identity": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627?utm_source=Simplify&ref=Simplify|M&T Bank|Technology Intern|Buffalo, NY|Summer 2026#1"
+    },
+    "f515636574f1": {
+      "company": "Synopsys",
+      "role": "R&D Intern, Hav",
+      "location": "Sunnyvale, CA",
+      "term": "Dec 02",
+      "apply_url": "https://go.vansh.nyc/1Pw?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17009,
+      "chat_id": 7582459199,
+      "seq": 14321,
+      "identity": "https://go.vansh.nyc/1Pw?s=y|Synopsys|R&D Intern, Hav|Sunnyvale, CA|Dec 02#1"
+    },
+    "0980a2381d45": {
+      "company": "W.R. Berkley",
+      "role": "Data Science Intern",
+      "location": "Chesterfield, MO",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1Pu?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17010,
+      "chat_id": 7582459199,
+      "seq": 14322,
+      "identity": "https://go.vansh.nyc/1Pu?s=y|W.R. Berkley|Data Science Intern|Chesterfield, MO|Dec 01#1"
+    },
+    "d98b9eca1fb0": {
+      "company": "Penn Engineering",
+      "role": "AI & Data Intern",
+      "location": "United States",
+      "term": "Nov 10",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 17011,
+      "chat_id": 7582459199,
+      "seq": 14323,
+      "identity": "NOURL|Penn Engineering|AI & Data Intern|United States|Nov 10#1"
+    },
+    "61f364226003": {
+      "company": "Inversion Space",
+      "role": "AI & Internal Tools Software Engineer Intern",
+      "location": "Playa Vista, CA",
+      "term": "Oct 19",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 17012,
+      "chat_id": 7582459199,
+      "seq": 14324,
+      "identity": "NOURL|Inversion Space|AI & Internal Tools Software Engineer Intern|Playa Vista, CA|Oct 19#1"
     }
   },
   "applied": {
@@ -177279,10 +177327,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14320,
+  "seq": 14324,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-02T23:40:24Z",
+    "last_ok_run": "2026-12-02T23:45:23Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -177290,7 +177338,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-02T23:15:22Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-02T23:45:22Z",
       "duplicate-hash": "2026-11-25T15:50:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-02T23:40:23Z"
     }
