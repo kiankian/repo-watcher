@@ -176336,6 +176336,30 @@
       "chat_id": 7582459199,
       "seq": 14272,
       "identity": "https://go.vansh.nyc/1Pg?s=y|Eli Lilly and Company|Customer Insights & Analytics Data Engineering Intern|Indianapolis, IN|Dec 02#1"
+    },
+    "74c774e663d3": {
+      "company": "CarGurus",
+      "role": "Product Data Analyst Intern",
+      "location": "Boston, MA",
+      "term": "Nov 11",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16933,
+      "chat_id": 7582459199,
+      "seq": 14273,
+      "identity": "NOURL|CarGurus|Product Data Analyst Intern|Boston, MA|Nov 11#1"
+    },
+    "be117fbb9f53": {
+      "company": "CarGurus",
+      "role": "Data Governance Engineer Intern",
+      "location": "Boston, MA",
+      "term": "Nov 10",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 16934,
+      "chat_id": 7582459199,
+      "seq": 14274,
+      "identity": "NOURL|CarGurus|Data Governance Engineer Intern|Boston, MA|Nov 10#1"
     }
   },
   "applied": {
@@ -176703,10 +176727,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14272,
+  "seq": 14274,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-02T14:05:20Z",
+    "last_ok_run": "2026-12-02T14:10:25Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -176714,7 +176738,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-02T13:10:25Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-02T14:10:22Z",
       "duplicate-hash": "2026-11-25T15:50:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-02T14:00:37Z"
     }
