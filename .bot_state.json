@@ -175244,6 +175244,54 @@
       "chat_id": 7582459199,
       "seq": 14181,
       "identity": "https://go.vansh.nyc/1Ou?s=y|Shield|Perception Software Engineering Intern, Hardware Test|Seattle, WA|Nov 05#1"
+    },
+    "9efdd839a2d5": {
+      "company": "PPL",
+      "role": "AI Governance & Automation Intern",
+      "location": "Louisville, KY Providence, RI Allentown, PA",
+      "term": "Nov 05",
+      "apply_url": "https://go.vansh.nyc/1Ow?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16806,
+      "chat_id": 7582459199,
+      "seq": 14182,
+      "identity": "https://go.vansh.nyc/1Ow?s=y|PPL|AI Governance & Automation Intern|Louisville, KY Providence, RI Allentown, PA|Nov 05#1"
+    },
+    "0b6d42e2be2e": {
+      "company": "Samsung Semiconductor",
+      "role": "Intern, AI Storage Systems Engineering",
+      "location": "San Jose, California, United States",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/greenhouse-samsungsemiconductor-8221383003?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 16808,
+      "chat_id": 7582459199,
+      "seq": 14183,
+      "identity": "https://zapply.jobs/l/d/greenhouse-samsungsemiconductor-8221383003?s=gh-internships-2027|Samsung Semiconductor|Intern, AI Storage Systems Engineering|San Jose, California, United States|Summer 2027#1"
+    },
+    "d862c962c6f4": {
+      "company": "Intuitive",
+      "role": "Software Engineering Intern",
+      "location": "Sunnyvale, CA",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/sr-Intuitive-744000164668929?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 16809,
+      "chat_id": 7582459199,
+      "seq": 14184,
+      "identity": "https://zapply.jobs/l/d/sr-Intuitive-744000164668929?s=gh-internships-2027|Intuitive|Software Engineering Intern|Sunnyvale, CA|Summer 2027#1"
+    },
+    "dbdbd13ce657": {
+      "company": "Intuitive",
+      "role": "Embedded Software Engineering Intern",
+      "location": "Sunnyvale, CA",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/sr-Intuitive-744000164668489?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 16810,
+      "chat_id": 7582459199,
+      "seq": 14185,
+      "identity": "https://zapply.jobs/l/d/sr-Intuitive-744000164668489?s=gh-internships-2027|Intuitive|Embedded Software Engineering Intern|Sunnyvale, CA|Summer 2027#1"
     }
   },
   "applied": {
@@ -175611,10 +175659,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14181,
+  "seq": 14185,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-02T00:35:16Z",
+    "last_ok_run": "2026-12-02T00:40:24Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -175622,7 +175670,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-01T23:50:37Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-02T00:40:18Z",
       "duplicate-hash": "2026-11-25T15:50:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-02T00:15:25Z"
     }
