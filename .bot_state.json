@@ -176792,6 +176792,18 @@
       "chat_id": 7582459199,
       "seq": 14310,
       "identity": "NOURL|Zoox|Freeways Data Evaluation Intern|Foster City, CA|Oct 14#1"
+    },
+    "99117946b756": {
+      "company": "Rivian and Volkswagen Group Technologies",
+      "role": "Software Engineering Intern - Applications (May/June - December 2027)",
+      "location": "Irvine, California",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/ashby-rivianvw.tech-046d2458-3f89-4745-ab71-1f9936788fd4?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 16996,
+      "chat_id": 7582459199,
+      "seq": 14311,
+      "identity": "https://zapply.jobs/l/d/ashby-rivianvw.tech-046d2458-3f89-4745-ab71-1f9936788fd4?s=gh-internships-2027|Rivian and Volkswagen Group Technologies|Software Engineering Intern - Applications (May/June - December 2027)|Irvine, California|Summer 2027#1"
     }
   },
   "applied": {
@@ -177159,10 +177171,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14310,
+  "seq": 14311,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-02T22:55:17Z",
+    "last_ok_run": "2026-12-02T23:00:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
