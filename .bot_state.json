@@ -175532,6 +175532,42 @@
       "chat_id": 7582459199,
       "seq": 14205,
       "identity": "https://zapply.jobs/l/d/workday-leidos-external-R-00197802?s=gh-internships-2027|Leidos|Aviation Software Engineer Intern|Huntsville, AL|Summer 2027#1"
+    },
+    "c752162c6bd6": {
+      "company": "Klick",
+      "role": "Associate Data Solutions Consultant Intern",
+      "location": "Toronto, Canada",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1OL?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16841,
+      "chat_id": 7582459199,
+      "seq": 14206,
+      "identity": "https://go.vansh.nyc/1OL?s=y|Klick|Associate Data Solutions Consultant Intern|Toronto, Canada|Dec 01#1"
+    },
+    "980acd8f4dd2": {
+      "company": "Celestica",
+      "role": "Development Engineer Intern",
+      "location": "Austin, TX",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1OM?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16842,
+      "chat_id": 7582459199,
+      "seq": 14207,
+      "identity": "https://go.vansh.nyc/1OM?s=y|Celestica|Development Engineer Intern|Austin, TX|Dec 01#1"
+    },
+    "ddbd5eb6d6d7": {
+      "company": "Bank of China USA",
+      "role": "Information/Cybersecurity Intern, ADC/RSD",
+      "location": "New York, NY",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1ON?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16843,
+      "chat_id": 7582459199,
+      "seq": 14208,
+      "identity": "https://go.vansh.nyc/1ON?s=y|Bank of China USA|Information/Cybersecurity Intern, ADC/RSD|New York, NY|Dec 01#1"
     }
   },
   "applied": {
@@ -175899,10 +175935,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14205,
+  "seq": 14208,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-02T04:10:21Z",
+    "last_ok_run": "2026-12-02T04:15:25Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -175910,7 +175946,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-02T03:10:22Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-02T04:15:23Z",
       "duplicate-hash": "2026-11-25T15:50:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-02T04:05:17Z"
     }
