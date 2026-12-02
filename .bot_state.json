@@ -175820,6 +175820,18 @@
       "chat_id": 7582459199,
       "seq": 14229,
       "identity": "https://renishaw.wd3.myworkdayjobs.com/Renishaw/job/Wotton-under-Edge-UK/Work-Experience_R10513?utm_source=Simplify&ref=Simplify|Renishaw|Work Experience Intern|New Mills, High Peak, UK Miskin, Pontyclun, UK|Summer 2026#1"
+    },
+    "77117eb66d23": {
+      "company": "NVIDIA",
+      "role": "Deep Learning Software Engineer Intern",
+      "location": "Toronto, Canada Remote Canada",
+      "term": "Nov 30",
+      "apply_url": "https://go.vansh.nyc/1Pe?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 16881,
+      "chat_id": 7582459199,
+      "seq": 14230,
+      "identity": "https://go.vansh.nyc/1Pe?s=y|NVIDIA|Deep Learning Software Engineer Intern|Toronto, Canada Remote Canada|Nov 30#1"
     }
   },
   "applied": {
@@ -176187,10 +176199,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14229,
+  "seq": 14230,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-02T10:10:21Z",
+    "last_ok_run": "2026-12-02T10:15:22Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -176198,7 +176210,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-02T09:15:22Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-02T10:15:19Z",
       "duplicate-hash": "2026-11-25T15:50:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-02T10:05:21Z"
     }
