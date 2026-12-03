@@ -97468,9 +97468,9 @@
       "term": "Oct 19",
       "apply_url": "https://go.vansh.nyc/ci?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8763,
+      "message_id": 17402,
       "chat_id": 7582459199,
-      "seq": 7565,
+      "seq": 14634,
       "identity": "https://go.vansh.nyc/ci?s=y|Inversion Space|Vehicle Software Engineer Intern|Playa Vista, CA|Oct 19#1"
     },
     "3474878449c4": {
@@ -97504,9 +97504,9 @@
       "term": "Oct 19",
       "apply_url": "https://go.vansh.nyc/dn?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8766,
+      "message_id": 17404,
       "chat_id": 7582459199,
-      "seq": 7568,
+      "seq": 14635,
       "identity": "https://go.vansh.nyc/dn?s=y|Hewlett Packard Enterprise|Embedded Software Engineer Intern|Roseville, CA|Oct 19#1"
     },
     "119d9a6af7df": {
@@ -97516,9 +97516,9 @@
       "term": "Oct 19",
       "apply_url": "https://go.vansh.nyc/by?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8767,
+      "message_id": 17405,
       "chat_id": 7582459199,
-      "seq": 7569,
+      "seq": 14636,
       "identity": "https://go.vansh.nyc/by?s=y|Heron Power|Firmware Engineering Intern|Scotts Valley, CA|Oct 19#1"
     },
     "a1bce90ada86": {
@@ -179120,6 +179120,66 @@
       "chat_id": 7582459199,
       "seq": 14632,
       "identity": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01893003?s=gh-internships-2027|RTX|Part Time Co-op \u2013 Software Engineer  (Remote)|TX-RICHARDSON-C17|Summer 2027#1"
+    },
+    "306981cc6c98": {
+      "company": "GlobalFoundries",
+      "role": "Fab Systems Setup & Routing Intern",
+      "location": "Essex Junction, VT",
+      "term": "Nov 20",
+      "apply_url": "https://go.vansh.nyc/1RG?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17401,
+      "chat_id": 7582459199,
+      "seq": 14633,
+      "identity": "https://go.vansh.nyc/1RG?s=y|GlobalFoundries|Fab Systems Setup & Routing Intern|Essex Junction, VT|Nov 20#1"
+    },
+    "789823848d01": {
+      "company": "Mayo Clinic",
+      "role": "Computational Pathology and AI Intern",
+      "location": "Rochester, MN",
+      "term": "Dec 02",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 17406,
+      "chat_id": 7582459199,
+      "seq": 14637,
+      "identity": "NOURL|Mayo Clinic|Computational Pathology and AI Intern|Rochester, MN|Dec 02#1"
+    },
+    "274d6d689ae9": {
+      "company": "Scout Space",
+      "role": "Computer Vision Engineer Intern, AI/ML",
+      "location": "Reston, VA",
+      "term": "Nov 19",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 17407,
+      "chat_id": 7582459199,
+      "seq": 14638,
+      "identity": "NOURL|Scout Space|Computer Vision Engineer Intern, AI/ML|Reston, VA|Nov 19#1"
+    },
+    "e38ed2c56e32": {
+      "company": "Genesis Molecular AI",
+      "role": "Software Engineer Intern",
+      "location": "San Mateo, CA",
+      "term": "Oct 30",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 17408,
+      "chat_id": 7582459199,
+      "seq": 14639,
+      "identity": "NOURL|Genesis Molecular AI|Software Engineer Intern|San Mateo, CA|Oct 30#1"
+    },
+    "387c30c76498": {
+      "company": "Navy Federal",
+      "role": "Associate Data Scientist Intern",
+      "location": "Vienna, VA",
+      "term": "Sep 08",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 17409,
+      "chat_id": 7582459199,
+      "seq": 14640,
+      "identity": "NOURL|Navy Federal|Associate Data Scientist Intern|Vienna, VA|Sep 08#1"
     }
   },
   "applied": {
@@ -179487,10 +179547,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14632,
+  "seq": 14640,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-03T21:40:20Z",
+    "last_ok_run": "2026-12-03T21:45:35Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -179498,8 +179558,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-03T21:15:30Z",
-      "duplicate-hash": "2026-12-03T20:45:29Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-03T21:45:32Z",
+      "duplicate-hash": "2026-12-03T21:45:22Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-03T21:35:16Z"
     }
   }
