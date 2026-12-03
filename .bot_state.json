@@ -94336,9 +94336,9 @@
       "term": "Oct 22",
       "apply_url": "https://go.vansh.nyc/eV?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8502,
+      "message_id": 17149,
       "chat_id": 7582459199,
-      "seq": 7304,
+      "seq": 14430,
       "identity": "https://go.vansh.nyc/eV?s=y|Twitch|Undergrad Software Engineering Intern|San Francisco, CA|Oct 22#1"
     },
     "2ae363607362": {
@@ -94348,9 +94348,9 @@
       "term": "Oct 22",
       "apply_url": "https://go.vansh.nyc/hp?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8503,
+      "message_id": 17151,
       "chat_id": 7582459199,
-      "seq": 7305,
+      "seq": 14431,
       "identity": "https://go.vansh.nyc/hp?s=y|Trace Labs|Robotics Engineer Intern, Hardware & Software|New York, NY|Oct 22#1"
     },
     "24c80d211b84": {
@@ -94360,9 +94360,9 @@
       "term": "Oct 22",
       "apply_url": "https://go.vansh.nyc/eU?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8504,
+      "message_id": 17152,
       "chat_id": 7582459199,
-      "seq": 7306,
+      "seq": 14432,
       "identity": "https://go.vansh.nyc/eU?s=y|Toyota Research Institute|Human Aware Interactions and Learning Intern|Cambridge, MA|Oct 22#1"
     },
     "5543dfb90cf5": {
@@ -177656,6 +177656,270 @@
       "chat_id": 7582459199,
       "seq": 14407,
       "identity": "https://go.vansh.nyc/1QA?s=y|Civil Design|GIS/Data Science Intern|Collinsville, IL|Nov 11#1"
+    },
+    "2e28e7714808": {
+      "company": "Civil Design",
+      "role": "GIS/Data Science Intern",
+      "location": "Saint Louis, MO",
+      "term": "Nov 11",
+      "apply_url": "https://go.vansh.nyc/1Qx?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17127,
+      "chat_id": 7582459199,
+      "seq": 14408,
+      "identity": "https://go.vansh.nyc/1Qx?s=y|Civil Design|GIS/Data Science Intern|Saint Louis, MO|Nov 11#1"
+    },
+    "afef7e8c2d53": {
+      "company": "Celestica",
+      "role": "Student Intern, Analytics Centre of Excellence",
+      "location": "Toronto, Canada",
+      "term": "Nov 11",
+      "apply_url": "https://go.vansh.nyc/1Qw?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17128,
+      "chat_id": 7582459199,
+      "seq": 14409,
+      "identity": "https://go.vansh.nyc/1Qw?s=y|Celestica|Student Intern, Analytics Centre of Excellence|Toronto, Canada|Nov 11#1"
+    },
+    "d1040a95a4cc": {
+      "company": "DP World",
+      "role": "AI & Analytics Intern, Talent Management",
+      "location": "Charlotte, NC",
+      "term": "Nov 10",
+      "apply_url": "https://go.vansh.nyc/1Qr?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17129,
+      "chat_id": 7582459199,
+      "seq": 14410,
+      "identity": "https://go.vansh.nyc/1Qr?s=y|DP World|AI & Analytics Intern, Talent Management|Charlotte, NC|Nov 10#1"
+    },
+    "77e15c33feef": {
+      "company": "Diffuse Bio",
+      "role": "ML Research Intern",
+      "location": "Redwood City, CA",
+      "term": "Nov 10",
+      "apply_url": "https://go.vansh.nyc/1Qt?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17130,
+      "chat_id": 7582459199,
+      "seq": 14411,
+      "identity": "https://go.vansh.nyc/1Qt?s=y|Diffuse Bio|ML Research Intern|Redwood City, CA|Nov 10#1"
+    },
+    "0b57645adbb0": {
+      "company": "Convoke",
+      "role": "Software Engineer Intern",
+      "location": "South San Francisco, CA",
+      "term": "Nov 10",
+      "apply_url": "https://go.vansh.nyc/1Qs?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17131,
+      "chat_id": 7582459199,
+      "seq": 14412,
+      "identity": "https://go.vansh.nyc/1Qs?s=y|Convoke|Software Engineer Intern|South San Francisco, CA|Nov 10#1"
+    },
+    "3f4e8d9b5e06": {
+      "company": "National Grid",
+      "role": "Data, Analytics & Technology Intern",
+      "location": "Waltham, MA",
+      "term": "Nov 09",
+      "apply_url": "https://go.vansh.nyc/1Qu?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17132,
+      "chat_id": 7582459199,
+      "seq": 14413,
+      "identity": "https://go.vansh.nyc/1Qu?s=y|National Grid|Data, Analytics & Technology Intern|Waltham, MA|Nov 09#1"
+    },
+    "b7fe1becbfa9": {
+      "company": "Western & Southern Financial Group",
+      "role": "Cloud Infrastructure Intern",
+      "location": "Cincinnati, OH",
+      "term": "Nov 06",
+      "apply_url": "https://go.vansh.nyc/1Qe?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17133,
+      "chat_id": 7582459199,
+      "seq": 14414,
+      "identity": "https://go.vansh.nyc/1Qe?s=y|Western & Southern Financial Group|Cloud Infrastructure Intern|Cincinnati, OH|Nov 06#1"
+    },
+    "c1df25dc7fd6": {
+      "company": "Rural King",
+      "role": "IT Intern",
+      "location": "Mattoon, IL",
+      "term": "Nov 06",
+      "apply_url": "https://go.vansh.nyc/1Qk?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17134,
+      "chat_id": 7582459199,
+      "seq": 14415,
+      "identity": "https://go.vansh.nyc/1Qk?s=y|Rural King|IT Intern|Mattoon, IL|Nov 06#1"
+    },
+    "c8cd6c8616a3": {
+      "company": "Republic Finance",
+      "role": "React Developer Intern",
+      "location": "Plano, TX",
+      "term": "Nov 06",
+      "apply_url": "https://go.vansh.nyc/1Qq?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17135,
+      "chat_id": 7582459199,
+      "seq": 14416,
+      "identity": "https://go.vansh.nyc/1Qq?s=y|Republic Finance|React Developer Intern|Plano, TX|Nov 06#1"
+    },
+    "b2a1cb054a21": {
+      "company": "PPL",
+      "role": "Information Technology Intern",
+      "location": "Allentown, PA",
+      "term": "Nov 06",
+      "apply_url": "https://go.vansh.nyc/1Qj?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17136,
+      "chat_id": 7582459199,
+      "seq": 14417,
+      "identity": "https://go.vansh.nyc/1Qj?s=y|PPL|Information Technology Intern|Allentown, PA|Nov 06#1"
+    },
+    "24cf54d23049": {
+      "company": "Lennox",
+      "role": "AI & Analytics Intern",
+      "location": "Richardson, TX",
+      "term": "Nov 06",
+      "apply_url": "https://go.vansh.nyc/1Qf?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17137,
+      "chat_id": 7582459199,
+      "seq": 14418,
+      "identity": "https://go.vansh.nyc/1Qf?s=y|Lennox|AI & Analytics Intern|Richardson, TX|Nov 06#1"
+    },
+    "407712d7e672": {
+      "company": "Corning",
+      "role": "Image Analysis Intern",
+      "location": "Corning, NY",
+      "term": "Nov 06",
+      "apply_url": "https://go.vansh.nyc/1Qg?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17138,
+      "chat_id": 7582459199,
+      "seq": 14419,
+      "identity": "https://go.vansh.nyc/1Qg?s=y|Corning|Image Analysis Intern|Corning, NY|Nov 06#1"
+    },
+    "b41e5e0090ac": {
+      "company": "Raft Company Website",
+      "role": "AI/ML Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "McLean, VA",
+      "term": "Nov 05",
+      "apply_url": "https://go.vansh.nyc/1Qd?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17139,
+      "chat_id": 7582459199,
+      "seq": 14420,
+      "identity": "https://go.vansh.nyc/1Qd?s=y|Raft Company Website|AI/ML Intern \ud83c\uddfa\ud83c\uddf8|McLean, VA|Nov 05#1"
+    },
+    "11c860dc3851": {
+      "company": "Infinitive",
+      "role": "Technology Intern",
+      "location": "Ashburn, VA",
+      "term": "Nov 05",
+      "apply_url": "https://go.vansh.nyc/1Qa?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17140,
+      "chat_id": 7582459199,
+      "seq": 14421,
+      "identity": "https://go.vansh.nyc/1Qa?s=y|Infinitive|Technology Intern|Ashburn, VA|Nov 05#1"
+    },
+    "45f049c5e8fd": {
+      "company": "Apex Technology, Inc.",
+      "role": "Software Engineering Intern, Test & Automation",
+      "location": "Los Angeles, CA",
+      "term": "Nov 05",
+      "apply_url": "https://go.vansh.nyc/1Qb?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17141,
+      "chat_id": 7582459199,
+      "seq": 14422,
+      "identity": "https://go.vansh.nyc/1Qb?s=y|Apex Technology, Inc.|Software Engineering Intern, Test & Automation|Los Angeles, CA|Nov 05#1"
+    },
+    "9e89ada9fc34": {
+      "company": "Constellation Energy",
+      "role": "Load Forecasting & Analytics Intern",
+      "location": "Baltimore, MD",
+      "term": "Nov 03",
+      "apply_url": "https://go.vansh.nyc/1Q9?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17142,
+      "chat_id": 7582459199,
+      "seq": 14423,
+      "identity": "https://go.vansh.nyc/1Q9?s=y|Constellation Energy|Load Forecasting & Analytics Intern|Baltimore, MD|Nov 03#1"
+    },
+    "0c35c6ec1850": {
+      "company": "Siemens Digital Industries Software",
+      "role": "Strategic Student Program Digital Enterprise Software Applications Intern",
+      "location": "Santa Clara, CA",
+      "term": "Nov 01",
+      "apply_url": "https://go.vansh.nyc/1Q7?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17143,
+      "chat_id": 7582459199,
+      "seq": 14424,
+      "identity": "https://go.vansh.nyc/1Q7?s=y|Siemens Digital Industries Software|Strategic Student Program Digital Enterprise Software Applications Intern|Santa Clara, CA|Nov 01#1"
+    },
+    "00045747d878": {
+      "company": "Siemens Digital Industries Software",
+      "role": "Strategic Student Program Digital Enterprise Software Applications Intern",
+      "location": "Detroit, MI",
+      "term": "Nov 01",
+      "apply_url": "https://go.vansh.nyc/1Q6?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17144,
+      "chat_id": 7582459199,
+      "seq": 14425,
+      "identity": "https://go.vansh.nyc/1Q6?s=y|Siemens Digital Industries Software|Strategic Student Program Digital Enterprise Software Applications Intern|Detroit, MI|Nov 01#1"
+    },
+    "fca511cc22d8": {
+      "company": "Arcesium",
+      "role": "Enterprise Technology Engineer Intern",
+      "location": "New York, NY",
+      "term": "Oct 30",
+      "apply_url": "https://go.vansh.nyc/1Q5?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17145,
+      "chat_id": 7582459199,
+      "seq": 14426,
+      "identity": "https://go.vansh.nyc/1Q5?s=y|Arcesium|Enterprise Technology Engineer Intern|New York, NY|Oct 30#1"
+    },
+    "3d8001b06bf1": {
+      "company": "Ericsson",
+      "role": "Security Analyst Intern \ud83d\udec2",
+      "location": "Plano, TX",
+      "term": "Oct 28",
+      "apply_url": "https://go.vansh.nyc/1Q4?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17146,
+      "chat_id": 7582459199,
+      "seq": 14427,
+      "identity": "https://go.vansh.nyc/1Q4?s=y|Ericsson|Security Analyst Intern \ud83d\udec2|Plano, TX|Oct 28#1"
+    },
+    "e56108de6208": {
+      "company": "Astera Labs",
+      "role": "Engineering Ops Technology Intern",
+      "location": "San Jose, CA",
+      "term": "Oct 28",
+      "apply_url": "https://go.vansh.nyc/1Qv?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17147,
+      "chat_id": 7582459199,
+      "seq": 14428,
+      "identity": "https://go.vansh.nyc/1Qv?s=y|Astera Labs|Engineering Ops Technology Intern|San Jose, CA|Oct 28#1"
+    },
+    "cf5eeafca950": {
+      "company": "Wells Fargo",
+      "role": "Technology Intern, Data Engineering",
+      "location": "Iselin, NJ Charlotte, NC Irving, TX",
+      "term": "Oct 25",
+      "apply_url": "https://go.vansh.nyc/1Q1?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17148,
+      "chat_id": 7582459199,
+      "seq": 14429,
+      "identity": "https://go.vansh.nyc/1Q1?s=y|Wells Fargo|Technology Intern, Data Engineering|Iselin, NJ Charlotte, NC Irving, TX|Oct 25#1"
     }
   },
   "applied": {
@@ -178023,10 +178287,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14407,
+  "seq": 14432,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-03T08:15:56Z",
+    "last_ok_run": "2026-12-03T08:21:02Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -178035,7 +178299,7 @@
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-03T08:15:54Z",
-      "duplicate-hash": "2026-12-03T07:15:23Z",
+      "duplicate-hash": "2026-12-03T08:20:57Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-03T08:00:26Z"
     }
   }
