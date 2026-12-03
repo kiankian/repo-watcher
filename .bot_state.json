@@ -93928,9 +93928,9 @@
       "term": "Oct 23",
       "apply_url": "https://go.vansh.nyc/hb?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8468,
+      "message_id": 17045,
       "chat_id": 7582459199,
-      "seq": 7270,
+      "seq": 14351,
       "identity": "https://go.vansh.nyc/hb?s=y|TELUS Digital|Software Engineering Co-op|Vancouver, Canada|Oct 23#1"
     },
     "64c244f33f82": {
@@ -93940,9 +93940,9 @@
       "term": "Oct 23",
       "apply_url": "https://go.vansh.nyc/hJ?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8469,
+      "message_id": 17047,
       "chat_id": 7582459199,
-      "seq": 7271,
+      "seq": 14352,
       "identity": "https://go.vansh.nyc/hJ?s=y|Simbe Robotics|Computer Vision / Applied AI Intern|Burlingame, CA|Oct 23#1"
     },
     "810548e2e42f": {
@@ -93964,9 +93964,9 @@
       "term": "Oct 23",
       "apply_url": "https://go.vansh.nyc/hV?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8471,
+      "message_id": 17048,
       "chat_id": 7582459199,
-      "seq": 7273,
+      "seq": 14353,
       "identity": "https://go.vansh.nyc/hV?s=y|Scout AI|AI Engineer Intern, Fury Team|Sunnyvale, CA|Oct 23#1"
     },
     "5353adb02480": {
@@ -93976,9 +93976,9 @@
       "term": "Oct 23",
       "apply_url": "https://go.vansh.nyc/gv?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8472,
+      "message_id": 17049,
       "chat_id": 7582459199,
-      "seq": 7274,
+      "seq": 14354,
       "identity": "https://go.vansh.nyc/gv?s=y|Rivian and Volkswagen Group Technologies|Software Engineering Intern, Applications|Vancouver, Canada|Oct 23#1"
     },
     "c15d1cf6d856": {
@@ -93988,9 +93988,9 @@
       "term": "Oct 23",
       "apply_url": "https://go.vansh.nyc/gw?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8473,
+      "message_id": 17050,
       "chat_id": 7582459199,
-      "seq": 7275,
+      "seq": 14355,
       "identity": "https://go.vansh.nyc/gw?s=y|Rivian and Volkswagen Group Technologies|Software Engineering Intern, Applications|Palo Alto, CA|Oct 23#1"
     },
     "8bccaece2f56": {
@@ -94000,9 +94000,9 @@
       "term": "Oct 23",
       "apply_url": "https://go.vansh.nyc/gx?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8474,
+      "message_id": 17051,
       "chat_id": 7582459199,
-      "seq": 7276,
+      "seq": 14356,
       "identity": "https://go.vansh.nyc/gx?s=y|Rivian and Volkswagen Group Technologies|Software Engineering Intern, Vehicle Controls|Vancouver, Canada|Oct 23#1"
     },
     "5520c4433a49": {
@@ -177188,6 +177188,18 @@
       "chat_id": 7582459199,
       "seq": 14349,
       "identity": "https://zapply.jobs/l/d/ashby-rivianvw.tech-046d2458-3f89-4745-ab71-1f9936788fd4?s=gh-internships-2027|Rivian and Volkswagen Group Technologies|Software Engineering Intern - Applications, Infotainment & Mobile (May/June - December 2027)|Irvine, California|Summer 2027#1"
+    },
+    "0ff757c6a81d": {
+      "company": "Rivian and Volkswagen Group Technologies",
+      "role": "Software Engineering Intern, Applications, Infotainment & Mobile",
+      "location": "Irvine, CA Palo Alto, CA",
+      "term": "Dec 02",
+      "apply_url": "https://go.vansh.nyc/1PK?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17044,
+      "chat_id": 7582459199,
+      "seq": 14350,
+      "identity": "https://go.vansh.nyc/1PK?s=y|Rivian and Volkswagen Group Technologies|Software Engineering Intern, Applications, Infotainment & Mobile|Irvine, CA Palo Alto, CA|Dec 02#1"
     }
   },
   "applied": {
@@ -177555,10 +177567,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14349,
+  "seq": 14356,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-03T01:05:16Z",
+    "last_ok_run": "2026-12-03T01:10:30Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -177567,7 +177579,7 @@
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-03T00:45:32Z",
-      "duplicate-hash": "2026-12-03T00:40:19Z",
+      "duplicate-hash": "2026-12-03T01:10:20Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-03T00:45:34Z"
     }
   }
