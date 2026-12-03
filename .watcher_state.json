@@ -3297,16 +3297,6 @@
   "vanshb03/Summer2027-Internships#summer": {
     "last_sha": "a37e3eabaf77974bce4aff69de109f325e965691",
     "seen": [
-      "https://go.vansh.nyc/hr?s=y|Citi|Technology Analyst Intern, Application Development|Irving, TX|Oct 22#1",
-      "https://go.vansh.nyc/hs?s=y|Citi|Technology Analyst Intern, Production Support|Tampa, FL|Oct 22#1",
-      "https://go.vansh.nyc/ht?s=y|Citi|Technology Analyst Intern, Application Development|Jacksonville, FL|Oct 22#1",
-      "https://go.vansh.nyc/hu?s=y|Citi|Technology Analyst Intern, Application Development|Mississauga, Canada|Oct 22#1",
-      "https://go.vansh.nyc/hv?s=y|Citi|Technology Analyst Intern, Application Development|Jersey City, NJ New York, NY|Oct 22#1",
-      "https://go.vansh.nyc/hx?s=y|Carrier Global|Software Engineer Intern|East Syracuse, NY|Oct 22#1",
-      "https://go.vansh.nyc/gV?s=y|C.H. Robinson|Cyber Security Intern|Eden Prairie, MN|Oct 22#1",
-      "https://go.vansh.nyc/hZ?s=y|Aptiv|Cloud Software Engineer Intern|Kanata, Canada Ottawa, Canada|Oct 22#1",
-      "https://go.vansh.nyc/i0?s=y|Aptiv|Engineering Intern|Kanata, Canada Ottawa, Canada|Oct 22#1",
-      "https://go.vansh.nyc/eM?s=y|Aptiv|Linux Engineering Intern|Kanata, Canada|Oct 22#1",
       "https://go.vansh.nyc/eN?s=y|Aptiv|Linux Intern|Kanata, Canada|Oct 22#1",
       "https://go.vansh.nyc/hn?s=y|American Family Insurance Group|AI Platform Engineering Intern|Madison, WI|Oct 22#1",
       "https://go.vansh.nyc/hR?s=y|Amazon|Software Development Engineer Intern, Amazon Leo \ud83c\uddfa\ud83c\uddf8|Redmond, WA|Oct 22#1",
@@ -8296,125 +8286,24 @@
       "https://go.vansh.nyc/1Q1?s=y|Wells Fargo|Technology Intern, Data Engineering|Iselin, NJ Charlotte, NC Irving, TX|Oct 25#1",
       "https://go.vansh.nyc/eV?s=y|Twitch|Undergrad Software Engineering Intern|San Francisco, CA|Oct 22#1",
       "https://go.vansh.nyc/hp?s=y|Trace Labs|Robotics Engineer Intern, Hardware & Software|New York, NY|Oct 22#1",
-      "https://go.vansh.nyc/eU?s=y|Toyota Research Institute|Human Aware Interactions and Learning Intern|Cambridge, MA|Oct 22#1"
+      "https://go.vansh.nyc/eU?s=y|Toyota Research Institute|Human Aware Interactions and Learning Intern|Cambridge, MA|Oct 22#1",
+      "https://go.vansh.nyc/1Ql?s=y|Constellation Energy|Data & Digital Transformation Intern|Middletown, CA|Oct 22#1",
+      "https://go.vansh.nyc/1Q3?s=y|Rivian|Electrical & Software Systems Intern|Palo Alto, CA Irvine, CA Torrance, CA|Oct 18#1",
+      "https://go.vansh.nyc/1Qm?s=y|84 Lumber|Business Intelligence Intern|Eighty Four, PA|Oct 16#1",
+      "https://go.vansh.nyc/1PY?s=y|Amazon|Hardware Development Engineer Intern|North Reading, MA Hawthorne, CA Sunnyvale, CA|Oct 13#1",
+      "https://go.vansh.nyc/1Q2?s=y|Qube Research and Technologies|FPGA Engineering Intern|New York, NY|Oct 06#1",
+      "https://go.vansh.nyc/1Qo?s=y|Affirm|Software Engineer Intern|San Francisco, CA|Oct 02#1",
+      "https://go.vansh.nyc/1Qn?s=y|Bedrock Robotics|Product Intern|San Francisco, CA|Oct 01#1",
+      "https://go.vansh.nyc/1PZ?s=y|Medpace|Junior Business Intelligence Engineer Intern|Cincinnati, OH|Sep 28#1",
+      "https://go.vansh.nyc/1Qp?s=y|Bedrock Robotics|Safety Engineer Intern, Agentic Safety Case Assessment|San Francisco, CA|Sep 25#1",
+      "https://go.vansh.nyc/1Q0?s=y|EHC|BI/Data Warehousing Intern|Birmingham, AL|Sep 20#1"
     ],
     "seen_legacy_urls": [],
     "last_row_count": 3670,
-    "outbox": [
-      [
-        [
-          "Constellation Energy",
-          "Data & Digital Transformation Intern",
-          "Middletown, CA",
-          "Oct 22",
-          "https://go.vansh.nyc/1Ql?s=y"
-        ],
-        "https://go.vansh.nyc/1Ql?s=y|Constellation Energy|Data & Digital Transformation Intern|Middletown, CA|Oct 22#1",
-        1
-      ],
-      [
-        [
-          "Rivian",
-          "Electrical & Software Systems Intern",
-          "Palo Alto, CA Irvine, CA Torrance, CA",
-          "Oct 18",
-          "https://go.vansh.nyc/1Q3?s=y"
-        ],
-        "https://go.vansh.nyc/1Q3?s=y|Rivian|Electrical & Software Systems Intern|Palo Alto, CA Irvine, CA Torrance, CA|Oct 18#1",
-        1
-      ],
-      [
-        [
-          "84 Lumber",
-          "Business Intelligence Intern",
-          "Eighty Four, PA",
-          "Oct 16",
-          "https://go.vansh.nyc/1Qm?s=y"
-        ],
-        "https://go.vansh.nyc/1Qm?s=y|84 Lumber|Business Intelligence Intern|Eighty Four, PA|Oct 16#1",
-        1
-      ],
-      [
-        [
-          "Amazon",
-          "Hardware Development Engineer Intern",
-          "North Reading, MA Hawthorne, CA Sunnyvale, CA",
-          "Oct 13",
-          "https://go.vansh.nyc/1PY?s=y"
-        ],
-        "https://go.vansh.nyc/1PY?s=y|Amazon|Hardware Development Engineer Intern|North Reading, MA Hawthorne, CA Sunnyvale, CA|Oct 13#1",
-        1
-      ],
-      [
-        [
-          "Qube Research and Technologies",
-          "FPGA Engineering Intern",
-          "New York, NY",
-          "Oct 06",
-          "https://go.vansh.nyc/1Q2?s=y"
-        ],
-        "https://go.vansh.nyc/1Q2?s=y|Qube Research and Technologies|FPGA Engineering Intern|New York, NY|Oct 06#1",
-        1
-      ],
-      [
-        [
-          "Affirm",
-          "Software Engineer Intern",
-          "San Francisco, CA",
-          "Oct 02",
-          "https://go.vansh.nyc/1Qo?s=y"
-        ],
-        "https://go.vansh.nyc/1Qo?s=y|Affirm|Software Engineer Intern|San Francisco, CA|Oct 02#1",
-        1
-      ],
-      [
-        [
-          "Bedrock Robotics",
-          "Product Intern",
-          "San Francisco, CA",
-          "Oct 01",
-          "https://go.vansh.nyc/1Qn?s=y"
-        ],
-        "https://go.vansh.nyc/1Qn?s=y|Bedrock Robotics|Product Intern|San Francisco, CA|Oct 01#1",
-        1
-      ],
-      [
-        [
-          "Medpace",
-          "Junior Business Intelligence Engineer Intern",
-          "Cincinnati, OH",
-          "Sep 28",
-          "https://go.vansh.nyc/1PZ?s=y"
-        ],
-        "https://go.vansh.nyc/1PZ?s=y|Medpace|Junior Business Intelligence Engineer Intern|Cincinnati, OH|Sep 28#1",
-        1
-      ],
-      [
-        [
-          "Bedrock Robotics",
-          "Safety Engineer Intern, Agentic Safety Case Assessment",
-          "San Francisco, CA",
-          "Sep 25",
-          "https://go.vansh.nyc/1Qp?s=y"
-        ],
-        "https://go.vansh.nyc/1Qp?s=y|Bedrock Robotics|Safety Engineer Intern, Agentic Safety Case Assessment|San Francisco, CA|Sep 25#1",
-        1
-      ],
-      [
-        [
-          "EHC",
-          "BI/Data Warehousing Intern",
-          "Birmingham, AL",
-          "Sep 20",
-          "https://go.vansh.nyc/1Q0?s=y"
-        ],
-        "https://go.vansh.nyc/1Q0?s=y|EHC|BI/Data Warehousing Intern|Birmingham, AL|Sep 20#1",
-        1
-      ]
-    ]
+    "outbox": []
   },
   "zapplyjobs/Internships-2027#swe": {
-    "last_sha": "228a044311874eb423d9c14ab3020e7270b3c2b8",
+    "last_sha": "686cba8d190f32a5a66bdc7f8788e7fe3457f163",
     "seen": [
       "https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007|Anduril|2027 Software Engineer Intern|Atlanta, Georgia,...|Summer 2027#1",
       "https://boards.greenhouse.io/apptronik/jobs/5985132004?gh_jid=5985132004|Apptronik|Robotics Software Intern \u2013 Real-Time ...|Austin, TX|Summer 2027#1",
