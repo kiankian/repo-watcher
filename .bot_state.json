@@ -96052,9 +96052,9 @@
       "term": "Oct 21",
       "apply_url": "https://go.vansh.nyc/ea?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8645,
+      "message_id": 17233,
       "chat_id": 7582459199,
-      "seq": 7447,
+      "seq": 14504,
       "identity": "https://go.vansh.nyc/ea?s=y|Leidos|Network Site Design Intern|Remote in USA|Oct 21#1"
     },
     "ac87af0105a1": {
@@ -96064,9 +96064,9 @@
       "term": "Oct 21",
       "apply_url": "https://go.vansh.nyc/dR?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8646,
+      "message_id": 17235,
       "chat_id": 7582459199,
-      "seq": 7448,
+      "seq": 14505,
       "identity": "https://go.vansh.nyc/dR?s=y|L3Harris Technologies|Software Engineer Intern|Salt Lake City, UT|Oct 21#1"
     },
     "1b18756bb4fc": {
@@ -96088,9 +96088,9 @@
       "term": "Oct 21",
       "apply_url": "https://go.vansh.nyc/dW?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8648,
+      "message_id": 17236,
       "chat_id": 7582459199,
-      "seq": 7450,
+      "seq": 14506,
       "identity": "https://go.vansh.nyc/dW?s=y|John Deere|Software Engineer Student Intern, Product Engineering|Cary, NC|Oct 21#1"
     },
     "9038acb6bf16": {
@@ -96136,9 +96136,9 @@
       "term": "Oct 21",
       "apply_url": "https://go.vansh.nyc/eK?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8652,
+      "message_id": 17237,
       "chat_id": 7582459199,
-      "seq": 7454,
+      "seq": 14507,
       "identity": "https://go.vansh.nyc/eK?s=y|DP World|Network Engineering Intern \ud83d\udec2|Charlotte, NC|Oct 21#1"
     },
     "a5c6429fe6c7": {
@@ -96148,9 +96148,9 @@
       "term": "Oct 21",
       "apply_url": "https://go.vansh.nyc/ef?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8653,
+      "message_id": 17238,
       "chat_id": 7582459199,
-      "seq": 7455,
+      "seq": 14508,
       "identity": "https://go.vansh.nyc/ef?s=y|DP World|Information Security Intern \ud83d\udec2|Charlotte, NC|Oct 21#1"
     },
     "675b4ac8ba40": {
@@ -96160,9 +96160,9 @@
       "term": "Oct 21",
       "apply_url": "https://go.vansh.nyc/dt?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8654,
+      "message_id": 17239,
       "chat_id": 7582459199,
-      "seq": 7456,
+      "seq": 14509,
       "identity": "https://go.vansh.nyc/dt?s=y|DP World|Application Analyst Intern|Itasca, IL|Oct 21#1"
     },
     "8d12c87c8488": {
@@ -96220,9 +96220,9 @@
       "term": "Oct 21",
       "apply_url": "https://go.vansh.nyc/fm?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8659,
+      "message_id": 17240,
       "chat_id": 7582459199,
-      "seq": 7461,
+      "seq": 14510,
       "identity": "https://go.vansh.nyc/fm?s=y|CVS Health|Data Science Intern, Innovation & Technology|New York, NY|Oct 21#1"
     },
     "dc601e87b5ee": {
@@ -96232,9 +96232,9 @@
       "term": "Oct 21",
       "apply_url": "https://go.vansh.nyc/fn?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8660,
+      "message_id": 17241,
       "chat_id": 7582459199,
-      "seq": 7462,
+      "seq": 14511,
       "identity": "https://go.vansh.nyc/fn?s=y|CVS Health|Software Engineering: Data & Intelligence Intern, Innovation & Technology|New York, NY|Oct 21#1"
     },
     "7fda5c005ccf": {
@@ -178136,6 +178136,18 @@
       "chat_id": 7582459199,
       "seq": 14502,
       "identity": "https://jobs.ashbyhq.com/rivianvw.tech/7cc3dd48-631f-45ec-ae95-46c7cf05b160/application?embed=true&utm_source=Simplify&ref=Simplify|Rivian and Volkswagen Group Technologies|Software Engineer Intern - Applications - Infotainment & Mobile|Palo Alto, CA Irvine, CA|Summer 2026#1"
+    },
+    "3347940b3c9d": {
+      "company": "Andersen Corporation",
+      "role": "IT Intern",
+      "location": "Oak Park Heights, MN",
+      "term": "Nov 06",
+      "apply_url": "https://go.vansh.nyc/1R6?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17232,
+      "chat_id": 7582459199,
+      "seq": 14503,
+      "identity": "https://go.vansh.nyc/1R6?s=y|Andersen Corporation|IT Intern|Oak Park Heights, MN|Nov 06#1"
     }
   },
   "applied": {
@@ -178503,10 +178515,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14502,
+  "seq": 14511,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-03T11:10:28Z",
+    "last_ok_run": "2026-12-03T11:15:39Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -178514,9 +178526,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-03T10:25:50Z",
-      "duplicate-hash": "2026-12-03T10:25:22Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-03T10:45:20Z"
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-03T11:15:36Z",
+      "duplicate-hash": "2026-12-03T11:15:22Z",
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-03T11:15:38Z"
     }
   }
 }
