@@ -96892,9 +96892,9 @@
       "term": "Oct 20",
       "apply_url": "https://go.vansh.nyc/dN?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8715,
+      "message_id": 17322,
       "chat_id": 7582459199,
-      "seq": 7517,
+      "seq": 14575,
       "identity": "https://go.vansh.nyc/dN?s=y|GlobalFoundries|AI Software Intern|Santa Clara, CA Richardson, TX|Oct 20#1"
     },
     "df81a638edce": {
@@ -178628,6 +178628,54 @@
       "chat_id": 7582459199,
       "seq": 14572,
       "identity": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship--_RQ225215-1?utm_source=Simplify&ref=Simplify|General Dynamics Information Technology|Software Development Intern|Falls Church, VA|Summer 2026#1"
+    },
+    "2ebd2913a6e9": {
+      "company": "Space Dynamics Laboratory",
+      "role": "Applied Scientific AI and Machine Learning Intern",
+      "location": "Albuquerque, NM",
+      "term": "Dec 03",
+      "apply_url": "https://go.vansh.nyc/1Ro?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17320,
+      "chat_id": 7582459199,
+      "seq": 14573,
+      "identity": "https://go.vansh.nyc/1Ro?s=y|Space Dynamics Laboratory|Applied Scientific AI and Machine Learning Intern|Albuquerque, NM|Dec 03#1"
+    },
+    "69114cc54c47": {
+      "company": "Podium Automation",
+      "role": "Software Engineer Intern",
+      "location": "New York, NY",
+      "term": "Dec 02",
+      "apply_url": "https://go.vansh.nyc/1Rp?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17321,
+      "chat_id": 7582459199,
+      "seq": 14574,
+      "identity": "https://go.vansh.nyc/1Rp?s=y|Podium Automation|Software Engineer Intern|New York, NY|Dec 02#1"
+    },
+    "f385ffb40a96": {
+      "company": "ServiceNow",
+      "role": "Associate Information Security Engineer Intern",
+      "location": "San Diego, CA",
+      "term": "Nov 11",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 17324,
+      "chat_id": 7582459199,
+      "seq": 14576,
+      "identity": "NOURL|ServiceNow|Associate Information Security Engineer Intern|San Diego, CA|Nov 11#1"
+    },
+    "af4b385e8e51": {
+      "company": "ServiceNow",
+      "role": "Associate Software Engineer Intern, AI Engineering",
+      "location": "Santa Clara, CA",
+      "term": "Oct 13",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 17325,
+      "chat_id": 7582459199,
+      "seq": 14577,
+      "identity": "NOURL|ServiceNow|Associate Software Engineer Intern, AI Engineering|Santa Clara, CA|Oct 13#1"
     }
   },
   "applied": {
@@ -178995,10 +179043,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14572,
+  "seq": 14577,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-03T16:10:21Z",
+    "last_ok_run": "2026-12-03T16:15:38Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -179006,8 +179054,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-03T15:15:35Z",
-      "duplicate-hash": "2026-12-03T15:15:26Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-03T16:15:35Z",
+      "duplicate-hash": "2026-12-03T16:15:28Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-03T16:05:19Z"
     }
   }
