@@ -178676,6 +178676,42 @@
       "chat_id": 7582459199,
       "seq": 14577,
       "identity": "NOURL|ServiceNow|Associate Software Engineer Intern, AI Engineering|Santa Clara, CA|Oct 13#1"
+    },
+    "022a0385515c": {
+      "company": "iCapital Network",
+      "role": "Pre-Investments Technology Intern",
+      "location": "NYC",
+      "term": "Summer 2026",
+      "apply_url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 17327,
+      "chat_id": 7582459199,
+      "seq": 14578,
+      "identity": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002?utm_source=Simplify&ref=Simplify|iCapital Network|Pre-Investments Technology Intern|NYC|Summer 2026#1"
+    },
+    "3ef839678936": {
+      "company": "Podium Automation",
+      "role": "Software Engineer Intern - Summer 2027",
+      "location": "NYC",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8/application?embed=true&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 17328,
+      "chat_id": 7582459199,
+      "seq": 14579,
+      "identity": "https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8/application?embed=true&utm_source=Simplify&ref=Simplify|Podium Automation|Software Engineer Intern - Summer 2027|NYC|Summer 2026#1"
+    },
+    "f8ef763cbebe": {
+      "company": "Northrop Grumman",
+      "role": "Computer Systems Analyst Intern",
+      "location": "Linthicum Heights, MD",
+      "term": "Summer 2026",
+      "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Computer-Systems-Analyst-Intern---Baltimore-MD_R10262887?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 17329,
+      "chat_id": 7582459199,
+      "seq": 14580,
+      "identity": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Computer-Systems-Analyst-Intern---Baltimore-MD_R10262887?utm_source=Simplify&ref=Simplify|Northrop Grumman|Computer Systems Analyst Intern|Linthicum Heights, MD|Summer 2026#1"
     }
   },
   "applied": {
@@ -179043,10 +179079,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14577,
+  "seq": 14580,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-03T16:30:26Z",
+    "last_ok_run": "2026-12-03T16:35:24Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -179056,7 +179092,7 @@
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-03T16:15:35Z",
       "duplicate-hash": "2026-12-03T16:15:28Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-03T16:05:19Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-03T16:35:23Z"
     }
   }
 }
