@@ -97204,9 +97204,9 @@
       "term": "Oct 19",
       "apply_url": "https://go.vansh.nyc/d1?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8741,
+      "message_id": 17374,
       "chat_id": 7582459199,
-      "seq": 7543,
+      "seq": 14613,
       "identity": "https://go.vansh.nyc/d1?s=y|Rockwell Automation|Hardware Development Engineer Intern|Mayfield Heights, OH|Oct 19#1"
     },
     "ce39492243c9": {
@@ -97216,9 +97216,9 @@
       "term": "Oct 19",
       "apply_url": "https://go.vansh.nyc/c8?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8742,
+      "message_id": 17375,
       "chat_id": 7582459199,
-      "seq": 7544,
+      "seq": 14614,
       "identity": "https://go.vansh.nyc/c8?s=y|Qualcomm|Machine Learning AISW Intern|Markham, ON, Canada|Oct 19#1"
     },
     "dab21361a701": {
@@ -97228,9 +97228,9 @@
       "term": "Oct 19",
       "apply_url": "https://go.vansh.nyc/c9?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8743,
+      "message_id": 17377,
       "chat_id": 7582459199,
-      "seq": 7545,
+      "seq": 14615,
       "identity": "https://go.vansh.nyc/c9?s=y|Qualcomm|QDSP Hardware Physical Design Intern|Markham, ON, Canada|Oct 19#1"
     },
     "428d97ce6822": {
@@ -97240,9 +97240,9 @@
       "term": "Oct 19",
       "apply_url": "https://go.vansh.nyc/cd?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8744,
+      "message_id": 17378,
       "chat_id": 7582459199,
-      "seq": 7546,
+      "seq": 14616,
       "identity": "https://go.vansh.nyc/cd?s=y|Point72|Quantitative Developer Intern|NYC|Oct 19#1"
     },
     "6f953884cb4e": {
@@ -97252,9 +97252,9 @@
       "term": "Oct 19",
       "apply_url": "https://go.vansh.nyc/cl?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8745,
+      "message_id": 17379,
       "chat_id": 7582459199,
-      "seq": 7547,
+      "seq": 14617,
       "identity": "https://go.vansh.nyc/cl?s=y|Patreon|Software Engineer Intern|SF NYC|Oct 19#1"
     },
     "01ed91df4dc2": {
@@ -97276,9 +97276,9 @@
       "term": "Oct 19",
       "apply_url": "https://go.vansh.nyc/bp?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8747,
+      "message_id": 17380,
       "chat_id": 7582459199,
-      "seq": 7549,
+      "seq": 14618,
       "identity": "https://go.vansh.nyc/bp?s=y|Nissan|AI Autonomous Driving Verification & Validation Intern|Santa Clara, CA|Oct 19#1"
     },
     "02a87eee2ee1": {
@@ -97288,9 +97288,9 @@
       "term": "Oct 19",
       "apply_url": "https://go.vansh.nyc/bs?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8748,
+      "message_id": 17381,
       "chat_id": 7582459199,
-      "seq": 7550,
+      "seq": 14619,
       "identity": "https://go.vansh.nyc/bs?s=y|Nissan|Applied AI & Business Innovation Intern|Franklin, TN|Oct 19#1"
     },
     "072befa71bf0": {
@@ -179000,6 +179000,18 @@
       "chat_id": 7582459199,
       "seq": 14611,
       "identity": "NOURL|Ricoh|Software Development Intern|Boulder, CO|Sep 16#1"
+    },
+    "57a78b978263": {
+      "company": "GlobalFoundries",
+      "role": "Systems Engineering Intern",
+      "location": "Richardson, TX",
+      "term": "Nov 10",
+      "apply_url": "https://go.vansh.nyc/1RB?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17373,
+      "chat_id": 7582459199,
+      "seq": 14612,
+      "identity": "https://go.vansh.nyc/1RB?s=y|GlobalFoundries|Systems Engineering Intern|Richardson, TX|Nov 10#1"
     }
   },
   "applied": {
@@ -179367,10 +179379,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14611,
+  "seq": 14619,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-03T20:10:22Z",
+    "last_ok_run": "2026-12-03T20:15:41Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -179378,8 +179390,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-03T19:20:24Z",
-      "duplicate-hash": "2026-12-03T19:45:24Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-03T20:15:38Z",
+      "duplicate-hash": "2026-12-03T20:15:24Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-03T19:50:29Z"
     }
   }
