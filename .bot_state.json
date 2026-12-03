@@ -94108,9 +94108,9 @@
       "term": "Oct 23",
       "apply_url": "https://go.vansh.nyc/h1?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8483,
+      "message_id": 17070,
       "chat_id": 7582459199,
-      "seq": 7285,
+      "seq": 14369,
       "identity": "https://go.vansh.nyc/h1?s=y|ID.me|Analytics Engineer Intern|Mountain View, CA|Oct 23#1"
     },
     "434f282c61f2": {
@@ -94132,9 +94132,9 @@
       "term": "Oct 23",
       "apply_url": "https://go.vansh.nyc/gu?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8485,
+      "message_id": 17072,
       "chat_id": 7582459199,
-      "seq": 7287,
+      "seq": 14370,
       "identity": "https://go.vansh.nyc/gu?s=y|CVS Health|Software Engineering Intern, Data & Intelligence|New York, NY|Oct 23#1"
     },
     "7730460951d3": {
@@ -94156,9 +94156,9 @@
       "term": "Oct 23",
       "apply_url": "https://go.vansh.nyc/h0?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8487,
+      "message_id": 17073,
       "chat_id": 7582459199,
-      "seq": 7289,
+      "seq": 14371,
       "identity": "https://go.vansh.nyc/h0?s=y|Auto-Owners Insurance|Business Intelligence Developer Intern \ud83d\udec2|Lansing, MI|Oct 23#1"
     },
     "5c97c233e9ea": {
@@ -94168,9 +94168,9 @@
       "term": "Oct 23",
       "apply_url": "https://go.vansh.nyc/hQ?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8488,
+      "message_id": 17074,
       "chat_id": 7582459199,
-      "seq": 7290,
+      "seq": 14372,
       "identity": "https://go.vansh.nyc/hQ?s=y|ASML|Platform Software Engineer In Test Intern|San Jose, CA|Oct 23#1"
     },
     "51f92ca0ca4f": {
@@ -177248,6 +177248,30 @@
       "chat_id": 7582459199,
       "seq": 14366,
       "identity": "https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6/application?embed=true&utm_source=Simplify&ref=Simplify|Rivian and Volkswagen Group Technologies|Software Engineer Intern - Connected Systems|Palo Alto, CA Irvine, CA|Summer 2026#1"
+    },
+    "1fd6ea41bac2": {
+      "company": "Rivian and Volkswagen Group Technologies",
+      "role": "Software Engineer Intern, Connected Systems",
+      "location": "Palo Alto, CA Irvine, CA",
+      "term": "Dec 02",
+      "apply_url": "https://go.vansh.nyc/1PM?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17068,
+      "chat_id": 7582459199,
+      "seq": 14367,
+      "identity": "https://go.vansh.nyc/1PM?s=y|Rivian and Volkswagen Group Technologies|Software Engineer Intern, Connected Systems|Palo Alto, CA Irvine, CA|Dec 02#1"
+    },
+    "02ab17bf2710": {
+      "company": "GoFundMe",
+      "role": "Software Engineer Intern",
+      "location": "San Francisco, CA",
+      "term": "Dec 02",
+      "apply_url": "https://go.vansh.nyc/1PN?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17069,
+      "chat_id": 7582459199,
+      "seq": 14368,
+      "identity": "https://go.vansh.nyc/1PN?s=y|GoFundMe|Software Engineer Intern|San Francisco, CA|Dec 02#1"
     }
   },
   "applied": {
@@ -177615,10 +177639,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14366,
+  "seq": 14372,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-03T03:10:22Z",
+    "last_ok_run": "2026-12-03T03:15:30Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -177626,8 +177650,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-03T02:15:44Z",
-      "duplicate-hash": "2026-12-03T02:15:34Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-03T03:15:28Z",
+      "duplicate-hash": "2026-12-03T03:15:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-03T03:05:17Z"
     }
   }
