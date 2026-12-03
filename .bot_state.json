@@ -97672,9 +97672,9 @@
       "term": "Oct 19",
       "apply_url": "https://go.vansh.nyc/c5?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8780,
+      "message_id": 17422,
       "chat_id": 7582459199,
-      "seq": 7582,
+      "seq": 14649,
       "identity": "https://go.vansh.nyc/c5?s=y|Amplify|AI Scientist Intern|Remote in USA|Oct 19#1"
     },
     "96068b5e7d98": {
@@ -97684,9 +97684,9 @@
       "term": "Oct 19",
       "apply_url": "https://go.vansh.nyc/c6?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8781,
+      "message_id": 17423,
       "chat_id": 7582459199,
-      "seq": 7583,
+      "seq": 14650,
       "identity": "https://go.vansh.nyc/c6?s=y|Amplify|Software Engineer Intern|Remote in USA|Oct 19#1"
     },
     "63345f07aa76": {
@@ -179204,6 +179204,42 @@
       "chat_id": 7582459199,
       "seq": 14645,
       "identity": "https://go.vansh.nyc/1RH?s=y|Great American Insurance Group|Technical Product Management Intern|Cincinnati, OH|Nov 16#1"
+    },
+    "d27c2fd278a4": {
+      "company": "GE Aerospace",
+      "role": "Digital Systems Engineering Intern \ud83d\udec2",
+      "location": "Bohemia, NY",
+      "term": "Nov 13",
+      "apply_url": "https://go.vansh.nyc/1RK?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17420,
+      "chat_id": 7582459199,
+      "seq": 14647,
+      "identity": "https://go.vansh.nyc/1RK?s=y|GE Aerospace|Digital Systems Engineering Intern \ud83d\udec2|Bohemia, NY|Nov 13#1"
+    },
+    "84441a8dbe84": {
+      "company": "HP Inc.",
+      "role": "Software and Engineering Intern, Imaging and Print",
+      "location": "Corvallis, OR",
+      "term": "Nov 12",
+      "apply_url": "https://go.vansh.nyc/1RJ?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17421,
+      "chat_id": 7582459199,
+      "seq": 14648,
+      "identity": "https://go.vansh.nyc/1RJ?s=y|HP Inc.|Software and Engineering Intern, Imaging and Print|Corvallis, OR|Nov 12#1"
+    },
+    "895bae588bce": {
+      "company": "Shure",
+      "role": "Application Software Development Intern \ud83d\udec2",
+      "location": "Niles, IL",
+      "term": "Nov 06",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 17424,
+      "chat_id": 7582459199,
+      "seq": 14651,
+      "identity": "NOURL|Shure|Application Software Development Intern \ud83d\udec2|Niles, IL|Nov 06#1"
     }
   },
   "applied": {
@@ -179571,10 +179607,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14646,
+  "seq": 14651,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-03T22:35:19Z",
+    "last_ok_run": "2026-12-03T22:40:30Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -179584,7 +179620,7 @@
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-03T22:15:32Z",
       "duplicate-hash": "2026-12-03T22:15:32Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-03T22:05:25Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-03T22:40:29Z"
     }
   }
 }
