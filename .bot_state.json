@@ -176960,6 +176960,30 @@
       "chat_id": 7582459199,
       "seq": 14324,
       "identity": "NOURL|Inversion Space|AI & Internal Tools Software Engineer Intern|Playa Vista, CA|Oct 19#1"
+    },
+    "dc3704c46002": {
+      "company": "Hyundai Motor Company",
+      "role": "UX Prototype Intern",
+      "location": "Irvine, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://careers-americas.hyundai.com/hatci/job/Irvine-UX-Prototype-Intern-(Internship-Summer-2027)-CA-92618/1455403700/?ats=successfactors&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 17014,
+      "chat_id": 7582459199,
+      "seq": 14325,
+      "identity": "https://careers-americas.hyundai.com/hatci/job/Irvine-UX-Prototype-Intern-(Internship-Summer-2027)-CA-92618/1455403700/?ats=successfactors&utm_source=Simplify&ref=Simplify|Hyundai Motor Company|UX Prototype Intern|Irvine, CA|Summer 2026#1"
+    },
+    "156bc7212128": {
+      "company": "Staples",
+      "role": "Software Engineer Intern - Enterprise Product & Pricing Platforms",
+      "location": "Framingham, MA",
+      "term": "Summer 2026",
+      "apply_url": "https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 17015,
+      "chat_id": 7582459199,
+      "seq": 14326,
+      "identity": "https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151?utm_source=Simplify&ref=Simplify|Staples|Software Engineer Intern - Enterprise Product & Pricing Platforms|Framingham, MA|Summer 2026#1"
     }
   },
   "applied": {
@@ -177327,10 +177351,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14324,
+  "seq": 14326,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-03T00:00:29Z",
+    "last_ok_run": "2026-12-03T00:05:23Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
