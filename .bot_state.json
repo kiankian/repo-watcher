@@ -178784,6 +178784,90 @@
       "chat_id": 7582459199,
       "seq": 14586,
       "identity": "NOURL|Red Ventures|Launch Program Data Science Intern|Charlotte, NC|Sep 25#1"
+    },
+    "56d2e7a0362d": {
+      "company": "Los Alamos National Laboratory",
+      "role": "Earth System Modeling and Data Analyst Intern",
+      "location": "United States",
+      "term": "Dec 03",
+      "apply_url": "https://go.vansh.nyc/1Rw?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17341,
+      "chat_id": 7582459199,
+      "seq": 14587,
+      "identity": "https://go.vansh.nyc/1Rw?s=y|Los Alamos National Laboratory|Earth System Modeling and Data Analyst Intern|United States|Dec 03#1"
+    },
+    "2d172fe5c463": {
+      "company": "CARIAD",
+      "role": "Engineer I Intern, VLA Data",
+      "location": "Mountain View, CA",
+      "term": "Dec 03",
+      "apply_url": "https://go.vansh.nyc/1Rx?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17342,
+      "chat_id": 7582459199,
+      "seq": 14588,
+      "identity": "https://go.vansh.nyc/1Rx?s=y|CARIAD|Engineer I Intern, VLA Data|Mountain View, CA|Dec 03#1"
+    },
+    "57a963339661": {
+      "company": "Trane Technologies",
+      "role": "BrainBox AI Intern",
+      "location": "Montreal, Canada",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1Ru?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17343,
+      "chat_id": 7582459199,
+      "seq": 14589,
+      "identity": "https://go.vansh.nyc/1Ru?s=y|Trane Technologies|BrainBox AI Intern|Montreal, Canada|Dec 01#1"
+    },
+    "f59ddfbe0d82": {
+      "company": "Texas Capital Bank",
+      "role": "Technology Intern",
+      "location": "Richardson, TX",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1Rv?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17344,
+      "chat_id": 7582459199,
+      "seq": 14590,
+      "identity": "https://go.vansh.nyc/1Rv?s=y|Texas Capital Bank|Technology Intern|Richardson, TX|Dec 01#1"
+    },
+    "96b6872af7ed": {
+      "company": "Zynga",
+      "role": "Software Engineering Intern",
+      "location": "Toronto, Canada",
+      "term": "Nov 25",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 17345,
+      "chat_id": 7582459199,
+      "seq": 14591,
+      "identity": "NOURL|Zynga|Software Engineering Intern|Toronto, Canada|Nov 25#1"
+    },
+    "a852e225a51b": {
+      "company": "Zynga",
+      "role": "Software Engineer Intern",
+      "location": "Toronto, Canada",
+      "term": "Nov 24",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 17346,
+      "chat_id": 7582459199,
+      "seq": 14592,
+      "identity": "NOURL|Zynga|Software Engineer Intern|Toronto, Canada|Nov 24#1"
+    },
+    "55c6e7321a0a": {
+      "company": "Garmin",
+      "role": "Software Engineer Intern, Real Time Aviation Data",
+      "location": "Chanhassen, MN",
+      "term": "Nov 17",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 17347,
+      "chat_id": 7582459199,
+      "seq": 14593,
+      "identity": "NOURL|Garmin|Software Engineer Intern, Real Time Aviation Data|Chanhassen, MN|Nov 17#1"
     }
   },
   "applied": {
@@ -179151,10 +179235,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14586,
+  "seq": 14593,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-03T18:40:20Z",
+    "last_ok_run": "2026-12-03T18:45:30Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -179162,9 +179246,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-03T17:15:26Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-03T18:45:27Z",
       "duplicate-hash": "2026-12-03T16:15:28Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-03T18:15:18Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-03T18:45:29Z"
     }
   }
 }
