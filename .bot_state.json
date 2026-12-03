@@ -176984,6 +176984,54 @@
       "chat_id": 7582459199,
       "seq": 14326,
       "identity": "https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151?utm_source=Simplify&ref=Simplify|Staples|Software Engineer Intern - Enterprise Product & Pricing Platforms|Framingham, MA|Summer 2026#1"
+    },
+    "998fe54fa50f": {
+      "company": "Staples",
+      "role": "Software Engineer Intern, Enterprise Product & Pricing Platforms",
+      "location": "Framingham, MA",
+      "term": "Dec 02",
+      "apply_url": "https://go.vansh.nyc/1PA?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17016,
+      "chat_id": 7582459199,
+      "seq": 14327,
+      "identity": "https://go.vansh.nyc/1PA?s=y|Staples|Software Engineer Intern, Enterprise Product & Pricing Platforms|Framingham, MA|Dec 02#1"
+    },
+    "ee61847ba590": {
+      "company": "Qualitest",
+      "role": "AI & Data Center of Excellence Intern",
+      "location": "Santa Clara, CA",
+      "term": "Dec 02",
+      "apply_url": "https://go.vansh.nyc/1Pz?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17017,
+      "chat_id": 7582459199,
+      "seq": 14328,
+      "identity": "https://go.vansh.nyc/1Pz?s=y|Qualitest|AI & Data Center of Excellence Intern|Santa Clara, CA|Dec 02#1"
+    },
+    "9b716812df90": {
+      "company": "Celestica",
+      "role": "Development Engineer Intern",
+      "location": "San Jose, CA",
+      "term": "Dec 02",
+      "apply_url": "https://go.vansh.nyc/1PB?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17018,
+      "chat_id": 7582459199,
+      "seq": 14329,
+      "identity": "https://go.vansh.nyc/1PB?s=y|Celestica|Development Engineer Intern|San Jose, CA|Dec 02#1"
+    },
+    "026b489350ee": {
+      "company": "Atlassian",
+      "role": "Financial Data Analyst Intern",
+      "location": "San Francisco, CA",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/1Py?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17019,
+      "chat_id": 7582459199,
+      "seq": 14330,
+      "identity": "https://go.vansh.nyc/1Py?s=y|Atlassian|Financial Data Analyst Intern|San Francisco, CA|Dec 01#1"
     }
   },
   "applied": {
@@ -177351,10 +177399,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14326,
+  "seq": 14330,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-03T00:10:19Z",
+    "last_ok_run": "2026-12-03T00:15:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -177362,9 +177410,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-02T23:45:22Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-03T00:15:23Z",
       "duplicate-hash": "2026-11-25T15:50:23Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-02T23:40:23Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-03T00:15:25Z"
     }
   }
 }
