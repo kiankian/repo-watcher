@@ -178736,6 +178736,54 @@
       "chat_id": 7582459199,
       "seq": 14582,
       "identity": "https://zapply.jobs/l/d/workday-cibc-search-2618322?s=gh-internships-2027|CIBC|2027 Summer Intern - Software Engineering|Chicago, IL|Summer 2027#1"
+    },
+    "521005d11352": {
+      "company": "Solidigm",
+      "role": "AI Software Engineer Intern",
+      "location": "Longmont, CO",
+      "term": "Dec 03",
+      "apply_url": "https://go.vansh.nyc/1Rr?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17334,
+      "chat_id": 7582459199,
+      "seq": 14583,
+      "identity": "https://go.vansh.nyc/1Rr?s=y|Solidigm|AI Software Engineer Intern|Longmont, CO|Dec 03#1"
+    },
+    "0bfc5b512a53": {
+      "company": "Lazard",
+      "role": "AI Engineer Intern",
+      "location": "New York, NY",
+      "term": "Dec 02",
+      "apply_url": "https://go.vansh.nyc/1Rt?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17335,
+      "chat_id": 7582459199,
+      "seq": 14584,
+      "identity": "https://go.vansh.nyc/1Rt?s=y|Lazard|AI Engineer Intern|New York, NY|Dec 02#1"
+    },
+    "789ce9765772": {
+      "company": "Idaho National Laboratory",
+      "role": "Computational Science and AI/SI Intern",
+      "location": "Idaho Falls, ID",
+      "term": "Dec 02",
+      "apply_url": "https://go.vansh.nyc/1Rs?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17336,
+      "chat_id": 7582459199,
+      "seq": 14585,
+      "identity": "https://go.vansh.nyc/1Rs?s=y|Idaho National Laboratory|Computational Science and AI/SI Intern|Idaho Falls, ID|Dec 02#1"
+    },
+    "7334ddeec543": {
+      "company": "Red Ventures",
+      "role": "Launch Program Data Science Intern",
+      "location": "Charlotte, NC",
+      "term": "Sep 25",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 17337,
+      "chat_id": 7582459199,
+      "seq": 14586,
+      "identity": "NOURL|Red Ventures|Launch Program Data Science Intern|Charlotte, NC|Sep 25#1"
     }
   },
   "applied": {
@@ -179103,10 +179151,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14582,
+  "seq": 14586,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-03T17:10:20Z",
+    "last_ok_run": "2026-12-03T17:15:28Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -179114,7 +179162,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-03T16:15:35Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-03T17:15:26Z",
       "duplicate-hash": "2026-12-03T16:15:28Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-03T17:05:25Z"
     }
