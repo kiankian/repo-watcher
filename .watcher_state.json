@@ -3295,33 +3295,8 @@
     "outbox": []
   },
   "vanshb03/Summer2027-Internships#summer": {
-    "last_sha": "a37e3eabaf77974bce4aff69de109f325e965691",
+    "last_sha": "fedb152fa9dde4533825c3901fb61d4867699a09",
     "seen": [
-      "https://go.vansh.nyc/eN?s=y|Aptiv|Linux Intern|Kanata, Canada|Oct 22#1",
-      "https://go.vansh.nyc/hn?s=y|American Family Insurance Group|AI Platform Engineering Intern|Madison, WI|Oct 22#1",
-      "https://go.vansh.nyc/hR?s=y|Amazon|Software Development Engineer Intern, Amazon Leo \ud83c\uddfa\ud83c\uddf8|Redmond, WA|Oct 22#1",
-      "https://go.vansh.nyc/hA?s=y|Amazon|ASIC Engineer Intern|Seattle, WA Austin, TX Cupertino, CA|Oct 22#1",
-      "https://go.vansh.nyc/gE?s=y|Amazon|Software Engineer Intern, Embedded Systems|United States|Oct 22#1",
-      "https://go.vansh.nyc/gF?s=y|Amazon|ASIC Engineer Intern|Sunnyvale, CA|Oct 22#1",
-      "https://go.vansh.nyc/gI?s=y|Amazon|Systems Development Engineer Intern|Vancouver, Canada|Oct 22#1",
-      "https://go.vansh.nyc/gJ?s=y|Amazon|Software Engineer Intern, AWS Database|United States|Oct 22#1",
-      "https://go.vansh.nyc/gL?s=y|Amazon|Cloud Hardware Development Engineer Intern|Austin, TX Cupertino, CA|Oct 22#1",
-      "https://go.vansh.nyc/eL?s=y|Amazon|Frontier AI & Robotics Intern|San Francisco, CA|Oct 22#1",
-      "https://go.vansh.nyc/hw?s=y|Altera|IP Design Intern|Toronto, Canada|Oct 22#1",
-      "https://go.vansh.nyc/fK?s=y|Allen Control Systems|Android Developer Intern|Austin, TX|Oct 22#1",
-      "https://go.vansh.nyc/dZ?s=y|Walrus|Full Stack Developer Intern|NYC|Oct 21#1",
-      "https://go.vansh.nyc/eo?s=y|Uline|Software Developer Intern|**5 locations**Waukegan, IL Milwaukee, WI Glenview, IL Pleasant Prairie, WI Kenosha, WI|Oct 21#1",
-      "https://go.vansh.nyc/dV?s=y|Trace3|Data and Analytics Engineer Intern|Irvine, CA|Oct 21#1",
-      "https://go.vansh.nyc/dm?s=y|Toyota|Data Science Intern, TFS|Plano, TX|Oct 21#1",
-      "https://go.vansh.nyc/fg?s=y|Taylor|Enablement Data & Insights Intern|Remote United States|Oct 21#1",
-      "https://go.vansh.nyc/fd?s=y|SPS Commerce|Software Engineer Intern|Minneapolis, MN|Oct 21#1",
-      "https://go.vansh.nyc/dB?s=y|Smith+Nephew|Computer Vision Software Engineering Intern|Andover, MA|Oct 21#1",
-      "https://go.vansh.nyc/dA?s=y|Smith+Nephew|Embedded Software Engineering Intern|Andover, MA|Oct 21#1",
-      "https://go.vansh.nyc/dl?s=y|Smith+Nephew|Agentic AI Software Engineering Intern|Andover, MA|Oct 21#1",
-      "https://go.vansh.nyc/dQ?s=y|Safran|Software Engineering Intern|Bedford, NH|Oct 21#1",
-      "https://go.vansh.nyc/eq?s=y|RTX|Software Engineer Intern|Aurora, CO|Oct 21#1",
-      "https://go.vansh.nyc/gA?s=y|Rockwell Automation|Firmware Engineer Intern|Mequon, WI Eden Prairie, MN|Oct 21#1",
-      "https://go.vansh.nyc/f9?s=y|Radiance Technologies|Microelectronics Engineer Intern|Ruston, LA|Oct 21#1",
       "https://go.vansh.nyc/ek?s=y|Qualcomm|Camera Design Implementation Intern|Markham, ON, Canada|Oct 21#1",
       "https://go.vansh.nyc/el?s=y|Qualcomm|Applied AI Engineer Intern|Markham, ON, Canada|Oct 21#1",
       "https://go.vansh.nyc/dX?s=y|Qualcomm|Display Systems Engineer Intern|Markham, ON, Canada|Oct 21#1",
@@ -8296,14 +8271,161 @@
       "https://go.vansh.nyc/1Qn?s=y|Bedrock Robotics|Product Intern|San Francisco, CA|Oct 01#1",
       "https://go.vansh.nyc/1PZ?s=y|Medpace|Junior Business Intelligence Engineer Intern|Cincinnati, OH|Sep 28#1",
       "https://go.vansh.nyc/1Qp?s=y|Bedrock Robotics|Safety Engineer Intern, Agentic Safety Case Assessment|San Francisco, CA|Sep 25#1",
-      "https://go.vansh.nyc/1Q0?s=y|EHC|BI/Data Warehousing Intern|Birmingham, AL|Sep 20#1"
+      "https://go.vansh.nyc/1Q0?s=y|EHC|BI/Data Warehousing Intern|Birmingham, AL|Sep 20#1",
+      "https://go.vansh.nyc/1R1?s=y|Wells Fargo|Technology Intern, Cybersecurity|Charlotte, NC|Oct 26#1",
+      "https://go.vansh.nyc/BH?s=y|Skydio|Autonomy Engineer Intern|San Mateo, CA|Oct 25#1",
+      "https://go.vansh.nyc/hh?s=y|SOTI|Associate Product Manager Intern|Mississauga, Canada|Oct 22#1",
+      "https://go.vansh.nyc/hi?s=y|SOTI|Associate Product Manager Intern|Mississauga, Canada|Oct 22#1",
+      "https://go.vansh.nyc/eS?s=y|Skydio|Frontend Software Engineer Intern|San Mateo, CA|Oct 22#1",
+      "https://go.vansh.nyc/gW?s=y|Rivian and Volkswagen Group Technologies|Software Engineering Intern, Embedded Platforms|Vancouver, Canada|Oct 22#1",
+      "https://go.vansh.nyc/fE?s=y|Rivian and Volkswagen Group Technologies|Software Engineering Intern, Vehicle Controls|Palo Alto, CA Irvine, CA|Oct 22#1",
+      "https://go.vansh.nyc/fF?s=y|Rivian and Volkswagen Group Technologies|Software Engineering Intern, Embedded Platforms|Palo Alto, CA Irvine, CA Champaign, IL|Oct 22#1",
+      "https://go.vansh.nyc/fG?s=y|Rivian and Volkswagen Group Technologies|Software Engineering Intern, Connected Systems|Palo Alto, CA Irvine, CA|Oct 22#1",
+      "https://go.vansh.nyc/fI?s=y|Rivian and Volkswagen Group Technologies|Data Engineering Intern, AI & Analytics|Palo Alto, CA Irvine, CA|Oct 22#1",
+      "https://go.vansh.nyc/fy?s=y|Qualcomm|AI and DSP Applications Engineer Intern|Markham, Canada|Oct 22#1",
+      "https://go.vansh.nyc/es?s=y|Qualcomm|Camera Design Implementation Intern|Vancouver, BC, Canada|Oct 22#1",
+      "https://go.vansh.nyc/et?s=y|Qualcomm|Applied AI Engineering Intern, Hardware Systems|Vancouver, BC, Canada|Oct 22#1",
+      "https://go.vansh.nyc/fD?s=y|Palantir|Forward Deployed Software Engineer Intern, Warp Speed|New York, NY|Oct 22#1",
+      "https://go.vansh.nyc/fx?s=y|OpenSesame|AI Product Builder Intern|Remote United States|Oct 22#1",
+      "https://go.vansh.nyc/eD?s=y|Nissan|Cyber Security Intern|Smyrna, TN|Oct 22#1",
+      "https://go.vansh.nyc/gU?s=y|MITRE|Autonomous Systems Intern|McLean, VA|Oct 22#1",
+      "https://go.vansh.nyc/eB?s=y|Microsoft|Security Research Intern|Redmond, WA|Oct 22#1",
+      "https://go.vansh.nyc/eR?s=y|M&T Bank|Technology Intern, Software Engineering, Enterprise API Services Development Team|Buffalo, NY|Oct 22#1",
+      "https://go.vansh.nyc/hy?s=y|Linkup|Member of Technical Staff Intern|New York, NY|Oct 22#1",
+      "https://go.vansh.nyc/er?s=y|L3Harris Technologies|Image Processing Engineer Intern|Tulsa, OK|Oct 22#1",
+      "https://go.vansh.nyc/hY?s=y|KRAFTON|UI Programming Intern|Montreal, Canada|Oct 22#1",
+      "https://go.vansh.nyc/fL?s=y|Insperity|Rotational Technology Intern|Kingwood, TX|Oct 22#1",
+      "https://go.vansh.nyc/fM?s=y|Insperity|Rotational AI Intern|Kingwood, TX|Oct 22#1",
+      "https://go.vansh.nyc/eP?s=y|InfiniteQuant|Quantitative Researcher Intern|New York, NY|Oct 22#1"
     ],
     "seen_legacy_urls": [],
-    "last_row_count": 3670,
-    "outbox": []
+    "last_row_count": 3671,
+    "outbox": [
+      [
+        [
+          "GlobalFoundries",
+          "Tapeout Engineer Intern, Tapeout Operations",
+          "Essex Junction, VT",
+          "Oct 22",
+          "https://go.vansh.nyc/hl?s=y"
+        ],
+        "https://go.vansh.nyc/hl?s=y|GlobalFoundries|Tapeout Engineer Intern, Tapeout Operations|Essex Junction, VT|Oct 22#1",
+        1
+      ],
+      [
+        [
+          "General Dynamics Mission Systems",
+          "Software Engineer Intern \ud83c\uddfa\ud83c\uddf8",
+          "Scottsdale, AZ",
+          "Oct 22",
+          "https://go.vansh.nyc/eO?s=y"
+        ],
+        "https://go.vansh.nyc/eO?s=y|General Dynamics Mission Systems|Software Engineer Intern \ud83c\uddfa\ud83c\uddf8|Scottsdale, AZ|Oct 22#1",
+        1
+      ],
+      [
+        [
+          "Copart",
+          "SDET Intern",
+          "Dallas, TX",
+          "Oct 22",
+          "https://go.vansh.nyc/eE?s=y"
+        ],
+        "https://go.vansh.nyc/eE?s=y|Copart|SDET Intern|Dallas, TX|Oct 22#1",
+        1
+      ],
+      [
+        [
+          "Citi",
+          "Technology Analyst Intern, Application Development",
+          "Tampa, FL",
+          "Oct 22",
+          "https://go.vansh.nyc/hq?s=y"
+        ],
+        "https://go.vansh.nyc/hq?s=y|Citi|Technology Analyst Intern, Application Development|Tampa, FL|Oct 22#1",
+        1
+      ],
+      [
+        [
+          "Citi",
+          "Technology Analyst Intern, Application Development",
+          "Irving, TX",
+          "Oct 22",
+          "https://go.vansh.nyc/hr?s=y"
+        ],
+        "https://go.vansh.nyc/hr?s=y|Citi|Technology Analyst Intern, Application Development|Irving, TX|Oct 22#1",
+        1
+      ],
+      [
+        [
+          "Citi",
+          "Technology Analyst Intern, Production Support",
+          "Tampa, FL",
+          "Oct 22",
+          "https://go.vansh.nyc/hs?s=y"
+        ],
+        "https://go.vansh.nyc/hs?s=y|Citi|Technology Analyst Intern, Production Support|Tampa, FL|Oct 22#1",
+        1
+      ],
+      [
+        [
+          "C.H. Robinson",
+          "Cyber Security Intern",
+          "Eden Prairie, MN",
+          "Oct 22",
+          "https://go.vansh.nyc/gV?s=y"
+        ],
+        "https://go.vansh.nyc/gV?s=y|C.H. Robinson|Cyber Security Intern|Eden Prairie, MN|Oct 22#1",
+        1
+      ],
+      [
+        [
+          "Aptiv",
+          "Cloud Software Engineer Intern",
+          "Kanata, Canada Ottawa, Canada",
+          "Oct 22",
+          "https://go.vansh.nyc/hZ?s=y"
+        ],
+        "https://go.vansh.nyc/hZ?s=y|Aptiv|Cloud Software Engineer Intern|Kanata, Canada Ottawa, Canada|Oct 22#1",
+        1
+      ],
+      [
+        [
+          "Aptiv",
+          "Engineering Intern",
+          "Kanata, Canada Ottawa, Canada",
+          "Oct 22",
+          "https://go.vansh.nyc/i0?s=y"
+        ],
+        "https://go.vansh.nyc/i0?s=y|Aptiv|Engineering Intern|Kanata, Canada Ottawa, Canada|Oct 22#1",
+        1
+      ],
+      [
+        [
+          "Aptiv",
+          "Linux Engineering Intern",
+          "Kanata, Canada",
+          "Oct 22",
+          "https://go.vansh.nyc/eM?s=y"
+        ],
+        "https://go.vansh.nyc/eM?s=y|Aptiv|Linux Engineering Intern|Kanata, Canada|Oct 22#1",
+        1
+      ],
+      [
+        [
+          "Emerson Electric",
+          "Software Engineering Intern \ud83d\udec2",
+          "Austin, TX",
+          "Oct 29",
+          ""
+        ],
+        "NOURL|Emerson Electric|Software Engineering Intern \ud83d\udec2|Austin, TX|Oct 29#1",
+        1
+      ]
+    ]
   },
   "zapplyjobs/Internships-2027#swe": {
-    "last_sha": "29da0afb3884f02dd5c54c89638374cd9b062516",
+    "last_sha": "61ca8b602e04b3ddbaf6a6f231a13c43f395423c",
     "seen": [
       "https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007|Anduril|2027 Software Engineer Intern|Atlanta, Georgia,...|Summer 2027#1",
       "https://boards.greenhouse.io/apptronik/jobs/5985132004?gh_jid=5985132004|Apptronik|Robotics Software Intern \u2013 Real-Time ...|Austin, TX|Summer 2027#1",
