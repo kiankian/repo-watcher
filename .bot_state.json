@@ -94024,9 +94024,9 @@
       "term": "Oct 23",
       "apply_url": "https://go.vansh.nyc/hG?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8476,
+      "message_id": 17055,
       "chat_id": 7582459199,
-      "seq": 7278,
+      "seq": 14358,
       "identity": "https://go.vansh.nyc/hG?s=y|Multiply Labs|Software Intern|San Francisco, CA|Oct 23#1"
     },
     "82e85b75a845": {
@@ -94036,9 +94036,9 @@
       "term": "Oct 23",
       "apply_url": "https://go.vansh.nyc/hH?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8477,
+      "message_id": 17057,
       "chat_id": 7582459199,
-      "seq": 7279,
+      "seq": 14359,
       "identity": "https://go.vansh.nyc/hH?s=y|Multiply Labs|Robotics Software Engineer Intern|San Francisco, CA|Oct 23#1"
     },
     "33c5017921c5": {
@@ -94048,9 +94048,9 @@
       "term": "Oct 23",
       "apply_url": "https://go.vansh.nyc/hN?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8478,
+      "message_id": 17058,
       "chat_id": 7582459199,
-      "seq": 7280,
+      "seq": 14360,
       "identity": "https://go.vansh.nyc/hN?s=y|Microsoft|Software Engineer Intern, Security & Identity|United States|Oct 23#1"
     },
     "22669ab21f03": {
@@ -94060,9 +94060,9 @@
       "term": "Oct 23",
       "apply_url": "https://go.vansh.nyc/hO?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8479,
+      "message_id": 17059,
       "chat_id": 7582459199,
-      "seq": 7281,
+      "seq": 14361,
       "identity": "https://go.vansh.nyc/hO?s=y|Microsoft|Product Manager Intern|Cambridge, MA|Oct 23#1"
     },
     "7b0a186ae30a": {
@@ -94084,9 +94084,9 @@
       "term": "Oct 23",
       "apply_url": "https://go.vansh.nyc/gN?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8481,
+      "message_id": 17060,
       "chat_id": 7582459199,
-      "seq": 7283,
+      "seq": 14362,
       "identity": "https://go.vansh.nyc/gN?s=y|KLA|Software Engineering Intern, AI/ML for Diagnostics & Calibration|Milpitas, CA|Oct 23#1"
     },
     "b462071d15a6": {
@@ -94096,9 +94096,9 @@
       "term": "Oct 23",
       "apply_url": "https://go.vansh.nyc/hE?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8482,
+      "message_id": 17061,
       "chat_id": 7582459199,
-      "seq": 7284,
+      "seq": 14363,
       "identity": "https://go.vansh.nyc/hE?s=y|Keysight Technologies|FPGA Design Intern|Calabasas, CA|Oct 23#1"
     },
     "716e5d7626c4": {
@@ -177212,6 +177212,18 @@
       "chat_id": 7582459199,
       "seq": 14357,
       "identity": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262868?s=gh-internships-2027|Northrop Grumman|2027 Test Engineer Intern - Sykesville MD|United States-Maryland-Sykesville|Summer 2027#1"
+    },
+    "f21317d96e2e": {
+      "company": "ViaSat",
+      "role": "Embedded Software Engineer Intern",
+      "location": "Tempe, AZ",
+      "term": "Nov 23",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 17062,
+      "chat_id": 7582459199,
+      "seq": 14364,
+      "identity": "NOURL|ViaSat|Embedded Software Engineer Intern|Tempe, AZ|Nov 23#1"
     }
   },
   "applied": {
@@ -177579,10 +177591,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14357,
+  "seq": 14364,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-03T02:10:20Z",
+    "last_ok_run": "2026-12-03T02:15:46Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -177590,8 +177602,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-03T00:45:32Z",
-      "duplicate-hash": "2026-12-03T01:10:20Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-03T02:15:44Z",
+      "duplicate-hash": "2026-12-03T02:15:34Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-03T01:55:18Z"
     }
   }
