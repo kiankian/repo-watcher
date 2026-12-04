@@ -179924,6 +179924,42 @@
       "chat_id": 7582459199,
       "seq": 14747,
       "identity": "https://zapply.jobs/l/d/amazon-a6f3a482-b2a7-4411-9bca-b1b680c974f4?s=gh-internships-2027|Twitch Interactive, Inc.|Software Engineering Intern|San Francisco, CA|Summer 2027#1"
+    },
+    "d08497a89e06": {
+      "company": "Twitch Interactive, Inc.",
+      "role": "Software Engineering Intern",
+      "location": "San Francisco, CA",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/amazon-09714983-0330-4c61-ad4a-e756cc5c857c?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 17592,
+      "chat_id": 7582459199,
+      "seq": 14748,
+      "identity": "https://zapply.jobs/l/d/amazon-09714983-0330-4c61-ad4a-e756cc5c857c?s=gh-internships-2027|Twitch Interactive, Inc.|Software Engineering Intern|San Francisco, CA|Summer 2027#1"
+    },
+    "c0aa146e512d": {
+      "company": "Twitch Interactive, Inc.",
+      "role": "Software Engineering Intern",
+      "location": "San Francisco, CA",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/amazon-b8fd2b6e-e66b-44ae-beb6-803a4c96c938?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 17593,
+      "chat_id": 7582459199,
+      "seq": 14749,
+      "identity": "https://zapply.jobs/l/d/amazon-b8fd2b6e-e66b-44ae-beb6-803a4c96c938?s=gh-internships-2027|Twitch Interactive, Inc.|Software Engineering Intern|San Francisco, CA|Summer 2027#1"
+    },
+    "861c5af2edc5": {
+      "company": "Honeywell",
+      "role": "Full Stack Data Engineer (Masters Coop)",
+      "location": "Atlanta, GA, United States",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/oracle-honeywell-159301?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 17594,
+      "chat_id": 7582459199,
+      "seq": 14750,
+      "identity": "https://zapply.jobs/l/d/oracle-honeywell-159301?s=gh-internships-2027|Honeywell|Full Stack Data Engineer (Masters Coop)|Atlanta, GA, United States|Summer 2027#1"
     }
   },
   "applied": {
@@ -180291,10 +180327,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14747,
+  "seq": 14750,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-04T19:05:17Z",
+    "last_ok_run": "2026-12-04T19:10:22Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
