@@ -98212,9 +98212,9 @@
       "term": "Oct 16",
       "apply_url": "https://go.vansh.nyc/b2?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8825,
+      "message_id": 17506,
       "chat_id": 7582459199,
-      "seq": 7627,
+      "seq": 14702,
       "identity": "https://go.vansh.nyc/b2?s=y|Boston Scientific|AI/Data Science Intern|Maple Grove, MN|Oct 16#1"
     },
     "ff65879ed181": {
@@ -179600,6 +179600,18 @@
       "chat_id": 7582459199,
       "seq": 14701,
       "identity": "NOURL|GM Financial|Cloud Engineer Intern|Irving, TX|Nov 03#1"
+    },
+    "b540a453d9b3": {
+      "company": "Idaho National Laboratory",
+      "role": "Spatial Computing Intern",
+      "location": "Idaho Falls, ID",
+      "term": "Nov 19",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 17508,
+      "chat_id": 7582459199,
+      "seq": 14703,
+      "identity": "NOURL|Idaho National Laboratory|Spatial Computing Intern|Idaho Falls, ID|Nov 19#1"
     }
   },
   "applied": {
@@ -179967,10 +179979,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14701,
+  "seq": 14703,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-04T07:05:16Z",
+    "last_ok_run": "2026-12-04T07:10:22Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -179978,8 +179990,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-04T06:15:18Z",
-      "duplicate-hash": "2026-12-04T01:22:28Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-04T07:10:20Z",
+      "duplicate-hash": "2026-12-04T07:10:18Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-04T07:00:23Z"
     }
   }
