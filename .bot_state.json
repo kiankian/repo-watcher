@@ -179636,6 +179636,30 @@
       "chat_id": 7582459199,
       "seq": 14705,
       "identity": "https://zapply.jobs/l/d/amazon-de8af805-4809-4c2f-893b-9e34ab68bcdd?s=gh-internships-2027|Twitch Interactive, Inc.|Software Engineering Intern|San Francisco, CA|Summer 2027#1"
+    },
+    "3b9638f8f5f6": {
+      "company": "Veolia",
+      "role": "Manufacturing Software Engineer Intern",
+      "location": "Boulder, CO",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165163229?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 17513,
+      "chat_id": 7582459199,
+      "seq": 14706,
+      "identity": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165163229?utm_source=Simplify&ref=Simplify|Veolia|Manufacturing Software Engineer Intern|Boulder, CO|Summer 2026#1"
+    },
+    "478036397a89": {
+      "company": "Proofpoint",
+      "role": "AI GTM Engineer Intern - Marketing Intelligence",
+      "location": "Sunnyvale, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-GTM-Engineer-Intern---Marketing-Intelligence_R15080?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 17514,
+      "chat_id": 7582459199,
+      "seq": 14707,
+      "identity": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-GTM-Engineer-Intern---Marketing-Intelligence_R15080?utm_source=Simplify&ref=Simplify|Proofpoint|AI GTM Engineer Intern - Marketing Intelligence|Sunnyvale, CA|Summer 2026#1"
     }
   },
   "applied": {
@@ -180003,10 +180027,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14705,
+  "seq": 14707,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-04T08:00:29Z",
+    "last_ok_run": "2026-12-04T08:05:19Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -180016,7 +180040,7 @@
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-04T07:10:20Z",
       "duplicate-hash": "2026-12-04T07:10:18Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-04T07:35:18Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-04T08:05:18Z"
     }
   }
 }
