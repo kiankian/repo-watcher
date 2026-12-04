@@ -179804,6 +179804,18 @@
       "chat_id": 7582459199,
       "seq": 14729,
       "identity": "NOURL|Propio|Product Manager Intern|Overland Park, KS|Oct 14#1"
+    },
+    "4bdc48cf2541": {
+      "company": "Northrop Grumman",
+      "role": "2027 Test Engineer Intern - Rolling Meadows IL",
+      "location": "United States-Illinois-Rolling...",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262872?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 17562,
+      "chat_id": 7582459199,
+      "seq": 14730,
+      "identity": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262872?s=gh-internships-2027|Northrop Grumman|2027 Test Engineer Intern - Rolling Meadows IL|United States-Illinois-Rolling...|Summer 2027#1"
     }
   },
   "applied": {
@@ -180171,10 +180183,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14729,
+  "seq": 14730,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-04T15:45:33Z",
+    "last_ok_run": "2026-12-04T15:50:21Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
