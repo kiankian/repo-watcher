@@ -180452,6 +180452,18 @@
       "chat_id": 7582459199,
       "seq": 14801,
       "identity": "https://zapply.jobs/l/d/workday-bloomenergy-bloomenergycareers-JR-25612?s=gh-internships-2027|Bloom Energy|MLOps Software Engineering Intern (MS/PhD)|San Jose, California|Summer 2027#1"
+    },
+    "0464c6755836": {
+      "company": "Crane Co.",
+      "role": "Software Engineering Intern",
+      "location": "Lynnwood, Washington",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR103036?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 17659,
+      "chat_id": 7582459199,
+      "seq": 14802,
+      "identity": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR103036?s=gh-internships-2027|Crane Co.|Software Engineering Intern|Lynnwood, Washington|Summer 2027#1"
     }
   },
   "applied": {
@@ -180819,10 +180831,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14801,
+  "seq": 14802,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-04T22:05:16Z",
+    "last_ok_run": "2026-12-04T22:10:21Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
