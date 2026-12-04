@@ -98380,9 +98380,9 @@
       "term": "Oct 15",
       "apply_url": "https://go.vansh.nyc/aJ?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8839,
+      "message_id": 17554,
       "chat_id": 7582459199,
-      "seq": 7641,
+      "seq": 14725,
       "identity": "https://go.vansh.nyc/aJ?s=y|Healthpeak Properties|Forward Deployed Software Engineer Intern|NYC|Oct 15#1"
     },
     "da8324e74758": {
@@ -98392,9 +98392,9 @@
       "term": "Oct 15",
       "apply_url": "https://go.vansh.nyc/aK?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8840,
+      "message_id": 17556,
       "chat_id": 7582459199,
-      "seq": 7642,
+      "seq": 14726,
       "identity": "https://go.vansh.nyc/aK?s=y|Healthpeak Properties|Forward Deployed Software Engineer Intern|Irvine, CA|Oct 15#1"
     },
     "b7bb99a2769c": {
@@ -98404,9 +98404,9 @@
       "term": "Oct 15",
       "apply_url": "https://go.vansh.nyc/9K?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8841,
+      "message_id": 17557,
       "chat_id": 7582459199,
-      "seq": 7643,
+      "seq": 14727,
       "identity": "https://go.vansh.nyc/9K?s=y|General Motors|AI/ML Engineer Intern, Capacity & Performance Engineering, Autonomous Vehicles|Sunnyvale, CA|Oct 15#1"
     },
     "8d1fb3c34138": {
@@ -179768,6 +179768,42 @@
       "chat_id": 7582459199,
       "seq": 14723,
       "identity": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Graduate-Intern---Summer-2027_JR209082-2?utm_source=Simplify&ref=Simplify|CareBridge|Engineering Graduate Intern \ud83c\udf93|5 locationsIndianapolis, IN Richmond, VA Chicago, IL Mason, OH Atlanta, GA|Summer 2026#1"
+    },
+    "16352dcb394b": {
+      "company": "Chick-fil-A",
+      "role": "Digital Transformation and Technology Software Engineer Intern",
+      "location": "Atlanta, GA",
+      "term": "Dec 04",
+      "apply_url": "https://go.vansh.nyc/1Se?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17553,
+      "chat_id": 7582459199,
+      "seq": 14724,
+      "identity": "https://go.vansh.nyc/1Se?s=y|Chick-fil-A|Digital Transformation and Technology Software Engineer Intern|Atlanta, GA|Dec 04#1"
+    },
+    "241b08fdbb7a": {
+      "company": "Ralliant",
+      "role": "Software Engineering Intern",
+      "location": "Beaverton, OR",
+      "term": "Nov 18",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 17558,
+      "chat_id": 7582459199,
+      "seq": 14728,
+      "identity": "NOURL|Ralliant|Software Engineering Intern|Beaverton, OR|Nov 18#1"
+    },
+    "0e84f1f1f1e7": {
+      "company": "Propio",
+      "role": "Product Manager Intern",
+      "location": "Overland Park, KS",
+      "term": "Oct 14",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 17559,
+      "chat_id": 7582459199,
+      "seq": 14729,
+      "identity": "NOURL|Propio|Product Manager Intern|Overland Park, KS|Oct 14#1"
     }
   },
   "applied": {
@@ -180135,10 +180171,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14723,
+  "seq": 14729,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-04T15:40:20Z",
+    "last_ok_run": "2026-12-04T15:45:33Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -180146,9 +180182,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-04T14:45:24Z",
-      "duplicate-hash": "2026-12-04T14:45:18Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-04T15:10:21Z"
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-04T15:45:30Z",
+      "duplicate-hash": "2026-12-04T15:45:22Z",
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-04T15:45:32Z"
     }
   }
 }
