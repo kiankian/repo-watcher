@@ -98740,9 +98740,9 @@
       "term": "Oct 14",
       "apply_url": "https://go.vansh.nyc/9d?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8869,
+      "message_id": 17616,
       "chat_id": 7582459199,
-      "seq": 7671,
+      "seq": 14766,
       "identity": "https://go.vansh.nyc/9d?s=y|JPMorganChase|AI Research Associate Intern|New York, NY|Oct 14#1"
     },
     "1732c3b6290c": {
@@ -98788,9 +98788,9 @@
       "term": "Oct 14",
       "apply_url": "https://go.vansh.nyc/98?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8873,
+      "message_id": 17617,
       "chat_id": 7582459199,
-      "seq": 7675,
+      "seq": 14767,
       "identity": "https://go.vansh.nyc/98?s=y|General Dynamics Mission Systems|Software Engineer Intern, Crypto & Cross Domain Solutions \ud83c\uddfa\ud83c\uddf8|Scottsdale, AZ|Oct 14#1"
     },
     "0e4272bc1207": {
@@ -180092,6 +180092,30 @@
       "chat_id": 7582459199,
       "seq": 14762,
       "identity": "https://go.vansh.nyc/1Sm?s=y|Arkansas Blue Cross|Enterprise System Team Developer Intern|Little Rock, AR|Dec 03#1"
+    },
+    "bc2b5b64770b": {
+      "company": "DocuSign",
+      "role": "Product Data Science Intern \ud83d\udec2",
+      "location": "San Francisco, CA",
+      "term": "Nov 19",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 17618,
+      "chat_id": 7582459199,
+      "seq": 14768,
+      "identity": "NOURL|DocuSign|Product Data Science Intern \ud83d\udec2|San Francisco, CA|Nov 19#1"
+    },
+    "8b781da43eb6": {
+      "company": "TRC Companies",
+      "role": "Software Engineer Intern",
+      "location": "Calgary, Canada",
+      "term": "Sep 17",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 17619,
+      "chat_id": 7582459199,
+      "seq": 14769,
+      "identity": "NOURL|TRC Companies|Software Engineer Intern|Calgary, Canada|Sep 17#1"
     }
   },
   "applied": {
@@ -180459,10 +180483,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14765,
+  "seq": 14769,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-04T20:10:20Z",
+    "last_ok_run": "2026-12-04T20:15:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
