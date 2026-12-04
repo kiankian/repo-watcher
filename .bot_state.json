@@ -179912,6 +179912,18 @@
       "chat_id": 7582459199,
       "seq": 14746,
       "identity": "NOURL|Zipline|Software Systems Validation Intern|South San Francisco, CA|Oct 15#1"
+    },
+    "2078fa116bb6": {
+      "company": "Twitch Interactive, Inc.",
+      "role": "Software Engineering Intern",
+      "location": "San Francisco, CA",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/amazon-a6f3a482-b2a7-4411-9bca-b1b680c974f4?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 17590,
+      "chat_id": 7582459199,
+      "seq": 14747,
+      "identity": "https://zapply.jobs/l/d/amazon-a6f3a482-b2a7-4411-9bca-b1b680c974f4?s=gh-internships-2027|Twitch Interactive, Inc.|Software Engineering Intern|San Francisco, CA|Summer 2027#1"
     }
   },
   "applied": {
@@ -180279,10 +180291,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14746,
+  "seq": 14747,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-04T18:50:21Z",
+    "last_ok_run": "2026-12-04T18:55:24Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
