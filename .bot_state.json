@@ -97972,9 +97972,9 @@
       "term": "Oct 16",
       "apply_url": "https://go.vansh.nyc/aW?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8805,
+      "message_id": 17468,
       "chat_id": 7582459199,
-      "seq": 7607,
+      "seq": 14686,
       "identity": "https://go.vansh.nyc/aW?s=y|Qualcomm|Automotive Engineering Intern|Markham, ON, Canada|Oct 16#1"
     },
     "6cb417c54636": {
@@ -97984,9 +97984,9 @@
       "term": "Oct 16",
       "apply_url": "https://go.vansh.nyc/ak?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8806,
+      "message_id": 17469,
       "chat_id": 7582459199,
-      "seq": 7608,
+      "seq": 14687,
       "identity": "https://go.vansh.nyc/ak?s=y|LLNL|HPC Cluster Engineer Intern|Livermore, CA|Oct 16#1"
     },
     "55f8edd6be00": {
@@ -97996,9 +97996,9 @@
       "term": "Oct 16",
       "apply_url": "https://go.vansh.nyc/al?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8807,
+      "message_id": 17470,
       "chat_id": 7582459199,
-      "seq": 7609,
+      "seq": 14688,
       "identity": "https://go.vansh.nyc/al?s=y|LLNL|Cybersecurity Intern, Cyber and Critical Infrastructure Summer Institute|Livermore, CA|Oct 16#1"
     },
     "52e05ee5dc95": {
@@ -98008,9 +98008,9 @@
       "term": "Oct 16",
       "apply_url": "https://go.vansh.nyc/am?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8808,
+      "message_id": 17471,
       "chat_id": 7582459199,
-      "seq": 7610,
+      "seq": 14689,
       "identity": "https://go.vansh.nyc/am?s=y|LLNL|Critical Infrastructure Analysis Intern, Cyber and Critical Infrastructure Summer Institute|Livermore, CA|Oct 16#1"
     },
     "cdd87e9383f8": {
@@ -98032,9 +98032,9 @@
       "term": "Oct 16",
       "apply_url": "https://go.vansh.nyc/aS?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8810,
+      "message_id": 17472,
       "chat_id": 7582459199,
-      "seq": 7612,
+      "seq": 14690,
       "identity": "https://go.vansh.nyc/aS?s=y|Keysight Technologies|R&D Software Engineer Intern|Austin, TX|Oct 16#1"
     },
     "9373ab7ff97f": {
@@ -98056,9 +98056,9 @@
       "term": "Oct 16",
       "apply_url": "https://go.vansh.nyc/aT?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8812,
+      "message_id": 17473,
       "chat_id": 7582459199,
-      "seq": 7614,
+      "seq": 14691,
       "identity": "https://go.vansh.nyc/aT?s=y|John Deere|Software Engineering Intern, Technology|Ames, IA|Oct 16#1"
     },
     "0e60877328bd": {
@@ -179883,10 +179883,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14685,
+  "seq": 14691,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-04T00:40:35Z",
+    "last_ok_run": "2026-12-04T00:45:32Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -179894,8 +179894,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-03T23:45:36Z",
-      "duplicate-hash": "2026-12-04T00:15:29Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-04T00:45:30Z",
+      "duplicate-hash": "2026-12-04T00:45:29Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-04T00:20:23Z"
     }
   }
