@@ -180500,6 +180500,18 @@
       "chat_id": 7582459199,
       "seq": 14811,
       "identity": "NOURL|Lean TECHniques|Software Engineer Intern|Johnston, IA|Nov 16#1"
+    },
+    "f75fd58c556b": {
+      "company": "Texas Instruments",
+      "role": "Magnetics Systems Engineering Intern",
+      "location": "Santa Clara, CA, United States",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/oracle-texas-instruments-25016327?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 17672,
+      "chat_id": 7582459199,
+      "seq": 14812,
+      "identity": "https://zapply.jobs/l/d/oracle-texas-instruments-25016327?s=gh-internships-2027|Texas Instruments|Magnetics Systems Engineering Intern|Santa Clara, CA, United States|Summer 2027#1"
     }
   },
   "applied": {
@@ -180867,10 +180879,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14811,
+  "seq": 14812,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-04T22:30:22Z",
+    "last_ok_run": "2026-12-04T22:35:20Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
