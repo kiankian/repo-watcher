@@ -98812,9 +98812,9 @@
       "term": "Oct 14",
       "apply_url": "https://go.vansh.nyc/96?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8875,
+      "message_id": 17639,
       "chat_id": 7582459199,
-      "seq": 7677,
+      "seq": 14788,
       "identity": "https://go.vansh.nyc/96?s=y|GE Vernova|Grid Foundational Models Intern, AGI \ud83d\udec2|Bellevue, WA|Oct 14#1"
     },
     "3ecfcd66f987": {
@@ -98836,9 +98836,9 @@
       "term": "Oct 14",
       "apply_url": "https://go.vansh.nyc/94?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8877,
+      "message_id": 17641,
       "chat_id": 7582459199,
-      "seq": 7679,
+      "seq": 14789,
       "identity": "https://go.vansh.nyc/94?s=y|Cboe Global Markets|Data Pipeline Engineer Intern|Kansas City, MO|Oct 14#1"
     },
     "ae35eeede045": {
@@ -180332,6 +180332,18 @@
       "chat_id": 7582459199,
       "seq": 14787,
       "identity": "https://careers-spa.icims.com/jobs/23699/job|Systems Planning and Analysis|UI/UX Software Intern - Summer 2027|Perry, UT|Other#1"
+    },
+    "60f680b5ef9e": {
+      "company": "Keysight Technologies",
+      "role": "Software Engineer Intern, R&D",
+      "location": "Santa Clara, CA",
+      "term": "Oct 19",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 17642,
+      "chat_id": 7582459199,
+      "seq": 14790,
+      "identity": "NOURL|Keysight Technologies|Software Engineer Intern, R&D|Santa Clara, CA|Oct 19#1"
     }
   },
   "applied": {
@@ -180699,10 +180711,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14787,
+  "seq": 14790,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-04T20:40:49Z",
+    "last_ok_run": "2026-12-04T20:45:21Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -180710,8 +180722,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-04T19:45:33Z",
-      "duplicate-hash": "2026-12-04T19:45:29Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-04T20:45:20Z",
+      "duplicate-hash": "2026-12-04T20:45:16Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-04T20:40:25Z"
     }
   }
