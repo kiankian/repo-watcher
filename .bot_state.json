@@ -180560,6 +180560,54 @@
       "chat_id": 7582459199,
       "seq": 14819,
       "identity": "https://zapply.jobs/l/d/workday-ncr-ext-us-R0158553?s=gh-internships-2027|NCR Voyix|Software Engineer Intern|ATLANTA, GA, USA|Summer 2027#1"
+    },
+    "5e3f9f1b9e67": {
+      "company": "McKinstry",
+      "role": "AI Software Development Intern",
+      "location": "Seattle, WA",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 17683,
+      "chat_id": 7582459199,
+      "seq": 14820,
+      "identity": "https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify|McKinstry|AI Software Development Intern|Seattle, WA|Summer 2026#1"
+    },
+    "c31b4a7649f8": {
+      "company": "\ud83d\udd25 Tesla",
+      "role": "Service Engineer Intern - Product Support Engineer - Service Engineering",
+      "location": "Palo Alto, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://www.tesla.com/careers/search/job/292179?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 17684,
+      "chat_id": 7582459199,
+      "seq": 14821,
+      "identity": "https://www.tesla.com/careers/search/job/292179?utm_source=Simplify&ref=Simplify|\ud83d\udd25 Tesla|Service Engineer Intern - Product Support Engineer - Service Engineering|Palo Alto, CA|Summer 2026#1"
+    },
+    "a24335efb6be": {
+      "company": "Integration Innovation (i3)",
+      "role": "Software Engineering Intern",
+      "location": "Huntsville, AL",
+      "term": "Summer 2026",
+      "apply_url": "https://i3-corps.jibeapply.com/jobs/5819?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 17685,
+      "chat_id": 7582459199,
+      "seq": 14822,
+      "identity": "https://i3-corps.jibeapply.com/jobs/5819?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify|Integration Innovation (i3)|Software Engineering Intern|Huntsville, AL|Summer 2026#1"
+    },
+    "658065edb626": {
+      "company": "US Foods",
+      "role": "Application Developer Intern",
+      "location": "Rosemont, IL",
+      "term": "Summer 2026",
+      "apply_url": "https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 17686,
+      "chat_id": 7582459199,
+      "seq": 14823,
+      "identity": "https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447?utm_source=Simplify&ref=Simplify|US Foods|Application Developer Intern|Rosemont, IL|Summer 2026#1"
     }
   },
   "applied": {
@@ -180927,10 +180975,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14819,
+  "seq": 14823,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-04T23:30:21Z",
+    "last_ok_run": "2026-12-04T23:35:20Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
