@@ -98644,9 +98644,9 @@
       "term": "Oct 14",
       "apply_url": "https://go.vansh.nyc/9m?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8861,
+      "message_id": 17610,
       "chat_id": 7582459199,
-      "seq": 7663,
+      "seq": 14763,
       "identity": "https://go.vansh.nyc/9m?s=y|Point72|Software Engineer Intern|New York, NY|Oct 14#1"
     },
     "ff9ac11066b6": {
@@ -98656,9 +98656,9 @@
       "term": "Oct 14",
       "apply_url": "https://go.vansh.nyc/9k?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8862,
+      "message_id": 17612,
       "chat_id": 7582459199,
-      "seq": 7664,
+      "seq": 14764,
       "identity": "https://go.vansh.nyc/9k?s=y|onsemi|Manufacturing AI Intern|Hopewell Junction, NY|Oct 14#1"
     },
     "456b5645921e": {
@@ -98704,9 +98704,9 @@
       "term": "Oct 14",
       "apply_url": "https://go.vansh.nyc/gj?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8866,
+      "message_id": 17613,
       "chat_id": 7582459199,
-      "seq": 7668,
+      "seq": 14765,
       "identity": "https://go.vansh.nyc/gj?s=y|Lawrence Livermore National Laboratory (LLNL)|Power Systems Undergraduate Intern, Cyber and Critical Infrastructure|Livermore, CA|Oct 14#1"
     },
     "364a42b7c13f": {
@@ -180032,6 +180032,66 @@
       "chat_id": 7582459199,
       "seq": 14757,
       "identity": "https://zapply.jobs/l/d/amazon-756060e9-15bc-47d7-abdf-d49e26120cbd?s=gh-internships-2027|Twitch Interactive, Inc.|Software Engineering Intern|San Francisco, CA|Summer 2027#1"
+    },
+    "883aae9c3eb1": {
+      "company": "Visa",
+      "role": "Associate Cybersecurity Engineer Intern \ud83d\udec2",
+      "location": "Ashburn, VA",
+      "term": "Dec 03",
+      "apply_url": "https://go.vansh.nyc/1Sj?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17605,
+      "chat_id": 7582459199,
+      "seq": 14758,
+      "identity": "https://go.vansh.nyc/1Sj?s=y|Visa|Associate Cybersecurity Engineer Intern \ud83d\udec2|Ashburn, VA|Dec 03#1"
+    },
+    "66e89ea49712": {
+      "company": "Integration Innovation (i3)",
+      "role": "Software Engineering Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "Huntsville, AL",
+      "term": "Dec 03",
+      "apply_url": "https://go.vansh.nyc/1Si?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17606,
+      "chat_id": 7582459199,
+      "seq": 14759,
+      "identity": "https://go.vansh.nyc/1Si?s=y|Integration Innovation (i3)|Software Engineering Intern \ud83c\uddfa\ud83c\uddf8|Huntsville, AL|Dec 03#1"
+    },
+    "537a786d4217": {
+      "company": "Arkansas Blue Cross",
+      "role": "Data Engineer Intern",
+      "location": "Little Rock, AR",
+      "term": "Dec 03",
+      "apply_url": "https://go.vansh.nyc/1Sk?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17607,
+      "chat_id": 7582459199,
+      "seq": 14760,
+      "identity": "https://go.vansh.nyc/1Sk?s=y|Arkansas Blue Cross|Data Engineer Intern|Little Rock, AR|Dec 03#1"
+    },
+    "827381f8133d": {
+      "company": "Arkansas Blue Cross",
+      "role": "Data Integration Developer Intern",
+      "location": "Little Rock, AR",
+      "term": "Dec 03",
+      "apply_url": "https://go.vansh.nyc/1Sl?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17608,
+      "chat_id": 7582459199,
+      "seq": 14761,
+      "identity": "https://go.vansh.nyc/1Sl?s=y|Arkansas Blue Cross|Data Integration Developer Intern|Little Rock, AR|Dec 03#1"
+    },
+    "1ddee77f1b4d": {
+      "company": "Arkansas Blue Cross",
+      "role": "Enterprise System Team Developer Intern",
+      "location": "Little Rock, AR",
+      "term": "Dec 03",
+      "apply_url": "https://go.vansh.nyc/1Sm?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17609,
+      "chat_id": 7582459199,
+      "seq": 14762,
+      "identity": "https://go.vansh.nyc/1Sm?s=y|Arkansas Blue Cross|Enterprise System Team Developer Intern|Little Rock, AR|Dec 03#1"
     }
   },
   "applied": {
@@ -180399,10 +180459,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14757,
+  "seq": 14765,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-04T19:40:21Z",
+    "last_ok_run": "2026-12-04T19:45:35Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -180410,8 +180470,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-04T19:15:29Z",
-      "duplicate-hash": "2026-12-04T19:15:23Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-04T19:45:33Z",
+      "duplicate-hash": "2026-12-04T19:45:29Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-04T19:35:15Z"
     }
   }
