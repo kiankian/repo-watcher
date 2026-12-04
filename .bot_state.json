@@ -179492,6 +179492,30 @@
       "chat_id": 7582459199,
       "seq": 14683,
       "identity": "https://zapply.jobs/l/d/eightfold-micron-44853670?s=gh-internships-2027|Micron|Intern - IT Software Engineer|Boise, Idaho, United States of...|Summer 2027#1"
+    },
+    "3c2105b1c37b": {
+      "company": "Synopsys",
+      "role": "Research and Development Intern",
+      "location": "Marlborough, MA",
+      "term": "Summer 2026",
+      "apply_url": "https://synopsys.avature.net/careers/JobDetail/19962?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 17466,
+      "chat_id": 7582459199,
+      "seq": 14684,
+      "identity": "https://synopsys.avature.net/careers/JobDetail/19962?utm_source=Simplify&ref=Simplify|Synopsys|Research and Development Intern|Marlborough, MA|Summer 2026#1"
+    },
+    "180b5eac6da4": {
+      "company": "The Andersons",
+      "role": "Application Development Intern - Information Services",
+      "location": "Maumee, OH",
+      "term": "Summer 2026",
+      "apply_url": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Application-Development-Intern---Information-Services--Summer-2027-_R12469?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 17467,
+      "chat_id": 7582459199,
+      "seq": 14685,
+      "identity": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Application-Development-Intern---Information-Services--Summer-2027-_R12469?utm_source=Simplify&ref=Simplify|The Andersons|Application Development Intern - Information Services|Maumee, OH|Summer 2026#1"
     }
   },
   "applied": {
@@ -179859,10 +179883,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14683,
+  "seq": 14685,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-04T00:30:37Z",
+    "last_ok_run": "2026-12-04T00:35:45Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
