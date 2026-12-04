@@ -179408,6 +179408,54 @@
       "chat_id": 7582459199,
       "seq": 14670,
       "identity": "https://zapply.jobs/l/d/workday-draper-draper-careers-JR003202?s=gh-internships-2027|Draper|Systems Engineering Intern (Summer 2027)|Cambridge, MA|Summer 2027#1"
+    },
+    "db8563ac677d": {
+      "company": "Sonatype",
+      "role": "Software Engineer Intern",
+      "location": "Atlanta, GA",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb/apply?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 17451,
+      "chat_id": 7582459199,
+      "seq": 14671,
+      "identity": "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb/apply?utm_source=Simplify&ref=Simplify|Sonatype|Software Engineer Intern|Atlanta, GA|Summer 2026#1"
+    },
+    "4c0acc943466": {
+      "company": "Waters",
+      "role": "IT Intern - AI Center of Excellence",
+      "location": "Milford, MA",
+      "term": "Summer 2026",
+      "apply_url": "https://uscareers-waters.icims.com/jobs/30398/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 17452,
+      "chat_id": 7582459199,
+      "seq": 14672,
+      "identity": "https://uscareers-waters.icims.com/jobs/30398/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify|Waters|IT Intern - AI Center of Excellence|Milford, MA|Summer 2026#1"
+    },
+    "01f3fc3a74c9": {
+      "company": "Jabil",
+      "role": "Software Engineer Intern - Power Electronics",
+      "location": "St. Petersburg, FL",
+      "term": "Summer 2026",
+      "apply_url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 17453,
+      "chat_id": 7582459199,
+      "seq": 14673,
+      "identity": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637?utm_source=Simplify&ref=Simplify|Jabil|Software Engineer Intern - Power Electronics|St. Petersburg, FL|Summer 2026#1"
+    },
+    "6eca9d4f2e13": {
+      "company": "Northrop Grumman",
+      "role": "2027 Test Engineering Intern - Promontory UT",
+      "location": "United States-Utah-Corinne",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263029?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 17454,
+      "chat_id": 7582459199,
+      "seq": 14674,
+      "identity": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263029?s=gh-internships-2027|Northrop Grumman|2027 Test Engineering Intern - Promontory UT|United States-Utah-Corinne|Summer 2027#1"
     }
   },
   "applied": {
@@ -179775,10 +179823,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14670,
+  "seq": 14674,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-04T00:00:26Z",
+    "last_ok_run": "2026-12-04T00:05:31Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
