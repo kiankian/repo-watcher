@@ -98416,9 +98416,9 @@
       "term": "Oct 15",
       "apply_url": "https://go.vansh.nyc/9L?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8842,
+      "message_id": 17564,
       "chat_id": 7582459199,
-      "seq": 7644,
+      "seq": 14732,
       "identity": "https://go.vansh.nyc/9L?s=y|General Motors|AI/ML Engineer Intern, Autonomous Vehicle ML Infrastructure|Sunnyvale, CA|Oct 15#1"
     },
     "96a83920c915": {
@@ -98428,9 +98428,9 @@
       "term": "Oct 15",
       "apply_url": "https://go.vansh.nyc/9J?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8843,
+      "message_id": 17566,
       "chat_id": 7582459199,
-      "seq": 7645,
+      "seq": 14733,
       "identity": "https://go.vansh.nyc/9J?s=y|General Matter|Information Security Engineer Intern|Los Angeles, CA|Oct 15#1"
     },
     "8f3ce6bbdebc": {
@@ -98476,9 +98476,9 @@
       "term": "Oct 15",
       "apply_url": "https://go.vansh.nyc/9F?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8847,
+      "message_id": 17567,
       "chat_id": 7582459199,
-      "seq": 7649,
+      "seq": 14734,
       "identity": "https://go.vansh.nyc/9F?s=y|Danaher Corporation|CCM Data Governance Intern|Logan, UT|Oct 15#1"
     },
     "85ad9dce850c": {
@@ -179816,6 +179816,30 @@
       "chat_id": 7582459199,
       "seq": 14730,
       "identity": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262872?s=gh-internships-2027|Northrop Grumman|2027 Test Engineer Intern - Rolling Meadows IL|United States-Illinois-Rolling...|Summer 2027#1"
+    },
+    "50f459433c59": {
+      "company": "Chick-fil-A",
+      "role": "Digital Transformation & Technology Software Engineer Intern",
+      "location": "Atlanta, GA",
+      "term": "Dec 04",
+      "apply_url": "https://go.vansh.nyc/1Sf?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17563,
+      "chat_id": 7582459199,
+      "seq": 14731,
+      "identity": "https://go.vansh.nyc/1Sf?s=y|Chick-fil-A|Digital Transformation & Technology Software Engineer Intern|Atlanta, GA|Dec 04#1"
+    },
+    "c07deda96eb6": {
+      "company": "Space Dynamics Laboratory",
+      "role": "Applied Scientific AI and Machine Learning Intern",
+      "location": "Albuquerque, NM",
+      "term": "Dec 03",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 17568,
+      "chat_id": 7582459199,
+      "seq": 14735,
+      "identity": "NOURL|Space Dynamics Laboratory|Applied Scientific AI and Machine Learning Intern|Albuquerque, NM|Dec 03#1"
     }
   },
   "applied": {
@@ -180183,10 +180207,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14730,
+  "seq": 14735,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-04T16:10:21Z",
+    "last_ok_run": "2026-12-04T16:15:32Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -180194,8 +180218,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-04T15:45:30Z",
-      "duplicate-hash": "2026-12-04T15:45:22Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-04T16:15:30Z",
+      "duplicate-hash": "2026-12-04T16:15:25Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-04T15:45:32Z"
     }
   }
