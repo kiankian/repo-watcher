@@ -98632,9 +98632,9 @@
       "term": "Oct 14",
       "apply_url": "https://go.vansh.nyc/9l?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8860,
+      "message_id": 17596,
       "chat_id": 7582459199,
-      "seq": 7662,
+      "seq": 14752,
       "identity": "https://go.vansh.nyc/9l?s=y|Point72|Fundamental Researcher Intern, Canvas|New York, NY|Oct 14#1"
     },
     "6e02620b10c2": {
@@ -179960,6 +179960,66 @@
       "chat_id": 7582459199,
       "seq": 14750,
       "identity": "https://zapply.jobs/l/d/oracle-honeywell-159301?s=gh-internships-2027|Honeywell|Full Stack Data Engineer (Masters Coop)|Atlanta, GA, United States|Summer 2027#1"
+    },
+    "0351a1b213af": {
+      "company": "Capcom",
+      "role": "Data Science & Business Analytics Intern",
+      "location": "San Francisco, CA Remote United States",
+      "term": "Dec 04",
+      "apply_url": "https://go.vansh.nyc/1Sh?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17595,
+      "chat_id": 7582459199,
+      "seq": 14751,
+      "identity": "https://go.vansh.nyc/1Sh?s=y|Capcom|Data Science & Business Analytics Intern|San Francisco, CA Remote United States|Dec 04#1"
+    },
+    "e107e734dfee": {
+      "company": "Seagate Technology",
+      "role": "Software and Data Analytics Development Intern, AFM",
+      "location": "Bloomington, MN",
+      "term": "Oct 18",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 17598,
+      "chat_id": 7582459199,
+      "seq": 14753,
+      "identity": "NOURL|Seagate Technology|Software and Data Analytics Development Intern, AFM|Bloomington, MN|Oct 18#1"
+    },
+    "981afedc7935": {
+      "company": "Seagate Technology",
+      "role": "Machine Learning for Corporate Strategy Intern",
+      "location": "Bloomington, MN",
+      "term": "Oct 18",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 17599,
+      "chat_id": 7582459199,
+      "seq": 14754,
+      "identity": "NOURL|Seagate Technology|Machine Learning for Corporate Strategy Intern|Bloomington, MN|Oct 18#1"
+    },
+    "77026bbd2cbd": {
+      "company": "Seagate Technology",
+      "role": "Embedded Software Engineer Intern",
+      "location": "Longmont, CO",
+      "term": "Oct 18",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 17600,
+      "chat_id": 7582459199,
+      "seq": 14755,
+      "identity": "NOURL|Seagate Technology|Embedded Software Engineer Intern|Longmont, CO|Oct 18#1"
+    },
+    "ca3b2a2bba29": {
+      "company": "Aquatic Capital",
+      "role": "Software Engineer Intern",
+      "location": "Chicago, IL",
+      "term": "May 22",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 17601,
+      "chat_id": 7582459199,
+      "seq": 14756,
+      "identity": "NOURL|Aquatic Capital|Software Engineer Intern|Chicago, IL|May 22#1"
     }
   },
   "applied": {
@@ -180327,10 +180387,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14750,
+  "seq": 14756,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-04T19:10:22Z",
+    "last_ok_run": "2026-12-04T19:15:31Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -180338,8 +180398,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-04T18:45:21Z",
-      "duplicate-hash": "2026-12-04T18:45:18Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-04T19:15:29Z",
+      "duplicate-hash": "2026-12-04T19:15:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-04T19:00:32Z"
     }
   }
