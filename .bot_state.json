@@ -97816,9 +97816,9 @@
       "term": "Oct 18",
       "apply_url": "https://go.vansh.nyc/c3?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8792,
+      "message_id": 17457,
       "chat_id": 7582459199,
-      "seq": 7594,
+      "seq": 14677,
       "identity": "https://go.vansh.nyc/c3?s=y|Hewlett Packard Enterprise|Hardware Engineering Design Intern|Roseville, CA|Oct 18#1"
     },
     "359d5a95e7ae": {
@@ -97864,9 +97864,9 @@
       "term": "Oct 17",
       "apply_url": "https://go.vansh.nyc/aC?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8796,
+      "message_id": 17458,
       "chat_id": 7582459199,
-      "seq": 7598,
+      "seq": 14678,
       "identity": "https://go.vansh.nyc/aC?s=y|Physical Reasoning|Software Engineering Intern|**4 locations**San Francisco, CA New York, NY Toronto, Canada Remote|Oct 17#1"
     },
     "7d2cf4353bde": {
@@ -97876,9 +97876,9 @@
       "term": "Oct 17",
       "apply_url": "https://go.vansh.nyc/aH?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8797,
+      "message_id": 17459,
       "chat_id": 7582459199,
-      "seq": 7599,
+      "seq": 14679,
       "identity": "https://go.vansh.nyc/aH?s=y|Eulerity|AI Intern, Office of CEO & Head of Product|New York, NY|Oct 17#1"
     },
     "67b4e1dcdf8b": {
@@ -97900,9 +97900,9 @@
       "term": "Oct 17",
       "apply_url": "https://go.vansh.nyc/ay?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8799,
+      "message_id": 17460,
       "chat_id": 7582459199,
-      "seq": 7601,
+      "seq": 14680,
       "identity": "https://go.vansh.nyc/ay?s=y|AeroVironment|Software Engineering Intern|Moorpark, CA|Oct 17#1"
     },
     "26aa18ac1f5c": {
@@ -97924,9 +97924,9 @@
       "term": "Oct 16",
       "apply_url": "https://go.vansh.nyc/b5?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8801,
+      "message_id": 17461,
       "chat_id": 7582459199,
-      "seq": 7603,
+      "seq": 14681,
       "identity": "https://go.vansh.nyc/b5?s=y|Waabi|Safety Methodologies Co-op|Toronto, ON, Canada SF Pittsburgh, PA|Oct 16#1"
     },
     "6834164b6db8": {
@@ -97936,9 +97936,9 @@
       "term": "Oct 16",
       "apply_url": "https://go.vansh.nyc/ar?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8802,
+      "message_id": 17462,
       "chat_id": 7582459199,
-      "seq": 7604,
+      "seq": 14682,
       "identity": "https://go.vansh.nyc/ar?s=y|Veeam Software|Data & Analytics Engineering Intern \ud83d\udec2|Alpharetta, GA|Oct 16#1"
     },
     "c5e150626ce0": {
@@ -179456,6 +179456,30 @@
       "chat_id": 7582459199,
       "seq": 14674,
       "identity": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263029?s=gh-internships-2027|Northrop Grumman|2027 Test Engineering Intern - Promontory UT|United States-Utah-Corinne|Summer 2027#1"
+    },
+    "44e28baea4af": {
+      "company": "Pacific Defense",
+      "role": "Software Engineer Intern",
+      "location": "Mukilteo, WA",
+      "term": "Dec 03",
+      "apply_url": "https://go.vansh.nyc/1RW?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17455,
+      "chat_id": 7582459199,
+      "seq": 14675,
+      "identity": "https://go.vansh.nyc/1RW?s=y|Pacific Defense|Software Engineer Intern|Mukilteo, WA|Dec 03#1"
+    },
+    "b0b9ef3853ef": {
+      "company": "Waters",
+      "role": "IT Intern, AI Center of Excellence",
+      "location": "Milford, MA",
+      "term": "Dec 02",
+      "apply_url": "https://go.vansh.nyc/1RX?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17456,
+      "chat_id": 7582459199,
+      "seq": 14676,
+      "identity": "https://go.vansh.nyc/1RX?s=y|Waters|IT Intern, AI Center of Excellence|Milford, MA|Dec 02#1"
     }
   },
   "applied": {
@@ -179823,10 +179847,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14674,
+  "seq": 14682,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-04T00:10:20Z",
+    "last_ok_run": "2026-12-04T00:15:30Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -179835,7 +179859,7 @@
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-03T23:45:36Z",
-      "duplicate-hash": "2026-12-03T23:45:29Z",
+      "duplicate-hash": "2026-12-04T00:15:29Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-03T23:45:37Z"
     }
   }
