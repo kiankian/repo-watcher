@@ -98344,9 +98344,9 @@
       "term": "Oct 15",
       "apply_url": "https://go.vansh.nyc/aO?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8836,
+      "message_id": 17543,
       "chat_id": 7582459199,
-      "seq": 7638,
+      "seq": 14717,
       "identity": "https://go.vansh.nyc/aO?s=y|Keysight Technologies|R&D Software Engineer Intern|Santa Rosa, CA|Oct 15#1"
     },
     "3efec126ac26": {
@@ -98356,9 +98356,9 @@
       "term": "Oct 15",
       "apply_url": "https://go.vansh.nyc/aM?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8837,
+      "message_id": 17545,
       "chat_id": 7582459199,
-      "seq": 7639,
+      "seq": 14718,
       "identity": "https://go.vansh.nyc/aM?s=y|Inversion Space|Avionics Embedded Software Engineer Intern|Playa Vista, CA|Oct 15#1"
     },
     "73e1af4b25ca": {
@@ -179708,6 +179708,30 @@
       "chat_id": 7582459199,
       "seq": 14714,
       "identity": "https://go.vansh.nyc/1Sc?s=y|Relex Solutions|Technical Analyst Intern|Atlanta, GA|Dec 02#1"
+    },
+    "a1b83aa9f383": {
+      "company": "Innovative Systems",
+      "role": "Software Engineering Co-op",
+      "location": "Pittsburgh, PA",
+      "term": "Nov 05",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 17546,
+      "chat_id": 7582459199,
+      "seq": 14719,
+      "identity": "NOURL|Innovative Systems|Software Engineering Co-op|Pittsburgh, PA|Nov 05#1"
+    },
+    "4d78435c3aaf": {
+      "company": "Garmin",
+      "role": "Data Scientist Intern",
+      "location": "Louisville, CO",
+      "term": "Oct 12",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 17547,
+      "chat_id": 7582459199,
+      "seq": 14720,
+      "identity": "NOURL|Garmin|Data Scientist Intern|Louisville, CO|Oct 12#1"
     }
   },
   "applied": {
@@ -180075,10 +180099,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14716,
+  "seq": 14720,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-04T14:40:24Z",
+    "last_ok_run": "2026-12-04T14:45:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -180086,8 +180110,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-04T12:15:29Z",
-      "duplicate-hash": "2026-12-04T12:15:27Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-04T14:45:24Z",
+      "duplicate-hash": "2026-12-04T14:45:18Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-04T14:35:23Z"
     }
   }
