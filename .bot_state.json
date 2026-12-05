@@ -99508,9 +99508,9 @@
       "term": "Oct 06",
       "apply_url": "https://go.vansh.nyc/g7?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8933,
+      "message_id": 17743,
       "chat_id": 7582459199,
-      "seq": 7735,
+      "seq": 14871,
       "identity": "https://go.vansh.nyc/g7?s=y|Tenstorrent|AI Software Intern, Cloud, Infrastructure & Data Centre Deployment|Austin, TX Santa Clara, CA|Oct 06#1"
     },
     "240ba9720952": {
@@ -99520,9 +99520,9 @@
       "term": "Oct 06",
       "apply_url": "https://go.vansh.nyc/g6?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8934,
+      "message_id": 17745,
       "chat_id": 7582459199,
-      "seq": 7736,
+      "seq": 14872,
       "identity": "https://go.vansh.nyc/g6?s=y|Amazon|Software Development Engineer Intern, Amazon Leo, Embedded Systems \ud83c\uddfa\ud83c\uddf8|Redmond, WA|Oct 06#1"
     },
     "1cd71da04689": {
@@ -99532,9 +99532,9 @@
       "term": "Oct 05",
       "apply_url": "https://go.vansh.nyc/g4?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8935,
+      "message_id": 17746,
       "chat_id": 7582459199,
-      "seq": 7737,
+      "seq": 14873,
       "identity": "https://go.vansh.nyc/g4?s=y|Veterans United Home Loans|Software Engineer Intern|Remote United States|Oct 05#1"
     },
     "fe86d68b2bf3": {
@@ -99556,9 +99556,9 @@
       "term": "Oct 05",
       "apply_url": "https://go.vansh.nyc/g5?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8937,
+      "message_id": 17747,
       "chat_id": 7582459199,
-      "seq": 7739,
+      "seq": 14874,
       "identity": "https://go.vansh.nyc/g5?s=y|Anduril|Systems Engineer Intern|**5 locations**Boston, MA Costa Mesa, CA Fort Collins, CO Reston, VA Seattle, WA|Oct 05#1"
     },
     "51aae1b016bc": {
@@ -180968,6 +180968,18 @@
       "chat_id": 7582459199,
       "seq": 14863,
       "identity": "https://go.vansh.nyc/1T1?s=y|Amazon|Software Engineer Intern|San Francisco, CA|Dec 04#1"
+    },
+    "8444776a50c3": {
+      "company": "Amazon",
+      "role": "Software Engineer Intern",
+      "location": "San Francisco, CA",
+      "term": "Dec 04",
+      "apply_url": "https://go.vansh.nyc/1T2?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17742,
+      "chat_id": 7582459199,
+      "seq": 14870,
+      "identity": "https://go.vansh.nyc/1T2?s=y|Amazon|Software Engineer Intern|San Francisco, CA|Dec 04#1"
     }
   },
   "applied": {
@@ -181335,10 +181347,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14869,
+  "seq": 14874,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-05T02:10:26Z",
+    "last_ok_run": "2026-12-05T02:15:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -181346,8 +181358,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-05T01:15:26Z",
-      "duplicate-hash": "2026-12-05T00:45:31Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-05T02:15:25Z",
+      "duplicate-hash": "2026-12-05T02:15:19Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-05T02:05:16Z"
     }
   }
