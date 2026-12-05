@@ -180992,6 +180992,18 @@
       "chat_id": 7582459199,
       "seq": 14875,
       "identity": "https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true&utm_source=Simplify&ref=Simplify|Starfish Space|Software Engineer Intern|Tukwila, WA|Summer 2026#1"
+    },
+    "fd467040792f": {
+      "company": "\ud83d\udd25 NVIDIA",
+      "role": "Agentic AI Engineer Intern - Summer 2027 \ud83c\udf93",
+      "location": "Canada Santa Clara, CA United States",
+      "term": "Summer 2026",
+      "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 17751,
+      "chat_id": 7582459199,
+      "seq": 14876,
+      "identity": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524?utm_source=Simplify&ref=Simplify|\ud83d\udd25 NVIDIA|Agentic AI Engineer Intern - Summer 2027 \ud83c\udf93|Canada Santa Clara, CA United States|Summer 2026#1"
     }
   },
   "applied": {
@@ -181359,10 +181371,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14875,
+  "seq": 14876,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-05T03:00:22Z",
+    "last_ok_run": "2026-12-05T03:05:18Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
