@@ -180980,6 +180980,18 @@
       "chat_id": 7582459199,
       "seq": 14870,
       "identity": "https://go.vansh.nyc/1T2?s=y|Amazon|Software Engineer Intern|San Francisco, CA|Dec 04#1"
+    },
+    "2d051da97301": {
+      "company": "Starfish Space",
+      "role": "Software Engineer Intern",
+      "location": "Tukwila, WA",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 17749,
+      "chat_id": 7582459199,
+      "seq": 14875,
+      "identity": "https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true&utm_source=Simplify&ref=Simplify|Starfish Space|Software Engineer Intern|Tukwila, WA|Summer 2026#1"
     }
   },
   "applied": {
@@ -181347,10 +181359,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14874,
+  "seq": 14875,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-05T02:30:20Z",
+    "last_ok_run": "2026-12-05T02:35:22Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -181360,7 +181372,7 @@
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-05T02:15:25Z",
       "duplicate-hash": "2026-12-05T02:15:19Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-05T02:05:16Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-05T02:35:21Z"
     }
   }
 }
