@@ -180800,6 +180800,66 @@
       "chat_id": 7582459199,
       "seq": 14839,
       "identity": "https://go.vansh.nyc/1SI?s=y|Ambiq|Verification Engineer Intern|Austin, TX|Dec 04#1"
+    },
+    "1fab580a5fae": {
+      "company": "TerraPower",
+      "role": "Digital Twin Developer Intern",
+      "location": "Bellevue, WA",
+      "term": "Summer 2026",
+      "apply_url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 17713,
+      "chat_id": 7582459199,
+      "seq": 14846,
+      "identity": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009?utm_source=Simplify&ref=Simplify|TerraPower|Digital Twin Developer Intern|Bellevue, WA|Summer 2026#1"
+    },
+    "d60ff5aea198": {
+      "company": "TerraPower",
+      "role": "AI Developer Intern - Finance",
+      "location": "Bellevue, WA",
+      "term": "Summer 2026",
+      "apply_url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 17714,
+      "chat_id": 7582459199,
+      "seq": 14847,
+      "identity": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009?utm_source=Simplify&ref=Simplify|TerraPower|AI Developer Intern - Finance|Bellevue, WA|Summer 2026#1"
+    },
+    "b310ab9ecd8a": {
+      "company": "TerraPower",
+      "role": "AI Developer Intern - HR Technology & Workforce Intelligence",
+      "location": "Bellevue, WA",
+      "term": "Summer 2026",
+      "apply_url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 17715,
+      "chat_id": 7582459199,
+      "seq": 14848,
+      "identity": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009?utm_source=Simplify&ref=Simplify|TerraPower|AI Developer Intern - HR Technology & Workforce Intelligence|Bellevue, WA|Summer 2026#1"
+    },
+    "10261de9ecaa": {
+      "company": "T-Mobile",
+      "role": "Software Engineer Intern",
+      "location": "Atlanta, GA",
+      "term": "Summer 2026",
+      "apply_url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 17716,
+      "chat_id": 7582459199,
+      "seq": 14849,
+      "identity": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169?utm_source=Simplify&ref=Simplify|T-Mobile|Software Engineer Intern|Atlanta, GA|Summer 2026#1"
+    },
+    "714d1508b651": {
+      "company": "T-Mobile",
+      "role": "Software Engineering AI & Data Intelligence Intern",
+      "location": "Bellevue, WA",
+      "term": "Summer 2026",
+      "apply_url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 17717,
+      "chat_id": 7582459199,
+      "seq": 14850,
+      "identity": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364?utm_source=Simplify&ref=Simplify|T-Mobile|Software Engineering AI & Data Intelligence Intern|Bellevue, WA|Summer 2026#1"
     }
   },
   "applied": {
@@ -181167,10 +181227,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14845,
+  "seq": 14850,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-05T00:30:24Z",
+    "last_ok_run": "2026-12-05T00:35:22Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
