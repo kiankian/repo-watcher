@@ -99580,9 +99580,9 @@
       "term": "Oct 01",
       "apply_url": "https://go.vansh.nyc/g0?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8939,
+      "message_id": 17756,
       "chat_id": 7582459199,
-      "seq": 7741,
+      "seq": 14880,
       "identity": "https://go.vansh.nyc/g0?s=y|Amazon|Software Development Engineer Intern, Embedded Systems|Seattle, WA|Oct 01#1"
     },
     "6fda90585b2a": {
@@ -99592,9 +99592,9 @@
       "term": "Sep 30",
       "apply_url": "https://go.vansh.nyc/fY?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8940,
+      "message_id": 17758,
       "chat_id": 7582459199,
-      "seq": 7742,
+      "seq": 14881,
       "identity": "https://go.vansh.nyc/fY?s=y|Election Systems & Software|DevOps Intern|Omaha, NE|Sep 30#1"
     },
     "9dafb66a6670": {
@@ -99604,9 +99604,9 @@
       "term": "Sep 30",
       "apply_url": "https://go.vansh.nyc/fZ?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8941,
+      "message_id": 17759,
       "chat_id": 7582459199,
-      "seq": 7743,
+      "seq": 14882,
       "identity": "https://go.vansh.nyc/fZ?s=y|Election Systems & Software|Software Development Intern|Omaha, NE|Sep 30#1"
     },
     "6bed1570b7b6": {
@@ -99616,9 +99616,9 @@
       "term": "Sep 30",
       "apply_url": "https://go.vansh.nyc/fX?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8942,
+      "message_id": 17760,
       "chat_id": 7582459199,
-      "seq": 7744,
+      "seq": 14883,
       "identity": "https://go.vansh.nyc/fX?s=y|Cisco|Software Consulting Engineer I Intern|Research Triangle Park, NC|Sep 30#1"
     },
     "d611941ad03b": {
@@ -99628,9 +99628,9 @@
       "term": "Sep 29",
       "apply_url": "https://go.vansh.nyc/fU?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8943,
+      "message_id": 17761,
       "chat_id": 7582459199,
-      "seq": 7745,
+      "seq": 14884,
       "identity": "https://go.vansh.nyc/fU?s=y|Muon Space|Software Engineering Intern, GNC|Mountain View, CA|Sep 29#1"
     },
     "08351e7a9861": {
@@ -181004,6 +181004,42 @@
       "chat_id": 7582459199,
       "seq": 14876,
       "identity": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524?utm_source=Simplify&ref=Simplify|\ud83d\udd25 NVIDIA|Agentic AI Engineer Intern - Summer 2027 \ud83c\udf93|Canada Santa Clara, CA United States|Summer 2026#1"
+    },
+    "58984e704684": {
+      "company": "Starfish Space",
+      "role": "Software Engineer Intern",
+      "location": "Tukwila, WA",
+      "term": "Dec 04",
+      "apply_url": "https://go.vansh.nyc/1T4?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17753,
+      "chat_id": 7582459199,
+      "seq": 14877,
+      "identity": "https://go.vansh.nyc/1T4?s=y|Starfish Space|Software Engineer Intern|Tukwila, WA|Dec 04#1"
+    },
+    "ab820a6778b6": {
+      "company": "Amazon",
+      "role": "Software Engineer Intern",
+      "location": "San Francisco, CA",
+      "term": "Dec 04",
+      "apply_url": "https://go.vansh.nyc/1T3?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17754,
+      "chat_id": 7582459199,
+      "seq": 14878,
+      "identity": "https://go.vansh.nyc/1T3?s=y|Amazon|Software Engineer Intern|San Francisco, CA|Dec 04#1"
+    },
+    "85e2c911cf88": {
+      "company": "Air Combat Effectiveness Consulting Group",
+      "role": "AI Application Developer Intern",
+      "location": "Manchester, NH",
+      "term": "Dec 03",
+      "apply_url": "https://go.vansh.nyc/1T5?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17755,
+      "chat_id": 7582459199,
+      "seq": 14879,
+      "identity": "https://go.vansh.nyc/1T5?s=y|Air Combat Effectiveness Consulting Group|AI Application Developer Intern|Manchester, NH|Dec 03#1"
     }
   },
   "applied": {
@@ -181371,10 +181407,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14876,
+  "seq": 14884,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-05T03:10:20Z",
+    "last_ok_run": "2026-12-05T03:15:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -181382,8 +181418,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-05T02:15:25Z",
-      "duplicate-hash": "2026-12-05T02:15:19Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-05T03:15:27Z",
+      "duplicate-hash": "2026-12-05T03:15:21Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-05T03:10:19Z"
     }
   }
