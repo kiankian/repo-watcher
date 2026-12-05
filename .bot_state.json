@@ -99352,9 +99352,9 @@
       "term": "Oct 12",
       "apply_url": "https://go.vansh.nyc/88?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8920,
+      "message_id": 17733,
       "chat_id": 7582459199,
-      "seq": 7722,
+      "seq": 14864,
       "identity": "https://go.vansh.nyc/88?s=y|Cboe Global Markets|Software Engineer Intern, C++|Kansas City, MO|Oct 12#1"
     },
     "60f32e3fbb86": {
@@ -99364,9 +99364,9 @@
       "term": "Oct 12",
       "apply_url": "https://go.vansh.nyc/86?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8921,
+      "message_id": 17734,
       "chat_id": 7582459199,
-      "seq": 7723,
+      "seq": 14865,
       "identity": "https://go.vansh.nyc/86?s=y|Bosch|Robotics Research Intern|Sunnyvale, CA|Oct 12#1"
     },
     "dcaf8774a706": {
@@ -99388,9 +99388,9 @@
       "term": "Oct 11",
       "apply_url": "https://go.vansh.nyc/ge?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8923,
+      "message_id": 17735,
       "chat_id": 7582459199,
-      "seq": 7725,
+      "seq": 14866,
       "identity": "https://go.vansh.nyc/ge?s=y|Hex Technologies|AI Engineer Intern|San Francisco, CA|Oct 11#1"
     },
     "0a86e9b4840b": {
@@ -99436,9 +99436,9 @@
       "term": "Oct 10",
       "apply_url": "https://go.vansh.nyc/7U?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8927,
+      "message_id": 17736,
       "chat_id": 7582459199,
-      "seq": 7729,
+      "seq": 14867,
       "identity": "https://go.vansh.nyc/7U?s=y|Affirm|IT Engineer Intern|San Francisco, CA|Oct 10#1"
     },
     "4c423adee386": {
@@ -99472,9 +99472,9 @@
       "term": "Oct 08",
       "apply_url": "https://go.vansh.nyc/gb?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8930,
+      "message_id": 17737,
       "chat_id": 7582459199,
-      "seq": 7732,
+      "seq": 14868,
       "identity": "https://go.vansh.nyc/gb?s=y|GCM Grosvenor|IT Product & Strategy Intern|Chicago, IL|Oct 08#1"
     },
     "45ae28a43c54": {
@@ -99484,9 +99484,9 @@
       "term": "Oct 08",
       "apply_url": "https://go.vansh.nyc/ga?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 8931,
+      "message_id": 17738,
       "chat_id": 7582459199,
-      "seq": 7733,
+      "seq": 14869,
       "identity": "https://go.vansh.nyc/ga?s=y|Arcesium|Infrastructure Engineer Intern|New York, NY|Oct 08#1"
     },
     "8480d34007ec": {
@@ -180956,6 +180956,18 @@
       "chat_id": 7582459199,
       "seq": 14858,
       "identity": "https://go.vansh.nyc/1SZ?s=y|Skanska|Data Intern|Charlotte, NC|Dec 03#1"
+    },
+    "972f17de6dd9": {
+      "company": "Amazon",
+      "role": "Software Engineer Intern",
+      "location": "San Francisco, CA",
+      "term": "Dec 04",
+      "apply_url": "https://go.vansh.nyc/1T1?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 17732,
+      "chat_id": 7582459199,
+      "seq": 14863,
+      "identity": "https://go.vansh.nyc/1T1?s=y|Amazon|Software Engineer Intern|San Francisco, CA|Dec 04#1"
     }
   },
   "applied": {
@@ -181323,10 +181335,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14862,
+  "seq": 14869,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-05T01:10:19Z",
+    "last_ok_run": "2026-12-05T01:15:28Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -181334,7 +181346,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-05T00:15:39Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-05T01:15:26Z",
       "duplicate-hash": "2026-12-05T00:45:31Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-05T01:00:26Z"
     }
