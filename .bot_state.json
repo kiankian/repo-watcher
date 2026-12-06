@@ -181772,6 +181772,66 @@
       "chat_id": 7582459199,
       "seq": 15016,
       "identity": "NOURL|Idaho National Laboratory|Digital Engineering Intern|Idaho Falls, ID|Nov 22#1"
+    },
+    "57ce6a565642": {
+      "company": "Shield AI",
+      "role": "2027 Summer Intern - Solution Systems Engineer (6537, 6540, 6541)",
+      "location": "San Diego, CA, US",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/ashby-shield-354d464d-ca91-4ce3-bd3f-d811b13755be?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 17967,
+      "chat_id": 7582459199,
+      "seq": 15017,
+      "identity": "https://zapply.jobs/l/d/ashby-shield-354d464d-ca91-4ce3-bd3f-d811b13755be?s=gh-internships-2027|Shield AI|2027 Summer Intern - Solution Systems Engineer (6537, 6540, 6541)|San Diego, CA, US|Summer 2027#1"
+    },
+    "5226d258c2db": {
+      "company": "Shield AI",
+      "role": "Summer 2027 - Software Engineer Intern",
+      "location": "San Diego, CA, US",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/ashby-shield-db04c516-d21a-449c-8bfd-1cf830eafb5a?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 17968,
+      "chat_id": 7582459199,
+      "seq": 15018,
+      "identity": "https://zapply.jobs/l/d/ashby-shield-db04c516-d21a-449c-8bfd-1cf830eafb5a?s=gh-internships-2027|Shield AI|Summer 2027 - Software Engineer Intern|San Diego, CA, US|Summer 2027#1"
+    },
+    "cf6fe26a7b80": {
+      "company": "Lightmatter",
+      "role": "Systems Engineering, Intern Summer 2027",
+      "location": "Mountain View, CA",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/greenhouse-lightmatter-5473822008?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 17969,
+      "chat_id": 7582459199,
+      "seq": 15019,
+      "identity": "https://zapply.jobs/l/d/greenhouse-lightmatter-5473822008?s=gh-internships-2027|Lightmatter|Systems Engineering, Intern Summer 2027|Mountain View, CA|Summer 2027#1"
+    },
+    "2128dbbd1674": {
+      "company": "Palantir",
+      "role": "Software Engineer, Internship - Connectivity Platform and Product",
+      "location": "Denver, CO",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/lever-palantir-eb496d6a-a960-43d3-a09b-e3843052f54e?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 17970,
+      "chat_id": 7582459199,
+      "seq": 15020,
+      "identity": "https://zapply.jobs/l/d/lever-palantir-eb496d6a-a960-43d3-a09b-e3843052f54e?s=gh-internships-2027|Palantir|Software Engineer, Internship - Connectivity Platform and Product|Denver, CO|Summer 2027#1"
+    },
+    "329572f4afd6": {
+      "company": "Skydio",
+      "role": "Systems Engineering Intern",
+      "location": "San Mateo, California, United...",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/ashby-skydio-33f1f123-8cec-4e6a-b125-e8831603a62a?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 17971,
+      "chat_id": 7582459199,
+      "seq": 15021,
+      "identity": "https://zapply.jobs/l/d/ashby-skydio-33f1f123-8cec-4e6a-b125-e8831603a62a?s=gh-internships-2027|Skydio|Systems Engineering Intern|San Mateo, California, United...|Summer 2027#1"
     }
   },
   "applied": {
@@ -182139,10 +182199,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15016,
+  "seq": 15021,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-06T09:35:17Z",
+    "last_ok_run": "2026-12-06T09:40:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
