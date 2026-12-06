@@ -181712,6 +181712,18 @@
       "chat_id": 7582459199,
       "seq": 14987,
       "identity": "https://go.vansh.nyc/1Tp?s=y|Crane Co.|Software Engineer Intern|Lynnwood, WA|Dec 03#1"
+    },
+    "7eec442e091c": {
+      "company": "Rockwell Automation",
+      "role": "Co-op, Embedded Software Engineer (Jun - Dec 2027)",
+      "location": "United States of America...",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-rockwellautomation-external-rockwell-aut-R26-3473?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 17941,
+      "chat_id": 7582459199,
+      "seq": 14999,
+      "identity": "https://zapply.jobs/l/d/workday-rockwellautomation-external-rockwell-aut-R26-3473?s=gh-internships-2027|Rockwell Automation|Co-op, Embedded Software Engineer (Jun - Dec 2027)|United States of America...|Summer 2027#1"
     }
   },
   "applied": {
@@ -182079,10 +182091,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 14998,
+  "seq": 14999,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-06T06:20:17Z",
+    "last_ok_run": "2026-12-06T06:25:14Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
