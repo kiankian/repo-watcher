@@ -182768,6 +182768,42 @@
       "chat_id": 7582459199,
       "seq": 15219,
       "identity": "https://zapply.jobs/l/d/greenhouse-icapitalnetwork-8958724002?s=gh-internships-2027|iCapital Network|Quality Assurance - Summer 2027 Intern|New York, New York, United States|Summer 2027#1"
+    },
+    "5f42257db764": {
+      "company": "iCapital Network",
+      "role": "Platform Infrastructure Intern",
+      "location": "New York, NY",
+      "term": "Dec 07",
+      "apply_url": "https://go.vansh.nyc/1Ua?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18266,
+      "chat_id": 7582459199,
+      "seq": 15220,
+      "identity": "https://go.vansh.nyc/1Ua?s=y|iCapital Network|Platform Infrastructure Intern|New York, NY|Dec 07#1"
+    },
+    "f52a8b2a9b12": {
+      "company": "GRVTY",
+      "role": "AI Scientist Intern",
+      "location": "Cambridge, MA",
+      "term": "Dec 07",
+      "apply_url": "https://go.vansh.nyc/1Ub?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18267,
+      "chat_id": 7582459199,
+      "seq": 15221,
+      "identity": "https://go.vansh.nyc/1Ub?s=y|GRVTY|AI Scientist Intern|Cambridge, MA|Dec 07#1"
+    },
+    "f3bb23909aa1": {
+      "company": "Veeam Software",
+      "role": "Data & Analytics Engineering Intern \ud83d\udec2",
+      "location": "Alpharetta, GA",
+      "term": "Oct 16",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18268,
+      "chat_id": 7582459199,
+      "seq": 15222,
+      "identity": "NOURL|Veeam Software|Data & Analytics Engineering Intern \ud83d\udec2|Alpharetta, GA|Oct 16#1"
     }
   },
   "applied": {
@@ -183135,10 +183171,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15219,
+  "seq": 15222,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-07T21:40:18Z",
+    "last_ok_run": "2026-12-07T21:45:24Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -183146,9 +183182,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-07T21:15:17Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-07T21:45:21Z",
       "duplicate-hash": "2026-12-07T20:40:21Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-07T21:15:19Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-07T21:45:23Z"
     }
   }
 }
