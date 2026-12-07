@@ -182372,6 +182372,54 @@
       "chat_id": 7582459199,
       "seq": 15157,
       "identity": "https://zapply.jobs/l/d/workday-analogdevices-external-R269868?s=gh-internships-2027|Analog Devices|Test Engineering Intern|US, CA, San Jose, Rio Robles|Summer 2027#1"
+    },
+    "31bab6667182": {
+      "company": "Textron",
+      "role": "Software Engineer 1 Intern",
+      "location": "Hunt Valley, MD Cockeysville, MD",
+      "term": "Dec 07",
+      "apply_url": "https://go.vansh.nyc/1U1?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18184,
+      "chat_id": 7582459199,
+      "seq": 15158,
+      "identity": "https://go.vansh.nyc/1U1?s=y|Textron|Software Engineer 1 Intern|Hunt Valley, MD Cockeysville, MD|Dec 07#1"
+    },
+    "e38a5ea175f1": {
+      "company": "KLA",
+      "role": "AI and Machine Learning Engineering Intern, Multiple Teams",
+      "location": "Milpitas, CA",
+      "term": "Dec 06",
+      "apply_url": "https://go.vansh.nyc/1U0?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18185,
+      "chat_id": 7582459199,
+      "seq": 15159,
+      "identity": "https://go.vansh.nyc/1U0?s=y|KLA|AI and Machine Learning Engineering Intern, Multiple Teams|Milpitas, CA|Dec 06#1"
+    },
+    "498e2b7186aa": {
+      "company": "IDEMIA North America",
+      "role": "Software Engineering Intern",
+      "location": "Reston, VA",
+      "term": "Dec 07",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18186,
+      "chat_id": 7582459199,
+      "seq": 15160,
+      "identity": "NOURL|IDEMIA North America|Software Engineering Intern|Reston, VA|Dec 07#1"
+    },
+    "9f156c5196bb": {
+      "company": "Selective Insurance",
+      "role": "IT Information Management Intern",
+      "location": "Charlotte, NC",
+      "term": "Nov 01",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18187,
+      "chat_id": 7582459199,
+      "seq": 15161,
+      "identity": "NOURL|Selective Insurance|IT Information Management Intern|Charlotte, NC|Nov 01#1"
     }
   },
   "applied": {
@@ -182739,10 +182787,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15157,
+  "seq": 15161,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-07T16:40:20Z",
+    "last_ok_run": "2026-12-07T16:45:28Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -182750,7 +182798,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-07T15:45:35Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-07T16:45:25Z",
       "duplicate-hash": "2026-12-07T15:40:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-07T16:30:24Z"
     }
