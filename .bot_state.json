@@ -102628,9 +102628,9 @@
       "term": "Oct 11",
       "apply_url": "https://go.vansh.nyc/GH?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9193,
+      "message_id": 18219,
       "chat_id": 7582459199,
-      "seq": 7995,
+      "seq": 15186,
       "identity": "https://go.vansh.nyc/GH?s=y|Nissan|Financial AI Engineer Intern|Franklin, TN|Oct 11#1"
     },
     "25c58f3197e8": {
@@ -102640,9 +102640,9 @@
       "term": "Oct 11",
       "apply_url": "https://go.vansh.nyc/GI?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9194,
+      "message_id": 18221,
       "chat_id": 7582459199,
-      "seq": 7996,
+      "seq": 15187,
       "identity": "https://go.vansh.nyc/GI?s=y|Nissan|Data Science Intern|Franklin, TN|Oct 11#1"
     },
     "0096b4300529": {
@@ -102652,9 +102652,9 @@
       "term": "Oct 11",
       "apply_url": "https://go.vansh.nyc/GJ?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9195,
+      "message_id": 18222,
       "chat_id": 7582459199,
-      "seq": 7997,
+      "seq": 15188,
       "identity": "https://go.vansh.nyc/GJ?s=y|Nissan|Data Science Intern|Smyrna, TN|Oct 11#1"
     },
     "0d0abdbf5da9": {
@@ -102664,9 +102664,9 @@
       "term": "Oct 11",
       "apply_url": "https://go.vansh.nyc/GK?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9196,
+      "message_id": 18223,
       "chat_id": 7582459199,
-      "seq": 7998,
+      "seq": 15189,
       "identity": "https://go.vansh.nyc/GK?s=y|Life Fitness|Android Software Engineer Intern|Schaumburg, IL|Oct 11#1"
     },
     "7542eb4d9fb2": {
@@ -182540,6 +182540,78 @@
       "chat_id": 7582459199,
       "seq": 15182,
       "identity": "https://zapply.jobs/l/d/workday-aero-external-R017397?s=gh-internships-2027|Aerospace Corporation|2027 Cloud Solutions Engineer / Site Reliability Grad Intern|El Segundo, CA|Summer 2027#1"
+    },
+    "ee9326458cab": {
+      "company": "Pinterest",
+      "role": "Software Engineer Intern, AI Enablement",
+      "location": "San Francisco, CA Seattle, WA",
+      "term": "Dec 07",
+      "apply_url": "https://go.vansh.nyc/1U7?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18216,
+      "chat_id": 7582459199,
+      "seq": 15183,
+      "identity": "https://go.vansh.nyc/1U7?s=y|Pinterest|Software Engineer Intern, AI Enablement|San Francisco, CA Seattle, WA|Dec 07#1"
+    },
+    "f783140e4625": {
+      "company": "Firefly Aerospace",
+      "role": "Software Engineering Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "Cedar Park, TX",
+      "term": "Dec 07",
+      "apply_url": "https://go.vansh.nyc/1U8?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18217,
+      "chat_id": 7582459199,
+      "seq": 15184,
+      "identity": "https://go.vansh.nyc/1U8?s=y|Firefly Aerospace|Software Engineering Intern \ud83c\uddfa\ud83c\uddf8|Cedar Park, TX|Dec 07#1"
+    },
+    "8922941cee9f": {
+      "company": "Systems Planning and Analysis",
+      "role": "UI/UX Software Intern",
+      "location": "Perry, UT",
+      "term": "Dec 06",
+      "apply_url": "https://go.vansh.nyc/1U6?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18218,
+      "chat_id": 7582459199,
+      "seq": 15185,
+      "identity": "https://go.vansh.nyc/1U6?s=y|Systems Planning and Analysis|UI/UX Software Intern|Perry, UT|Dec 06#1"
+    },
+    "b631d904520c": {
+      "company": "Intercontinental Exchange, Inc.",
+      "role": "Software Engineering Intern",
+      "location": "Jacksonville, FL",
+      "term": "Nov 06",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18224,
+      "chat_id": 7582459199,
+      "seq": 15190,
+      "identity": "NOURL|Intercontinental Exchange, Inc.|Software Engineering Intern|Jacksonville, FL|Nov 06#1"
+    },
+    "a0849b0a9e3f": {
+      "company": "Intercontinental Exchange",
+      "role": "Infrastructure Development & Automation Intern",
+      "location": "Atlanta, GA",
+      "term": "Nov 05",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18225,
+      "chat_id": 7582459199,
+      "seq": 15191,
+      "identity": "NOURL|Intercontinental Exchange|Infrastructure Development & Automation Intern|Atlanta, GA|Nov 05#1"
+    },
+    "f86b83acdac6": {
+      "company": "Arconic",
+      "role": "Software Developer Intern",
+      "location": "Davenport, IA",
+      "term": "Sep 23",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18226,
+      "chat_id": 7582459199,
+      "seq": 15192,
+      "identity": "NOURL|Arconic|Software Developer Intern|Davenport, IA|Sep 23#1"
     }
   },
   "applied": {
@@ -182907,10 +182979,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15182,
+  "seq": 15192,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-07T18:10:20Z",
+    "last_ok_run": "2026-12-07T18:15:38Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -182918,8 +182990,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-07T17:15:37Z",
-      "duplicate-hash": "2026-12-07T17:45:19Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-07T18:15:36Z",
+      "duplicate-hash": "2026-12-07T18:15:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-07T18:10:19Z"
     }
   }
