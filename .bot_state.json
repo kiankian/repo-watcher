@@ -102076,9 +102076,9 @@
       "term": "Oct 14",
       "apply_url": "https://go.vansh.nyc/Cu?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9147,
+      "message_id": 18148,
       "chat_id": 7582459199,
-      "seq": 7949,
+      "seq": 15129,
       "identity": "https://go.vansh.nyc/Cu?s=y|TikTok|Machine Learning Engineer Intern, E-Commerce Supply Chain & Logistics LLM/Agent|Seattle, WA|Oct 14#1"
     },
     "4da84e1f0bb4": {
@@ -102088,9 +102088,9 @@
       "term": "Oct 14",
       "apply_url": "https://go.vansh.nyc/Cv?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9148,
+      "message_id": 18150,
       "chat_id": 7582459199,
-      "seq": 7950,
+      "seq": 15130,
       "identity": "https://go.vansh.nyc/Cv?s=y|TikTok|Machine Learning Engineer Intern, E-Commerce Knowledge Graph|Seattle, WA|Oct 14#1"
     },
     "43b105e4e593": {
@@ -102100,9 +102100,9 @@
       "term": "Oct 14",
       "apply_url": "https://go.vansh.nyc/Cw?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9149,
+      "message_id": 18151,
       "chat_id": 7582459199,
-      "seq": 7951,
+      "seq": 15131,
       "identity": "https://go.vansh.nyc/Cw?s=y|TikTok|Machine Learning Engineer Intern, E-Commerce Recommendation Mall|Seattle, WA|Oct 14#1"
     },
     "77d2f1c8c390": {
@@ -102112,9 +102112,9 @@
       "term": "Oct 14",
       "apply_url": "https://go.vansh.nyc/Cx?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9150,
+      "message_id": 18152,
       "chat_id": 7582459199,
-      "seq": 7952,
+      "seq": 15132,
       "identity": "https://go.vansh.nyc/Cx?s=y|TikTok|Machine Learning Engineer Intern, E-Commerce Governance|Seattle, WA|Oct 14#1"
     },
     "2bc3f913b402": {
@@ -182168,6 +182168,30 @@
       "chat_id": 7582459199,
       "seq": 15127,
       "identity": "https://zapply.jobs/l/d/workday-caci-external-335770?s=gh-internships-2027|CACI|Systems Engineering Intern - Summer 2027|Dulles, VA, US|Summer 2027#1"
+    },
+    "9e3d7045ff2a": {
+      "company": "KPMG",
+      "role": "Cyber Security Intern, Risk Services",
+      "location": "Montreal, Canada",
+      "term": "Dec 07",
+      "apply_url": "https://go.vansh.nyc/1TV?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18147,
+      "chat_id": 7582459199,
+      "seq": 15128,
+      "identity": "https://go.vansh.nyc/1TV?s=y|KPMG|Cyber Security Intern, Risk Services|Montreal, Canada|Dec 07#1"
+    },
+    "58dbfa363e67": {
+      "company": "Cintas",
+      "role": "IT Intern, Security, Governance, Risk, & Compliance",
+      "location": "Mason, OH",
+      "term": "Dec 05",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18153,
+      "chat_id": 7582459199,
+      "seq": 15133,
+      "identity": "NOURL|Cintas|IT Intern, Security, Governance, Risk, & Compliance|Mason, OH|Dec 05#1"
     }
   },
   "applied": {
@@ -182535,10 +182559,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15127,
+  "seq": 15133,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-07T15:05:21Z",
+    "last_ok_run": "2026-12-07T15:10:37Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -182546,8 +182570,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-07T14:10:31Z",
-      "duplicate-hash": "2026-12-07T14:10:22Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-07T15:10:34Z",
+      "duplicate-hash": "2026-12-07T15:10:22Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-07T14:45:24Z"
     }
   }
