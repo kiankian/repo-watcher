@@ -102196,9 +102196,9 @@
       "term": "Oct 14",
       "apply_url": "https://go.vansh.nyc/Co?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9157,
+      "message_id": 18164,
       "chat_id": 7582459199,
-      "seq": 7959,
+      "seq": 15141,
       "identity": "https://go.vansh.nyc/Co?s=y|Macy's|Software Engineer Intern|Johns Creek, GA|Oct 14#1"
     },
     "22b604e4c0dd": {
@@ -102220,9 +102220,9 @@
       "term": "Oct 14",
       "apply_url": "https://go.vansh.nyc/CG?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9159,
+      "message_id": 18165,
       "chat_id": 7582459199,
-      "seq": 7961,
+      "seq": 15142,
       "identity": "https://go.vansh.nyc/CG?s=y|Hewlett Packard Enterprise|AI & HPC Performance Engineering Intern|Spring, TX|Oct 14#1"
     },
     "40bf14dabd74": {
@@ -102232,9 +102232,9 @@
       "term": "Oct 14",
       "apply_url": "https://go.vansh.nyc/Cq?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9160,
+      "message_id": 18166,
       "chat_id": 7582459199,
-      "seq": 7962,
+      "seq": 15143,
       "identity": "https://go.vansh.nyc/Cq?s=y|Figure|Embedded Software Engineer Intern, Platform|San Jose, CA|Oct 14#1"
     },
     "5ee5bf6dda1b": {
@@ -182192,6 +182192,42 @@
       "chat_id": 7582459199,
       "seq": 15133,
       "identity": "NOURL|Cintas|IT Intern, Security, Governance, Risk, & Compliance|Mason, OH|Dec 05#1"
+    },
+    "faf099f51941": {
+      "company": "Shure",
+      "role": "Artificial Intelligence (AI) Engineering Intern \ud83d\udec2",
+      "location": "Niles, IL",
+      "term": "Dec 07",
+      "apply_url": "https://go.vansh.nyc/1TX?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18161,
+      "chat_id": 7582459199,
+      "seq": 15138,
+      "identity": "https://go.vansh.nyc/1TX?s=y|Shure|Artificial Intelligence (AI) Engineering Intern \ud83d\udec2|Niles, IL|Dec 07#1"
+    },
+    "40f192d334a8": {
+      "company": "KPMG",
+      "role": "Cyber Security Intern",
+      "location": "**5 locations**Montreal, Canada Brossard, Canada Mount Royal, Canada Saint-Laurent, Canada Terrebonne, Canada",
+      "term": "Dec 07",
+      "apply_url": "https://go.vansh.nyc/1TW?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18162,
+      "chat_id": 7582459199,
+      "seq": 15139,
+      "identity": "https://go.vansh.nyc/1TW?s=y|KPMG|Cyber Security Intern|**5 locations**Montreal, Canada Brossard, Canada Mount Royal, Canada Saint-Laurent, Canada Terrebonne, Canada|Dec 07#1"
+    },
+    "f7eba6d80f39": {
+      "company": "IDEMIA North America",
+      "role": "Software Engineering Intern",
+      "location": "Reston, VA",
+      "term": "Dec 07",
+      "apply_url": "https://go.vansh.nyc/1TY?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18163,
+      "chat_id": 7582459199,
+      "seq": 15140,
+      "identity": "https://go.vansh.nyc/1TY?s=y|IDEMIA North America|Software Engineering Intern|Reston, VA|Dec 07#1"
     }
   },
   "applied": {
@@ -182559,10 +182595,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15137,
+  "seq": 15143,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-07T15:40:26Z",
+    "last_ok_run": "2026-12-07T15:45:37Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -182570,7 +182606,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-07T15:10:34Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-07T15:45:35Z",
       "duplicate-hash": "2026-12-07T15:40:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-07T15:20:21Z"
     }
