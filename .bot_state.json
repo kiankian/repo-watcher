@@ -102520,9 +102520,9 @@
       "term": "Oct 12",
       "apply_url": "https://go.vansh.nyc/C2?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9184,
+      "message_id": 18209,
       "chat_id": 7582459199,
-      "seq": 7986,
+      "seq": 15178,
       "identity": "https://go.vansh.nyc/C2?s=y|Koch Industries|Digital Technology & Data Intern|Auburn Hills, MI|Oct 12#1"
     },
     "56b6e6b454ba": {
@@ -102532,9 +102532,9 @@
       "term": "Oct 12",
       "apply_url": "https://go.vansh.nyc/C3?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9185,
+      "message_id": 18211,
       "chat_id": 7582459199,
-      "seq": 7987,
+      "seq": 15179,
       "identity": "https://go.vansh.nyc/C3?s=y|Hewlett Packard Enterprise|HPC AI Networking Intern, Network Transport|Chippewa Falls, WI Fort Collins, CO|Oct 12#1"
     },
     "168a850181e6": {
@@ -102544,9 +102544,9 @@
       "term": "Oct 12",
       "apply_url": "https://go.vansh.nyc/CV?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9186,
+      "message_id": 18212,
       "chat_id": 7582459199,
-      "seq": 7988,
+      "seq": 15180,
       "identity": "https://go.vansh.nyc/CV?s=y|Hasbro|IT & Software Intern|Renton, WA|Oct 12#1"
     },
     "facb06b49939": {
@@ -182504,6 +182504,30 @@
       "chat_id": 7582459199,
       "seq": 15176,
       "identity": "NOURL|Intuitive|AI Solutions Engineering Intern, Global Operations|Sunnyvale, CA|Dec 01#1"
+    },
+    "d356bf99acc9": {
+      "company": "OCLC",
+      "role": "Software Engineer Intern",
+      "location": "Dublin, OH",
+      "term": "Dec 06",
+      "apply_url": "https://go.vansh.nyc/1U5?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18208,
+      "chat_id": 7582459199,
+      "seq": 15177,
+      "identity": "https://go.vansh.nyc/1U5?s=y|OCLC|Software Engineer Intern|Dublin, OH|Dec 06#1"
+    },
+    "64caeed85211": {
+      "company": "Pinterest",
+      "role": "Software Engineer Intern, AI Enablement (USA)",
+      "location": "San Francisco, CA, US",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/greenhouse-pinterest-8443043?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 18213,
+      "chat_id": 7582459199,
+      "seq": 15181,
+      "identity": "https://zapply.jobs/l/d/greenhouse-pinterest-8443043?s=gh-internships-2027|Pinterest|Software Engineer Intern, AI Enablement (USA)|San Francisco, CA, US|Summer 2027#1"
     }
   },
   "applied": {
@@ -182871,10 +182895,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15176,
+  "seq": 15181,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-07T17:40:18Z",
+    "last_ok_run": "2026-12-07T17:45:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -182883,7 +182907,7 @@
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-07T17:15:37Z",
-      "duplicate-hash": "2026-12-07T17:10:19Z",
+      "duplicate-hash": "2026-12-07T17:45:19Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-07T17:35:20Z"
     }
   }
