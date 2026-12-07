@@ -102124,9 +102124,9 @@
       "term": "Oct 14",
       "apply_url": "https://go.vansh.nyc/Cy?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9151,
+      "message_id": 18156,
       "chat_id": 7582459199,
-      "seq": 7953,
+      "seq": 15134,
       "identity": "https://go.vansh.nyc/Cy?s=y|TikTok|Machine Learning Engineer Intern, E-Commerce Recommendation Live|Seattle, WA|Oct 14#1"
     },
     "188bc5d116ef": {
@@ -102136,9 +102136,9 @@
       "term": "Oct 14",
       "apply_url": "https://go.vansh.nyc/Cz?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9152,
+      "message_id": 18157,
       "chat_id": 7582459199,
-      "seq": 7954,
+      "seq": 15135,
       "identity": "https://go.vansh.nyc/Cz?s=y|TikTok|Machine Learning Engineer Intern, E-Commerce Recommendation Video|Seattle, WA|Oct 14#1"
     },
     "a6ba17e791c4": {
@@ -102148,9 +102148,9 @@
       "term": "Oct 14",
       "apply_url": "https://go.vansh.nyc/CA?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9153,
+      "message_id": 18158,
       "chat_id": 7582459199,
-      "seq": 7955,
+      "seq": 15136,
       "identity": "https://go.vansh.nyc/CA?s=y|TikTok|Machine Learning Engineer Intern, E-Commerce Recommendation/Search Alliance|Seattle, WA|Oct 14#1"
     },
     "1e8af9f3b3e2": {
@@ -102160,9 +102160,9 @@
       "term": "Oct 14",
       "apply_url": "https://go.vansh.nyc/CB?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9154,
+      "message_id": 18160,
       "chat_id": 7582459199,
-      "seq": 7956,
+      "seq": 15137,
       "identity": "https://go.vansh.nyc/CB?s=y|National Laboratory of the Rockies|AI/ML for Cybersecurity Intern|Golden, CO|Oct 14#1"
     },
     "37e12ffd931d": {
@@ -182559,10 +182559,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15133,
+  "seq": 15137,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-07T15:35:19Z",
+    "last_ok_run": "2026-12-07T15:40:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -182571,7 +182571,7 @@
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-07T15:10:34Z",
-      "duplicate-hash": "2026-12-07T15:10:22Z",
+      "duplicate-hash": "2026-12-07T15:40:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-07T15:20:21Z"
     }
   }
