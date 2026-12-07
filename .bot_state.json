@@ -102796,9 +102796,9 @@
       "term": "Oct 09",
       "apply_url": "https://go.vansh.nyc/Hj?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9207,
+      "message_id": 18237,
       "chat_id": 7582459199,
-      "seq": 8009,
+      "seq": 15201,
       "identity": "https://go.vansh.nyc/Hj?s=y|Rivian|Artificial Intelligence, Machine Learning, & Data Intern \ud83d\udec2|Palo Alto, CA|Oct 09#1"
     },
     "02a1d8750b7e": {
@@ -102808,9 +102808,9 @@
       "term": "Oct 09",
       "apply_url": "https://go.vansh.nyc/Hk?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9208,
+      "message_id": 18238,
       "chat_id": 7582459199,
-      "seq": 8010,
+      "seq": 15202,
       "identity": "https://go.vansh.nyc/Hk?s=y|Rivian|Cybersecurity Intern \ud83d\udec2|Palo Alto, CA|Oct 09#1"
     },
     "73e421e1d469": {
@@ -102820,9 +102820,9 @@
       "term": "Oct 09",
       "apply_url": "https://go.vansh.nyc/Gx?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9209,
+      "message_id": 18239,
       "chat_id": 7582459199,
-      "seq": 8011,
+      "seq": 15203,
       "identity": "https://go.vansh.nyc/Gx?s=y|GCM Grosvenor|Software Engineer Intern|Chicago, IL|Oct 09#1"
     },
     "533738d40e5e": {
@@ -182624,6 +182624,18 @@
       "chat_id": 7582459199,
       "seq": 15193,
       "identity": "https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000165815269?s=gh-internships-2027|Veolia Environnement SA|Quality Engineering Intern|Boulder, CO|Summer 2027#1"
+    },
+    "0d126de07f05": {
+      "company": "Sigma Computing",
+      "role": "Software Engineer Intern",
+      "location": "San Francisco, CA New York, NY",
+      "term": "Oct 06",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18240,
+      "chat_id": 7582459199,
+      "seq": 15204,
+      "identity": "NOURL|Sigma Computing|Software Engineer Intern|San Francisco, CA New York, NY|Oct 06#1"
     }
   },
   "applied": {
@@ -182991,10 +183003,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15200,
+  "seq": 15204,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-07T18:40:40Z",
+    "last_ok_run": "2026-12-07T18:45:25Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
