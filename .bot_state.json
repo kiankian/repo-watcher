@@ -182840,6 +182840,18 @@
       "chat_id": 7582459199,
       "seq": 15228,
       "identity": "NOURL|Ambiq|Verification Engineer Intern|Austin, TX|Dec 04#1"
+    },
+    "36384134d74d": {
+      "company": "Veolia Environnement SA",
+      "role": "Manufacturing Software Engineer Intern",
+      "location": "Boulder, CO",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000165849499?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 18279,
+      "chat_id": 7582459199,
+      "seq": 15229,
+      "identity": "https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000165849499?s=gh-internships-2027|Veolia Environnement SA|Manufacturing Software Engineer Intern|Boulder, CO|Summer 2027#1"
     }
   },
   "applied": {
@@ -183207,10 +183219,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15228,
+  "seq": 15229,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-07T22:20:20Z",
+    "last_ok_run": "2026-12-07T22:25:18Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
