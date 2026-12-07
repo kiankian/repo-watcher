@@ -182720,6 +182720,18 @@
       "chat_id": 7582459199,
       "seq": 15214,
       "identity": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR103045?s=gh-internships-2027|Crane Co.|Software Engineer Intern|Saddle Brook, New Jersey|Summer 2027#1"
+    },
+    "5f48537a09d4": {
+      "company": "Booz Allen Hamilton",
+      "role": "University - 2027 Summer Games Systems Engineer Intern - Colorado Springs, CO",
+      "location": "Colorado Springs, CO",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-bah-bah-jobs-R0248368?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 18256,
+      "chat_id": 7582459199,
+      "seq": 15215,
+      "identity": "https://zapply.jobs/l/d/workday-bah-bah-jobs-R0248368?s=gh-internships-2027|Booz Allen Hamilton|University - 2027 Summer Games Systems Engineer Intern - Colorado Springs, CO|Colorado Springs, CO|Summer 2027#1"
     }
   },
   "applied": {
@@ -183087,10 +183099,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15214,
+  "seq": 15215,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-07T20:25:19Z",
+    "last_ok_run": "2026-12-07T20:30:23Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
