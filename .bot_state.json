@@ -102004,9 +102004,9 @@
       "term": "Oct 15",
       "apply_url": "https://go.vansh.nyc/CP?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9141,
+      "message_id": 18137,
       "chat_id": 7582459199,
-      "seq": 7943,
+      "seq": 15122,
       "identity": "https://go.vansh.nyc/CP?s=y|Ryan|Software Development Intern|Plano, TX|Oct 15#1"
     },
     "686bfc3fcea5": {
@@ -102064,9 +102064,9 @@
       "term": "Oct 15",
       "apply_url": "https://go.vansh.nyc/CM?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9146,
+      "message_id": 18139,
       "chat_id": 7582459199,
-      "seq": 7948,
+      "seq": 15123,
       "identity": "https://go.vansh.nyc/CM?s=y|GlobalFoundries|Foundation IP Design Verification Intern|Santa Clara, CA|Oct 15#1"
     },
     "4e4b5f5fd3f4": {
@@ -182120,6 +182120,30 @@
       "chat_id": 7582459199,
       "seq": 15121,
       "identity": "https://apply.careers.microsoft.com/careers/job/1970393557114913?utm_source=Simplify&ref=Simplify|\ud83d\udd25 Microsoft|Software Engineer Intern - CoreAI|SF Redmond, WA NYC|Summer 2026#1"
+    },
+    "8f1118f2145d": {
+      "company": "Interco",
+      "role": "Software Development Intern, React",
+      "location": "St. Louis, MO",
+      "term": "Oct 29",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18140,
+      "chat_id": 7582459199,
+      "seq": 15124,
+      "identity": "NOURL|Interco|Software Development Intern, React|St. Louis, MO|Oct 29#1"
+    },
+    "07a5f1bb7137": {
+      "company": "Textron",
+      "role": "Autonomy Engineer Intern, Air Systems",
+      "location": "Hunt Valley, MD Cockeysville, MD",
+      "term": "Sep 01",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18141,
+      "chat_id": 7582459199,
+      "seq": 15125,
+      "identity": "NOURL|Textron|Autonomy Engineer Intern, Air Systems|Hunt Valley, MD Cockeysville, MD|Sep 01#1"
     }
   },
   "applied": {
@@ -182487,10 +182511,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15121,
+  "seq": 15125,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-07T14:05:16Z",
+    "last_ok_run": "2026-12-07T14:10:34Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -182498,9 +182522,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-07T08:15:32Z",
-      "duplicate-hash": "2026-12-07T08:15:25Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-07T13:35:20Z"
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-07T14:10:31Z",
+      "duplicate-hash": "2026-12-07T14:10:22Z",
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-07T14:10:33Z"
     }
   }
 }
