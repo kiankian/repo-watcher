@@ -102976,9 +102976,9 @@
       "term": "Oct 08",
       "apply_url": "https://go.vansh.nyc/G8?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9222,
+      "message_id": 18257,
       "chat_id": 7582459199,
-      "seq": 8024,
+      "seq": 15216,
       "identity": "https://go.vansh.nyc/G8?s=y|TikTok|Machine Learning Engineer Intern, Monetization Technology, Ads Core Global|San Jose, CA|Oct 08#1"
     },
     "1c62e72fddfd": {
@@ -182732,6 +182732,18 @@
       "chat_id": 7582459199,
       "seq": 15215,
       "identity": "https://zapply.jobs/l/d/workday-bah-bah-jobs-R0248368?s=gh-internships-2027|Booz Allen Hamilton|University - 2027 Summer Games Systems Engineer Intern - Colorado Springs, CO|Colorado Springs, CO|Summer 2027#1"
+    },
+    "d05d3cd1159d": {
+      "company": "Sundt",
+      "role": "Support Group Intern, Data Engineering",
+      "location": "Tempe, AZ",
+      "term": "Nov 30",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18259,
+      "chat_id": 7582459199,
+      "seq": 15217,
+      "identity": "NOURL|Sundt|Support Group Intern, Data Engineering|Tempe, AZ|Nov 30#1"
     }
   },
   "applied": {
@@ -183099,10 +183111,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15215,
+  "seq": 15217,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-07T20:35:16Z",
+    "last_ok_run": "2026-12-07T20:40:25Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -183110,9 +183122,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-07T19:50:20Z",
-      "duplicate-hash": "2026-12-07T19:10:27Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-07T20:05:21Z"
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-07T20:40:23Z",
+      "duplicate-hash": "2026-12-07T20:40:21Z",
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-07T20:40:24Z"
     }
   }
 }
