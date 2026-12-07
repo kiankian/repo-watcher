@@ -182696,6 +182696,18 @@
       "chat_id": 7582459199,
       "seq": 15212,
       "identity": "https://zapply.jobs/l/d/workday-proofpoint-proofpointcareers-R15093?s=gh-internships-2027|Proofpoint|Software Engineer Intern|Draper, UT|Summer 2027#1"
+    },
+    "b30a974c316b": {
+      "company": "State of North Carolina",
+      "role": "Application Development Intern",
+      "location": "United States",
+      "term": "Dec 07",
+      "apply_url": "https://go.vansh.nyc/1U9?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18253,
+      "chat_id": 7582459199,
+      "seq": 15213,
+      "identity": "https://go.vansh.nyc/1U9?s=y|State of North Carolina|Application Development Intern|United States|Dec 07#1"
     }
   },
   "applied": {
@@ -183063,10 +183075,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15212,
+  "seq": 15213,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-07T20:00:31Z",
+    "last_ok_run": "2026-12-07T20:05:22Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -183076,7 +183088,7 @@
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-07T19:50:20Z",
       "duplicate-hash": "2026-12-07T19:10:27Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-07T19:34:08Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-07T20:05:21Z"
     }
   }
 }
