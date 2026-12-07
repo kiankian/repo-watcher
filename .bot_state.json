@@ -103024,9 +103024,9 @@
       "term": "Oct 08",
       "apply_url": "https://go.vansh.nyc/Hd?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9226,
+      "message_id": 18273,
       "chat_id": 7582459199,
-      "seq": 8028,
+      "seq": 15225,
       "identity": "https://go.vansh.nyc/Hd?s=y|Oceaneering|Azure AKS DevOps Intern|Houston, TX|Oct 08#1"
     },
     "e4715b34f412": {
@@ -103036,9 +103036,9 @@
       "term": "Oct 08",
       "apply_url": "https://go.vansh.nyc/Gn?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9227,
+      "message_id": 18275,
       "chat_id": 7582459199,
-      "seq": 8029,
+      "seq": 15226,
       "identity": "https://go.vansh.nyc/Gn?s=y|Nissan|EA & Cloud Intern|Franklin, TN|Oct 08#1"
     },
     "c3503397fa85": {
@@ -103048,9 +103048,9 @@
       "term": "Oct 08",
       "apply_url": "https://go.vansh.nyc/Gc?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9228,
+      "message_id": 18276,
       "chat_id": 7582459199,
-      "seq": 8030,
+      "seq": 15227,
       "identity": "https://go.vansh.nyc/Gc?s=y|Keysight Technologies|R&D Software Engineer Intern|Calabasas, CA|Oct 08#1"
     },
     "5dc0556624c4": {
@@ -182804,6 +182804,42 @@
       "chat_id": 7582459199,
       "seq": 15222,
       "identity": "NOURL|Veeam Software|Data & Analytics Engineering Intern \ud83d\udec2|Alpharetta, GA|Oct 16#1"
+    },
+    "c260f632409f": {
+      "company": "Nebo",
+      "role": "Full Stack Engineering Intern",
+      "location": "Atlanta, GA",
+      "term": "Dec 07",
+      "apply_url": "https://go.vansh.nyc/1Uf?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18271,
+      "chat_id": 7582459199,
+      "seq": 15223,
+      "identity": "https://go.vansh.nyc/1Uf?s=y|Nebo|Full Stack Engineering Intern|Atlanta, GA|Dec 07#1"
+    },
+    "de8b4153703b": {
+      "company": "Smartsheet Job Ads",
+      "role": "Software Engineering Intern, Table Team",
+      "location": "Bellevue, WA",
+      "term": "Dec 06",
+      "apply_url": "https://go.vansh.nyc/1Ue?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18272,
+      "chat_id": 7582459199,
+      "seq": 15224,
+      "identity": "https://go.vansh.nyc/1Ue?s=y|Smartsheet Job Ads|Software Engineering Intern, Table Team|Bellevue, WA|Dec 06#1"
+    },
+    "5b71ca97756b": {
+      "company": "Ambiq",
+      "role": "Verification Engineer Intern",
+      "location": "Austin, TX",
+      "term": "Dec 04",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18277,
+      "chat_id": 7582459199,
+      "seq": 15228,
+      "identity": "NOURL|Ambiq|Verification Engineer Intern|Austin, TX|Dec 04#1"
     }
   },
   "applied": {
@@ -183171,10 +183207,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15222,
+  "seq": 15228,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-07T22:05:16Z",
+    "last_ok_run": "2026-12-07T22:10:28Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -183183,7 +183219,7 @@
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-07T21:45:21Z",
-      "duplicate-hash": "2026-12-07T20:40:21Z",
+      "duplicate-hash": "2026-12-07T22:10:21Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-07T21:45:23Z"
     }
   }
