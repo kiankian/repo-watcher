@@ -182912,6 +182912,78 @@
       "chat_id": 7582459199,
       "seq": 15239,
       "identity": "NOURL|Electronic Arts|Analytics Intern|Vancouver, BC, Canada|Oct 16#1"
+    },
+    "d9dbd6ba165a": {
+      "company": "GM Financial",
+      "role": "Robotic Process Automation Intern",
+      "location": "Irving, TX",
+      "term": "Summer 2026",
+      "apply_url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 18296,
+      "chat_id": 7582459199,
+      "seq": 15240,
+      "identity": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394?utm_source=Simplify&ref=Simplify|GM Financial|Robotic Process Automation Intern|Irving, TX|Summer 2026#1"
+    },
+    "9c76f819d8e6": {
+      "company": "Smartsheet",
+      "role": "Software Engineering Intern - Subscriptions Team",
+      "location": "Bellevue, WA",
+      "term": "Summer 2026",
+      "apply_url": "https://job-boards.greenhouse.io/smartsheetur/jobs/8457811?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 18297,
+      "chat_id": 7582459199,
+      "seq": 15241,
+      "identity": "https://job-boards.greenhouse.io/smartsheetur/jobs/8457811?utm_source=Simplify&ref=Simplify|Smartsheet|Software Engineering Intern - Subscriptions Team|Bellevue, WA|Summer 2026#1"
+    },
+    "410cf38d0e88": {
+      "company": "State of North Carolina",
+      "role": "Application Development Intern",
+      "location": "North Carolina",
+      "term": "Summer 2026",
+      "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Application-Development-Intern_JR-129759?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 18298,
+      "chat_id": 7582459199,
+      "seq": 15242,
+      "identity": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Application-Development-Intern_JR-129759?utm_source=Simplify&ref=Simplify|State of North Carolina|Application Development Intern|North Carolina|Summer 2026#1"
+    },
+    "ae27473bb762": {
+      "company": "OCLC",
+      "role": "Security Engineer Intern",
+      "location": "Dublin, OH",
+      "term": "Summer 2026",
+      "apply_url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 18299,
+      "chat_id": 7582459199,
+      "seq": 15243,
+      "identity": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992?utm_source=Simplify&ref=Simplify|OCLC|Security Engineer Intern|Dublin, OH|Summer 2026#1"
+    },
+    "51933f5b8f21": {
+      "company": "OCLC",
+      "role": "Software Engineer Intern",
+      "location": "Dublin, OH",
+      "term": "Summer 2026",
+      "apply_url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003993?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 18300,
+      "chat_id": 7582459199,
+      "seq": 15244,
+      "identity": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003993?utm_source=Simplify&ref=Simplify|OCLC|Software Engineer Intern|Dublin, OH|Summer 2026#1"
+    },
+    "fb65bbef3a6e": {
+      "company": "OCLC",
+      "role": "Software Engineer Intern",
+      "location": "Dublin, OH",
+      "term": "Summer 2026",
+      "apply_url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003989?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 18301,
+      "chat_id": 7582459199,
+      "seq": 15245,
+      "identity": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003989?utm_source=Simplify&ref=Simplify|OCLC|Software Engineer Intern|Dublin, OH|Summer 2026#1"
     }
   },
   "applied": {
@@ -183279,10 +183351,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15239,
+  "seq": 15245,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-07T23:30:21Z",
+    "last_ok_run": "2026-12-07T23:35:24Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
