@@ -182144,6 +182144,30 @@
       "chat_id": 7582459199,
       "seq": 15125,
       "identity": "NOURL|Textron|Autonomy Engineer Intern, Air Systems|Hunt Valley, MD Cockeysville, MD|Sep 01#1"
+    },
+    "18da736149f1": {
+      "company": "State Street",
+      "role": "Software Engineering Intern - Full-time Internship (Jan - June 2027)",
+      "location": "Princeton, New Jersey",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-statestreet-global-R-801235?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 18145,
+      "chat_id": 7582459199,
+      "seq": 15126,
+      "identity": "https://zapply.jobs/l/d/workday-statestreet-global-R-801235?s=gh-internships-2027|State Street|Software Engineering Intern - Full-time Internship (Jan - June 2027)|Princeton, New Jersey|Summer 2027#1"
+    },
+    "d885f5896a90": {
+      "company": "CACI",
+      "role": "Systems Engineering Intern - Summer 2027",
+      "location": "Dulles, VA, US",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-caci-external-335770?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 18146,
+      "chat_id": 7582459199,
+      "seq": 15127,
+      "identity": "https://zapply.jobs/l/d/workday-caci-external-335770?s=gh-internships-2027|CACI|Systems Engineering Intern - Summer 2027|Dulles, VA, US|Summer 2027#1"
     }
   },
   "applied": {
@@ -182511,10 +182535,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15125,
+  "seq": 15127,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-07T15:00:28Z",
+    "last_ok_run": "2026-12-07T15:05:21Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
