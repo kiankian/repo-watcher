@@ -182108,6 +182108,18 @@
       "chat_id": 7582459199,
       "seq": 15120,
       "identity": "https://zapply.jobs/l/d/microsoft-200070001?s=gh-internships-2027|Microsoft|Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA|Redmond, Washington, United States|Summer 2027#1"
+    },
+    "5dd133ca26e7": {
+      "company": "\ud83d\udd25 Microsoft",
+      "role": "Software Engineer Intern - CoreAI",
+      "location": "SF Redmond, WA NYC",
+      "term": "Summer 2026",
+      "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557114913?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 18130,
+      "chat_id": 7582459199,
+      "seq": 15121,
+      "identity": "https://apply.careers.microsoft.com/careers/job/1970393557114913?utm_source=Simplify&ref=Simplify|\ud83d\udd25 Microsoft|Software Engineer Intern - CoreAI|SF Redmond, WA NYC|Summer 2026#1"
     }
   },
   "applied": {
@@ -182475,10 +182487,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15120,
+  "seq": 15121,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-07T10:30:23Z",
+    "last_ok_run": "2026-12-07T10:35:18Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
