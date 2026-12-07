@@ -103132,9 +103132,9 @@
       "term": "Oct 08",
       "apply_url": "https://go.vansh.nyc/Gl?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9235,
+      "message_id": 18288,
       "chat_id": 7582459199,
-      "seq": 8037,
+      "seq": 15235,
       "identity": "https://go.vansh.nyc/Gl?s=y|FNBO|Banking Automation Engineer Intern|Omaha, NE|Oct 08#1"
     },
     "4ef7680427ae": {
@@ -103144,9 +103144,9 @@
       "term": "Oct 08",
       "apply_url": "https://go.vansh.nyc/G9?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9236,
+      "message_id": 18290,
       "chat_id": 7582459199,
-      "seq": 8038,
+      "seq": 15236,
       "identity": "https://go.vansh.nyc/G9?s=y|DoorDash|Software Engineer Intern|San Francisco, CA Sunnyvale, CA|Oct 08#1"
     },
     "92468b53a6dc": {
@@ -103156,9 +103156,9 @@
       "term": "Oct 08",
       "apply_url": "https://go.vansh.nyc/Gk?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9237,
+      "message_id": 18291,
       "chat_id": 7582459199,
-      "seq": 8039,
+      "seq": 15237,
       "identity": "https://go.vansh.nyc/Gk?s=y|Danaher Corporation|Software Engineer Intern|Vista, CA|Oct 08#1"
     },
     "bb54b9d5b9e7": {
@@ -103168,9 +103168,9 @@
       "term": "Oct 08",
       "apply_url": "https://go.vansh.nyc/Ge?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9238,
+      "message_id": 18292,
       "chat_id": 7582459199,
-      "seq": 8040,
+      "seq": 15238,
       "identity": "https://go.vansh.nyc/Ge?s=y|Aptiv|Embedded Software Engineer Intern|Walnut Creek, CA|Oct 08#1"
     },
     "703359816f86": {
@@ -182888,6 +182888,30 @@
       "chat_id": 7582459199,
       "seq": 15233,
       "identity": "NOURL|Benchmark Space Systems|Software Engineering Intern|Burlington, VT|Oct 29#1"
+    },
+    "28aa6b958f8b": {
+      "company": "Iridium Communications",
+      "role": "Product Management (Sales & Marketing) Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "McLean, VA",
+      "term": "Dec 06",
+      "apply_url": "https://go.vansh.nyc/1Uh?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18287,
+      "chat_id": 7582459199,
+      "seq": 15234,
+      "identity": "https://go.vansh.nyc/1Uh?s=y|Iridium Communications|Product Management (Sales & Marketing) Intern \ud83c\uddfa\ud83c\uddf8|McLean, VA|Dec 06#1"
+    },
+    "cbdb94f1f269": {
+      "company": "Electronic Arts",
+      "role": "Analytics Intern",
+      "location": "Vancouver, BC, Canada",
+      "term": "Oct 16",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18293,
+      "chat_id": 7582459199,
+      "seq": 15239,
+      "identity": "NOURL|Electronic Arts|Analytics Intern|Vancouver, BC, Canada|Oct 16#1"
     }
   },
   "applied": {
@@ -183255,10 +183279,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15233,
+  "seq": 15239,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-07T23:10:19Z",
+    "last_ok_run": "2026-12-07T23:15:30Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -183266,8 +183290,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-07T22:45:24Z",
-      "duplicate-hash": "2026-12-07T22:45:20Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-07T23:15:28Z",
+      "duplicate-hash": "2026-12-07T23:15:21Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-07T22:50:19Z"
     }
   }
