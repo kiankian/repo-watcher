@@ -105292,9 +105292,9 @@
       "term": "Sep 20",
       "apply_url": "https://go.vansh.nyc/IZ?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9433,
+      "message_id": 18618,
       "chat_id": 7582459199,
-      "seq": 8217,
+      "seq": 15476,
       "identity": "https://go.vansh.nyc/IZ?s=y|AutoZone|Data Science Intern|Memphis, TN|Sep 20#1"
     },
     "9f55af2821bb": {
@@ -105304,9 +105304,9 @@
       "term": "Sep 18",
       "apply_url": "https://go.vansh.nyc/IR?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9434,
+      "message_id": 18620,
       "chat_id": 7582459199,
-      "seq": 8218,
+      "seq": 15477,
       "identity": "https://go.vansh.nyc/IR?s=y|RTX|Software Engineer Intern|Cambridge, MA|Sep 18#1"
     },
     "d66aba3b408d": {
@@ -105316,9 +105316,9 @@
       "term": "Sep 18",
       "apply_url": "https://go.vansh.nyc/IQ?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9435,
+      "message_id": 18621,
       "chat_id": 7582459199,
-      "seq": 8219,
+      "seq": 15478,
       "identity": "https://go.vansh.nyc/IQ?s=y|Qualcomm|MSIP Digital Design Verification Engineering Intern, HW|Toronto, Canada|Sep 18#1"
     },
     "514f0bde5645": {
@@ -184532,6 +184532,54 @@
       "chat_id": 7582459199,
       "seq": 15472,
       "identity": "https://zapply.jobs/l/d/sr-solidigm-744000165085689?s=gh-internships-2027|Solidigm|AI Software Engineer Intern|Longmont, CO|Summer 2027#1"
+    },
+    "d8e76a5462ca": {
+      "company": "Geoprobe Systems",
+      "role": "Software Development Intern",
+      "location": "Salina, KS",
+      "term": "Dec 08",
+      "apply_url": "https://go.vansh.nyc/1Vh?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18615,
+      "chat_id": 7582459199,
+      "seq": 15473,
+      "identity": "https://go.vansh.nyc/1Vh?s=y|Geoprobe Systems|Software Development Intern|Salina, KS|Dec 08#1"
+    },
+    "43ed961e7f1a": {
+      "company": "IDT",
+      "role": "AI Software Engineer Intern",
+      "location": "Mount Laurel, NJ",
+      "term": "Dec 07",
+      "apply_url": "https://go.vansh.nyc/1Vg?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18616,
+      "chat_id": 7582459199,
+      "seq": 15474,
+      "identity": "https://go.vansh.nyc/1Vg?s=y|IDT|AI Software Engineer Intern|Mount Laurel, NJ|Dec 07#1"
+    },
+    "05c6a2997b7b": {
+      "company": "Internships",
+      "role": "Software Development Intern",
+      "location": "Indianapolis, IN",
+      "term": "Dec 06",
+      "apply_url": "https://go.vansh.nyc/1Vi?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18617,
+      "chat_id": 7582459199,
+      "seq": 15475,
+      "identity": "https://go.vansh.nyc/1Vi?s=y|Internships|Software Development Intern|Indianapolis, IN|Dec 06#1"
+    },
+    "141c3366be0a": {
+      "company": "Clyde Companies",
+      "role": "Business Intelligence Intern",
+      "location": "Orem, UT",
+      "term": "Nov 12",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18622,
+      "chat_id": 7582459199,
+      "seq": 15479,
+      "identity": "NOURL|Clyde Companies|Business Intelligence Intern|Orem, UT|Nov 12#1"
     }
   },
   "applied": {
@@ -184899,10 +184947,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15472,
+  "seq": 15479,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-08T23:10:18Z",
+    "last_ok_run": "2026-12-08T23:15:33Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -184910,8 +184958,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-08T22:15:20Z",
-      "duplicate-hash": "2026-12-08T22:15:18Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-08T23:15:31Z",
+      "duplicate-hash": "2026-12-08T23:15:25Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-08T22:50:18Z"
     }
   }
