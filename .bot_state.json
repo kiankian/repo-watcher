@@ -104608,9 +104608,9 @@
       "term": "Sep 28",
       "apply_url": "https://go.vansh.nyc/DO?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9358,
+      "message_id": 18519,
       "chat_id": 7582459199,
-      "seq": 8160,
+      "seq": 15402,
       "identity": "https://go.vansh.nyc/DO?s=y|UL Solutions|Data Science Intern|Northbrook, IL Chicago, IL|Sep 28#1"
     },
     "680b6b16a3cc": {
@@ -104620,9 +104620,9 @@
       "term": "Sep 28",
       "apply_url": "https://go.vansh.nyc/DU?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9359,
+      "message_id": 18521,
       "chat_id": 7582459199,
-      "seq": 8161,
+      "seq": 15403,
       "identity": "https://go.vansh.nyc/DU?s=y|Thrivent|Application Engineer Intern, Investments|Minneapolis, MN|Sep 28#1"
     },
     "410c23cca22b": {
@@ -104632,9 +104632,9 @@
       "term": "Sep 28",
       "apply_url": "https://go.vansh.nyc/DS?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9360,
+      "message_id": 18522,
       "chat_id": 7582459199,
-      "seq": 8162,
+      "seq": 15404,
       "identity": "https://go.vansh.nyc/DS?s=y|Qualcomm|Soft IP ASIC Engineer Intern|Ottawa, Canada|Sep 28#1"
     },
     "6aed3bd28b4f": {
@@ -184028,6 +184028,54 @@
       "chat_id": 7582459199,
       "seq": 15399,
       "identity": "https://zapply.jobs/l/d/workday-barrywehmiller-bwcareers-R023450?s=gh-internships-2027|Barry-Wehmiller|Quality Engineer Intern|Green Bay, WI|Summer 2027#1"
+    },
+    "aede92c8bb35": {
+      "company": "Marmon Holdings",
+      "role": "ERP Data Reporting Intern",
+      "location": "Chicago, IL",
+      "term": "Dec 07",
+      "apply_url": "https://go.vansh.nyc/1UZ?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18517,
+      "chat_id": 7582459199,
+      "seq": 15400,
+      "identity": "https://go.vansh.nyc/1UZ?s=y|Marmon Holdings|ERP Data Reporting Intern|Chicago, IL|Dec 07#1"
+    },
+    "db40de928220": {
+      "company": "Marmon Holdings",
+      "role": "AI Development Intern, Data Services",
+      "location": "Chicago, IL",
+      "term": "Dec 07",
+      "apply_url": "https://go.vansh.nyc/1V0?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18518,
+      "chat_id": 7582459199,
+      "seq": 15401,
+      "identity": "https://go.vansh.nyc/1V0?s=y|Marmon Holdings|AI Development Intern, Data Services|Chicago, IL|Dec 07#1"
+    },
+    "83573fe47ec1": {
+      "company": "M3USA",
+      "role": "AI Engineering Intern",
+      "location": "Remote United States",
+      "term": "Sep 08",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18523,
+      "chat_id": 7582459199,
+      "seq": 15405,
+      "identity": "NOURL|M3USA|AI Engineering Intern|Remote United States|Sep 08#1"
+    },
+    "af6d3c421c2a": {
+      "company": "M3 USA",
+      "role": "AI Engineering Intern (Remote)",
+      "location": "Remote United States",
+      "term": "Sep 08",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18524,
+      "chat_id": 7582459199,
+      "seq": 15406,
+      "identity": "NOURL|M3 USA|AI Engineering Intern (Remote)|Remote United States|Sep 08#1"
     }
   },
   "applied": {
@@ -184395,10 +184443,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15399,
+  "seq": 15406,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-08T16:40:21Z",
+    "last_ok_run": "2026-12-08T16:45:41Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -184406,8 +184454,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-08T16:15:22Z",
-      "duplicate-hash": "2026-12-08T16:15:21Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-08T16:45:39Z",
+      "duplicate-hash": "2026-12-08T16:45:31Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-08T16:40:20Z"
     }
   }
