@@ -103792,9 +103792,9 @@
       "term": "Oct 05",
       "apply_url": "https://go.vansh.nyc/Fd?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9290,
+      "message_id": 18408,
       "chat_id": 7582459199,
-      "seq": 8092,
+      "seq": 15330,
       "identity": "https://go.vansh.nyc/Fd?s=y|Astera Labs|Applied AI Engineer Intern, Silicon Engineering|San Jose, CA|Oct 05#1"
     },
     "0e90733a1d24": {
@@ -103804,9 +103804,9 @@
       "term": "Oct 05",
       "apply_url": "https://go.vansh.nyc/Fe?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9291,
+      "message_id": 18410,
       "chat_id": 7582459199,
-      "seq": 8093,
+      "seq": 15331,
       "identity": "https://go.vansh.nyc/Fe?s=y|Astera Labs|Design Architecture Engineer Intern|San Jose, CA|Oct 05#1"
     },
     "6726bc39463a": {
@@ -103816,9 +103816,9 @@
       "term": "Oct 05",
       "apply_url": "https://go.vansh.nyc/Ff?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9292,
+      "message_id": 18411,
       "chat_id": 7582459199,
-      "seq": 8094,
+      "seq": 15332,
       "identity": "https://go.vansh.nyc/Ff?s=y|Astera Labs|Data Analytics Intern|San Jose, CA|Oct 05#1"
     },
     "1daeeff209ec": {
@@ -103828,9 +103828,9 @@
       "term": "Oct 05",
       "apply_url": "https://go.vansh.nyc/Fg?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9293,
+      "message_id": 18412,
       "chat_id": 7582459199,
-      "seq": 8095,
+      "seq": 15333,
       "identity": "https://go.vansh.nyc/Fg?s=y|Astera Labs|Design Verification Engineer Intern|Toronto, Canada|Oct 05#1"
     },
     "2aa5872073d0": {
@@ -103840,9 +103840,9 @@
       "term": "Oct 05",
       "apply_url": "https://go.vansh.nyc/Fh?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9294,
+      "message_id": 18413,
       "chat_id": 7582459199,
-      "seq": 8096,
+      "seq": 15334,
       "identity": "https://go.vansh.nyc/Fh?s=y|Astera Labs|Digital Design Engineer Intern|Toronto, Canada|Oct 05#1"
     },
     "ff09ec64d567": {
@@ -103852,9 +103852,9 @@
       "term": "Oct 05",
       "apply_url": "https://go.vansh.nyc/Fi?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9295,
+      "message_id": 18414,
       "chat_id": 7582459199,
-      "seq": 8097,
+      "seq": 15335,
       "identity": "https://go.vansh.nyc/Fi?s=y|Astera Labs|Design Engineer Intern|San Jose, CA|Oct 05#1"
     },
     "8597c57b3c88": {
@@ -103864,9 +103864,9 @@
       "term": "Oct 05",
       "apply_url": "https://go.vansh.nyc/Fj?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9296,
+      "message_id": 18415,
       "chat_id": 7582459199,
-      "seq": 8098,
+      "seq": 15336,
       "identity": "https://go.vansh.nyc/Fj?s=y|Astera Labs|Design-for-Test Engineer Intern|Toronto, Canada San Jose, CA|Oct 05#1"
     },
     "77db1d4f28b5": {
@@ -103888,9 +103888,9 @@
       "term": "Oct 05",
       "apply_url": "https://go.vansh.nyc/Fl?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9298,
+      "message_id": 18416,
       "chat_id": 7582459199,
-      "seq": 8100,
+      "seq": 15337,
       "identity": "https://go.vansh.nyc/Fl?s=y|Astera Labs|Emulation Engineer Intern|San Jose, CA|Oct 05#1"
     },
     "a31b54b798d2": {
@@ -183644,6 +183644,18 @@
       "chat_id": 7582459199,
       "seq": 15328,
       "identity": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00358879?s=gh-internships-2027|ASML|Internship - Factory Quality Engineer|Wilton, CT, USA|Summer 2027#1"
+    },
+    "c409400ccfe2": {
+      "company": "Ally Financial",
+      "role": "Technology Intern, Software Engineering",
+      "location": "Detroit, MI Charlotte, NC",
+      "term": "Dec 06",
+      "apply_url": "https://go.vansh.nyc/1UN?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18407,
+      "chat_id": 7582459199,
+      "seq": 15329,
+      "identity": "https://go.vansh.nyc/1UN?s=y|Ally Financial|Technology Intern, Software Engineering|Detroit, MI Charlotte, NC|Dec 06#1"
     }
   },
   "applied": {
@@ -184011,10 +184023,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15328,
+  "seq": 15337,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-08T05:10:19Z",
+    "last_ok_run": "2026-12-08T05:15:33Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -184022,9 +184034,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-08T04:05:28Z",
-      "duplicate-hash": "2026-12-08T04:05:22Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-08T04:45:18Z"
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-08T05:15:30Z",
+      "duplicate-hash": "2026-12-08T05:15:19Z",
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-08T05:15:32Z"
     }
   }
 }
