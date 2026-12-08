@@ -183236,6 +183236,54 @@
       "chat_id": 7582459199,
       "seq": 15282,
       "identity": "https://zapply.jobs/l/d/amazon-7e3a8783-7aaf-49e6-9af8-66271025d97b?s=gh-internships-2027|Twitch Interactive, Inc.|Software Engineering Intern|San Francisco, CA|Summer 2027#1"
+    },
+    "1df89356e72d": {
+      "company": "Synopsys",
+      "role": "Technical Engineering Intern \ud83c\udf93",
+      "location": "Austin, TX",
+      "term": "Summer 2026",
+      "apply_url": "https://synopsys.avature.net/careers/JobDetail/19910?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 18345,
+      "chat_id": 7582459199,
+      "seq": 15283,
+      "identity": "https://synopsys.avature.net/careers/JobDetail/19910?utm_source=Simplify&ref=Simplify|Synopsys|Technical Engineering Intern \ud83c\udf93|Austin, TX|Summer 2026#1"
+    },
+    "606c3f00837e": {
+      "company": "Proofpoint",
+      "role": "AI Engineer Intern",
+      "location": "Sunnyvale, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Engineer-Intern_R15099?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 18346,
+      "chat_id": 7582459199,
+      "seq": 15284,
+      "identity": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Engineer-Intern_R15099?utm_source=Simplify&ref=Simplify|Proofpoint|AI Engineer Intern|Sunnyvale, CA|Summer 2026#1"
+    },
+    "f24d2d69e077": {
+      "company": "Proofpoint",
+      "role": "Software Engineer Intern",
+      "location": "Toronto, ON, Canada Pittsburgh, PA Draper, UT",
+      "term": "Summer 2026",
+      "apply_url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 18347,
+      "chat_id": 7582459199,
+      "seq": 15285,
+      "identity": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093?utm_source=Simplify&ref=Simplify|Proofpoint|Software Engineer Intern|Toronto, ON, Canada Pittsburgh, PA Draper, UT|Summer 2026#1"
+    },
+    "cca223e86c32": {
+      "company": "Bristol Myers Squibb",
+      "role": "Data Science Intern - Data Science - Pharmacometric Programming \ud83c\udf93",
+      "location": "Cambridge, MA Princeton, NJ",
+      "term": "Summer 2026",
+      "apply_url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 18348,
+      "chat_id": 7582459199,
+      "seq": 15286,
+      "identity": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303?utm_source=Simplify&ref=Simplify|Bristol Myers Squibb|Data Science Intern - Data Science - Pharmacometric Programming \ud83c\udf93|Cambridge, MA Princeton, NJ|Summer 2026#1"
     }
   },
   "applied": {
@@ -183603,10 +183651,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15282,
+  "seq": 15286,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-08T00:30:25Z",
+    "last_ok_run": "2026-12-08T00:35:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
