@@ -104848,9 +104848,9 @@
       "term": "Sep 24",
       "apply_url": "https://go.vansh.nyc/JA?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9396,
+      "message_id": 18547,
       "chat_id": 7582459199,
-      "seq": 8180,
+      "seq": 15424,
       "identity": "https://go.vansh.nyc/JA?s=y|Rockwell Automation|AI Software Engineer Intern|Mayfield Heights, OH Milwaukee, WI|Sep 24#1"
     },
     "dff0b8af8cc6": {
@@ -184184,6 +184184,18 @@
       "chat_id": 7582459199,
       "seq": 15423,
       "identity": "https://zapply.jobs/l/d/oracle-honeywell-161427?s=gh-internships-2027|Honeywell|Global Security Software Intern (Masters)|Atlanta, GA, United States|Summer 2027#1"
+    },
+    "cc5e46dfc754": {
+      "company": "Arcesium",
+      "role": "Enterprise Technology Engineer Intern",
+      "location": "New York, NY",
+      "term": "Oct 30",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18548,
+      "chat_id": 7582459199,
+      "seq": 15425,
+      "identity": "NOURL|Arcesium|Enterprise Technology Engineer Intern|New York, NY|Oct 30#1"
     }
   },
   "applied": {
@@ -184551,10 +184563,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15423,
+  "seq": 15425,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-08T18:05:17Z",
+    "last_ok_run": "2026-12-08T18:10:22Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
