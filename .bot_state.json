@@ -105148,9 +105148,9 @@
       "term": "Sep 21",
       "apply_url": "https://go.vansh.nyc/JY?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9421,
+      "message_id": 18595,
       "chat_id": 7582459199,
-      "seq": 8205,
+      "seq": 15460,
       "identity": "https://go.vansh.nyc/JY?s=y|Propio|Software Engineering Intern|Overland Park, KS|Sep 21#1"
     },
     "a981db4e357f": {
@@ -105160,9 +105160,9 @@
       "term": "Sep 21",
       "apply_url": "https://go.vansh.nyc/J0?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9422,
+      "message_id": 18597,
       "chat_id": 7582459199,
-      "seq": 8206,
+      "seq": 15461,
       "identity": "https://go.vansh.nyc/J0?s=y|Macy's|Technology Intern|Johns Creek, GA|Sep 21#1"
     },
     "9200deb3f9d6": {
@@ -105184,9 +105184,9 @@
       "term": "Sep 21",
       "apply_url": "https://go.vansh.nyc/JW?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9424,
+      "message_id": 18598,
       "chat_id": 7582459199,
-      "seq": 8208,
+      "seq": 15462,
       "identity": "https://go.vansh.nyc/JW?s=y|EHC|IT Security Intern|Birmingham, AL|Sep 21#1"
     },
     "7a0f3c7f5e8a": {
@@ -184436,6 +184436,18 @@
       "chat_id": 7582459199,
       "seq": 15458,
       "identity": "https://zapply.jobs/l/d/oracle-honeywell-161427?s=gh-internships-2027|Honeywell|Global Cyber Security Software Intern (Masters)|Atlanta, GA, United States|Summer 2027#1"
+    },
+    "9cb89290a7e1": {
+      "company": "AbbVie",
+      "role": "Global Patient Safety Advanced Capabilities & AI Acceleration Intern",
+      "location": "North Chicago, IL",
+      "term": "Dec 08",
+      "apply_url": "https://go.vansh.nyc/1Vc?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18594,
+      "chat_id": 7582459199,
+      "seq": 15459,
+      "identity": "https://go.vansh.nyc/1Vc?s=y|AbbVie|Global Patient Safety Advanced Capabilities & AI Acceleration Intern|North Chicago, IL|Dec 08#1"
     }
   },
   "applied": {
@@ -184803,10 +184815,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15458,
+  "seq": 15462,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-08T21:10:21Z",
+    "last_ok_run": "2026-12-08T21:15:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -184814,8 +184826,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-08T20:40:26Z",
-      "duplicate-hash": "2026-12-08T20:40:19Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-08T21:15:24Z",
+      "duplicate-hash": "2026-12-08T21:15:20Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-08T21:10:20Z"
     }
   }
