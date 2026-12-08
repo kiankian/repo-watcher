@@ -184520,6 +184520,18 @@
       "chat_id": 7582459199,
       "seq": 15469,
       "identity": "https://go.vansh.nyc/1Vf?s=y|LinkedIn|Information Security Engineering Intern, Detection and Response|Sunnyvale, CA|Dec 08#1"
+    },
+    "d2dd7c71e497": {
+      "company": "Solidigm",
+      "role": "AI Software Engineer Intern",
+      "location": "Longmont, CO",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/sr-solidigm-744000165085689?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 18613,
+      "chat_id": 7582459199,
+      "seq": 15472,
+      "identity": "https://zapply.jobs/l/d/sr-solidigm-744000165085689?s=gh-internships-2027|Solidigm|AI Software Engineer Intern|Longmont, CO|Summer 2027#1"
     }
   },
   "applied": {
@@ -184887,10 +184899,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15471,
+  "seq": 15472,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-08T22:45:19Z",
+    "last_ok_run": "2026-12-08T22:50:18Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -184900,7 +184912,7 @@
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-08T22:15:20Z",
       "duplicate-hash": "2026-12-08T22:15:18Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-08T22:15:22Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-08T22:50:18Z"
     }
   }
 }
