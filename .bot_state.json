@@ -104500,9 +104500,9 @@
       "term": "Sep 29",
       "apply_url": "https://go.vansh.nyc/H0?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9349,
+      "message_id": 18488,
       "chat_id": 7582459199,
-      "seq": 8151,
+      "seq": 15384,
       "identity": "https://go.vansh.nyc/H0?s=y|SAS|Data Science Research Intern|Bloomington, MN|Sep 29#1"
     },
     "03cf08c51297": {
@@ -183908,6 +183908,18 @@
       "chat_id": 7582459199,
       "seq": 15383,
       "identity": "https://zapply.jobs/l/d/sr-BoschGroup-744000165979369?s=gh-internships-2027|Bosch Group|Quality Engineering Intern / Co-op - Spring 2027|Florence, KY|Summer 2027#1"
+    },
+    "462e789f6084": {
+      "company": "Wing",
+      "role": "Data Scientist Intern",
+      "location": "Palo Alto, CA",
+      "term": "Oct 08",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18490,
+      "chat_id": 7582459199,
+      "seq": 15385,
+      "identity": "NOURL|Wing|Data Scientist Intern|Palo Alto, CA|Oct 08#1"
     }
   },
   "applied": {
@@ -184275,10 +184287,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15383,
+  "seq": 15385,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-08T14:05:18Z",
+    "last_ok_run": "2026-12-08T14:10:22Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -184286,8 +184298,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-08T12:10:19Z",
-      "duplicate-hash": "2026-12-08T08:05:18Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-08T14:10:21Z",
+      "duplicate-hash": "2026-12-08T14:10:18Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-08T14:00:30Z"
     }
   }
