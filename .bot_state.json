@@ -104884,9 +104884,9 @@
       "term": "Sep 24",
       "apply_url": "https://go.vansh.nyc/Jx?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9399,
+      "message_id": 18556,
       "chat_id": 7582459199,
-      "seq": 8183,
+      "seq": 15429,
       "identity": "https://go.vansh.nyc/Jx?s=y|Mill|Computer Vision Intern, Multiple Teams|San Bruno, CA|Sep 24#1"
     },
     "2b927fae15ed": {
@@ -104896,9 +104896,9 @@
       "term": "Sep 23",
       "apply_url": "https://go.vansh.nyc/Jr?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9400,
+      "message_id": 18557,
       "chat_id": 7582459199,
-      "seq": 8184,
+      "seq": 15430,
       "identity": "https://go.vansh.nyc/Jr?s=y|Semtech|Firmware Intern|Ottawa, Canada|Sep 23#1"
     },
     "7be492bdce46": {
@@ -104908,9 +104908,9 @@
       "term": "Sep 23",
       "apply_url": "https://go.vansh.nyc/Js?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9401,
+      "message_id": 18558,
       "chat_id": 7582459199,
-      "seq": 8185,
+      "seq": 15431,
       "identity": "https://go.vansh.nyc/Js?s=y|Semtech|Digital IC Design Intern|Ottawa, Canada|Sep 23#1"
     },
     "a6d13ce92786": {
@@ -184208,6 +184208,30 @@
       "chat_id": 7582459199,
       "seq": 15426,
       "identity": "https://go.vansh.nyc/1V2?s=y|Takeda|R&D Quality Data Science Intern|Lexington, MA|Dec 07#1"
+    },
+    "17c882d8696e": {
+      "company": "Mom's Meals",
+      "role": "Software Quality Assurance (QA) Intern",
+      "location": "Ankeny, IA",
+      "term": "Nov 17",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18559,
+      "chat_id": 7582459199,
+      "seq": 15432,
+      "identity": "NOURL|Mom's Meals|Software Quality Assurance (QA) Intern|Ankeny, IA|Nov 17#1"
+    },
+    "fbcf862d0d00": {
+      "company": "Mom's Meals",
+      "role": "Salesforce Developer Intern",
+      "location": "Ankeny, IA",
+      "term": "Oct 17",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18560,
+      "chat_id": 7582459199,
+      "seq": 15433,
+      "identity": "NOURL|Mom's Meals|Salesforce Developer Intern|Ankeny, IA|Oct 17#1"
     }
   },
   "applied": {
@@ -184575,10 +184599,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15428,
+  "seq": 15433,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-08T19:05:26Z",
+    "last_ok_run": "2026-12-08T19:10:24Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
