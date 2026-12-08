@@ -103468,9 +103468,9 @@
       "term": "Oct 06",
       "apply_url": "https://go.vansh.nyc/Fz?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9263,
+      "message_id": 18355,
       "chat_id": 7582459199,
-      "seq": 8065,
+      "seq": 15293,
       "identity": "https://go.vansh.nyc/Fz?s=y|Garmin|Software Engineer Intern|Tucson, AZ|Oct 06#1"
     },
     "73833f2db77c": {
@@ -103504,9 +103504,9 @@
       "term": "Oct 06",
       "apply_url": "https://go.vansh.nyc/FG?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9266,
+      "message_id": 18357,
       "chat_id": 7582459199,
-      "seq": 8068,
+      "seq": 15294,
       "identity": "https://go.vansh.nyc/FG?s=y|Courier Health|Software Engineer Intern|New York, NY|Oct 06#1"
     },
     "660bbdef6231": {
@@ -183284,6 +183284,78 @@
       "chat_id": 7582459199,
       "seq": 15286,
       "identity": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303?utm_source=Simplify&ref=Simplify|Bristol Myers Squibb|Data Science Intern - Data Science - Pharmacometric Programming \ud83c\udf93|Cambridge, MA Princeton, NJ|Summer 2026#1"
+    },
+    "823a19427739": {
+      "company": "RAVE Aerospace",
+      "role": "Software Engineering Intern",
+      "location": "Brea, CA",
+      "term": "Dec 07",
+      "apply_url": "https://go.vansh.nyc/1Uw?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18349,
+      "chat_id": 7582459199,
+      "seq": 15287,
+      "identity": "https://go.vansh.nyc/1Uw?s=y|RAVE Aerospace|Software Engineering Intern|Brea, CA|Dec 07#1"
+    },
+    "8051a52a1925": {
+      "company": "Zebra Technologies",
+      "role": "Firmware/Software Engineer Intern",
+      "location": "Lincolnshire, IL",
+      "term": "Dec 06",
+      "apply_url": "https://go.vansh.nyc/1Uv?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18350,
+      "chat_id": 7582459199,
+      "seq": 15288,
+      "identity": "https://go.vansh.nyc/1Uv?s=y|Zebra Technologies|Firmware/Software Engineer Intern|Lincolnshire, IL|Dec 06#1"
+    },
+    "e479686cbc85": {
+      "company": "Underwriters Laboratories",
+      "role": "Data Science Intern",
+      "location": "Remote United States",
+      "term": "Dec 06",
+      "apply_url": "https://go.vansh.nyc/1Uy?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18351,
+      "chat_id": 7582459199,
+      "seq": 15289,
+      "identity": "https://go.vansh.nyc/1Uy?s=y|Underwriters Laboratories|Data Science Intern|Remote United States|Dec 06#1"
+    },
+    "e994df4883db": {
+      "company": "RAVE Aerospace",
+      "role": "Software Engineering Intern, Test Automation",
+      "location": "Laramie, WY",
+      "term": "Dec 06",
+      "apply_url": "https://go.vansh.nyc/1Uz?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18352,
+      "chat_id": 7582459199,
+      "seq": 15290,
+      "identity": "https://go.vansh.nyc/1Uz?s=y|RAVE Aerospace|Software Engineering Intern, Test Automation|Laramie, WY|Dec 06#1"
+    },
+    "4b6855f198b5": {
+      "company": "Proofpoint",
+      "role": "AI Engineer Intern",
+      "location": "Sunnyvale, CA",
+      "term": "Dec 06",
+      "apply_url": "https://go.vansh.nyc/1Uu?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18353,
+      "chat_id": 7582459199,
+      "seq": 15291,
+      "identity": "https://go.vansh.nyc/1Uu?s=y|Proofpoint|AI Engineer Intern|Sunnyvale, CA|Dec 06#1"
+    },
+    "270a0f91f1df": {
+      "company": "Crane Co.",
+      "role": "Software Engineer Intern",
+      "location": "Saddle Brook, NJ",
+      "term": "Dec 06",
+      "apply_url": "https://go.vansh.nyc/1Ux?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18354,
+      "chat_id": 7582459199,
+      "seq": 15292,
+      "identity": "https://go.vansh.nyc/1Ux?s=y|Crane Co.|Software Engineer Intern|Saddle Brook, NJ|Dec 06#1"
     }
   },
   "applied": {
@@ -183651,10 +183723,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15286,
+  "seq": 15294,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-08T00:40:17Z",
+    "last_ok_run": "2026-12-08T00:45:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -183663,7 +183735,7 @@
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-08T00:15:31Z",
-      "duplicate-hash": "2026-12-08T00:15:22Z",
+      "duplicate-hash": "2026-12-08T00:45:26Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-08T00:25:18Z"
     }
   }
