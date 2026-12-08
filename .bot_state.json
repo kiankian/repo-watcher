@@ -104320,9 +104320,9 @@
       "term": "Oct 01",
       "apply_url": "https://go.vansh.nyc/Eh?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9334,
+      "message_id": 18469,
       "chat_id": 7582459199,
-      "seq": 8136,
+      "seq": 15377,
       "identity": "https://go.vansh.nyc/Eh?s=y|Amazon|Software Engineer Intern|**4 locations**Seattle, WA Jessup, MD Arlington, VA Denver, CO|Oct 01#1"
     },
     "fc5e6a127185": {
@@ -104332,9 +104332,9 @@
       "term": "Sep 30",
       "apply_url": "https://go.vansh.nyc/H1?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9335,
+      "message_id": 18470,
       "chat_id": 7582459199,
-      "seq": 8137,
+      "seq": 15378,
       "identity": "https://go.vansh.nyc/H1?s=y|RTX|Cyber Intern \ud83c\uddfa\ud83c\uddf8|Cambridge, MA|Sep 30#1"
     },
     "9678d93e59b8": {
@@ -104356,9 +104356,9 @@
       "term": "Sep 30",
       "apply_url": "https://go.vansh.nyc/H2?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9337,
+      "message_id": 18471,
       "chat_id": 7582459199,
-      "seq": 8139,
+      "seq": 15379,
       "identity": "https://go.vansh.nyc/H2?s=y|Oceaneering|IT Security Architecture Intern|Houston, TX|Sep 30#1"
     },
     "a8577ad4fedf": {
@@ -104380,9 +104380,9 @@
       "term": "Sep 30",
       "apply_url": "https://go.vansh.nyc/E3?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9339,
+      "message_id": 18472,
       "chat_id": 7582459199,
-      "seq": 8141,
+      "seq": 15380,
       "identity": "https://go.vansh.nyc/E3?s=y|Muon Space|Flight Software Engineer Intern|San Jose, CA|Sep 30#1"
     },
     "c0085a875e2f": {
@@ -183860,6 +183860,18 @@
       "chat_id": 7582459199,
       "seq": 15375,
       "identity": "https://zapply.jobs/l/d/workday-hpe-jobsathpe-1213649?s=gh-internships-2027|HPE (University)|Systems Engineering Intern|Houston, Texas, United States...|Summer 2027#1"
+    },
+    "90733135b779": {
+      "company": "ConocoPhillips",
+      "role": "Information Technology Intern",
+      "location": "Bartlesville, OK Houston, TX Anchorage, AK",
+      "term": "Dec 07",
+      "apply_url": "https://go.vansh.nyc/1UQ?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18468,
+      "chat_id": 7582459199,
+      "seq": 15376,
+      "identity": "https://go.vansh.nyc/1UQ?s=y|ConocoPhillips|Information Technology Intern|Bartlesville, OK Houston, TX Anchorage, AK|Dec 07#1"
     }
   },
   "applied": {
@@ -184227,10 +184239,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15375,
+  "seq": 15380,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-08T08:15:19Z",
+    "last_ok_run": "2026-12-08T08:20:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
