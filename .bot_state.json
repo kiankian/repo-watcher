@@ -105064,9 +105064,9 @@
       "term": "Sep 22",
       "apply_url": "https://go.vansh.nyc/Jo?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9414,
+      "message_id": 18584,
       "chat_id": 7582459199,
-      "seq": 8198,
+      "seq": 15452,
       "identity": "https://go.vansh.nyc/Jo?s=y|Astranis|Flight Software Intern|San Francisco, CA|Sep 22#1"
     },
     "4e610a0869fa": {
@@ -105076,9 +105076,9 @@
       "term": "Sep 22",
       "apply_url": "https://go.vansh.nyc/Jm?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9415,
+      "message_id": 18586,
       "chat_id": 7582459199,
-      "seq": 8199,
+      "seq": 15453,
       "identity": "https://go.vansh.nyc/Jm?s=y|Analog Devices|Embedded Software Engineer Intern|Toronto, Canada Vancouver, Canada|Sep 22#1"
     },
     "9c53272f5258": {
@@ -105088,9 +105088,9 @@
       "term": "Sep 21",
       "apply_url": "https://go.vansh.nyc/J2?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9416,
+      "message_id": 18587,
       "chat_id": 7582459199,
-      "seq": 8200,
+      "seq": 15454,
       "identity": "https://go.vansh.nyc/J2?s=y|Tyler Technologies|Software Development Intern|Plano, TX|Sep 21#1"
     },
     "8c2fe1b739da": {
@@ -184376,6 +184376,42 @@
       "chat_id": 7582459199,
       "seq": 15450,
       "identity": "NOURL|DLH Corporation|AI & Technology Support Intern|Remote United States|Dec 04#1"
+    },
+    "fc2476b77d79": {
+      "company": "Waymo",
+      "role": "Machine Learning Engineer Intern",
+      "location": "Mountain View, CA",
+      "term": "Dec 08",
+      "apply_url": "https://go.vansh.nyc/1Vb?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18583,
+      "chat_id": 7582459199,
+      "seq": 15451,
+      "identity": "https://go.vansh.nyc/1Vb?s=y|Waymo|Machine Learning Engineer Intern|Mountain View, CA|Dec 08#1"
+    },
+    "a15b8d7bb4c6": {
+      "company": "Muon Space",
+      "role": "Security Engineering Intern",
+      "location": "Mountain View, CA",
+      "term": "Nov 11",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18588,
+      "chat_id": 7582459199,
+      "seq": 15455,
+      "identity": "NOURL|Muon Space|Security Engineering Intern|Mountain View, CA|Nov 11#1"
+    },
+    "f4757dce8c52": {
+      "company": "Intercontinental Exchange",
+      "role": "Cybersecurity Architect Intern",
+      "location": "Atlanta, GA",
+      "term": "Oct 30",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18589,
+      "chat_id": 7582459199,
+      "seq": 15456,
+      "identity": "NOURL|Intercontinental Exchange|Cybersecurity Architect Intern|Atlanta, GA|Oct 30#1"
     }
   },
   "applied": {
@@ -184743,10 +184779,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15450,
+  "seq": 15456,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-08T20:35:22Z",
+    "last_ok_run": "2026-12-08T20:40:28Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -184754,8 +184790,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-08T19:45:28Z",
-      "duplicate-hash": "2026-12-08T19:45:23Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-08T20:40:26Z",
+      "duplicate-hash": "2026-12-08T20:40:19Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-08T20:35:21Z"
     }
   }
