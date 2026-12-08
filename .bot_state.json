@@ -103900,9 +103900,9 @@
       "term": "Oct 05",
       "apply_url": "https://go.vansh.nyc/Fm?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9299,
+      "message_id": 18422,
       "chat_id": 7582459199,
-      "seq": 8101,
+      "seq": 15340,
       "identity": "https://go.vansh.nyc/Fm?s=y|Astera Labs|Digital Design Intern|San Jose, CA|Oct 05#1"
     },
     "86ba4f440162": {
@@ -103912,9 +103912,9 @@
       "term": "Oct 05",
       "apply_url": "https://go.vansh.nyc/Fn?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9300,
+      "message_id": 18424,
       "chat_id": 7582459199,
-      "seq": 8102,
+      "seq": 15341,
       "identity": "https://go.vansh.nyc/Fn?s=y|Astera Labs|Firmware Engineer Intern, Optical|San Jose, CA|Oct 05#1"
     },
     "dfce33a82400": {
@@ -103924,9 +103924,9 @@
       "term": "Oct 05",
       "apply_url": "https://go.vansh.nyc/Fp?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9301,
+      "message_id": 18425,
       "chat_id": 7582459199,
-      "seq": 8103,
+      "seq": 15342,
       "identity": "https://go.vansh.nyc/Fp?s=y|Astera Labs|Physical Design Engineer Intern|San Jose, CA|Oct 05#1"
     },
     "583c5f37a3be": {
@@ -103936,9 +103936,9 @@
       "term": "Oct 05",
       "apply_url": "https://go.vansh.nyc/Fq?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9302,
+      "message_id": 18426,
       "chat_id": 7582459199,
-      "seq": 8104,
+      "seq": 15343,
       "identity": "https://go.vansh.nyc/Fq?s=y|Astera Labs|Physical Design Engineer Intern|Toronto, Canada|Oct 05#1"
     },
     "1e677630f26a": {
@@ -103948,9 +103948,9 @@
       "term": "Oct 05",
       "apply_url": "https://go.vansh.nyc/Fs?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9303,
+      "message_id": 18427,
       "chat_id": 7582459199,
-      "seq": 8105,
+      "seq": 15344,
       "identity": "https://go.vansh.nyc/Fs?s=y|Astera Labs|Platform Software Diagnostics Intern|San Jose, CA|Oct 05#1"
     },
     "9f3f62da863d": {
@@ -103960,9 +103960,9 @@
       "term": "Oct 05",
       "apply_url": "https://go.vansh.nyc/Fu?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9304,
+      "message_id": 18428,
       "chat_id": 7582459199,
-      "seq": 8106,
+      "seq": 15345,
       "identity": "https://go.vansh.nyc/Fu?s=y|Astera Labs|Platform Solutions Product Management Intern|Cary, NC|Oct 05#1"
     },
     "50b1615c516c": {
@@ -183668,6 +183668,18 @@
       "chat_id": 7582459199,
       "seq": 15338,
       "identity": "https://zapply.jobs/l/d/greenhouse-samsungsemiconductor-8227801003?s=gh-internships-2027|Samsung Semiconductor|Intern, Generative AI Software Engineer|San Jose, California, United States|Summer 2027#1"
+    },
+    "79efcea1d8b7": {
+      "company": "Samsung Semiconductor",
+      "role": "Generative AI Software Engineer Intern",
+      "location": "San Jose, CA",
+      "term": "Dec 07",
+      "apply_url": "https://go.vansh.nyc/1UO?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18421,
+      "chat_id": 7582459199,
+      "seq": 15339,
+      "identity": "https://go.vansh.nyc/1UO?s=y|Samsung Semiconductor|Generative AI Software Engineer Intern|San Jose, CA|Dec 07#1"
     }
   },
   "applied": {
@@ -184035,10 +184047,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15338,
+  "seq": 15345,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-08T06:05:17Z",
+    "last_ok_run": "2026-12-08T06:10:32Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -184046,8 +184058,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-08T05:15:30Z",
-      "duplicate-hash": "2026-12-08T05:15:19Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-08T06:10:31Z",
+      "duplicate-hash": "2026-12-08T06:10:21Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-08T05:50:28Z"
     }
   }
