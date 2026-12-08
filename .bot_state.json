@@ -184004,6 +184004,30 @@
       "chat_id": 7582459199,
       "seq": 15396,
       "identity": "https://go.vansh.nyc/1UY?s=y|Innovative Defense Technologies|AI Software Engineer Intern|Mt Laurel, NJ Arlington, VA|Dec 08#1"
+    },
+    "eb2c0ea17233": {
+      "company": "Marmon Holdings",
+      "role": "AI Development Intern - Data Services",
+      "location": "Chicago, IL",
+      "term": "Summer 2026",
+      "apply_url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 18514,
+      "chat_id": 7582459199,
+      "seq": 15398,
+      "identity": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1?utm_source=Simplify&ref=Simplify|Marmon Holdings|AI Development Intern - Data Services|Chicago, IL|Summer 2026#1"
+    },
+    "e1a45f38c802": {
+      "company": "Barry-Wehmiller",
+      "role": "Quality Engineer Intern",
+      "location": "Green Bay, WI",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-barrywehmiller-bwcareers-R023450?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 18515,
+      "chat_id": 7582459199,
+      "seq": 15399,
+      "identity": "https://zapply.jobs/l/d/workday-barrywehmiller-bwcareers-R023450?s=gh-internships-2027|Barry-Wehmiller|Quality Engineer Intern|Green Bay, WI|Summer 2027#1"
     }
   },
   "applied": {
@@ -184371,10 +184395,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15397,
+  "seq": 15399,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-08T16:30:23Z",
+    "last_ok_run": "2026-12-08T16:35:24Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
