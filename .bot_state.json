@@ -184316,6 +184316,66 @@
       "chat_id": 7582459199,
       "seq": 15445,
       "identity": "https://zapply.jobs/l/d/amazon-6c1588cf-65e7-4cbd-88b5-826cdaf88fa5?s=gh-internships-2027|Twitch Interactive, Inc.|Software Engineering Intern|San Francisco, CA|Summer 2027#1"
+    },
+    "e6339802cc6e": {
+      "company": "The American Housing Corporation",
+      "role": "Software Engineering Intern",
+      "location": "Austin, TX",
+      "term": "Dec 08",
+      "apply_url": "https://go.vansh.nyc/1Va?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18577,
+      "chat_id": 7582459199,
+      "seq": 15446,
+      "identity": "https://go.vansh.nyc/1Va?s=y|The American Housing Corporation|Software Engineering Intern|Austin, TX|Dec 08#1"
+    },
+    "ace16725a960": {
+      "company": "Samsung Research America Internship",
+      "role": "Computational Designer, 3D Specialist Intern",
+      "location": "San Francisco, CA",
+      "term": "Dec 08",
+      "apply_url": "https://go.vansh.nyc/1V7?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18578,
+      "chat_id": 7582459199,
+      "seq": 15447,
+      "identity": "https://go.vansh.nyc/1V7?s=y|Samsung Research America Internship|Computational Designer, 3D Specialist Intern|San Francisco, CA|Dec 08#1"
+    },
+    "d0dacf671c76": {
+      "company": "Samsung Research America Internship",
+      "role": "Computational Designer Intern",
+      "location": "San Francisco, CA",
+      "term": "Dec 08",
+      "apply_url": "https://go.vansh.nyc/1V8?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18579,
+      "chat_id": 7582459199,
+      "seq": 15448,
+      "identity": "https://go.vansh.nyc/1V8?s=y|Samsung Research America Internship|Computational Designer Intern|San Francisco, CA|Dec 08#1"
+    },
+    "c28528c4db93": {
+      "company": "Kensington",
+      "role": "FPGA Digital Design Engineering Intern",
+      "location": "Toronto, Canada",
+      "term": "Oct 02",
+      "apply_url": "https://go.vansh.nyc/1V9?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18580,
+      "chat_id": 7582459199,
+      "seq": 15449,
+      "identity": "https://go.vansh.nyc/1V9?s=y|Kensington|FPGA Digital Design Engineering Intern|Toronto, Canada|Oct 02#1"
+    },
+    "dd4f6fe82d90": {
+      "company": "DLH Corporation",
+      "role": "AI & Technology Support Intern",
+      "location": "Remote United States",
+      "term": "Dec 04",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18581,
+      "chat_id": 7582459199,
+      "seq": 15450,
+      "identity": "NOURL|DLH Corporation|AI & Technology Support Intern|Remote United States|Dec 04#1"
     }
   },
   "applied": {
@@ -184683,10 +184743,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15445,
+  "seq": 15450,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-08T20:10:25Z",
+    "last_ok_run": "2026-12-08T20:15:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
