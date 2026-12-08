@@ -183656,6 +183656,18 @@
       "chat_id": 7582459199,
       "seq": 15329,
       "identity": "https://go.vansh.nyc/1UN?s=y|Ally Financial|Technology Intern, Software Engineering|Detroit, MI Charlotte, NC|Dec 06#1"
+    },
+    "c1db394289a1": {
+      "company": "Samsung Semiconductor",
+      "role": "Intern, Generative AI Software Engineer",
+      "location": "San Jose, California, United States",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/greenhouse-samsungsemiconductor-8227801003?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 18420,
+      "chat_id": 7582459199,
+      "seq": 15338,
+      "identity": "https://zapply.jobs/l/d/greenhouse-samsungsemiconductor-8227801003?s=gh-internships-2027|Samsung Semiconductor|Intern, Generative AI Software Engineer|San Jose, California, United States|Summer 2027#1"
     }
   },
   "applied": {
@@ -184023,10 +184035,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15337,
+  "seq": 15338,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-08T05:50:29Z",
+    "last_ok_run": "2026-12-08T05:55:17Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
