@@ -104992,9 +104992,9 @@
       "term": "Sep 22",
       "apply_url": "https://go.vansh.nyc/JZ?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9408,
+      "message_id": 18573,
       "chat_id": 7582459199,
-      "seq": 8192,
+      "seq": 15442,
       "identity": "https://go.vansh.nyc/JZ?s=y|Insulet Corporation|DevOps Engineer Intern \ud83d\udec2|San Diego, CA|Sep 22#1"
     },
     "cda77034d866": {
@@ -184280,6 +184280,42 @@
       "chat_id": 7582459199,
       "seq": 15441,
       "identity": "https://zapply.jobs/l/d/greenhouse-samsungsemiconductor-8227801003?s=gh-internships-2027|Samsung Semiconductor|Intern, Generative AI Software Engineer|San Diego, California, United...|Summer 2027#1"
+    },
+    "c4ca1b9f0a44": {
+      "company": "Twitch Interactive, Inc.",
+      "role": "Software Engineering Intern",
+      "location": "San Francisco, CA",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/amazon-3422b589-c094-4ab1-9f4d-e1ab6f2b5722?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 18574,
+      "chat_id": 7582459199,
+      "seq": 15443,
+      "identity": "https://zapply.jobs/l/d/amazon-3422b589-c094-4ab1-9f4d-e1ab6f2b5722?s=gh-internships-2027|Twitch Interactive, Inc.|Software Engineering Intern|San Francisco, CA|Summer 2027#1"
+    },
+    "0e5d9a711807": {
+      "company": "Twitch Interactive, Inc.",
+      "role": "Software Engineering Intern",
+      "location": "San Francisco, CA",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/amazon-ae5caf46-d38c-49bb-afd4-52d2ea48c2f1?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 18575,
+      "chat_id": 7582459199,
+      "seq": 15444,
+      "identity": "https://zapply.jobs/l/d/amazon-ae5caf46-d38c-49bb-afd4-52d2ea48c2f1?s=gh-internships-2027|Twitch Interactive, Inc.|Software Engineering Intern|San Francisco, CA|Summer 2027#1"
+    },
+    "c1aa150c1dc0": {
+      "company": "Twitch Interactive, Inc.",
+      "role": "Software Engineering Intern",
+      "location": "San Francisco, CA",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/amazon-6c1588cf-65e7-4cbd-88b5-826cdaf88fa5?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 18576,
+      "chat_id": 7582459199,
+      "seq": 15445,
+      "identity": "https://zapply.jobs/l/d/amazon-6c1588cf-65e7-4cbd-88b5-826cdaf88fa5?s=gh-internships-2027|Twitch Interactive, Inc.|Software Engineering Intern|San Francisco, CA|Summer 2027#1"
     }
   },
   "applied": {
@@ -184647,10 +184683,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15441,
+  "seq": 15445,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-08T20:05:28Z",
+    "last_ok_run": "2026-12-08T20:10:25Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
