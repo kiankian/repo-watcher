@@ -103348,9 +103348,9 @@
       "term": "Oct 06",
       "apply_url": "https://go.vansh.nyc/Ha?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9253,
+      "message_id": 18335,
       "chat_id": 7582459199,
-      "seq": 8055,
+      "seq": 15276,
       "identity": "https://go.vansh.nyc/Ha?s=y|Tenstorrent|AI Software Intern, Cloud, Infrastructure & Data Centre Deployment|Toronto, Canada|Oct 06#1"
     },
     "f1d3497f2189": {
@@ -103360,9 +103360,9 @@
       "term": "Oct 06",
       "apply_url": "https://go.vansh.nyc/Fx?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9254,
+      "message_id": 18337,
       "chat_id": 7582459199,
-      "seq": 8056,
+      "seq": 15277,
       "identity": "https://go.vansh.nyc/Fx?s=y|Tenstorrent|Hardware Intern, AI HW & System on a Chip|Toronto, Canada Ottawa, Canada|Oct 06#1"
     },
     "14cfc9b44b35": {
@@ -103384,9 +103384,9 @@
       "term": "Oct 06",
       "apply_url": "https://go.vansh.nyc/FC?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9256,
+      "message_id": 18338,
       "chat_id": 7582459199,
-      "seq": 8058,
+      "seq": 15278,
       "identity": "https://go.vansh.nyc/FC?s=y|Pure Storage|Software Engineer Intern|Santa Clara, CA|Oct 06#1"
     },
     "a5bb59284378": {
@@ -103396,9 +103396,9 @@
       "term": "Oct 06",
       "apply_url": "https://go.vansh.nyc/FQ?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9257,
+      "message_id": 18339,
       "chat_id": 7582459199,
-      "seq": 8059,
+      "seq": 15279,
       "identity": "https://go.vansh.nyc/FQ?s=y|Nissan|Systems Engineer Intern|Canton, MS|Oct 06#1"
     },
     "4d6925d03e39": {
@@ -103432,9 +103432,9 @@
       "term": "Oct 06",
       "apply_url": "https://go.vansh.nyc/FA?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9260,
+      "message_id": 18340,
       "chat_id": 7582459199,
-      "seq": 8062,
+      "seq": 15280,
       "identity": "https://go.vansh.nyc/FA?s=y|Keysight Technologies|Software Development Engineer Intern, 6G Digital Twin and Visualization Platform|Santa Rosa, CA|Oct 06#1"
     },
     "e5a69892bc0d": {
@@ -103456,9 +103456,9 @@
       "term": "Oct 06",
       "apply_url": "https://go.vansh.nyc/FM?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9262,
+      "message_id": 18341,
       "chat_id": 7582459199,
-      "seq": 8064,
+      "seq": 15281,
       "identity": "https://go.vansh.nyc/FM?s=y|Hewlett Packard Enterprise|ASIC Design Engineer Intern|Sunnyvale, CA|Oct 06#1"
     },
     "afd95c7e6c96": {
@@ -183200,6 +183200,30 @@
       "chat_id": 7582459199,
       "seq": 15273,
       "identity": "NOURL|Lucid Motors|AI & Data Intern, Applied AI/Machine Learning|Newark, CA|Nov 19#1"
+    },
+    "353aa713dea3": {
+      "company": "MerQube",
+      "role": "Financial Engineering Intern",
+      "location": "New York, NY",
+      "term": "Dec 07",
+      "apply_url": "https://go.vansh.nyc/1Ur?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18333,
+      "chat_id": 7582459199,
+      "seq": 15274,
+      "identity": "https://go.vansh.nyc/1Ur?s=y|MerQube|Financial Engineering Intern|New York, NY|Dec 07#1"
+    },
+    "58ff014f1154": {
+      "company": "Marvell",
+      "role": "RTL Design Intern",
+      "location": "Santa Clara, CA",
+      "term": "Dec 06",
+      "apply_url": "https://go.vansh.nyc/1Uq?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18334,
+      "chat_id": 7582459199,
+      "seq": 15275,
+      "identity": "https://go.vansh.nyc/1Uq?s=y|Marvell|RTL Design Intern|Santa Clara, CA|Dec 06#1"
     }
   },
   "applied": {
@@ -183567,10 +183591,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15273,
+  "seq": 15281,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-08T00:10:20Z",
+    "last_ok_run": "2026-12-08T00:15:33Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -183578,8 +183602,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-07T23:45:31Z",
-      "duplicate-hash": "2026-12-07T23:45:22Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-08T00:15:31Z",
+      "duplicate-hash": "2026-12-08T00:15:22Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-07T23:55:15Z"
     }
   }
