@@ -183848,6 +183848,18 @@
       "chat_id": 7582459199,
       "seq": 15374,
       "identity": "NOURL|TikTok|Software Engineer Intern, TikTok-Social-Friending|San Jose, CA|Aug 04#1"
+    },
+    "625366927f4b": {
+      "company": "HPE (University)",
+      "role": "Systems Engineering Intern",
+      "location": "Houston, Texas, United States...",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-hpe-jobsathpe-1213649?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 18467,
+      "chat_id": 7582459199,
+      "seq": 15375,
+      "identity": "https://zapply.jobs/l/d/workday-hpe-jobsathpe-1213649?s=gh-internships-2027|HPE (University)|Systems Engineering Intern|Houston, Texas, United States...|Summer 2027#1"
     }
   },
   "applied": {
@@ -184215,10 +184227,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15374,
+  "seq": 15375,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-08T08:10:37Z",
+    "last_ok_run": "2026-12-08T08:15:19Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
