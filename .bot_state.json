@@ -103684,9 +103684,9 @@
       "term": "Oct 05",
       "apply_url": "https://go.vansh.nyc/EO?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9281,
+      "message_id": 18388,
       "chat_id": 7582459199,
-      "seq": 8083,
+      "seq": 15317,
       "identity": "https://go.vansh.nyc/EO?s=y|Ernst & Young|Tax Intern, Other Tax, Americas Tax Technology Group|**4 locations**Nashville, TN Dallas, TX Chicago, IL Atlanta, GA|Oct 05#1"
     },
     "f983b1bac9bc": {
@@ -103708,9 +103708,9 @@
       "term": "Oct 05",
       "apply_url": "https://go.vansh.nyc/EY?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9283,
+      "message_id": 18390,
       "chat_id": 7582459199,
-      "seq": 8085,
+      "seq": 15318,
       "identity": "https://go.vansh.nyc/EY?s=y|CAE|Data Specialist Intern|Montreal, Canada|Oct 05#1"
     },
     "e17325c690f6": {
@@ -183536,6 +183536,42 @@
       "chat_id": 7582459199,
       "seq": 15313,
       "identity": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665?utm_source=Simplify&ref=Simplify|Smartsheet|Software Engineer Intern - Find Team|Bellevue, WA|Summer 2026#1"
+    },
+    "f4771aa99b48": {
+      "company": "Smartsheet Job Ads",
+      "role": "Software Engineer Intern, Find Team",
+      "location": "Bellevue, WA",
+      "term": "Dec 07",
+      "apply_url": "https://go.vansh.nyc/1UE?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18385,
+      "chat_id": 7582459199,
+      "seq": 15314,
+      "identity": "https://go.vansh.nyc/1UE?s=y|Smartsheet Job Ads|Software Engineer Intern, Find Team|Bellevue, WA|Dec 07#1"
+    },
+    "eb0816b4ea8f": {
+      "company": "Smartsheet Job Ads",
+      "role": "Software Engineering Intern, Vsactual",
+      "location": "Bellevue, WA",
+      "term": "Dec 07",
+      "apply_url": "https://go.vansh.nyc/1UF?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18386,
+      "chat_id": 7582459199,
+      "seq": 15315,
+      "identity": "https://go.vansh.nyc/1UF?s=y|Smartsheet Job Ads|Software Engineering Intern, Vsactual|Bellevue, WA|Dec 07#1"
+    },
+    "1bb779ee0052": {
+      "company": "Bristol Myers Squibb",
+      "role": "Agentic AI & Enterprise Workflow Automation Intern",
+      "location": "Remote United States Princeton, NJ",
+      "term": "Dec 06",
+      "apply_url": "https://go.vansh.nyc/1UG?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18387,
+      "chat_id": 7582459199,
+      "seq": 15316,
+      "identity": "https://go.vansh.nyc/1UG?s=y|Bristol Myers Squibb|Agentic AI & Enterprise Workflow Automation Intern|Remote United States Princeton, NJ|Dec 06#1"
     }
   },
   "applied": {
@@ -183903,10 +183939,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15313,
+  "seq": 15318,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-08T03:10:20Z",
+    "last_ok_run": "2026-12-08T03:15:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -183914,8 +183950,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-08T02:15:23Z",
-      "duplicate-hash": "2026-12-08T02:15:21Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-08T03:15:27Z",
+      "duplicate-hash": "2026-12-08T03:15:24Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-08T03:10:19Z"
     }
   }
