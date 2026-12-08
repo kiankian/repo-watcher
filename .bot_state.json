@@ -104920,9 +104920,9 @@
       "term": "Sep 23",
       "apply_url": "https://go.vansh.nyc/Jp?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9402,
+      "message_id": 18565,
       "chat_id": 7582459199,
-      "seq": 8186,
+      "seq": 15437,
       "identity": "https://go.vansh.nyc/Jp?s=y|Qumulo|Software Development Engineer Intern|Seattle, WA|Sep 23#1"
     },
     "696c7bee7c8d": {
@@ -104932,9 +104932,9 @@
       "term": "Sep 23",
       "apply_url": "https://go.vansh.nyc/Jq?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9403,
+      "message_id": 18567,
       "chat_id": 7582459199,
-      "seq": 8187,
+      "seq": 15438,
       "identity": "https://go.vansh.nyc/Jq?s=y|Qualcomm|Firmware Development Intern, PAL|Markham, Canada|Sep 23#1"
     },
     "5ec7d878b35e": {
@@ -104956,9 +104956,9 @@
       "term": "Sep 23",
       "apply_url": "https://go.vansh.nyc/Jw?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9405,
+      "message_id": 18568,
       "chat_id": 7582459199,
-      "seq": 8189,
+      "seq": 15439,
       "identity": "https://go.vansh.nyc/Jw?s=y|Astranis|FPGA Intern|San Francisco, CA|Sep 23#1"
     },
     "211b76ee3df7": {
@@ -104968,9 +104968,9 @@
       "term": "Sep 22",
       "apply_url": "https://go.vansh.nyc/Jg?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9406,
+      "message_id": 18569,
       "chat_id": 7582459199,
-      "seq": 8190,
+      "seq": 15440,
       "identity": "https://go.vansh.nyc/Jg?s=y|Two Sigma|Hardware Engineering Intern|New York, NY|Sep 22#1"
     },
     "6caf62da3b3e": {
@@ -184244,6 +184244,30 @@
       "chat_id": 7582459199,
       "seq": 15434,
       "identity": "https://zapply.jobs/l/d/eightfold-eaton-687240717184?s=gh-internships-2027|Eaton|Manufacturing Quality Engineer Co-op|Rumford, Rhode Island, USA, 02916|Summer 2027#1"
+    },
+    "58823892fb93": {
+      "company": "Smartsheet Job Ads",
+      "role": "Software Engineering Intern, Knowledge Graph",
+      "location": "Bellevue, WA",
+      "term": "Dec 08",
+      "apply_url": "https://go.vansh.nyc/1V5?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18563,
+      "chat_id": 7582459199,
+      "seq": 15435,
+      "identity": "https://go.vansh.nyc/1V5?s=y|Smartsheet Job Ads|Software Engineering Intern, Knowledge Graph|Bellevue, WA|Dec 08#1"
+    },
+    "1e5e34bc1f8e": {
+      "company": "Lucid Motors",
+      "role": "IT AI Engineering Intern",
+      "location": "Newark, CA",
+      "term": "Dec 08",
+      "apply_url": "https://go.vansh.nyc/1V4?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18564,
+      "chat_id": 7582459199,
+      "seq": 15436,
+      "identity": "https://go.vansh.nyc/1V4?s=y|Lucid Motors|IT AI Engineering Intern|Newark, CA|Dec 08#1"
     }
   },
   "applied": {
@@ -184611,10 +184635,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15434,
+  "seq": 15440,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-08T19:40:21Z",
+    "last_ok_run": "2026-12-08T19:45:30Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -184622,8 +184646,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-08T18:45:22Z",
-      "duplicate-hash": "2026-12-08T18:45:20Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-08T19:45:28Z",
+      "duplicate-hash": "2026-12-08T19:45:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-08T19:25:18Z"
     }
   }
