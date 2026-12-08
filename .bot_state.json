@@ -103732,9 +103732,9 @@
       "term": "Oct 05",
       "apply_url": "https://go.vansh.nyc/F1?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9285,
+      "message_id": 18398,
       "chat_id": 7582459199,
-      "seq": 8087,
+      "seq": 15324,
       "identity": "https://go.vansh.nyc/F1?s=y|CAE|Full Stack Developer Intern, Training Center Operations Experience|Montreal, Canada|Oct 05#1"
     },
     "d7f4d194dae4": {
@@ -103756,9 +103756,9 @@
       "term": "Oct 05",
       "apply_url": "https://go.vansh.nyc/ES?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9287,
+      "message_id": 18400,
       "chat_id": 7582459199,
-      "seq": 8089,
+      "seq": 15325,
       "identity": "https://go.vansh.nyc/ES?s=y|Bobyard|Computer Vision Research Engineer Intern|San Francisco, CA|Oct 05#1"
     },
     "587b801d95d5": {
@@ -103768,9 +103768,9 @@
       "term": "Oct 05",
       "apply_url": "https://go.vansh.nyc/Fb?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9288,
+      "message_id": 18401,
       "chat_id": 7582459199,
-      "seq": 8090,
+      "seq": 15326,
       "identity": "https://go.vansh.nyc/Fb?s=y|Astera Labs|Advanced Design Verification Engineer Intern|San Jose, CA|Oct 05#1"
     },
     "9366f2d023d4": {
@@ -103780,9 +103780,9 @@
       "term": "Oct 05",
       "apply_url": "https://go.vansh.nyc/Fc?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9289,
+      "message_id": 18402,
       "chat_id": 7582459199,
-      "seq": 8091,
+      "seq": 15327,
       "identity": "https://go.vansh.nyc/Fc?s=y|Astera Labs|Applied AI Intern, Non-Silicon|San Jose, CA|Oct 05#1"
     },
     "5f4222e29af3": {
@@ -183572,6 +183572,66 @@
       "chat_id": 7582459199,
       "seq": 15316,
       "identity": "https://go.vansh.nyc/1UG?s=y|Bristol Myers Squibb|Agentic AI & Enterprise Workflow Automation Intern|Remote United States Princeton, NJ|Dec 06#1"
+    },
+    "89356e994867": {
+      "company": "ViaSat",
+      "role": "Cybersecurity Software Engineer Intern",
+      "location": "Carlsbad, CA",
+      "term": "Dec 07",
+      "apply_url": "https://go.vansh.nyc/1UL?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18393,
+      "chat_id": 7582459199,
+      "seq": 15319,
+      "identity": "https://go.vansh.nyc/1UL?s=y|ViaSat|Cybersecurity Software Engineer Intern|Carlsbad, CA|Dec 07#1"
+    },
+    "552ea79f91bf": {
+      "company": "Northrop Grumman",
+      "role": "AI and Data Analyst Intern",
+      "location": "Falls Church, VA",
+      "term": "Dec 06",
+      "apply_url": "https://go.vansh.nyc/1UI?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18394,
+      "chat_id": 7582459199,
+      "seq": 15320,
+      "identity": "https://go.vansh.nyc/1UI?s=y|Northrop Grumman|AI and Data Analyst Intern|Falls Church, VA|Dec 06#1"
+    },
+    "4cfcb7095799": {
+      "company": "Cooper Standard",
+      "role": "AI & Digital Tools Intern, Fluids Product Development",
+      "location": "Northville, MI",
+      "term": "Dec 06",
+      "apply_url": "https://go.vansh.nyc/1UH?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18395,
+      "chat_id": 7582459199,
+      "seq": 15321,
+      "identity": "https://go.vansh.nyc/1UH?s=y|Cooper Standard|AI & Digital Tools Intern, Fluids Product Development|Northville, MI|Dec 06#1"
+    },
+    "4503fbbfed22": {
+      "company": "AeroVironment",
+      "role": "Data Analytics and GenAI Intern",
+      "location": "Albuquerque, NM",
+      "term": "Dec 06",
+      "apply_url": "https://go.vansh.nyc/1UJ?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18396,
+      "chat_id": 7582459199,
+      "seq": 15322,
+      "identity": "https://go.vansh.nyc/1UJ?s=y|AeroVironment|Data Analytics and GenAI Intern|Albuquerque, NM|Dec 06#1"
+    },
+    "cd2e5d6cba99": {
+      "company": "AeroVironment",
+      "role": "Data Analytics and Generative AI Intern",
+      "location": "Simi Valley, CA",
+      "term": "Dec 06",
+      "apply_url": "https://go.vansh.nyc/1UK?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18397,
+      "chat_id": 7582459199,
+      "seq": 15323,
+      "identity": "https://go.vansh.nyc/1UK?s=y|AeroVironment|Data Analytics and Generative AI Intern|Simi Valley, CA|Dec 06#1"
     }
   },
   "applied": {
@@ -183939,10 +183999,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15318,
+  "seq": 15327,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-08T04:00:27Z",
+    "last_ok_run": "2026-12-08T04:05:30Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -183950,8 +184010,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-08T03:15:27Z",
-      "duplicate-hash": "2026-12-08T03:15:24Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-08T04:05:28Z",
+      "duplicate-hash": "2026-12-08T04:05:22Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-08T03:40:19Z"
     }
   }
