@@ -106468,9 +106468,9 @@
       "term": "Sep 02",
       "apply_url": "https://go.vansh.nyc/M0?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9556,
+      "message_id": 18849,
       "chat_id": 7582459199,
-      "seq": 8315,
+      "seq": 15643,
       "identity": "https://go.vansh.nyc/M0?s=y|Universal Health Services|Software Engineer Intern, Data Analytics|King of Prussia, PA|Sep 02#1"
     },
     "01e2db6cbf12": {
@@ -185948,6 +185948,66 @@
       "chat_id": 7582459199,
       "seq": 15640,
       "identity": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00356311?s=gh-internships-2027|ASML|Internship - DevOps AI Engineer|Wilton, CT, USA|Summer 2027#1"
+    },
+    "ac7bc9062a26": {
+      "company": "Bayesian Health",
+      "role": "Data Science Intern",
+      "location": "Remote United States",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1W6?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18847,
+      "chat_id": 7582459199,
+      "seq": 15641,
+      "identity": "https://go.vansh.nyc/1W6?s=y|Bayesian Health|Data Science Intern|Remote United States|Dec 09#1"
+    },
+    "36a491aab6d8": {
+      "company": "Johns Hopkins Applied Physics Laboratory",
+      "role": "Security Analyst Intern",
+      "location": "Laurel, MD",
+      "term": "Dec 08",
+      "apply_url": "https://go.vansh.nyc/1W5?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18848,
+      "chat_id": 7582459199,
+      "seq": 15642,
+      "identity": "https://go.vansh.nyc/1W5?s=y|Johns Hopkins Applied Physics Laboratory|Security Analyst Intern|Laurel, MD|Dec 08#1"
+    },
+    "3fbb5766a6ea": {
+      "company": "Absci",
+      "role": "AI Research Intern, Antibody Design",
+      "location": "New York, NY",
+      "term": "Dec 08",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18851,
+      "chat_id": 7582459199,
+      "seq": 15644,
+      "identity": "NOURL|Absci|AI Research Intern, Antibody Design|New York, NY|Dec 08#1"
+    },
+    "cf48625fb760": {
+      "company": "Impulse Space",
+      "role": "Digital Design Engineering Intern, FPGA/ASIC",
+      "location": "Redondo Beach, CA",
+      "term": "Nov 16",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18852,
+      "chat_id": 7582459199,
+      "seq": 15645,
+      "identity": "NOURL|Impulse Space|Digital Design Engineering Intern, FPGA/ASIC|Redondo Beach, CA|Nov 16#1"
+    },
+    "a921b1db3871": {
+      "company": "Decagon",
+      "role": "Engineering Intern",
+      "location": "San Francisco, CA",
+      "term": "Sep 16",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18853,
+      "chat_id": 7582459199,
+      "seq": 15646,
+      "identity": "NOURL|Decagon|Engineering Intern|San Francisco, CA|Sep 16#1"
     }
   },
   "applied": {
@@ -186315,10 +186375,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15640,
+  "seq": 15646,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-09T18:40:21Z",
+    "last_ok_run": "2026-12-09T18:45:33Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -186326,8 +186386,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-09T18:15:26Z",
-      "duplicate-hash": "2026-12-09T18:15:24Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-09T18:45:31Z",
+      "duplicate-hash": "2026-12-09T18:45:24Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-09T18:35:19Z"
     }
   }
