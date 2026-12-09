@@ -105952,9 +105952,9 @@
       "term": "Sep 10",
       "apply_url": "https://go.vansh.nyc/MO?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9513,
+      "message_id": 18738,
       "chat_id": 7582459199,
-      "seq": 8272,
+      "seq": 15585,
       "identity": "https://go.vansh.nyc/MO?s=y|Garmin|Software Engineer Intern|Tulsa, OK|Sep 10#1"
     },
     "8913926dc383": {
@@ -185480,6 +185480,42 @@
       "chat_id": 7582459199,
       "seq": 15583,
       "identity": "NOURL|Ricoh|Software Engineer Intern, Graphic Communications|Boulder, CO|Oct 18#1"
+    },
+    "86bd98160941": {
+      "company": "Impulse Space",
+      "role": "Information Security Intern",
+      "location": "Redondo Beach, CA",
+      "term": "Nov 23",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18739,
+      "chat_id": 7582459199,
+      "seq": 15586,
+      "identity": "NOURL|Impulse Space|Information Security Intern|Redondo Beach, CA|Nov 23#1"
+    },
+    "f862341a198c": {
+      "company": "Patreon",
+      "role": "Software Engineering Intern",
+      "location": "New York, NY",
+      "term": "Oct 30",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18740,
+      "chat_id": 7582459199,
+      "seq": 15587,
+      "identity": "NOURL|Patreon|Software Engineering Intern|New York, NY|Oct 30#1"
+    },
+    "3535169b18e6": {
+      "company": "Patreon",
+      "role": "Software Engineer Intern",
+      "location": "SF NYC",
+      "term": "Oct 19",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18741,
+      "chat_id": 7582459199,
+      "seq": 15588,
+      "identity": "NOURL|Patreon|Software Engineer Intern|SF NYC|Oct 19#1"
     }
   },
   "applied": {
@@ -185847,10 +185883,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15584,
+  "seq": 15588,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-09T01:10:26Z",
+    "last_ok_run": "2026-12-09T01:15:24Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -185858,7 +185894,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-09T00:40:29Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-09T01:15:22Z",
       "duplicate-hash": "2026-12-09T01:10:24Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-09T00:55:20Z"
     }
