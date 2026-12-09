@@ -106216,9 +106216,9 @@
       "term": "Sep 08",
       "apply_url": "https://go.vansh.nyc/Mw?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9535,
+      "message_id": 18809,
       "chat_id": 7582459199,
-      "seq": 8294,
+      "seq": 15616,
       "identity": "https://go.vansh.nyc/Mw?s=y|Coinbase|Software Engineer Intern|San Francisco, CA|Sep 08#1"
     },
     "f048b011a95f": {
@@ -185708,6 +185708,30 @@
       "chat_id": 7582459199,
       "seq": 15613,
       "identity": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958702002?utm_source=Simplify&ref=Simplify|iCapital Network|Post-Investments Technology Intern|NYC|Summer 2026#1"
+    },
+    "43685541eff6": {
+      "company": "Schneider Electric",
+      "role": "Firmware/Software Engineer Intern",
+      "location": "Cedar Rapids, IA",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1VR?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18807,
+      "chat_id": 7582459199,
+      "seq": 15614,
+      "identity": "https://go.vansh.nyc/1VR?s=y|Schneider Electric|Firmware/Software Engineer Intern|Cedar Rapids, IA|Dec 09#1"
+    },
+    "45d848e5db09": {
+      "company": "iCapital Network",
+      "role": "Post-Investments Technology Intern",
+      "location": "New York, NY",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1VQ?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18808,
+      "chat_id": 7582459199,
+      "seq": 15615,
+      "identity": "https://go.vansh.nyc/1VQ?s=y|iCapital Network|Post-Investments Technology Intern|New York, NY|Dec 09#1"
     }
   },
   "applied": {
@@ -186075,10 +186099,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15613,
+  "seq": 15616,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-09T15:40:21Z",
+    "last_ok_run": "2026-12-09T15:45:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -186086,9 +186110,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-09T14:40:25Z",
-      "duplicate-hash": "2026-12-09T14:40:23Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-09T15:10:21Z"
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-09T15:45:24Z",
+      "duplicate-hash": "2026-12-09T15:45:23Z",
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-09T15:45:26Z"
     }
   }
 }
