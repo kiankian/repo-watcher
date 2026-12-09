@@ -186008,6 +186008,18 @@
       "chat_id": 7582459199,
       "seq": 15646,
       "identity": "NOURL|Decagon|Engineering Intern|San Francisco, CA|Sep 16#1"
+    },
+    "a8194fdfa0d3": {
+      "company": "Vertiv",
+      "role": "Test Engineering Intern (Summer 2027)",
+      "location": "Huntsville, AL, United States",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/oracle-vertiv-20283408?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 18856,
+      "chat_id": 7582459199,
+      "seq": 15647,
+      "identity": "https://zapply.jobs/l/d/oracle-vertiv-20283408?s=gh-internships-2027|Vertiv|Test Engineering Intern (Summer 2027)|Huntsville, AL, United States|Summer 2027#1"
     }
   },
   "applied": {
@@ -186375,10 +186387,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15646,
+  "seq": 15647,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-09T19:35:20Z",
+    "last_ok_run": "2026-12-09T19:40:24Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -186388,7 +186400,7 @@
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-09T18:45:31Z",
       "duplicate-hash": "2026-12-09T18:45:24Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-09T19:05:21Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-09T19:40:23Z"
     }
   }
 }
