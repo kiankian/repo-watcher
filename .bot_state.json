@@ -186392,6 +186392,66 @@
       "chat_id": 7582459199,
       "seq": 15686,
       "identity": "https://go.vansh.nyc/1Wf?s=y|iCapital Network|AI Intern|New York, NY|Dec 09#1"
+    },
+    "94b4b75223c6": {
+      "company": "Roche",
+      "role": "RDS Sequencing Network Intern - Sequencing Software Chapter",
+      "location": "Santa Clara, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---RDS-Sequencing-Network---Sequencing-Software-Chapter_202611-129253?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 18918,
+      "chat_id": 7582459199,
+      "seq": 15693,
+      "identity": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---RDS-Sequencing-Network---Sequencing-Software-Chapter_202611-129253?utm_source=Simplify&ref=Simplify|Roche|RDS Sequencing Network Intern - Sequencing Software Chapter|Santa Clara, CA|Summer 2026#1"
+    },
+    "a259ff537f52": {
+      "company": "OCLC",
+      "role": "Software Engineer Intern",
+      "location": "Dublin, OH",
+      "term": "Summer 2026",
+      "apply_url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003983?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 18919,
+      "chat_id": 7582459199,
+      "seq": 15694,
+      "identity": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003983?utm_source=Simplify&ref=Simplify|OCLC|Software Engineer Intern|Dublin, OH|Summer 2026#1"
+    },
+    "a7886ccef44b": {
+      "company": "Goaly",
+      "role": "Applied AI Engineer Intern",
+      "location": "Palo Alto, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db/application?embed=true&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 18920,
+      "chat_id": 7582459199,
+      "seq": 15695,
+      "identity": "https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db/application?embed=true&utm_source=Simplify&ref=Simplify|Goaly|Applied AI Engineer Intern|Palo Alto, CA|Summer 2026#1"
+    },
+    "137eaca0e612": {
+      "company": "Booz Allen",
+      "role": "Software Developer Intern \ud83c\udf93",
+      "location": "McLean, VA",
+      "term": "Summer 2026",
+      "apply_url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern---McLean--VA_R0255033?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 18921,
+      "chat_id": 7582459199,
+      "seq": 15696,
+      "identity": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern---McLean--VA_R0255033?utm_source=Simplify&ref=Simplify|Booz Allen|Software Developer Intern \ud83c\udf93|McLean, VA|Summer 2026#1"
+    },
+    "5de3e3c456ca": {
+      "company": "Baxter International",
+      "role": "Digital Applications SW-Systems Intern",
+      "location": "Raleigh, NC",
+      "term": "Summer 2026",
+      "apply_url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--Digital-Applications-SW-Systems_JR-214575-1?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 18922,
+      "chat_id": 7582459199,
+      "seq": 15697,
+      "identity": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--Digital-Applications-SW-Systems_JR-214575-1?utm_source=Simplify&ref=Simplify|Baxter International|Digital Applications SW-Systems Intern|Raleigh, NC|Summer 2026#1"
     }
   },
   "applied": {
@@ -186759,10 +186819,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15692,
+  "seq": 15697,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-09T23:30:21Z",
+    "last_ok_run": "2026-12-09T23:35:25Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -186772,7 +186832,7 @@
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-09T22:45:30Z",
       "duplicate-hash": "2026-12-09T22:45:24Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-09T23:00:26Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-09T23:35:24Z"
     }
   }
 }
