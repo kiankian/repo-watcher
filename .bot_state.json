@@ -185852,6 +185852,42 @@
       "chat_id": 7582459199,
       "seq": 15629,
       "identity": "https://zapply.jobs/l/d/workday-plexus-plexus-careers-R040377?s=gh-internships-2027|Plexus|Intern - Process Quality Engineer (Summer 2027)|Neenah, WI|Summer 2027#1"
+    },
+    "a9eaa19eb556": {
+      "company": "Zotec Partners",
+      "role": "Information Security Intern",
+      "location": "Carmel, IN",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1W2?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18834,
+      "chat_id": 7582459199,
+      "seq": 15632,
+      "identity": "https://go.vansh.nyc/1W2?s=y|Zotec Partners|Information Security Intern|Carmel, IN|Dec 09#1"
+    },
+    "b8bfed31229a": {
+      "company": "Forward Networks",
+      "role": "AI Engineering Intern",
+      "location": "Santa Clara, CA",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1W0?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18835,
+      "chat_id": 7582459199,
+      "seq": 15633,
+      "identity": "https://go.vansh.nyc/1W0?s=y|Forward Networks|AI Engineering Intern|Santa Clara, CA|Dec 09#1"
+    },
+    "63e34f7be665": {
+      "company": "Forward Networks",
+      "role": "Software Engineer Intern, Java Apps Team",
+      "location": "Santa Clara, CA",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1W1?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18836,
+      "chat_id": 7582459199,
+      "seq": 15634,
+      "identity": "https://go.vansh.nyc/1W1?s=y|Forward Networks|Software Engineer Intern, Java Apps Team|Santa Clara, CA|Dec 09#1"
     }
   },
   "applied": {
@@ -186219,10 +186255,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15631,
+  "seq": 15634,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-09T17:40:25Z",
+    "last_ok_run": "2026-12-09T17:45:22Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
