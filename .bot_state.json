@@ -106348,9 +106348,9 @@
       "term": "Sep 04",
       "apply_url": "https://go.vansh.nyc/Mi?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9546,
+      "message_id": 18827,
       "chat_id": 7582459199,
-      "seq": 8305,
+      "seq": 15628,
       "identity": "https://go.vansh.nyc/Mi?s=y|Solidigm|Software Development & Firmware Engineering Intern|Rancho Cordova, CA Longmont, CO Sacramento, CA|Sep 04#1"
     },
     "d99e73347a09": {
@@ -185816,6 +185816,30 @@
       "chat_id": 7582459199,
       "seq": 15625,
       "identity": "NOURL|Infleqtion|Quantum Software Intern|Chicago, IL|Oct 28#1"
+    },
+    "8169ea4be742": {
+      "company": "Octaura",
+      "role": "Security Engineering Intern",
+      "location": "New York, NY",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1VZ?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18825,
+      "chat_id": 7582459199,
+      "seq": 15626,
+      "identity": "https://go.vansh.nyc/1VZ?s=y|Octaura|Security Engineering Intern|New York, NY|Dec 09#1"
+    },
+    "e99f24817d52": {
+      "company": "QTS",
+      "role": "Software Product Development Intern",
+      "location": "Ashburn, VA",
+      "term": "Dec 08",
+      "apply_url": "https://go.vansh.nyc/1VY?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18826,
+      "chat_id": 7582459199,
+      "seq": 15627,
+      "identity": "https://go.vansh.nyc/1VY?s=y|QTS|Software Product Development Intern|Ashburn, VA|Dec 08#1"
     }
   },
   "applied": {
@@ -186183,10 +186207,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15625,
+  "seq": 15628,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-09T17:10:21Z",
+    "last_ok_run": "2026-12-09T17:15:23Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -186195,7 +186219,7 @@
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-09T16:45:24Z",
-      "duplicate-hash": "2026-12-09T15:45:23Z",
+      "duplicate-hash": "2026-12-09T17:15:22Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-09T16:50:23Z"
     }
   }
