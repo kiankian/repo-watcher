@@ -105652,9 +105652,9 @@
       "term": "Sep 14",
       "apply_url": "https://go.vansh.nyc/In?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9488,
+      "message_id": 18721,
       "chat_id": 7582459199,
-      "seq": 8247,
+      "seq": 15571,
       "identity": "https://go.vansh.nyc/In?s=y|Dell Technologies|Hardware Engineering Intern, Infrastructure Solutions Group|Round Rock, TX Hopkinton, MA|Sep 14#1"
     },
     "060ba370ebe2": {
@@ -105664,9 +105664,9 @@
       "term": "Sep 14",
       "apply_url": "https://go.vansh.nyc/Io?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9489,
+      "message_id": 18722,
       "chat_id": 7582459199,
-      "seq": 8248,
+      "seq": 15572,
       "identity": "https://go.vansh.nyc/Io?s=y|Dell Technologies|AI Solutions Intern, Product & Content Management|Round Rock, TX|Sep 14#1"
     },
     "98292a96278e": {
@@ -105676,9 +105676,9 @@
       "term": "Sep 14",
       "apply_url": "https://go.vansh.nyc/Ip?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9490,
+      "message_id": 18723,
       "chat_id": 7582459199,
-      "seq": 8249,
+      "seq": 15573,
       "identity": "https://go.vansh.nyc/Ip?s=y|Awardco|Back-End Software Engineer Intern|Lindon, UT|Sep 14#1"
     },
     "3012e3cdf7e1": {
@@ -105688,9 +105688,9 @@
       "term": "Sep 09",
       "apply_url": "https://go.vansh.nyc/JM?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9491,
+      "message_id": 18724,
       "chat_id": 7582459199,
-      "seq": 8250,
+      "seq": 15574,
       "identity": "https://go.vansh.nyc/JM?s=y|Silabs|Design Engineering Intern|Austin, TX|Sep 09#1"
     },
     "47c1d8cd1d4c": {
@@ -105700,9 +105700,9 @@
       "term": "Oct 22",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9492,
+      "message_id": 18725,
       "chat_id": 7582459199,
-      "seq": 8251,
+      "seq": 15575,
       "identity": "NOURL|STR|Data Analyst Intern|Arlington, VA Woburn, MA|Oct 22#1"
     },
     "514861970d3f": {
@@ -105712,9 +105712,9 @@
       "term": "Oct 21",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9493,
+      "message_id": 18726,
       "chat_id": 7582459199,
-      "seq": 8252,
+      "seq": 15576,
       "identity": "NOURL|ManTech|AI Workflow Intern|Remote in USA Stafford, VA|Oct 21#1"
     },
     "36ebfb672905": {
@@ -105724,9 +105724,9 @@
       "term": "Oct 20",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9494,
+      "message_id": 18727,
       "chat_id": 7582459199,
-      "seq": 8253,
+      "seq": 15577,
       "identity": "NOURL|Sierra Space|Flight Software Engineer Intern|Louisville, CO|Oct 20#1"
     },
     "694eb6a8949c": {
@@ -105748,9 +105748,9 @@
       "term": "Sep 24",
       "apply_url": "https://go.vansh.nyc/MW?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9496,
+      "message_id": 18720,
       "chat_id": 7582459199,
-      "seq": 8255,
+      "seq": 15570,
       "identity": "https://go.vansh.nyc/MW?s=y|Zurn Elkay Water Solutions|Embedded Hardware Intern|Milwaukee, WI|Sep 24#1"
     },
     "eefba4e4ace0": {
@@ -185835,10 +185835,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15569,
+  "seq": 15577,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-09T00:35:16Z",
+    "last_ok_run": "2026-12-09T00:40:31Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -185846,7 +185846,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-08T23:45:37Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-09T00:40:29Z",
       "duplicate-hash": "2026-12-09T00:15:31Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-09T00:20:20Z"
     }
