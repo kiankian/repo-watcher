@@ -106588,9 +106588,9 @@
       "term": "Sep 01",
       "apply_url": "https://go.vansh.nyc/LX?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9566,
+      "message_id": 18870,
       "chat_id": 7582459199,
-      "seq": 8325,
+      "seq": 15658,
       "identity": "https://go.vansh.nyc/LX?s=y|Kinder Morgan|Information Technology Intern, Application Development|Houston, TX|Sep 01#1"
     },
     "446760a28bdb": {
@@ -106600,9 +106600,9 @@
       "term": "Sep 01",
       "apply_url": "https://go.vansh.nyc/LU?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9567,
+      "message_id": 18872,
       "chat_id": 7582459199,
-      "seq": 8326,
+      "seq": 15659,
       "identity": "https://go.vansh.nyc/LU?s=y|Johns Hopkins Applied Physics Laboratory|Engineer/SW Developer/Analyst Intern, Maritime Force Engagement Control|Laurel, MD|Sep 01#1"
     },
     "dc5ea7f45e83": {
@@ -106612,9 +106612,9 @@
       "term": "Sep 01",
       "apply_url": "https://go.vansh.nyc/LV?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9568,
+      "message_id": 18873,
       "chat_id": 7582459199,
-      "seq": 8327,
+      "seq": 15660,
       "identity": "https://go.vansh.nyc/LV?s=y|Johns Hopkins Applied Physics Laboratory|Software Developer Intern, Tactical System Prototyping and Deployment|Laurel, MD|Sep 01#1"
     },
     "62529721d33a": {
@@ -186116,6 +186116,18 @@
       "chat_id": 7582459199,
       "seq": 15656,
       "identity": "https://zapply.jobs/l/d/greenhouse-waymo-8465430?s=gh-internships-2027|Waymo|2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation|Mountain View, California,...|Summer 2027#1"
+    },
+    "14b2415e4ef1": {
+      "company": "Waymo",
+      "role": "Infrastructure Software Engineer Intern, Simulation",
+      "location": "Mountain View, CA",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1W7?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18869,
+      "chat_id": 7582459199,
+      "seq": 15657,
+      "identity": "https://go.vansh.nyc/1W7?s=y|Waymo|Infrastructure Software Engineer Intern, Simulation|Mountain View, CA|Dec 09#1"
     }
   },
   "applied": {
@@ -186483,10 +186495,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15656,
+  "seq": 15660,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-09T20:10:21Z",
+    "last_ok_run": "2026-12-09T20:15:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -186495,8 +186507,8 @@
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-09T19:45:33Z",
-      "duplicate-hash": "2026-12-09T19:45:21Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-09T19:40:23Z"
+      "duplicate-hash": "2026-12-09T20:15:21Z",
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-09T20:15:26Z"
     }
   }
 }
