@@ -106744,9 +106744,9 @@
       "term": "Aug 31",
       "apply_url": "https://go.vansh.nyc/Ls?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9579,
+      "message_id": 18884,
       "chat_id": 7582459199,
-      "seq": 8338,
+      "seq": 15667,
       "identity": "https://go.vansh.nyc/Ls?s=y|Vermeer|Embedded Software Engineer Intern|Pella, IA|Aug 31#1"
     },
     "9c46a2ba27da": {
@@ -186200,6 +186200,78 @@
       "chat_id": 7582459199,
       "seq": 15666,
       "identity": "NOURL|Smartsheet Job Ads|Software Engineer Intern, Find Team|Bellevue, WA|Dec 07#1"
+    },
+    "6a4c37331cba": {
+      "company": "Lucid Motors",
+      "role": "Product Security Engineering Intern",
+      "location": "Newark, CA",
+      "term": "Nov 19",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18886,
+      "chat_id": 7582459199,
+      "seq": 15668,
+      "identity": "NOURL|Lucid Motors|Product Security Engineering Intern|Newark, CA|Nov 19#1"
+    },
+    "08f935087de5": {
+      "company": "Clyde Companies",
+      "role": "Cybersecurity Intern",
+      "location": "Orem, UT",
+      "term": "Nov 12",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18887,
+      "chat_id": 7582459199,
+      "seq": 15669,
+      "identity": "NOURL|Clyde Companies|Cybersecurity Intern|Orem, UT|Nov 12#1"
+    },
+    "b078cab6f3b7": {
+      "company": "Civil Design",
+      "role": "GIS/Data Science Intern",
+      "location": "Saint Louis, MO",
+      "term": "Nov 11",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18888,
+      "chat_id": 7582459199,
+      "seq": 15670,
+      "identity": "NOURL|Civil Design|GIS/Data Science Intern|Saint Louis, MO|Nov 11#1"
+    },
+    "a926f0a0f668": {
+      "company": "Civil Design",
+      "role": "GIS/Data Science Intern",
+      "location": "Effingham, IL",
+      "term": "Nov 11",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18889,
+      "chat_id": 7582459199,
+      "seq": 15671,
+      "identity": "NOURL|Civil Design|GIS/Data Science Intern|Effingham, IL|Nov 11#1"
+    },
+    "2be02b710780": {
+      "company": "Civil Design",
+      "role": "GIS/Data Science Intern",
+      "location": "Collinsville, IL",
+      "term": "Nov 11",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18890,
+      "chat_id": 7582459199,
+      "seq": 15672,
+      "identity": "NOURL|Civil Design|GIS/Data Science Intern|Collinsville, IL|Nov 11#1"
+    },
+    "9c9d712c8880": {
+      "company": "DocuSign",
+      "role": "Software Engineer Intern",
+      "location": "Seattle, WA",
+      "term": "Oct 07",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18891,
+      "chat_id": 7582459199,
+      "seq": 15673,
+      "identity": "NOURL|DocuSign|Software Engineer Intern|Seattle, WA|Oct 07#1"
     }
   },
   "applied": {
@@ -186567,10 +186639,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15666,
+  "seq": 15673,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-09T21:40:35Z",
+    "last_ok_run": "2026-12-09T21:45:33Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -186578,8 +186650,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-09T20:45:24Z",
-      "duplicate-hash": "2026-12-09T20:15:21Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-09T21:45:30Z",
+      "duplicate-hash": "2026-12-09T21:45:20Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-09T21:20:28Z"
     }
   }
