@@ -106516,9 +106516,9 @@
       "term": "Sep 02",
       "apply_url": "https://go.vansh.nyc/M4?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9560,
+      "message_id": 18858,
       "chat_id": 7582459199,
-      "seq": 8319,
+      "seq": 15648,
       "identity": "https://go.vansh.nyc/M4?s=y|Hewlett Packard Enterprise|Pre-Silicon Diagnostics Intern|Fort Collins, CO|Sep 02#1"
     },
     "525172db66a0": {
@@ -186020,6 +186020,78 @@
       "chat_id": 7582459199,
       "seq": 15647,
       "identity": "https://zapply.jobs/l/d/oracle-vertiv-20283408?s=gh-internships-2027|Vertiv|Test Engineering Intern (Summer 2027)|Huntsville, AL, United States|Summer 2027#1"
+    },
+    "6dc8e7e1a1e9": {
+      "company": "McKinstry",
+      "role": "Software Development Intern, AI",
+      "location": "Seattle, WA",
+      "term": "Dec 04",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18860,
+      "chat_id": 7582459199,
+      "seq": 15649,
+      "identity": "NOURL|McKinstry|Software Development Intern, AI|Seattle, WA|Dec 04#1"
+    },
+    "86e4199d284d": {
+      "company": "McKinstry",
+      "role": "AI Software Development Intern",
+      "location": "Seattle, WA",
+      "term": "Dec 04",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18861,
+      "chat_id": 7582459199,
+      "seq": 15650,
+      "identity": "NOURL|McKinstry|AI Software Development Intern|Seattle, WA|Dec 04#1"
+    },
+    "bb7c85f1b205": {
+      "company": "Capstone Investment Advisors",
+      "role": "Execution Tech Intern",
+      "location": "New York, NY",
+      "term": "Oct 30",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18862,
+      "chat_id": 7582459199,
+      "seq": 15651,
+      "identity": "NOURL|Capstone Investment Advisors|Execution Tech Intern|New York, NY|Oct 30#1"
+    },
+    "f687ac62c496": {
+      "company": "Vertiv",
+      "role": "UI/UX Design Intern",
+      "location": "Delaware, OH",
+      "term": "Oct 13",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18863,
+      "chat_id": 7582459199,
+      "seq": 15652,
+      "identity": "NOURL|Vertiv|UI/UX Design Intern|Delaware, OH|Oct 13#1"
+    },
+    "9874b0ad635b": {
+      "company": "Chicago Trading Company",
+      "role": "Quant Trading Intern",
+      "location": "Chicago, IL",
+      "term": "Aug 06",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18864,
+      "chat_id": 7582459199,
+      "seq": 15653,
+      "identity": "NOURL|Chicago Trading Company|Quant Trading Intern|Chicago, IL|Aug 06#1"
+    },
+    "c505d9db6f5a": {
+      "company": "Chicago Trading Company",
+      "role": "Quant Trading Intern",
+      "location": "Chicago, IL",
+      "term": "Jul 27",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18865,
+      "chat_id": 7582459199,
+      "seq": 15654,
+      "identity": "NOURL|Chicago Trading Company|Quant Trading Intern|Chicago, IL|Jul 27#1"
     }
   },
   "applied": {
@@ -186387,10 +186459,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15647,
+  "seq": 15654,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-09T19:40:24Z",
+    "last_ok_run": "2026-12-09T19:45:35Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -186398,8 +186470,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-09T18:45:31Z",
-      "duplicate-hash": "2026-12-09T18:45:24Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-09T19:45:33Z",
+      "duplicate-hash": "2026-12-09T19:45:21Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-09T19:40:23Z"
     }
   }
