@@ -185840,6 +185840,18 @@
       "chat_id": 7582459199,
       "seq": 15627,
       "identity": "https://go.vansh.nyc/1VY?s=y|QTS|Software Product Development Intern|Ashburn, VA|Dec 08#1"
+    },
+    "38aa8f6a04bc": {
+      "company": "Plexus",
+      "role": "Intern - Process Quality Engineer (Summer 2027)",
+      "location": "Neenah, WI",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-plexus-plexus-careers-R040377?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 18830,
+      "chat_id": 7582459199,
+      "seq": 15629,
+      "identity": "https://zapply.jobs/l/d/workday-plexus-plexus-careers-R040377?s=gh-internships-2027|Plexus|Intern - Process Quality Engineer (Summer 2027)|Neenah, WI|Summer 2027#1"
     }
   },
   "applied": {
@@ -186207,10 +186219,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15628,
+  "seq": 15629,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-09T17:25:20Z",
+    "last_ok_run": "2026-12-09T17:30:25Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
