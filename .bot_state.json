@@ -106096,9 +106096,9 @@
       "term": "Sep 09",
       "apply_url": "https://go.vansh.nyc/N8?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9525,
+      "message_id": 18784,
       "chat_id": 7582459199,
-      "seq": 8284,
+      "seq": 15605,
       "identity": "https://go.vansh.nyc/N8?s=y|Barnes & Thornburg|Information Security Intern|Indianapolis, IN|Sep 09#1"
     },
     "479bb7ac2747": {
@@ -106120,9 +106120,9 @@
       "term": "Sep 08",
       "apply_url": "https://go.vansh.nyc/Ms?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9527,
+      "message_id": 18786,
       "chat_id": 7582459199,
-      "seq": 8286,
+      "seq": 15606,
       "identity": "https://go.vansh.nyc/Ms?s=y|TruStage|Information Technology Development and Infrastructure Intern|Madison, WI|Sep 08#1"
     },
     "a6c18f7e3595": {
@@ -185624,6 +185624,18 @@
       "chat_id": 7582459199,
       "seq": 15601,
       "identity": "https://go.vansh.nyc/1VH?s=y|Medpace|Information Security Intern|Cincinnati, OH|Dec 09#1"
+    },
+    "2c6e95241d62": {
+      "company": "Tools for Humanity",
+      "role": "Software Engineering Fellow",
+      "location": "San Francisco, CA",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1VJ?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18783,
+      "chat_id": 7582459199,
+      "seq": 15604,
+      "identity": "https://go.vansh.nyc/1VJ?s=y|Tools for Humanity|Software Engineering Fellow|San Francisco, CA|Dec 09#1"
     }
   },
   "applied": {
@@ -185991,10 +186003,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15603,
+  "seq": 15606,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-09T11:15:19Z",
+    "last_ok_run": "2026-12-09T11:20:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -186002,9 +186014,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-09T09:10:25Z",
-      "duplicate-hash": "2026-12-09T09:10:23Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-09T10:50:22Z"
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-09T11:20:24Z",
+      "duplicate-hash": "2026-12-09T11:20:22Z",
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-09T11:20:26Z"
     }
   }
 }
