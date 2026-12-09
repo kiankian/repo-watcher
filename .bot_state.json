@@ -186356,6 +186356,30 @@
       "chat_id": 7582459199,
       "seq": 15683,
       "identity": "NOURL|Wellmark|Security Analyst Intern|Des Moines, IA|Sep 30#1"
+    },
+    "5ffc84b440e5": {
+      "company": "Magna",
+      "role": "Quality Engineer Internship",
+      "location": "Highland Park, Michigan, US",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-magna-magna-R00272326?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 18905,
+      "chat_id": 7582459199,
+      "seq": 15684,
+      "identity": "https://zapply.jobs/l/d/workday-magna-magna-R00272326?s=gh-internships-2027|Magna|Quality Engineer Internship|Highland Park, Michigan, US|Summer 2027#1"
+    },
+    "d6972ce1d116": {
+      "company": "KLA",
+      "role": "Systems Engineering Intern",
+      "location": "Milpitas, CA",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-kla-search-2643794?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 18906,
+      "chat_id": 7582459199,
+      "seq": 15685,
+      "identity": "https://zapply.jobs/l/d/workday-kla-search-2643794?s=gh-internships-2027|KLA|Systems Engineering Intern|Milpitas, CA|Summer 2027#1"
     }
   },
   "applied": {
@@ -186723,10 +186747,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15683,
+  "seq": 15685,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-09T22:20:22Z",
+    "last_ok_run": "2026-12-09T22:25:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -186736,7 +186760,7 @@
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-09T21:45:30Z",
       "duplicate-hash": "2026-12-09T22:15:24Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-09T21:55:17Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-09T22:25:26Z"
     }
   }
 }
