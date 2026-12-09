@@ -105784,9 +105784,9 @@
       "term": "Sep 11",
       "apply_url": "https://go.vansh.nyc/MQ?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9499,
+      "message_id": 18729,
       "chat_id": 7582459199,
-      "seq": 8258,
+      "seq": 15578,
       "identity": "https://go.vansh.nyc/MQ?s=y|Veeam Software|Policy Engineering Intern|San Jose, CA|Sep 11#1"
     },
     "692bc0d4fbbc": {
@@ -105808,9 +105808,9 @@
       "term": "Sep 11",
       "apply_url": "https://go.vansh.nyc/MR?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9501,
+      "message_id": 18730,
       "chat_id": 7582459199,
-      "seq": 8260,
+      "seq": 15579,
       "identity": "https://go.vansh.nyc/MR?s=y|Constellation Energy|Information Technology Software Development Intern|Baltimore, MD|Sep 11#1"
     },
     "70770a945acc": {
@@ -105820,9 +105820,9 @@
       "term": "Sep 11",
       "apply_url": "https://go.vansh.nyc/MS?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9502,
+      "message_id": 18731,
       "chat_id": 7582459199,
-      "seq": 8261,
+      "seq": 15580,
       "identity": "https://go.vansh.nyc/MS?s=y|Constellation Energy|IT Data Engineering Intern|Baltimore, MD|Sep 11#1"
     },
     "3cb5301f8611": {
@@ -105856,9 +105856,9 @@
       "term": "Sep 11",
       "apply_url": "https://go.vansh.nyc/MP?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9505,
+      "message_id": 18732,
       "chat_id": 7582459199,
-      "seq": 8264,
+      "seq": 15581,
       "identity": "https://go.vansh.nyc/MP?s=y|Amazon|Machine Learning Systems Software Development Engineer Intern, Annapurna Labs|Toronto, Canada|Sep 11#1"
     },
     "eac295a95d5c": {
@@ -105868,9 +105868,9 @@
       "term": "Sep 10",
       "apply_url": "https://go.vansh.nyc/MI?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9506,
+      "message_id": 18733,
       "chat_id": 7582459199,
-      "seq": 8265,
+      "seq": 15582,
       "identity": "https://go.vansh.nyc/MI?s=y|The Toro Company|Spatial Data R&D Intern|Bloomington, MN|Sep 10#1"
     },
     "4c0ec01a8875": {
@@ -185468,6 +185468,18 @@
       "chat_id": 7582459199,
       "seq": 15569,
       "identity": "https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024?utm_source=Simplify&ref=Simplify|GEICO|TDP Software and AI Intern|Palo Alto, CA NYC Bethesda, MD|Summer 2026#1"
+    },
+    "7e5a9d7a491f": {
+      "company": "Ricoh",
+      "role": "Software Engineer Intern, Graphic Communications",
+      "location": "Boulder, CO",
+      "term": "Oct 18",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18734,
+      "chat_id": 7582459199,
+      "seq": 15583,
+      "identity": "NOURL|Ricoh|Software Engineer Intern, Graphic Communications|Boulder, CO|Oct 18#1"
     }
   },
   "applied": {
@@ -185835,10 +185847,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15577,
+  "seq": 15583,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-09T00:40:31Z",
+    "last_ok_run": "2026-12-09T00:45:30Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
