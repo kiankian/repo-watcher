@@ -186296,6 +186296,18 @@
       "chat_id": 7582459199,
       "seq": 15675,
       "identity": "https://zapply.jobs/l/d/phenom-bae-systems-131043BR?s=gh-internships-2027|BAE Systems|Quality Engineering Intern III (Summer 2027) San Diego, CA|San Diego, California|Summer 2027#1"
+    },
+    "273a2e5d849d": {
+      "company": "Twitch Interactive, Inc.",
+      "role": "Software Engineering Intern",
+      "location": "San Francisco, CA",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/amazon-c48d4814-8bb9-446d-9810-64561116943d?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 18896,
+      "chat_id": 7582459199,
+      "seq": 15676,
+      "identity": "https://zapply.jobs/l/d/amazon-c48d4814-8bb9-446d-9810-64561116943d?s=gh-internships-2027|Twitch Interactive, Inc.|Software Engineering Intern|San Francisco, CA|Summer 2027#1"
     }
   },
   "applied": {
@@ -186663,10 +186675,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15675,
+  "seq": 15676,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-09T22:05:19Z",
+    "last_ok_run": "2026-12-09T22:10:21Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
