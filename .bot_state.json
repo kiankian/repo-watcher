@@ -106756,9 +106756,9 @@
       "term": "Aug 31",
       "apply_url": "https://go.vansh.nyc/LB?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9580,
+      "message_id": 18900,
       "chat_id": 7582459199,
-      "seq": 8339,
+      "seq": 15680,
       "identity": "https://go.vansh.nyc/LB?s=y|Vanguard|Application Development Intern|Dallas, TX|Aug 31#1"
     },
     "6fef05abb9a4": {
@@ -106768,9 +106768,9 @@
       "term": "Aug 31",
       "apply_url": "https://go.vansh.nyc/Lw?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9581,
+      "message_id": 18902,
       "chat_id": 7582459199,
-      "seq": 8340,
+      "seq": 15681,
       "identity": "https://go.vansh.nyc/Lw?s=y|Tarrant Regional Water District|Energy Intern|Fort Worth, TX|Aug 31#1"
     },
     "cfa34938b902": {
@@ -106828,9 +106828,9 @@
       "term": "Aug 31",
       "apply_url": "https://go.vansh.nyc/Lt?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9586,
+      "message_id": 18903,
       "chat_id": 7582459199,
-      "seq": 8345,
+      "seq": 15682,
       "identity": "https://go.vansh.nyc/Lt?s=y|IAT Insurance Group|Data & Integration Intern|Milwaukee, WI|Aug 31#1"
     },
     "8e58e24ee806": {
@@ -186308,6 +186308,54 @@
       "chat_id": 7582459199,
       "seq": 15676,
       "identity": "https://zapply.jobs/l/d/amazon-c48d4814-8bb9-446d-9810-64561116943d?s=gh-internships-2027|Twitch Interactive, Inc.|Software Engineering Intern|San Francisco, CA|Summer 2027#1"
+    },
+    "3386ff90fc5c": {
+      "company": "Hypercubic",
+      "role": "Founding Software Engineer Intern, Backend \ud83d\udec2",
+      "location": "San Francisco, CA",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1Wd?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18897,
+      "chat_id": 7582459199,
+      "seq": 15677,
+      "identity": "https://go.vansh.nyc/1Wd?s=y|Hypercubic|Founding Software Engineer Intern, Backend \ud83d\udec2|San Francisco, CA|Dec 09#1"
+    },
+    "38795e0d734f": {
+      "company": "Goaly",
+      "role": "Applied AI Engineer Intern",
+      "location": "Palo Alto, CA",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1We?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18898,
+      "chat_id": 7582459199,
+      "seq": 15678,
+      "identity": "https://go.vansh.nyc/1We?s=y|Goaly|Applied AI Engineer Intern|Palo Alto, CA|Dec 09#1"
+    },
+    "0efa16f67957": {
+      "company": "Smartsheet Job Ads",
+      "role": "Software Engineering Intern, Agent Engineering",
+      "location": "Bellevue, WA",
+      "term": "Dec 08",
+      "apply_url": "https://go.vansh.nyc/1Wc?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18899,
+      "chat_id": 7582459199,
+      "seq": 15679,
+      "identity": "https://go.vansh.nyc/1Wc?s=y|Smartsheet Job Ads|Software Engineering Intern, Agent Engineering|Bellevue, WA|Dec 08#1"
+    },
+    "db41cc64b1f1": {
+      "company": "Wellmark",
+      "role": "Security Analyst Intern",
+      "location": "Des Moines, IA",
+      "term": "Sep 30",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 18904,
+      "chat_id": 7582459199,
+      "seq": 15683,
+      "identity": "NOURL|Wellmark|Security Analyst Intern|Des Moines, IA|Sep 30#1"
     }
   },
   "applied": {
@@ -186675,10 +186723,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15676,
+  "seq": 15683,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-09T22:10:21Z",
+    "last_ok_run": "2026-12-09T22:15:30Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -186687,7 +186735,7 @@
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-09T21:45:30Z",
-      "duplicate-hash": "2026-12-09T21:45:20Z",
+      "duplicate-hash": "2026-12-09T22:15:24Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-09T21:55:17Z"
     }
   }
