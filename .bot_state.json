@@ -186128,6 +186128,18 @@
       "chat_id": 7582459199,
       "seq": 15657,
       "identity": "https://go.vansh.nyc/1W7?s=y|Waymo|Infrastructure Software Engineer Intern, Simulation|Mountain View, CA|Dec 09#1"
+    },
+    "ce1de9ba6f63": {
+      "company": "Motorola Solutions",
+      "role": "Audio Software Engineering Intern (Summer 2027)",
+      "location": "Plantation, FL",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71567?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 18875,
+      "chat_id": 7582459199,
+      "seq": 15661,
+      "identity": "https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71567?s=gh-internships-2027|Motorola Solutions|Audio Software Engineering Intern (Summer 2027)|Plantation, FL|Summer 2027#1"
     }
   },
   "applied": {
@@ -186495,10 +186507,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15660,
+  "seq": 15661,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-09T20:25:17Z",
+    "last_ok_run": "2026-12-09T20:30:23Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
