@@ -188024,6 +188024,30 @@
       "chat_id": 7582459199,
       "seq": 15916,
       "identity": "NOURL|ISO New England|Operations Process Automation Developer Intern|Holyoke, MA|Nov 02#1"
+    },
+    "4ba6a46b68f0": {
+      "company": "AeroVironment",
+      "role": "Software Quality Assurance Engineering Intern",
+      "location": "Melbourne, FL",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-avav-avav-9586?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 19219,
+      "chat_id": 7582459199,
+      "seq": 15917,
+      "identity": "https://zapply.jobs/l/d/workday-avav-avav-9586?s=gh-internships-2027|AeroVironment|Software Quality Assurance Engineering Intern|Melbourne, FL|Summer 2027#1"
+    },
+    "e3ccb8bf10e0": {
+      "company": "Lockheed Martin",
+      "role": "Systems Engineering - Intern",
+      "location": "Huntsville, AL",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/eightfold-lockheedmartin-996477409635?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 19220,
+      "chat_id": 7582459199,
+      "seq": 15918,
+      "identity": "https://zapply.jobs/l/d/eightfold-lockheedmartin-996477409635?s=gh-internships-2027|Lockheed Martin|Systems Engineering - Intern|Huntsville, AL|Summer 2027#1"
     }
   },
   "applied": {
@@ -188391,10 +188415,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15916,
+  "seq": 15918,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-10T19:16:10Z",
+    "last_ok_run": "2026-12-10T19:20:21Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
