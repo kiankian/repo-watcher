@@ -107296,9 +107296,9 @@
       "term": "Aug 21",
       "apply_url": "https://go.vansh.nyc/Om?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9653,
+      "message_id": 18974,
       "chat_id": 7582459199,
-      "seq": 8384,
+      "seq": 15740,
       "identity": "https://go.vansh.nyc/Om?s=y|TikTok|AI Product Manager Intern, Product Social|San Jose, CA|Aug 21#1"
     },
     "d3c0c5974ac4": {
@@ -107308,9 +107308,9 @@
       "term": "Aug 20",
       "apply_url": "https://go.vansh.nyc/Oh?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9654,
+      "message_id": 18976,
       "chat_id": 7582459199,
-      "seq": 8385,
+      "seq": 15741,
       "identity": "https://go.vansh.nyc/Oh?s=y|Auto-Owners Insurance|Predictive Modeler Intern|Lansing, MI|Aug 20#1"
     },
     "3a9b699bba87": {
@@ -107320,9 +107320,9 @@
       "term": "Aug 2022",
       "apply_url": "https://go.vansh.nyc/OK?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9655,
+      "message_id": 18977,
       "chat_id": 7582459199,
-      "seq": 8386,
+      "seq": 15742,
       "identity": "https://go.vansh.nyc/OK?s=y|Palantir Technologies|Information Security Engineer Intern|New York, NY|Aug 2022#1"
     },
     "cebad061486e": {
@@ -107404,9 +107404,9 @@
       "term": "Oct 22",
       "apply_url": "https://go.vansh.nyc/PT?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9662,
+      "message_id": 18972,
       "chat_id": 7582459199,
-      "seq": 8393,
+      "seq": 15738,
       "identity": "https://go.vansh.nyc/PT?s=y|Acuity|Software Engineer Intern \ud83d\udec2|Sheboygan, WI|Oct 22#1"
     },
     "de2731fdc93f": {
@@ -107416,9 +107416,9 @@
       "term": "Oct 12",
       "apply_url": "https://go.vansh.nyc/PR?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9663,
+      "message_id": 18973,
       "chat_id": 7582459199,
-      "seq": 8394,
+      "seq": 15739,
       "identity": "https://go.vansh.nyc/PR?s=y|DriveTime|Data Analytics Intern|Dallas, TX Tempe, AZ|Oct 12#1"
     },
     "31a8c116a86f": {
@@ -186716,6 +186716,18 @@
       "chat_id": 7582459199,
       "seq": 15731,
       "identity": "https://go.vansh.nyc/1Ww?s=y|Emerson Collective|Technology Intern, Cyber Operations|Washington, DC|Nov 24#1"
+    },
+    "864c53c90c1b": {
+      "company": "DFX5",
+      "role": "AI Engineer Intern",
+      "location": "Toronto, Canada",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1Wx?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18971,
+      "chat_id": 7582459199,
+      "seq": 15737,
+      "identity": "https://go.vansh.nyc/1Wx?s=y|DFX5|AI Engineer Intern|Toronto, Canada|Dec 09#1"
     }
   },
   "applied": {
@@ -187083,10 +187095,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15736,
+  "seq": 15742,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-10T01:10:21Z",
+    "last_ok_run": "2026-12-10T01:15:31Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -187094,8 +187106,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-10T00:20:32Z",
-      "duplicate-hash": "2026-12-10T00:45:24Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-10T01:15:29Z",
+      "duplicate-hash": "2026-12-10T01:15:25Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-10T01:10:21Z"
     }
   }
