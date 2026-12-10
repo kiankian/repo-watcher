@@ -188252,6 +188252,42 @@
       "chat_id": 7582459199,
       "seq": 15947,
       "identity": "https://zapply.jobs/l/d/workday-trimble-trimblecareers-R57844?s=gh-internships-2027|Trimble|DevOps Engineering Intern|OR, Lake Oswego|Summer 2027#1"
+    },
+    "fcb3debc6242": {
+      "company": "Southwest Power Pool",
+      "role": "IT Corporate Applications Internship - Programmer/Developer",
+      "location": "Little Rock, AR",
+      "term": "Summer 2026",
+      "apply_url": "https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=5b0ef600-f486-46f5-a3b7-63cc9cd62ea0&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 19265,
+      "chat_id": 7582459199,
+      "seq": 15948,
+      "identity": "https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=5b0ef600-f486-46f5-a3b7-63cc9cd62ea0&utm_source=Simplify&ref=Simplify|Southwest Power Pool|IT Corporate Applications Internship - Programmer/Developer|Little Rock, AR|Summer 2026#1"
+    },
+    "fa4ed6c98552": {
+      "company": "Samsung Research America",
+      "role": "Software Engineer Intern - Knox Security \ud83c\udf93",
+      "location": "Mountain View, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 19266,
+      "chat_id": 7582459199,
+      "seq": 15949,
+      "identity": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002?utm_source=Simplify&ref=Simplify|Samsung Research America|Software Engineer Intern - Knox Security \ud83c\udf93|Mountain View, CA|Summer 2026#1"
+    },
+    "82d170e8414b": {
+      "company": "Smartsheet",
+      "role": "Software Engineer Intern - Resource Management Team",
+      "location": "Bellevue, WA",
+      "term": "Summer 2026",
+      "apply_url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 19267,
+      "chat_id": 7582459199,
+      "seq": 15950,
+      "identity": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930?utm_source=Simplify&ref=Simplify|Smartsheet|Software Engineer Intern - Resource Management Team|Bellevue, WA|Summer 2026#1"
     }
   },
   "applied": {
@@ -188619,10 +188655,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15947,
+  "seq": 15950,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-10T23:30:23Z",
+    "last_ok_run": "2026-12-10T23:35:22Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -188632,7 +188668,7 @@
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-10T22:45:31Z",
       "duplicate-hash": "2026-12-10T22:45:29Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-10T23:05:19Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-10T23:35:20Z"
     }
   }
 }
