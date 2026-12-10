@@ -107992,9 +107992,9 @@
       "term": "Oct 18",
       "apply_url": "https://go.vansh.nyc/RM?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9711,
+      "message_id": 19117,
       "chat_id": 7582459199,
-      "seq": 8442,
+      "seq": 15835,
       "identity": "https://go.vansh.nyc/RM?s=y|Susquehanna International Group|Machine Learning Engineering Intern|Bala Cynwyd, PA|Oct 18#1"
     },
     "e780655c877d": {
@@ -108004,9 +108004,9 @@
       "term": "Oct 18",
       "apply_url": "https://go.vansh.nyc/RL?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9712,
+      "message_id": 19119,
       "chat_id": 7582459199,
-      "seq": 8443,
+      "seq": 15836,
       "identity": "https://go.vansh.nyc/RL?s=y|Rivian|Computer Vision Software Intern|**5 locations**Palo Alto, CA Irvine, CA Plymouth, MI Atlanta, GA Normal, IL|Oct 18#1"
     },
     "183bfdb75b13": {
@@ -108016,9 +108016,9 @@
       "term": "Oct 18",
       "apply_url": "https://go.vansh.nyc/Rq?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9713,
+      "message_id": 19120,
       "chat_id": 7582459199,
-      "seq": 8444,
+      "seq": 15837,
       "identity": "https://go.vansh.nyc/Rq?s=y|Qualcomm|Embedded Engineering Intern|San Diego, CA Boxborough, MA Santa Clara, CA|Oct 18#1"
     },
     "6905ca143a21": {
@@ -187520,6 +187520,42 @@
       "chat_id": 7582459199,
       "seq": 15833,
       "identity": "https://zapply.jobs/l/d/workday-jci-jci-WD30287196?s=gh-internships-2027|Johnson Controls|Software Engineering Intern|Glendale-Wisconsin-United...|Summer 2027#1"
+    },
+    "8bd0de0a6893": {
+      "company": "United Educators",
+      "role": "Data Scientist Intern",
+      "location": "Bethesda, MD",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1WU?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19116,
+      "chat_id": 7582459199,
+      "seq": 15834,
+      "identity": "https://go.vansh.nyc/1WU?s=y|United Educators|Data Scientist Intern|Bethesda, MD|Dec 10#1"
+    },
+    "b065137754e1": {
+      "company": "Jobs at UHS",
+      "role": "Information Security Analyst Intern",
+      "location": "Tredyffrin, PA",
+      "term": "Nov 12",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19121,
+      "chat_id": 7582459199,
+      "seq": 15838,
+      "identity": "NOURL|Jobs at UHS|Information Security Analyst Intern|Tredyffrin, PA|Nov 12#1"
+    },
+    "6afa090b1c3e": {
+      "company": "KRAFTON",
+      "role": "UI Programming Intern",
+      "location": "Montreal, Canada",
+      "term": "Oct 22",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19122,
+      "chat_id": 7582459199,
+      "seq": 15839,
+      "identity": "NOURL|KRAFTON|UI Programming Intern|Montreal, Canada|Oct 22#1"
     }
   },
   "applied": {
@@ -187887,10 +187923,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15833,
+  "seq": 15839,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-10T15:40:24Z",
+    "last_ok_run": "2026-12-10T15:45:32Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -187898,8 +187934,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-10T14:40:19Z",
-      "duplicate-hash": "2026-12-10T14:40:18Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-10T15:45:30Z",
+      "duplicate-hash": "2026-12-10T15:45:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-10T15:20:21Z"
     }
   }
