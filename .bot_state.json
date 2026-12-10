@@ -107044,9 +107044,9 @@
       "term": "Aug 30",
       "apply_url": "https://go.vansh.nyc/OE?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9632,
+      "message_id": 18941,
       "chat_id": 7582459199,
-      "seq": 8363,
+      "seq": 15712,
       "identity": "https://go.vansh.nyc/OE?s=y|CACI|Software Engineer Co-op|Danbury, CT|Aug 30#1"
     },
     "534f4947b2d4": {
@@ -107056,9 +107056,9 @@
       "term": "Aug 29",
       "apply_url": "https://go.vansh.nyc/OD?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9633,
+      "message_id": 18942,
       "chat_id": 7582459199,
-      "seq": 8364,
+      "seq": 15713,
       "identity": "https://go.vansh.nyc/OD?s=y|Hewlett Packard Enterprise|Data Science Intern|**10 locations**Andover, MA Bloomington, MN San Jose, CA Spring, TX Durham, NC Westford, MA Chippewa Falls, WI Fort Collins, CO Sunnyvale, CA Roseville, CA|Aug 29#1"
     },
     "c18237d7510d": {
@@ -107068,9 +107068,9 @@
       "term": "Aug 28",
       "apply_url": "https://go.vansh.nyc/OO?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9634,
+      "message_id": 18944,
       "chat_id": 7582459199,
-      "seq": 8365,
+      "seq": 15714,
       "identity": "https://go.vansh.nyc/OO?s=y|Juniper Networks|Cloud Engineer Intern|**10 locations**Spring, TX Westford, MA Ft. Collins, CO Chippewa Falls, WI Durham, NC Sunnyvale, CA Roseville, CA San Jose, CA Bloomington, MN Andover, MA|Aug 28#1"
     },
     "74a53682dbaa": {
@@ -186536,6 +186536,42 @@
       "chat_id": 7582459199,
       "seq": 15708,
       "identity": "https://leidos.wd5.myworkdayjobs.com/External/job/Lawton-OK/Software-Engineering-Intern_R-00198836?utm_source=Simplify&ref=Simplify|Leidos|Software Engineer Intern|Lawton, OK|Summer 2026#1"
+    },
+    "54b2090475a4": {
+      "company": "nLIGHT",
+      "role": "Software Engineer Intern",
+      "location": "Camas, WA",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1Wl?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18938,
+      "chat_id": 7582459199,
+      "seq": 15709,
+      "identity": "https://go.vansh.nyc/1Wl?s=y|nLIGHT|Software Engineer Intern|Camas, WA|Dec 09#1"
+    },
+    "558eb6ea86a5": {
+      "company": "Forward Networks",
+      "role": "Productivity Engineering Intern",
+      "location": "Santa Clara, CA",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1Wj?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18939,
+      "chat_id": 7582459199,
+      "seq": 15710,
+      "identity": "https://go.vansh.nyc/1Wj?s=y|Forward Networks|Productivity Engineering Intern|Santa Clara, CA|Dec 09#1"
+    },
+    "81bf9393bab8": {
+      "company": "General Dynamics Mission Systems",
+      "role": "Software Engineer Intern",
+      "location": "Dedham, MA",
+      "term": "Dec 08",
+      "apply_url": "https://go.vansh.nyc/1Wk?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 18940,
+      "chat_id": 7582459199,
+      "seq": 15711,
+      "identity": "https://go.vansh.nyc/1Wk?s=y|General Dynamics Mission Systems|Software Engineer Intern|Dedham, MA|Dec 08#1"
     }
   },
   "applied": {
@@ -186903,10 +186939,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15708,
+  "seq": 15714,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-10T00:10:19Z",
+    "last_ok_run": "2026-12-10T00:15:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -186915,7 +186951,7 @@
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-09T23:45:28Z",
-      "duplicate-hash": "2026-12-09T23:45:23Z",
+      "duplicate-hash": "2026-12-10T00:15:24Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-10T00:05:24Z"
     }
   }
