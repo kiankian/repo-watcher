@@ -108952,9 +108952,9 @@
       "term": "Oct 19",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9791,
+      "message_id": 19226,
       "chat_id": 7582459199,
-      "seq": 8522,
+      "seq": 15923,
       "identity": "NOURL|Zebra Technologies|Software Engineer Intern|Holtsville, NY|Oct 19#1"
     },
     "57f4c979102d": {
@@ -108964,9 +108964,9 @@
       "term": "Oct 06",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9792,
+      "message_id": 19228,
       "chat_id": 7582459199,
-      "seq": 8523,
+      "seq": 15924,
       "identity": "NOURL|RTX|Software Engineer Co-op|Cedar Rapids, IA|Oct 06#1"
     },
     "63c5539605c2": {
@@ -188060,6 +188060,30 @@
       "chat_id": 7582459199,
       "seq": 15919,
       "identity": "NOURL|ClearEdge|Software Engineer Intern, Artificial Intelligence/Machine Learning|Annapolis Junction, MD|Dec 10#1"
+    },
+    "7dbec6e381df": {
+      "company": "Menasha Corporation",
+      "role": "Data Analytics Intern",
+      "location": "Neenah, WI",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1X4?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19224,
+      "chat_id": 7582459199,
+      "seq": 15921,
+      "identity": "https://go.vansh.nyc/1X4?s=y|Menasha Corporation|Data Analytics Intern|Neenah, WI|Dec 10#1"
+    },
+    "22b106b2704a": {
+      "company": "Idaho National Laboratory",
+      "role": "Large Language Models (LLM) Testing and Analysis Intern",
+      "location": "Idaho Falls, ID",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1X5?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19225,
+      "chat_id": 7582459199,
+      "seq": 15922,
+      "identity": "https://go.vansh.nyc/1X5?s=y|Idaho National Laboratory|Large Language Models (LLM) Testing and Analysis Intern|Idaho Falls, ID|Dec 09#1"
     }
   },
   "applied": {
@@ -188427,10 +188451,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15920,
+  "seq": 15924,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-10T20:10:20Z",
+    "last_ok_run": "2026-12-10T20:15:28Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -188438,9 +188462,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-10T19:16:08Z",
-      "duplicate-hash": "2026-12-10T19:15:26Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-10T19:40:26Z"
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-10T20:15:26Z",
+      "duplicate-hash": "2026-12-10T20:15:23Z",
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-10T20:15:28Z"
     }
   }
 }
