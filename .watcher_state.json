@@ -14341,7 +14341,13 @@
       "https://sallie-mae.wd5.myworkdayjobs.com/en-US/careers/job/Arlington-VA/Software-Engineering-Intern_R26_000688|Sallie Mae|Software Engineering Intern|Arlington, VA|Other#1",
       "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003|Samsung Semiconductor|Intern - Generative AI Software Engineer|San Diego, CA +1|Other#1",
       "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329|Smartsheet|Software Engineering Internship - Knowledge Graph Team|Bellevue, WA|Other#1",
-      "https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b|The American Housing Corporation|Software Engineering Internship - Summer 2027|Austin, TX|Other#1"
+      "https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b|The American Housing Corporation|Software Engineering Internship - Summer 2027|Austin, TX|Other#1",
+      "https://careers-viasat.icims.com/jobs/12557/job|Viasat|Software Engineer Intern|Carlsbad, CA|Other#1",
+      "https://geico.wd1.myworkdayjobs.com/en-US/external/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024|GEICO|TDP Software and AI Internship|Bethesda, MD +2|Other#1",
+      "https://apply.workable.com/geoprobe/j/C17B5D6E69/|Geoprobe Systems\u00ae|Software Development Intern|Salina, KS|Other#1",
+      "https://jbtm.wd108.myworkdayjobs.com/en-US/jbt_marel_career_site/job/US---Sandusky-OH/Software-Controls-Engineering-Intern_25673-1|Marel|Software/Controls Engineering Intern|Sandusky, OH|Other#1",
+      "https://uhaul.wd1.myworkdayjobs.com/en-US/uhauljobs/job/Phoenix-Arizona/Software-Development-Spring-Internship_R261023|U-Haul|Software Development Spring Internship|Phoenix, AZ|Other#1",
+      "https://jobs.ashbyhq.com/persona.ai/8a866ae6-613e-4d46-af2d-7dc13eb926bb|Persona AI|Intern - Software Engineer|Houston, TX|Other#1"
     ],
     "seen_legacy_urls": [
       "http://blackcape.applytojob.com/apply/7o6mmAYryt/US-Military-Skillbridge-Internship-Software-EngineerArlington-VA",
@@ -14486,73 +14492,6 @@
       "https://www.zipline.com/open-roles?gh_jid=7787509003"
     ],
     "last_row_count": 675,
-    "outbox": [
-      [
-        [
-          "Viasat",
-          "Software Engineer Intern",
-          "Carlsbad, CA",
-          "Other",
-          "https://careers-viasat.icims.com/jobs/12557/job"
-        ],
-        "https://careers-viasat.icims.com/jobs/12557/job|Viasat|Software Engineer Intern|Carlsbad, CA|Other#1",
-        1
-      ],
-      [
-        [
-          "GEICO",
-          "TDP Software and AI Internship",
-          "Bethesda, MD +2",
-          "Other",
-          "https://geico.wd1.myworkdayjobs.com/en-US/external/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024"
-        ],
-        "https://geico.wd1.myworkdayjobs.com/en-US/external/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024|GEICO|TDP Software and AI Internship|Bethesda, MD +2|Other#1",
-        1
-      ],
-      [
-        [
-          "Geoprobe Systems\u00ae",
-          "Software Development Intern",
-          "Salina, KS",
-          "Other",
-          "https://apply.workable.com/geoprobe/j/C17B5D6E69/"
-        ],
-        "https://apply.workable.com/geoprobe/j/C17B5D6E69/|Geoprobe Systems\u00ae|Software Development Intern|Salina, KS|Other#1",
-        1
-      ],
-      [
-        [
-          "Marel",
-          "Software/Controls Engineering Intern",
-          "Sandusky, OH",
-          "Other",
-          "https://jbtm.wd108.myworkdayjobs.com/en-US/jbt_marel_career_site/job/US---Sandusky-OH/Software-Controls-Engineering-Intern_25673-1"
-        ],
-        "https://jbtm.wd108.myworkdayjobs.com/en-US/jbt_marel_career_site/job/US---Sandusky-OH/Software-Controls-Engineering-Intern_25673-1|Marel|Software/Controls Engineering Intern|Sandusky, OH|Other#1",
-        1
-      ],
-      [
-        [
-          "U-Haul",
-          "Software Development Spring Internship",
-          "Phoenix, AZ",
-          "Other",
-          "https://uhaul.wd1.myworkdayjobs.com/en-US/uhauljobs/job/Phoenix-Arizona/Software-Development-Spring-Internship_R261023"
-        ],
-        "https://uhaul.wd1.myworkdayjobs.com/en-US/uhauljobs/job/Phoenix-Arizona/Software-Development-Spring-Internship_R261023|U-Haul|Software Development Spring Internship|Phoenix, AZ|Other#1",
-        1
-      ],
-      [
-        [
-          "Persona AI",
-          "Intern - Software Engineer",
-          "Houston, TX",
-          "Other",
-          "https://jobs.ashbyhq.com/persona.ai/8a866ae6-613e-4d46-af2d-7dc13eb926bb"
-        ],
-        "https://jobs.ashbyhq.com/persona.ai/8a866ae6-613e-4d46-af2d-7dc13eb926bb|Persona AI|Intern - Software Engineer|Houston, TX|Other#1",
-        1
-      ]
-    ]
+    "outbox": []
   }
 }
