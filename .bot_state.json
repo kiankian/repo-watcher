@@ -187700,6 +187700,18 @@
       "chat_id": 7582459199,
       "seq": 15861,
       "identity": "https://zapply.jobs/l/d/workday-homedepot-careerdepot-Req191937?s=gh-internships-2027|Home Depot|2027 Summer Internship - Software Engineering|STORE SUPPORT|Summer 2027#1"
+    },
+    "5f0c238a2f52": {
+      "company": "Salesforce",
+      "role": "Summer 2027 Intern - DevOps Engineer - Security & Government",
+      "location": "California San Francisco",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR364927?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 19151,
+      "chat_id": 7582459199,
+      "seq": 15862,
+      "identity": "https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR364927?s=gh-internships-2027|Salesforce|Summer 2027 Intern - DevOps Engineer - Security & Government|California San Francisco|Summer 2027#1"
     }
   },
   "applied": {
@@ -188067,10 +188079,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15861,
+  "seq": 15862,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-10T16:55:19Z",
+    "last_ok_run": "2026-12-10T17:00:33Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -188080,7 +188092,7 @@
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-10T16:15:32Z",
       "duplicate-hash": "2026-12-10T16:45:24Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-10T16:25:19Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-10T17:00:32Z"
     }
   }
 }
