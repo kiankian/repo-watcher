@@ -188240,6 +188240,18 @@
       "chat_id": 7582459199,
       "seq": 15946,
       "identity": "NOURL|Muon Space|Software Engineering Intern, GNC|Mountain View, CA|Sep 29#1"
+    },
+    "21aaf6f8f067": {
+      "company": "Trimble",
+      "role": "DevOps Engineering Intern",
+      "location": "OR, Lake Oswego",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-trimble-trimblecareers-R57844?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 19264,
+      "chat_id": 7582459199,
+      "seq": 15947,
+      "identity": "https://zapply.jobs/l/d/workday-trimble-trimblecareers-R57844?s=gh-internships-2027|Trimble|DevOps Engineering Intern|OR, Lake Oswego|Summer 2027#1"
     }
   },
   "applied": {
@@ -188607,10 +188619,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15946,
+  "seq": 15947,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-10T23:20:20Z",
+    "last_ok_run": "2026-12-10T23:25:20Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
