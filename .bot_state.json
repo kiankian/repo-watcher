@@ -107668,9 +107668,9 @@
       "term": "Oct 23",
       "apply_url": "https://go.vansh.nyc/Qj?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9684,
+      "message_id": 19056,
       "chat_id": 7582459199,
-      "seq": 8415,
+      "seq": 15807,
       "identity": "https://go.vansh.nyc/Qj?s=y|ETC|Software Engineer Intern|Middleton, WI|Oct 23#1"
     },
     "afa242155f87": {
@@ -107680,9 +107680,9 @@
       "term": "Oct 23",
       "apply_url": "https://go.vansh.nyc/Qh?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9685,
+      "message_id": 19058,
       "chat_id": 7582459199,
-      "seq": 8416,
+      "seq": 15808,
       "identity": "https://go.vansh.nyc/Qh?s=y|Americo Financial Life and Annuity|Artificial Intelligence Intern|Kansas City, MO|Oct 23#1"
     },
     "0589210a0c40": {
@@ -187412,6 +187412,18 @@
       "chat_id": 7582459199,
       "seq": 15805,
       "identity": "https://zapply.jobs/l/d/workday-cisco-cisco-careers-2033704?s=gh-internships-2027|Cisco|Software Engineer Data & AI I (Intern) \u2013 United States|Fulton, Maryland, US|Summer 2027#1"
+    },
+    "97a2be8fbe6c": {
+      "company": "Lockheed Martin",
+      "role": "AI Intern, IT Health Digital Solutions",
+      "location": "**6 locations**Fort Worth, TX Orlando, FL Owego, NY Littleton, CO Middlebury, CT Arlington, VA",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1WM?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19055,
+      "chat_id": 7582459199,
+      "seq": 15806,
+      "identity": "https://go.vansh.nyc/1WM?s=y|Lockheed Martin|AI Intern, IT Health Digital Solutions|**6 locations**Fort Worth, TX Orlando, FL Owego, NY Littleton, CO Middlebury, CT Arlington, VA|Dec 09#1"
     }
   },
   "applied": {
@@ -187779,10 +187791,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15805,
+  "seq": 15808,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-10T05:10:18Z",
+    "last_ok_run": "2026-12-10T05:15:22Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -187790,8 +187802,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-10T04:10:20Z",
-      "duplicate-hash": "2026-12-10T04:10:18Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-10T05:15:20Z",
+      "duplicate-hash": "2026-12-10T05:15:18Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-10T05:00:28Z"
     }
   }
