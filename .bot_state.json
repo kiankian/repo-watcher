@@ -186644,6 +186644,42 @@
       "chat_id": 7582459199,
       "seq": 15725,
       "identity": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263613?s=gh-internships-2027|Northrop Grumman|2027 Supplier Quality Engineering Intern - San Diego CA|United States-California-San Diego|Summer 2027#1"
+    },
+    "6906cf0f8202": {
+      "company": "ViaSat",
+      "role": "Full-Stack Software Engineer Intern",
+      "location": "Carlsbad, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://careers.viasat.com/jobs/13019?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 18957,
+      "chat_id": 7582459199,
+      "seq": 15726,
+      "identity": "https://careers.viasat.com/jobs/13019?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify|ViaSat|Full-Stack Software Engineer Intern|Carlsbad, CA|Summer 2026#1"
+    },
+    "584f84356eb2": {
+      "company": "\ud83d\udd25 Waymo",
+      "role": "Software Engineer Intern - Multiple Teams",
+      "location": "Mountain View, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8465430&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 18958,
+      "chat_id": 7582459199,
+      "seq": 15727,
+      "identity": "https://careers.withwaymo.com/jobs?gh_jid=8465430&utm_source=Simplify&ref=Simplify|\ud83d\udd25 Waymo|Software Engineer Intern - Multiple Teams|Mountain View, CA|Summer 2026#1"
+    },
+    "72e4b4c91fbf": {
+      "company": "Smartsheet",
+      "role": "Software Engineer Intern - Agent Engineering",
+      "location": "Bellevue, WA",
+      "term": "Summer 2026",
+      "apply_url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 18959,
+      "chat_id": 7582459199,
+      "seq": 15728,
+      "identity": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895?utm_source=Simplify&ref=Simplify|Smartsheet|Software Engineer Intern - Agent Engineering|Bellevue, WA|Summer 2026#1"
     }
   },
   "applied": {
@@ -187011,10 +187047,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15725,
+  "seq": 15728,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-10T00:30:23Z",
+    "last_ok_run": "2026-12-10T00:35:22Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
