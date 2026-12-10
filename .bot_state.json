@@ -109240,9 +109240,9 @@
       "term": "Oct 21",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9815,
+      "message_id": 19257,
       "chat_id": 7582459199,
-      "seq": 8546,
+      "seq": 15943,
       "identity": "NOURL|Light & Wonder|Software Engineer Intern|Las Vegas, NV|Oct 21#1"
     },
     "1f3d63396649": {
@@ -109312,9 +109312,9 @@
       "term": "Oct 19",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9821,
+      "message_id": 19259,
       "chat_id": 7582459199,
-      "seq": 8552,
+      "seq": 15944,
       "identity": "NOURL|L3Harris Technologies|Software Engineering Intern|Salt Lake City, UT|Oct 19#1"
     },
     "933cdd80756d": {
@@ -188204,6 +188204,18 @@
       "chat_id": 7582459199,
       "seq": 15941,
       "identity": "https://zapply.jobs/l/d/greenhouse-samsungresearchamericainternship-8976875002?s=gh-internships-2027|Samsung Research America Internship|2027 Summer Intern, Software Engineer, Knox Security|665 Clyde Avenue, Mountain...|Summer 2027#1"
+    },
+    "7dea17edafc8": {
+      "company": "John Deere",
+      "role": "Data Science and Engineering Student Intern",
+      "location": "Urbandale, IA Ames, IA",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1Xe?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19256,
+      "chat_id": 7582459199,
+      "seq": 15942,
+      "identity": "https://go.vansh.nyc/1Xe?s=y|John Deere|Data Science and Engineering Student Intern|Urbandale, IA Ames, IA|Dec 09#1"
     }
   },
   "applied": {
@@ -188571,10 +188583,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15941,
+  "seq": 15944,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-10T22:40:20Z",
+    "last_ok_run": "2026-12-10T22:45:33Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -188582,8 +188594,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-10T22:15:28Z",
-      "duplicate-hash": "2026-12-10T22:15:24Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-10T22:45:31Z",
+      "duplicate-hash": "2026-12-10T22:45:29Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-10T22:30:31Z"
     }
   }
