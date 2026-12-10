@@ -108976,9 +108976,9 @@
       "term": "Oct 26",
       "apply_url": "https://go.vansh.nyc/SO?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9793,
+      "message_id": 19232,
       "chat_id": 7582459199,
-      "seq": 8524,
+      "seq": 15926,
       "identity": "https://go.vansh.nyc/SO?s=y|Two Six Technologies|Research Intern \ud83c\uddfa\ud83c\uddf8|Arlington, VA|Oct 26#1"
     },
     "7ff1f384c2d1": {
@@ -109012,9 +109012,9 @@
       "term": "Oct 26",
       "apply_url": "https://go.vansh.nyc/SM?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9796,
+      "message_id": 19233,
       "chat_id": 7582459199,
-      "seq": 8527,
+      "seq": 15927,
       "identity": "https://go.vansh.nyc/SM?s=y|Hewlett Packard (HP)|Software Intern|Spring, TX Fort Collins, CO Austin, TX|Oct 26#1"
     },
     "7410a90e34d4": {
@@ -188084,6 +188084,30 @@
       "chat_id": 7582459199,
       "seq": 15922,
       "identity": "https://go.vansh.nyc/1X5?s=y|Idaho National Laboratory|Large Language Models (LLM) Testing and Analysis Intern|Idaho Falls, ID|Dec 09#1"
+    },
+    "cc0453f13f9c": {
+      "company": "Universal Health Services",
+      "role": "Software Engineer Intern",
+      "location": "King of Prussia, PA",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1X6?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19231,
+      "chat_id": 7582459199,
+      "seq": 15925,
+      "identity": "https://go.vansh.nyc/1X6?s=y|Universal Health Services|Software Engineer Intern|King of Prussia, PA|Dec 10#1"
+    },
+    "d2721029b52a": {
+      "company": "Kensington",
+      "role": "FPGA Digital Design Engineering Intern",
+      "location": "Toronto, Canada",
+      "term": "Oct 02",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19234,
+      "chat_id": 7582459199,
+      "seq": 15928,
+      "identity": "NOURL|Kensington|FPGA Digital Design Engineering Intern|Toronto, Canada|Oct 02#1"
     }
   },
   "applied": {
@@ -188451,10 +188475,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15924,
+  "seq": 15928,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-10T20:15:28Z",
+    "last_ok_run": "2026-12-10T20:20:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
