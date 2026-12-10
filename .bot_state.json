@@ -108772,9 +108772,9 @@
       "term": "Oct 26",
       "apply_url": "https://go.vansh.nyc/SK?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9776,
+      "message_id": 19211,
       "chat_id": 7582459199,
-      "seq": 8507,
+      "seq": 15911,
       "identity": "https://go.vansh.nyc/SK?s=y|Member Solutions|Software Developer Intern|Markham, Canada Remote Canada|Oct 26#1"
     },
     "e26c35fbca49": {
@@ -108808,9 +108808,9 @@
       "term": "Oct 26",
       "apply_url": "https://go.vansh.nyc/SC?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9779,
+      "message_id": 19213,
       "chat_id": 7582459199,
-      "seq": 8510,
+      "seq": 15912,
       "identity": "https://go.vansh.nyc/SC?s=y|Copart|Vulnerability Management Engineering Intern|Dallas, TX|Oct 26#1"
     },
     "a3e1e16294bd": {
@@ -108820,9 +108820,9 @@
       "term": "Oct 26",
       "apply_url": "https://go.vansh.nyc/SB?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9780,
+      "message_id": 19214,
       "chat_id": 7582459199,
-      "seq": 8511,
+      "seq": 15913,
       "identity": "https://go.vansh.nyc/SB?s=y|Cisive|Software Developer Intern|Remote United States|Oct 26#1"
     },
     "23d24b760b37": {
@@ -108832,9 +108832,9 @@
       "term": "Oct 26",
       "apply_url": "https://go.vansh.nyc/Sz?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9781,
+      "message_id": 19215,
       "chat_id": 7582459199,
-      "seq": 8512,
+      "seq": 15914,
       "identity": "https://go.vansh.nyc/Sz?s=y|Cadence|CST Application Engineer Intern, Silicon|San Jose, CA|Oct 26#1"
     },
     "d1c2ab39a7e6": {
@@ -187988,6 +187988,42 @@
       "chat_id": 7582459199,
       "seq": 15908,
       "identity": "NOURL|Springs Window Fashions|Textile Engineering Analytics & Software Intern|Middleton, WI|Nov 07#1"
+    },
+    "07d52bd13ce1": {
+      "company": "Winklevoss Capital",
+      "role": "Software Engineering Intern",
+      "location": "New York, NY",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1X3?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19210,
+      "chat_id": 7582459199,
+      "seq": 15910,
+      "identity": "https://go.vansh.nyc/1X3?s=y|Winklevoss Capital|Software Engineering Intern|New York, NY|Dec 10#1"
+    },
+    "11ac7a84e97b": {
+      "company": "ISO New England",
+      "role": "Cyber Adversary Defense Optimization Intern \ud83d\udec2",
+      "location": "Holyoke, MA",
+      "term": "Nov 10",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19216,
+      "chat_id": 7582459199,
+      "seq": 15915,
+      "identity": "NOURL|ISO New England|Cyber Adversary Defense Optimization Intern \ud83d\udec2|Holyoke, MA|Nov 10#1"
+    },
+    "600d73ba72af": {
+      "company": "ISO New England",
+      "role": "Operations Process Automation Developer Intern",
+      "location": "Holyoke, MA",
+      "term": "Nov 02",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19217,
+      "chat_id": 7582459199,
+      "seq": 15916,
+      "identity": "NOURL|ISO New England|Operations Process Automation Developer Intern|Holyoke, MA|Nov 02#1"
     }
   },
   "applied": {
@@ -188355,10 +188391,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15909,
+  "seq": 15916,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-10T19:10:24Z",
+    "last_ok_run": "2026-12-10T19:16:10Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -188366,8 +188402,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-10T18:45:34Z",
-      "duplicate-hash": "2026-12-10T18:45:19Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-10T19:16:08Z",
+      "duplicate-hash": "2026-12-10T19:15:26Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-10T19:10:23Z"
     }
   }
