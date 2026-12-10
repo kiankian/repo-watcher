@@ -188216,6 +188216,18 @@
       "chat_id": 7582459199,
       "seq": 15942,
       "identity": "https://go.vansh.nyc/1Xe?s=y|John Deere|Data Science and Engineering Student Intern|Urbandale, IA Ames, IA|Dec 09#1"
+    },
+    "99cd5614fa34": {
+      "company": "Trimble",
+      "role": "AI Quality Assurance Intern",
+      "location": "OR, Lake Oswego",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-trimble-trimblecareers-R57840?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 19261,
+      "chat_id": 7582459199,
+      "seq": 15945,
+      "identity": "https://zapply.jobs/l/d/workday-trimble-trimblecareers-R57840?s=gh-internships-2027|Trimble|AI Quality Assurance Intern|OR, Lake Oswego|Summer 2027#1"
     }
   },
   "applied": {
@@ -188583,10 +188595,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15944,
+  "seq": 15945,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-10T22:45:33Z",
+    "last_ok_run": "2026-12-10T22:50:19Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
