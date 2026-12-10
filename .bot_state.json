@@ -107512,9 +107512,9 @@
       "term": "Sep 18",
       "apply_url": "https://go.vansh.nyc/Q0?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9671,
+      "message_id": 19036,
       "chat_id": 7582459199,
-      "seq": 8402,
+      "seq": 15795,
       "identity": "https://go.vansh.nyc/Q0?s=y|Qualcomm|Digital Design Engineer Intern|Toronto, Canada|Sep 18#1"
     },
     "052076d932ca": {
@@ -187292,6 +187292,54 @@
       "chat_id": 7582459199,
       "seq": 15792,
       "identity": "https://zapply.jobs/l/d/phenom-cisco-2033704?s=gh-internships-2027|Cisco|Software Engineer Data & AI I (Intern) \u2013 United States|Fulton, Maryland|Summer 2027#1"
+    },
+    "74b4219554b8": {
+      "company": "Leidos",
+      "role": "Software Engineer Intern",
+      "location": "Lawton, OK",
+      "term": "Dec 08",
+      "apply_url": "https://go.vansh.nyc/1WF?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19034,
+      "chat_id": 7582459199,
+      "seq": 15793,
+      "identity": "https://go.vansh.nyc/1WF?s=y|Leidos|Software Engineer Intern|Lawton, OK|Dec 08#1"
+    },
+    "bbfdbfabfa77": {
+      "company": "Proterra",
+      "role": "Cybersecurity Intern",
+      "location": "Greer, SC",
+      "term": "Dec 07",
+      "apply_url": "https://go.vansh.nyc/1WG?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19035,
+      "chat_id": 7582459199,
+      "seq": 15794,
+      "identity": "https://go.vansh.nyc/1WG?s=y|Proterra|Cybersecurity Intern|Greer, SC|Dec 07#1"
+    },
+    "2a8c95ecd925": {
+      "company": "ViaSat",
+      "role": "Full-Stack Software Engineer Intern",
+      "location": "Carlsbad, CA",
+      "term": "Dec 09",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19038,
+      "chat_id": 7582459199,
+      "seq": 15796,
+      "identity": "NOURL|ViaSat|Full-Stack Software Engineer Intern|Carlsbad, CA|Dec 09#1"
+    },
+    "810e7100f55f": {
+      "company": "Lockheed Martin",
+      "role": "Software Engineer (Math/Physics) - Intern",
+      "location": "Huntsville, AL",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/eightfold-lockheedmartin-996478147457?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 19040,
+      "chat_id": 7582459199,
+      "seq": 15797,
+      "identity": "https://zapply.jobs/l/d/eightfold-lockheedmartin-996478147457?s=gh-internships-2027|Lockheed Martin|Software Engineer (Math/Physics) - Intern|Huntsville, AL|Summer 2027#1"
     }
   },
   "applied": {
@@ -187659,10 +187707,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15792,
+  "seq": 15797,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-10T03:10:21Z",
+    "last_ok_run": "2026-12-10T03:15:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -187670,8 +187718,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-10T02:15:25Z",
-      "duplicate-hash": "2026-12-10T02:15:21Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-10T03:15:26Z",
+      "duplicate-hash": "2026-12-10T03:15:24Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-10T02:45:31Z"
     }
   }
