@@ -186776,6 +186776,18 @@
       "chat_id": 7582459199,
       "seq": 15746,
       "identity": "https://go.vansh.nyc/1Wy?s=y|Post Holdings|Applied Analytics Intern|St. Louis, MO|Dec 09#1"
+    },
+    "684c862c732a": {
+      "company": "AstraZeneca",
+      "role": "Research Assistant Intern - AI Drug Discovery in Preclinical Hematology",
+      "location": "Cambridge, MA",
+      "term": "Summer 2026",
+      "apply_url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 18990,
+      "chat_id": 7582459199,
+      "seq": 15750,
+      "identity": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232?utm_source=Simplify&ref=Simplify|AstraZeneca|Research Assistant Intern - AI Drug Discovery in Preclinical Hematology|Cambridge, MA|Summer 2026#1"
     }
   },
   "applied": {
@@ -187143,10 +187155,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15749,
+  "seq": 15750,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-10T02:30:27Z",
+    "last_ok_run": "2026-12-10T02:35:18Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
