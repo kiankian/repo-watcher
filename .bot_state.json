@@ -109192,9 +109192,9 @@
       "term": "Oct 21",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9811,
+      "message_id": 19250,
       "chat_id": 7582459199,
-      "seq": 8542,
+      "seq": 15938,
       "identity": "NOURL|ABB|R&D Software Engineer Intern|Greenville, SC|Oct 21#1"
     },
     "fd75c520062e": {
@@ -109204,9 +109204,9 @@
       "term": "Oct 01",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9812,
+      "message_id": 19251,
       "chat_id": 7582459199,
-      "seq": 8543,
+      "seq": 15939,
       "identity": "NOURL|Space Dynamics Laboratory|FPGA Electrical Engineer Intern, Civil & Commercial Space|North Logan, UT|Oct 01#1"
     },
     "b489d4acd9d2": {
@@ -109228,9 +109228,9 @@
       "term": "Oct 21",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9814,
+      "message_id": 19248,
       "chat_id": 7582459199,
-      "seq": 8545,
+      "seq": 15937,
       "identity": "NOURL|Light & Wonder|Software Engineering Intern|Las Vegas, NV|Oct 21#1"
     },
     "91f717614481": {
@@ -188156,6 +188156,30 @@
       "chat_id": 7582459199,
       "seq": 15932,
       "identity": "https://go.vansh.nyc/1X9?s=y|Smartsheet Job Ads|Software Engineering Intern, Resource Management Team|Bellevue, WA|Dec 09#1"
+    },
+    "25431af02ff1": {
+      "company": "General Dynamics Mission Systems, Inc.",
+      "role": "Software Test Engineering Intern",
+      "location": "Dedham, MA",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1Xb?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19246,
+      "chat_id": 7582459199,
+      "seq": 15935,
+      "identity": "https://go.vansh.nyc/1Xb?s=y|General Dynamics Mission Systems, Inc.|Software Test Engineering Intern|Dedham, MA|Dec 10#1"
+    },
+    "aa9420c78909": {
+      "company": "Humble Robotics",
+      "role": "Autonomy Engineer Intern, Data",
+      "location": "San Francisco, CA",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1Xa?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19247,
+      "chat_id": 7582459199,
+      "seq": 15936,
+      "identity": "https://go.vansh.nyc/1Xa?s=y|Humble Robotics|Autonomy Engineer Intern, Data|San Francisco, CA|Dec 09#1"
     }
   },
   "applied": {
@@ -188523,10 +188547,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15934,
+  "seq": 15939,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-10T22:10:19Z",
+    "last_ok_run": "2026-12-10T22:15:30Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -188534,8 +188558,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-10T21:45:26Z",
-      "duplicate-hash": "2026-12-10T21:45:23Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-10T22:15:28Z",
+      "duplicate-hash": "2026-12-10T22:15:24Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-10T21:55:24Z"
     }
   }
