@@ -108448,9 +108448,9 @@
       "term": "Oct 18",
       "apply_url": "https://go.vansh.nyc/QW?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9749,
+      "message_id": 19174,
       "chat_id": 7582459199,
-      "seq": 8480,
+      "seq": 15881,
       "identity": "https://go.vansh.nyc/QW?s=y|Atlassian|Security Engineer Intern|Seattle, WA|Oct 18#1"
     },
     "49285a69f915": {
@@ -187820,6 +187820,54 @@
       "chat_id": 7582459199,
       "seq": 15876,
       "identity": "https://zapply.jobs/l/d/eightfold-lockheedmartin-996478289395?s=gh-internships-2027|Lockheed Martin|Software Engineer (Simulation) - Intern|Orlando, FL|Summer 2027#1"
+    },
+    "e98e2e73f4ec": {
+      "company": "State of North Carolina",
+      "role": "From Pixels to Populations Intern, Computer Vision and Camera Traps for Mammal Reproduction",
+      "location": "United States",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1X1?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19173,
+      "chat_id": 7582459199,
+      "seq": 15880,
+      "identity": "https://go.vansh.nyc/1X1?s=y|State of North Carolina|From Pixels to Populations Intern, Computer Vision and Camera Traps for Mammal Reproduction|United States|Dec 10#1"
+    },
+    "1e5f14dccefd": {
+      "company": "Zynga",
+      "role": "Product Management Intern",
+      "location": "Toronto, Canada",
+      "term": "Nov 25",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19175,
+      "chat_id": 7582459199,
+      "seq": 15882,
+      "identity": "NOURL|Zynga|Product Management Intern|Toronto, Canada|Nov 25#1"
+    },
+    "66a96c615ab8": {
+      "company": "Aon",
+      "role": "IT / Cybersecurity Engineer Intern",
+      "location": "Chicago, IL",
+      "term": "Nov 22",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19176,
+      "chat_id": 7582459199,
+      "seq": 15883,
+      "identity": "NOURL|Aon|IT / Cybersecurity Engineer Intern|Chicago, IL|Nov 22#1"
+    },
+    "38a5e33fae7b": {
+      "company": "Aon",
+      "role": "IT/AI Engineer Intern",
+      "location": "Chicago, IL",
+      "term": "Oct 21",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19177,
+      "chat_id": 7582459199,
+      "seq": 15884,
+      "identity": "NOURL|Aon|IT/AI Engineer Intern|Chicago, IL|Oct 21#1"
     }
   },
   "applied": {
@@ -188187,10 +188235,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15879,
+  "seq": 15884,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-10T17:40:26Z",
+    "last_ok_run": "2026-12-10T17:45:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
