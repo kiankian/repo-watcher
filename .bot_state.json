@@ -188228,6 +188228,18 @@
       "chat_id": 7582459199,
       "seq": 15945,
       "identity": "https://zapply.jobs/l/d/workday-trimble-trimblecareers-R57840?s=gh-internships-2027|Trimble|AI Quality Assurance Intern|OR, Lake Oswego|Summer 2027#1"
+    },
+    "c61f25e6d5a3": {
+      "company": "Muon Space",
+      "role": "Software Engineering Intern, GNC",
+      "location": "Mountain View, CA",
+      "term": "Sep 29",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19263,
+      "chat_id": 7582459199,
+      "seq": 15946,
+      "identity": "NOURL|Muon Space|Software Engineering Intern, GNC|Mountain View, CA|Sep 29#1"
     }
   },
   "applied": {
@@ -188595,10 +188607,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15945,
+  "seq": 15946,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-10T23:10:21Z",
+    "last_ok_run": "2026-12-10T23:15:20Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
