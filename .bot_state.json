@@ -187352,6 +187352,42 @@
       "chat_id": 7582459199,
       "seq": 15800,
       "identity": "https://go.vansh.nyc/1WI?s=y|nLIGHT|Software Engineering Intern|Camas, WA|Dec 09#1"
+    },
+    "ca9ef3946331": {
+      "company": "Motorola Solutions",
+      "role": "Audio Software Engineering Intern",
+      "location": "Plantation, FL",
+      "term": "Dec 08",
+      "apply_url": "https://go.vansh.nyc/1WK?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19048,
+      "chat_id": 7582459199,
+      "seq": 15801,
+      "identity": "https://go.vansh.nyc/1WK?s=y|Motorola Solutions|Audio Software Engineering Intern|Plantation, FL|Dec 08#1"
+    },
+    "e819e02da63d": {
+      "company": "Emerson Collective",
+      "role": "Technology Intern, CRM AI Enablement",
+      "location": "New York, NY",
+      "term": "Nov 19",
+      "apply_url": "https://go.vansh.nyc/1WJ?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19049,
+      "chat_id": 7582459199,
+      "seq": 15802,
+      "identity": "https://go.vansh.nyc/1WJ?s=y|Emerson Collective|Technology Intern, CRM AI Enablement|New York, NY|Nov 19#1"
+    },
+    "db766588e4fc": {
+      "company": "Nabors",
+      "role": "IT Cybersecurity Intern",
+      "location": "Houston, TX",
+      "term": "Nov 15",
+      "apply_url": "https://go.vansh.nyc/1WL?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19050,
+      "chat_id": 7582459199,
+      "seq": 15803,
+      "identity": "https://go.vansh.nyc/1WL?s=y|Nabors|IT Cybersecurity Intern|Houston, TX|Nov 15#1"
     }
   },
   "applied": {
@@ -187719,10 +187755,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15800,
+  "seq": 15803,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-10T04:15:22Z",
+    "last_ok_run": "2026-12-10T04:20:23Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
