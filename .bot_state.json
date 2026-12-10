@@ -107800,9 +107800,9 @@
       "term": "Oct 22",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9695,
+      "message_id": 19082,
       "chat_id": 7582459199,
-      "seq": 8426,
+      "seq": 15820,
       "identity": "NOURL|Pattern|AI Automation Engineer Intern|Lehi, UT|Oct 22#1"
     },
     "05aaca2027db": {
@@ -107812,9 +107812,9 @@
       "term": "Oct 15",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9696,
+      "message_id": 19084,
       "chat_id": 7582459199,
-      "seq": 8427,
+      "seq": 15821,
       "identity": "NOURL|Micron Technology|Memory Design Engineer Intern, HBM|Richardson, TX|Oct 15#1"
     },
     "6b50e3911608": {
@@ -187448,6 +187448,18 @@
       "chat_id": 7582459199,
       "seq": 15816,
       "identity": "https://go.vansh.nyc/1WP?s=y|Troon|Information Technology Intern, Security|Scottsdale, AZ|Dec 08#1"
+    },
+    "0fc4a0d71c6c": {
+      "company": "Morgan Street",
+      "role": "Security Intern",
+      "location": "Chicago, IL",
+      "term": "Dec 07",
+      "apply_url": "https://go.vansh.nyc/1WQ?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19081,
+      "chat_id": 7582459199,
+      "seq": 15819,
+      "identity": "https://go.vansh.nyc/1WQ?s=y|Morgan Street|Security Intern|Chicago, IL|Dec 07#1"
     }
   },
   "applied": {
@@ -187815,10 +187827,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15818,
+  "seq": 15821,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-10T09:10:20Z",
+    "last_ok_run": "2026-12-10T09:15:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -187826,8 +187838,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-10T07:10:22Z",
-      "duplicate-hash": "2026-12-10T07:10:18Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-10T09:15:27Z",
+      "duplicate-hash": "2026-12-10T09:15:25Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-10T08:50:20Z"
     }
   }
