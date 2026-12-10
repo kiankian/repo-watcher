@@ -186488,6 +186488,54 @@
       "chat_id": 7582459199,
       "seq": 15704,
       "identity": "https://zapply.jobs/l/d/workday-bah-bah-jobs-R0255033?s=gh-internships-2027|Booz Allen Hamilton|University, 2027 Summer Games Software Developer Intern - McLean, VA|McLean, VA|Summer 2027#1"
+    },
+    "17b2c47b5fb0": {
+      "company": "Forward Networks",
+      "role": "Productivity Engineering Intern",
+      "location": "Santa Clara, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 18933,
+      "chat_id": 7582459199,
+      "seq": 15705,
+      "identity": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003?utm_source=Simplify&ref=Simplify|Forward Networks|Productivity Engineering Intern|Santa Clara, CA|Summer 2026#1"
+    },
+    "51279f3f4d2d": {
+      "company": "Forward Networks",
+      "role": "Software Engineer Intern - Java - Apps Team",
+      "location": "Santa Clara, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 18934,
+      "chat_id": 7582459199,
+      "seq": 15706,
+      "identity": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003?utm_source=Simplify&ref=Simplify|Forward Networks|Software Engineer Intern - Java - Apps Team|Santa Clara, CA|Summer 2026#1"
+    },
+    "3431111f576d": {
+      "company": "Forward Networks",
+      "role": "AI Engineering Intern",
+      "location": "Santa Clara, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 18935,
+      "chat_id": 7582459199,
+      "seq": 15707,
+      "identity": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003?utm_source=Simplify&ref=Simplify|Forward Networks|AI Engineering Intern|Santa Clara, CA|Summer 2026#1"
+    },
+    "2654f81c2832": {
+      "company": "Leidos",
+      "role": "Software Engineer Intern",
+      "location": "Lawton, OK",
+      "term": "Summer 2026",
+      "apply_url": "https://leidos.wd5.myworkdayjobs.com/External/job/Lawton-OK/Software-Engineering-Intern_R-00198836?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 18936,
+      "chat_id": 7582459199,
+      "seq": 15708,
+      "identity": "https://leidos.wd5.myworkdayjobs.com/External/job/Lawton-OK/Software-Engineering-Intern_R-00198836?utm_source=Simplify&ref=Simplify|Leidos|Software Engineer Intern|Lawton, OK|Summer 2026#1"
     }
   },
   "applied": {
@@ -186855,10 +186903,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15704,
+  "seq": 15708,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-10T00:00:28Z",
+    "last_ok_run": "2026-12-10T00:05:25Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -186868,7 +186916,7 @@
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-09T23:45:28Z",
       "duplicate-hash": "2026-12-09T23:45:23Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-09T23:35:24Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-10T00:05:24Z"
     }
   }
 }
