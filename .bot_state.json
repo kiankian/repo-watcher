@@ -107896,9 +107896,9 @@
       "term": "Oct 21",
       "apply_url": "https://go.vansh.nyc/RW?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9703,
+      "message_id": 19096,
       "chat_id": 7582459199,
-      "seq": 8434,
+      "seq": 15824,
       "identity": "https://go.vansh.nyc/RW?s=y|Mach Industries|Engineering Intern, Software/GNC \ud83d\udec2|Huntington Beach, CA San Francisco, CA|Oct 21#1"
     },
     "69537d9d875e": {
@@ -107908,9 +107908,9 @@
       "term": "Oct 19",
       "apply_url": "https://go.vansh.nyc/RT?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9704,
+      "message_id": 19097,
       "chat_id": 7582459199,
-      "seq": 8435,
+      "seq": 15825,
       "identity": "https://go.vansh.nyc/RT?s=y|Lyft|Software Engineer Intern, Test Automation|Montreal, Canada|Oct 19#1"
     },
     "75941d0b0c91": {
@@ -187460,6 +187460,18 @@
       "chat_id": 7582459199,
       "seq": 15819,
       "identity": "https://go.vansh.nyc/1WQ?s=y|Morgan Street|Security Intern|Chicago, IL|Dec 07#1"
+    },
+    "8b7574337688": {
+      "company": "PricewaterhouseCoopers",
+      "role": "Data Engineering Intern, State and Local Tax (SALT)",
+      "location": "Rosemont, IL",
+      "term": "Nov 30",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19098,
+      "chat_id": 7582459199,
+      "seq": 15826,
+      "identity": "NOURL|PricewaterhouseCoopers|Data Engineering Intern, State and Local Tax (SALT)|Rosemont, IL|Nov 30#1"
     }
   },
   "applied": {
@@ -187827,10 +187839,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15823,
+  "seq": 15826,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-10T12:10:25Z",
+    "last_ok_run": "2026-12-10T12:15:24Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
