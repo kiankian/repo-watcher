@@ -110308,9 +110308,9 @@
       "term": "Oct 16",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9904,
+      "message_id": 19354,
       "chat_id": 7582459199,
-      "seq": 8635,
+      "seq": 16017,
       "identity": "NOURL|ChargePoint|IT & Network Intern|Campbell, CA|Oct 16#1"
     },
     "9f6f6f0588a7": {
@@ -110332,9 +110332,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/Vf?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9906,
+      "message_id": 19350,
       "chat_id": 7582459199,
-      "seq": 8637,
+      "seq": 16014,
       "identity": "https://go.vansh.nyc/Vf?s=y|PTC|Onshape QA Intern|Boston, MA|Oct 27#1"
     },
     "07f30d78139a": {
@@ -110344,9 +110344,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/Vg?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9907,
+      "message_id": 19352,
       "chat_id": 7582459199,
-      "seq": 8638,
+      "seq": 16015,
       "identity": "https://go.vansh.nyc/Vg?s=y|PTC|Onshape SysOps Intern|Boston, MA|Oct 27#1"
     },
     "3c25eedcefc4": {
@@ -110356,9 +110356,9 @@
       "term": "Oct 21",
       "apply_url": "https://go.vansh.nyc/Vm?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9908,
+      "message_id": 19353,
       "chat_id": 7582459199,
-      "seq": 8639,
+      "seq": 16016,
       "identity": "https://go.vansh.nyc/Vm?s=y|Ricoh|SW Engineer Intern|Boulder, CO|Oct 21#1"
     },
     "2e49860b3a08": {
@@ -188792,6 +188792,18 @@
       "chat_id": 7582459199,
       "seq": 16010,
       "identity": "https://go.vansh.nyc/1XD?s=y|Mackenzie Investments|Data Engineering Intern, Pod Data Enablement|Toronto, Canada|Dec 10#1"
+    },
+    "08870eef0db1": {
+      "company": "TikTok",
+      "role": "Machine Learning Engineer Intern, Global Monetization Product and Technology",
+      "location": "San Jose, CA",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1XH?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19349,
+      "chat_id": 7582459199,
+      "seq": 16013,
+      "identity": "https://go.vansh.nyc/1XH?s=y|TikTok|Machine Learning Engineer Intern, Global Monetization Product and Technology|San Jose, CA|Dec 10#1"
     }
   },
   "applied": {
@@ -189159,10 +189171,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16012,
+  "seq": 16017,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T04:10:21Z",
+    "last_ok_run": "2026-12-11T04:15:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -189170,8 +189182,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T03:15:24Z",
-      "duplicate-hash": "2026-12-11T03:15:22Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T04:15:25Z",
+      "duplicate-hash": "2026-12-11T04:15:20Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-11T03:55:14Z"
     }
   }
