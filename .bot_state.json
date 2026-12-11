@@ -110896,9 +110896,9 @@
       "term": "Oct 15",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9953,
+      "message_id": 19444,
       "chat_id": 7582459199,
-      "seq": 8684,
+      "seq": 16083,
       "identity": "NOURL|Draper|Operations Engineering Intern \ud83c\uddfa\ud83c\uddf8|Cambridge, MA|Oct 15#1"
     },
     "6c63ca880d91": {
@@ -110932,9 +110932,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/VO?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9956,
+      "message_id": 19441,
       "chat_id": 7582459199,
-      "seq": 8687,
+      "seq": 16081,
       "identity": "https://go.vansh.nyc/VO?s=y|Bracco|Product Security Engineering Intern|Eden Prairie, MN|Oct 27#1"
     },
     "b7d12ab20851": {
@@ -110944,9 +110944,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/VN?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9957,
+      "message_id": 19443,
       "chat_id": 7582459199,
-      "seq": 8688,
+      "seq": 16082,
       "identity": "https://go.vansh.nyc/VN?s=y|American Family Insurance Group|Cybersecurity Intern|Madison, WI Boston, MA|Oct 27#1"
     },
     "b6eff138e7f5": {
@@ -189392,6 +189392,30 @@
       "chat_id": 7582459199,
       "seq": 16075,
       "identity": "https://go.vansh.nyc/1XR?s=y|Johns Hopkins Applied Physics Laboratory|Security Analyst Intern|United States|Dec 09#1"
+    },
+    "67b97eeb2217": {
+      "company": "Deloitte",
+      "role": "Analyst Intern, Software Engineering, Innovation CoE",
+      "location": "Toronto, Canada",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1XX?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19439,
+      "chat_id": 7582459199,
+      "seq": 16079,
+      "identity": "https://go.vansh.nyc/1XX?s=y|Deloitte|Analyst Intern, Software Engineering, Innovation CoE|Toronto, Canada|Dec 10#1"
+    },
+    "8e7da09ccc36": {
+      "company": "Adobe",
+      "role": "Design Engineer Intern",
+      "location": "San Francisco, CA San Jose, CA",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1XW?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19440,
+      "chat_id": 7582459199,
+      "seq": 16080,
+      "identity": "https://go.vansh.nyc/1XW?s=y|Adobe|Design Engineer Intern|San Francisco, CA San Jose, CA|Dec 09#1"
     }
   },
   "applied": {
@@ -189759,10 +189783,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16078,
+  "seq": 16083,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T10:10:21Z",
+    "last_ok_run": "2026-12-11T10:15:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -189770,8 +189794,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T09:15:29Z",
-      "duplicate-hash": "2026-12-11T09:15:23Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T10:15:24Z",
+      "duplicate-hash": "2026-12-11T10:15:21Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-11T10:10:20Z"
     }
   }
