@@ -111976,9 +111976,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/Wj?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10043,
+      "message_id": 19484,
       "chat_id": 7582459199,
-      "seq": 8774,
+      "seq": 16113,
       "identity": "https://go.vansh.nyc/Wj?s=y|National Interstate Insurance|Data Application Development Intern|Cincinnati, OH|Oct 27#1"
     },
     "12d54a88d7ae": {
@@ -111988,9 +111988,9 @@
       "term": "Oct 25",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10044,
+      "message_id": 19486,
       "chat_id": 7582459199,
-      "seq": 8775,
+      "seq": 16114,
       "identity": "NOURL|Royal Bank of Canada|Developer Intern|Halifax, Canada|Oct 25#1"
     },
     "e8196921a8e9": {
@@ -112000,9 +112000,9 @@
       "term": "Oct 25",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10045,
+      "message_id": 19487,
       "chat_id": 7582459199,
-      "seq": 8776,
+      "seq": 16115,
       "identity": "NOURL|Royal Bank of Canada|Data Engineer Intern|Halifax, Canada|Oct 25#1"
     },
     "1e478048c414": {
@@ -112012,9 +112012,9 @@
       "term": "Oct 06",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10046,
+      "message_id": 19488,
       "chat_id": 7582459199,
-      "seq": 8777,
+      "seq": 16116,
       "identity": "NOURL|Akuna Capital|Entry-Level Software Engineer Intern, C++|Chicago, IL|Oct 06#1"
     },
     "ec10bd46a73e": {
@@ -189584,6 +189584,30 @@
       "chat_id": 7582459199,
       "seq": 16106,
       "identity": "https://go.vansh.nyc/1Y6?s=y|Allianz|AIM Investment Systems Analyst Intern|Minneapolis, MN|Dec 11#1"
+    },
+    "d349a51cf710": {
+      "company": "Allianz",
+      "role": "Data Science Intern",
+      "location": "Richmond, VA",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1Y7?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19482,
+      "chat_id": 7582459199,
+      "seq": 16111,
+      "identity": "https://go.vansh.nyc/1Y7?s=y|Allianz|Data Science Intern|Richmond, VA|Dec 11#1"
+    },
+    "3b018173b163": {
+      "company": "The Clearing House",
+      "role": "Identity and Access Management Intern",
+      "location": "New York, NY",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1Y8?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19483,
+      "chat_id": 7582459199,
+      "seq": 16112,
+      "identity": "https://go.vansh.nyc/1Y8?s=y|The Clearing House|Identity and Access Management Intern|New York, NY|Dec 10#1"
     }
   },
   "applied": {
@@ -189951,10 +189975,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16110,
+  "seq": 16116,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T13:10:20Z",
+    "last_ok_run": "2026-12-11T13:15:34Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -189962,9 +189986,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T12:25:25Z",
-      "duplicate-hash": "2026-12-11T12:25:22Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-11T12:45:19Z"
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T13:15:31Z",
+      "duplicate-hash": "2026-12-11T13:15:23Z",
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-11T13:15:33Z"
     }
   }
 }
