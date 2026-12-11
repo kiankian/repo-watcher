@@ -111208,9 +111208,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/VZ?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9979,
+      "message_id": 19463,
       "chat_id": 7582459199,
-      "seq": 8710,
+      "seq": 16095,
       "identity": "https://go.vansh.nyc/VZ?s=y|Atoms|AI Research Intern|Mountain View, CA|Oct 27#1"
     },
     "6d5136e0af4b": {
@@ -189464,6 +189464,66 @@
       "chat_id": 7582459199,
       "seq": 16090,
       "identity": "https://jobs.uhsinc.com/jobs/399410?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify|Universal Health Services|Software Engineer Intern|King of Prussia, PA|Summer 2026#1"
+    },
+    "2b02b00c4f3f": {
+      "company": "Komatsu",
+      "role": "Robotics Intern",
+      "location": "Warrendale, PA",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1Y4?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19459,
+      "chat_id": 7582459199,
+      "seq": 16091,
+      "identity": "https://go.vansh.nyc/1Y4?s=y|Komatsu|Robotics Intern|Warrendale, PA|Dec 11#1"
+    },
+    "5da0f4e2526f": {
+      "company": "Dana",
+      "role": "Electrical Design and Embedded Software Engineer Intern",
+      "location": "Boucherville, Canada",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1Y2?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19460,
+      "chat_id": 7582459199,
+      "seq": 16092,
+      "identity": "https://go.vansh.nyc/1Y2?s=y|Dana|Electrical Design and Embedded Software Engineer Intern|Boucherville, Canada|Dec 11#1"
+    },
+    "42453af7e29f": {
+      "company": "Dana",
+      "role": "Electrical Design and Embedded Software Intern",
+      "location": "Boucherville, Canada",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1Y3?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19461,
+      "chat_id": 7582459199,
+      "seq": 16093,
+      "identity": "https://go.vansh.nyc/1Y3?s=y|Dana|Electrical Design and Embedded Software Intern|Boucherville, Canada|Dec 11#1"
+    },
+    "fd4e821b7d2b": {
+      "company": "Teradyne",
+      "role": "Software Engineering Intern",
+      "location": "North Reading, MA",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1Y5?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19462,
+      "chat_id": 7582459199,
+      "seq": 16094,
+      "identity": "https://go.vansh.nyc/1Y5?s=y|Teradyne|Software Engineering Intern|North Reading, MA|Dec 09#1"
+    },
+    "1e31671ac095": {
+      "company": "General Dynamics Mission Systems",
+      "role": "Electrical Engineering Intern, FPGA",
+      "location": "Middletown, RI",
+      "term": "Nov 02",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19465,
+      "chat_id": 7582459199,
+      "seq": 16096,
+      "identity": "NOURL|General Dynamics Mission Systems|Electrical Engineering Intern, FPGA|Middletown, RI|Nov 02#1"
     }
   },
   "applied": {
@@ -189831,10 +189891,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16090,
+  "seq": 16096,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T12:20:19Z",
+    "last_ok_run": "2026-12-11T12:25:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -189842,8 +189902,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T11:15:25Z",
-      "duplicate-hash": "2026-12-11T11:15:22Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T12:25:25Z",
+      "duplicate-hash": "2026-12-11T12:25:22Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-11T12:15:18Z"
     }
   }
