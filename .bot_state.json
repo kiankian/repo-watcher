@@ -110788,9 +110788,9 @@
       "term": "Sep 30",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9944,
+      "message_id": 19434,
       "chat_id": 7582459199,
-      "seq": 8675,
+      "seq": 16077,
       "identity": "NOURL|Quantum Signal AI|Embedded and Real-Time Software Intern|Saline, MI|Sep 30#1"
     },
     "15705eee4e3c": {
@@ -110800,9 +110800,9 @@
       "term": "Aug 04",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9945,
+      "message_id": 19435,
       "chat_id": 7582459199,
-      "seq": 8676,
+      "seq": 16078,
       "identity": "NOURL|Melius|Software Engineering Intern|New York City, NY|Aug 04#1"
     },
     "c6adde661665": {
@@ -110884,9 +110884,9 @@
       "term": "Oct 26",
       "apply_url": "https://go.vansh.nyc/VH?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9952,
+      "message_id": 19432,
       "chat_id": 7582459199,
-      "seq": 8683,
+      "seq": 16076,
       "identity": "https://go.vansh.nyc/VH?s=y|Nissan|AI Intern|Dallas, TX Franklin, TN|Oct 26#1"
     },
     "0229c259e215": {
@@ -189356,6 +189356,42 @@
       "chat_id": 7582459199,
       "seq": 16072,
       "identity": "https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors&utm_source=Simplify&ref=Simplify|BNSF Railway|Tech Intern|Remote in USA Fort Worth, TX|Summer 2026#1"
+    },
+    "6c7bc539f94a": {
+      "company": "BNSF Railway",
+      "role": "Tech Intern",
+      "location": "Remote United States Fort Worth, TX",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1XT?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19429,
+      "chat_id": 7582459199,
+      "seq": 16073,
+      "identity": "https://go.vansh.nyc/1XT?s=y|BNSF Railway|Tech Intern|Remote United States Fort Worth, TX|Dec 11#1"
+    },
+    "8184ca7d1291": {
+      "company": "Amazon",
+      "role": "Application-Specific Integrated Circuit (ASIC) Engineer Intern, Project Leo \ud83c\uddfa\ud83c\uddf8",
+      "location": "Redmond, WA",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1XU?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19430,
+      "chat_id": 7582459199,
+      "seq": 16074,
+      "identity": "https://go.vansh.nyc/1XU?s=y|Amazon|Application-Specific Integrated Circuit (ASIC) Engineer Intern, Project Leo \ud83c\uddfa\ud83c\uddf8|Redmond, WA|Dec 10#1"
+    },
+    "6d11fca33295": {
+      "company": "Johns Hopkins Applied Physics Laboratory",
+      "role": "Security Analyst Intern",
+      "location": "United States",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1XR?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19431,
+      "chat_id": 7582459199,
+      "seq": 16075,
+      "identity": "https://go.vansh.nyc/1XR?s=y|Johns Hopkins Applied Physics Laboratory|Security Analyst Intern|United States|Dec 09#1"
     }
   },
   "applied": {
@@ -189723,10 +189759,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16072,
+  "seq": 16078,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T09:10:21Z",
+    "last_ok_run": "2026-12-11T09:15:31Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -189734,8 +189770,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T08:15:33Z",
-      "duplicate-hash": "2026-12-11T08:15:26Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T09:15:29Z",
+      "duplicate-hash": "2026-12-11T09:15:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-11T09:05:20Z"
     }
   }
