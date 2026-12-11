@@ -113152,9 +113152,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/Xm?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10141,
+      "message_id": 19595,
       "chat_id": 7582459199,
-      "seq": 8872,
+      "seq": 16187,
       "identity": "https://go.vansh.nyc/Xm?s=y|Axiom Math|Member of Technical Staff Intern|Palo Alto, CA|Oct 27#1"
     },
     "4fc051afdc9d": {
@@ -190064,6 +190064,30 @@
       "chat_id": 7582459199,
       "seq": 16184,
       "identity": "https://zapply.jobs/l/d/workday-zebra-zebra-careers-JR103651?s=gh-internships-2027|Zebra|2027 Summer Internship (US) - Software Engineer|Lincolnshire, Illinois|Summer 2027#1"
+    },
+    "fb1270c403f1": {
+      "company": "Johns Hopkins Applied Physics Laboratory",
+      "role": "Software Development Intern, Multi-Mission Planning Development \ud83c\uddfa\ud83c\uddf8",
+      "location": "Laurel, MD",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1Yr?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19593,
+      "chat_id": 7582459199,
+      "seq": 16185,
+      "identity": "https://go.vansh.nyc/1Yr?s=y|Johns Hopkins Applied Physics Laboratory|Software Development Intern, Multi-Mission Planning Development \ud83c\uddfa\ud83c\uddf8|Laurel, MD|Dec 11#1"
+    },
+    "c247fd5e171b": {
+      "company": "Rescale",
+      "role": "Software Engineer Intern, Agent Platform",
+      "location": "Remote United States",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1Yq?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19594,
+      "chat_id": 7582459199,
+      "seq": 16186,
+      "identity": "https://go.vansh.nyc/1Yq?s=y|Rescale|Software Engineer Intern, Agent Platform|Remote United States|Dec 10#1"
     }
   },
   "applied": {
@@ -190431,10 +190455,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16184,
+  "seq": 16187,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T22:10:19Z",
+    "last_ok_run": "2026-12-11T22:15:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -190442,8 +190466,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T21:15:20Z",
-      "duplicate-hash": "2026-12-11T21:15:19Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T22:15:22Z",
+      "duplicate-hash": "2026-12-11T22:15:22Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-11T22:05:16Z"
     }
   }
