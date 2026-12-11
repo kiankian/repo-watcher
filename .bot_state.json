@@ -112492,9 +112492,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/WS?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10086,
+      "message_id": 19525,
       "chat_id": 7582459199,
-      "seq": 8817,
+      "seq": 16140,
       "identity": "https://go.vansh.nyc/WS?s=y|Protagonist|Software Engineering Intern|Washington, DC|Oct 27#1"
     },
     "95f2c7ef7dad": {
@@ -112504,9 +112504,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/WT?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10087,
+      "message_id": 19526,
       "chat_id": 7582459199,
-      "seq": 8818,
+      "seq": 16141,
       "identity": "https://go.vansh.nyc/WT?s=y|Mercor|Research Engineer Intern, Benchmarking|San Francisco, CA|Oct 27#1"
     },
     "2a38ff622922": {
@@ -112516,9 +112516,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/WU?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10088,
+      "message_id": 19527,
       "chat_id": 7582459199,
-      "seq": 8819,
+      "seq": 16142,
       "identity": "https://go.vansh.nyc/WU?s=y|Mercor|Research Engineer Intern, Environments, Data and Post-Training|San Francisco, CA|Oct 27#1"
     },
     "299bdd49e603": {
@@ -189752,6 +189752,18 @@
       "chat_id": 7582459199,
       "seq": 16138,
       "identity": "https://amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh?utm_source=Simplify&ref=Simplify|\ud83d\udd25 Amazon|Software Development Engineer Intern|Edinburgh, UK|Summer 2026#1"
+    },
+    "6a7e0fa1d7ef": {
+      "company": "Universal Health Services",
+      "role": "Information Security Analyst Intern",
+      "location": "Tredyffrin, PA",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1Yf?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19524,
+      "chat_id": 7582459199,
+      "seq": 16139,
+      "identity": "https://go.vansh.nyc/1Yf?s=y|Universal Health Services|Information Security Analyst Intern|Tredyffrin, PA|Dec 10#1"
     }
   },
   "applied": {
@@ -190119,10 +190131,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16138,
+  "seq": 16142,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T16:40:23Z",
+    "last_ok_run": "2026-12-11T16:45:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
