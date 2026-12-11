@@ -189176,6 +189176,90 @@
       "chat_id": 7582459199,
       "seq": 16050,
       "identity": "https://crossagency.wd1.myworkdayjobs.com/en-US/crossfinancialcareers/job/MA---Boston---99-High-Street/Software-Development-Intern_JR1477|Cross Insurance|Software Development Intern|Boston, MA|Other#1"
+    },
+    "4e9d65d884a3": {
+      "company": "Lanteris Space",
+      "role": "Intern - 300 Flight Software Engineering",
+      "location": "Palo Alto, CA",
+      "term": "Other",
+      "apply_url": "https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Palo-Alto-CA/Intern--300-Flight-Software-Engineering_R24632",
+      "source": "Speedyapply Summer Repo",
+      "message_id": 19394,
+      "chat_id": 7582459199,
+      "seq": 16051,
+      "identity": "https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Palo-Alto-CA/Intern--300-Flight-Software-Engineering_R24632|Lanteris Space|Intern - 300 Flight Software Engineering|Palo Alto, CA|Other#1"
+    },
+    "9e34c277bfd8": {
+      "company": "Lanteris Space",
+      "role": "Intern - Flight Software Engineering",
+      "location": "Palo Alto, CA +1",
+      "term": "Other",
+      "apply_url": "https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Palo-Alto-CA/Intern--Flight-Software-Engineering_R24633",
+      "source": "Speedyapply Summer Repo",
+      "message_id": 19395,
+      "chat_id": 7582459199,
+      "seq": 16052,
+      "identity": "https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Palo-Alto-CA/Intern--Flight-Software-Engineering_R24633|Lanteris Space|Intern - Flight Software Engineering|Palo Alto, CA +1|Other#1"
+    },
+    "cd3f3b7e67f1": {
+      "company": "Lanteris Space",
+      "role": "Intern - Flight Software Integrated Computer Unit - ICU",
+      "location": "Palo Alto, CA",
+      "term": "Other",
+      "apply_url": "https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Palo-Alto-CA/Intern--Flight-Software-Integrated-Computer-Unit--ICU-_R24631",
+      "source": "Speedyapply Summer Repo",
+      "message_id": 19396,
+      "chat_id": 7582459199,
+      "seq": 16053,
+      "identity": "https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Palo-Alto-CA/Intern--Flight-Software-Integrated-Computer-Unit--ICU-_R24631|Lanteris Space|Intern - Flight Software Integrated Computer Unit - ICU|Palo Alto, CA|Other#1"
+    },
+    "5d23e6458080": {
+      "company": "Diamond Foundry",
+      "role": "Engineering Intern",
+      "location": "California, USA",
+      "term": "Other",
+      "apply_url": "https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85",
+      "source": "Speedyapply Summer Repo",
+      "message_id": 19397,
+      "chat_id": 7582459199,
+      "seq": 16054,
+      "identity": "https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85|Diamond Foundry|Engineering Intern|California, USA|Other#1"
+    },
+    "4678d70b9e5e": {
+      "company": "Lockheed Martin",
+      "role": "Software Engineer - Simulation - Intern",
+      "location": "Orlando, FL",
+      "term": "Other",
+      "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996478289395",
+      "source": "Speedyapply Summer Repo",
+      "message_id": 19398,
+      "chat_id": 7582459199,
+      "seq": 16055,
+      "identity": "https://lockheedmartin.eightfold.ai/careers/job/996478289395|Lockheed Martin|Software Engineer - Simulation - Intern|Orlando, FL|Other#1"
+    },
+    "bdbae0a3d4fc": {
+      "company": "Lockheed Martin",
+      "role": "Software Engineering Intern",
+      "location": "Archbald, PA",
+      "term": "Other",
+      "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996478257928",
+      "source": "Speedyapply Summer Repo",
+      "message_id": 19399,
+      "chat_id": 7582459199,
+      "seq": 16056,
+      "identity": "https://lockheedmartin.eightfold.ai/careers/job/996478257928|Lockheed Martin|Software Engineering Intern|Archbald, PA|Other#1"
+    },
+    "13c732532035": {
+      "company": "IDEMIA",
+      "role": "Full Stack Software Engineering Internship",
+      "location": "Eden Prairie, MN",
+      "term": "Other",
+      "apply_url": "https://uscareers-idemia.icims.com/jobs/8707/full-stack-software-engineering-internship/job",
+      "source": "Speedyapply Summer Repo",
+      "message_id": 19400,
+      "chat_id": 7582459199,
+      "seq": 16057,
+      "identity": "https://uscareers-idemia.icims.com/jobs/8707/full-stack-software-engineering-internship/job|IDEMIA|Full Stack Software Engineering Internship|Eden Prairie, MN|Other#1"
     }
   },
   "applied": {
@@ -189543,10 +189627,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16050,
+  "seq": 16057,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T05:41:01Z",
+    "last_ok_run": "2026-12-11T05:45:36Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
