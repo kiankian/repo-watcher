@@ -112888,9 +112888,9 @@
       "term": "Oct 22",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10119,
+      "message_id": 19553,
       "chat_id": 7582459199,
-      "seq": 8850,
+      "seq": 16160,
       "identity": "NOURL|Apple|Software Engineering Intern, On-Demand Agent Provisioning in Cellular Test|United States|Oct 22#1"
     },
     "c98523f5c08d": {
@@ -112900,9 +112900,9 @@
       "term": "Oct 22",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10120,
+      "message_id": 19554,
       "chat_id": 7582459199,
-      "seq": 8851,
+      "seq": 16161,
       "identity": "NOURL|Apple|Cellular Baseband Design Verification Intern|United States|Oct 22#1"
     },
     "3196ce7f41f1": {
@@ -112912,9 +112912,9 @@
       "term": "Oct 20",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10121,
+      "message_id": 19555,
       "chat_id": 7582459199,
-      "seq": 8852,
+      "seq": 16162,
       "identity": "NOURL|Apple|Software Engineering Intern, AI-Assisted Baseband Debugging Evaluation|United States|Oct 20#1"
     },
     "25457f3c723a": {
@@ -112924,9 +112924,9 @@
       "term": "Oct 20",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10122,
+      "message_id": 19557,
       "chat_id": 7582459199,
-      "seq": 8853,
+      "seq": 16163,
       "identity": "NOURL|Apple|Information Security Intern|United States|Oct 20#1"
     },
     "9d2bc2ae9a4e": {
@@ -189848,6 +189848,18 @@
       "chat_id": 7582459199,
       "seq": 16156,
       "identity": "NOURL|Pathlabs|Software and AI Engineering Intern|Missoula, MT|Nov 17#1"
+    },
+    "4d8a7cf201c8": {
+      "company": "AQR Capital Management",
+      "role": "Arbitrage Micro-Intern",
+      "location": "Greenwich, CT",
+      "term": "Dec 01",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19552,
+      "chat_id": 7582459199,
+      "seq": 16159,
+      "identity": "NOURL|AQR Capital Management|Arbitrage Micro-Intern|Greenwich, CT|Dec 01#1"
     }
   },
   "applied": {
@@ -190215,10 +190227,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16158,
+  "seq": 16163,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T18:40:21Z",
+    "last_ok_run": "2026-12-11T18:45:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -190226,8 +190238,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T18:15:27Z",
-      "duplicate-hash": "2026-12-11T18:15:25Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T18:45:27Z",
+      "duplicate-hash": "2026-12-11T18:45:25Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-11T18:20:21Z"
     }
   }
