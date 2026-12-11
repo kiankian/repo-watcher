@@ -110044,9 +110044,9 @@
       "term": "Oct 20",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9882,
+      "message_id": 19322,
       "chat_id": 7582459199,
-      "seq": 8613,
+      "seq": 15996,
       "identity": "NOURL|SAS|JMP Software Testing Intern|Cary, NC|Oct 20#1"
     },
     "8370ccd51778": {
@@ -110116,9 +110116,9 @@
       "term": "Oct 26",
       "apply_url": "https://go.vansh.nyc/UF?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9888,
+      "message_id": 19318,
       "chat_id": 7582459199,
-      "seq": 8619,
+      "seq": 15993,
       "identity": "https://go.vansh.nyc/UF?s=y|Highmark Health|Cyber Risk Management Analyst Undergraduate Intern|Camp Hill, PA|Oct 26#1"
     },
     "f641bf69679d": {
@@ -110140,9 +110140,9 @@
       "term": "Oct 21",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9890,
+      "message_id": 19319,
       "chat_id": 7582459199,
-      "seq": 8621,
+      "seq": 15994,
       "identity": "NOURL|Northrop Grumman|Systems Engineering Intern, AI Experience|Dulles, VA|Oct 21#1"
     },
     "f457aa5374f0": {
@@ -110152,9 +110152,9 @@
       "term": "Oct 20",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9891,
+      "message_id": 19321,
       "chat_id": 7582459199,
-      "seq": 8622,
+      "seq": 15995,
       "identity": "NOURL|T-Mobile|Software Engineer Intern, Cloud Security|Atlanta, GA Frisco, TX|Oct 20#1"
     },
     "d02224dc04f0": {
@@ -188624,6 +188624,42 @@
       "chat_id": 7582459199,
       "seq": 15986,
       "identity": "https://go.vansh.nyc/1Xv?s=y|Skyworks|Validation Automation Intern|Hillsboro, OR|Dec 08#1"
+    },
+    "ea8fd3665d38": {
+      "company": "Synopsys",
+      "role": "Hardware-Assisted Verification & Agentic AI Intern",
+      "location": "Sunnyvale, CA",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1Xw?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19315,
+      "chat_id": 7582459199,
+      "seq": 15990,
+      "identity": "https://go.vansh.nyc/1Xw?s=y|Synopsys|Hardware-Assisted Verification & Agentic AI Intern|Sunnyvale, CA|Dec 10#1"
+    },
+    "31adb1ceacd0": {
+      "company": "Seagate Technology",
+      "role": "Software Engineering Intern, Edge Engineering Client Software",
+      "location": "Fremont, CA",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1Xy?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19316,
+      "chat_id": 7582459199,
+      "seq": 15991,
+      "identity": "https://go.vansh.nyc/1Xy?s=y|Seagate Technology|Software Engineering Intern, Edge Engineering Client Software|Fremont, CA|Dec 10#1"
+    },
+    "3ff8892a26eb": {
+      "company": "Lockheed Martin",
+      "role": "Classified Cyber Security Intern",
+      "location": "Orlando, FL",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1Xx?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19317,
+      "chat_id": 7582459199,
+      "seq": 15992,
+      "identity": "https://go.vansh.nyc/1Xx?s=y|Lockheed Martin|Classified Cyber Security Intern|Orlando, FL|Dec 10#1"
     }
   },
   "applied": {
@@ -188991,10 +189027,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15989,
+  "seq": 15996,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T01:10:28Z",
+    "last_ok_run": "2026-12-11T01:15:31Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -189002,8 +189038,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T00:15:30Z",
-      "duplicate-hash": "2026-12-11T00:45:25Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T01:15:28Z",
+      "duplicate-hash": "2026-12-11T01:15:25Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-11T01:10:27Z"
     }
   }
