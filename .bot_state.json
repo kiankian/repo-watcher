@@ -109432,9 +109432,9 @@
       "term": "Oct 18",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9831,
+      "message_id": 19284,
       "chat_id": 7582459199,
-      "seq": 8562,
+      "seq": 15963,
       "identity": "NOURL|General Dynamics Mission Systems, Inc.|Engineer Intern, Electrical or Firmware \ud83c\uddfa\ud83c\uddf8|Annapolis Junction, MD|Oct 18#1"
     },
     "46e1da70c57d": {
@@ -109444,9 +109444,9 @@
       "term": "Oct 08",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9832,
+      "message_id": 19285,
       "chat_id": 7582459199,
-      "seq": 8563,
+      "seq": 15964,
       "identity": "NOURL|Itron|HR AI Data Science Intern|Austin, TX|Oct 08#1"
     },
     "bfd98db4ae32": {
@@ -109480,9 +109480,9 @@
       "term": "Sep 29",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9835,
+      "message_id": 19286,
       "chat_id": 7582459199,
-      "seq": 8566,
+      "seq": 15965,
       "identity": "NOURL|Westinghouse Electric Company|Software Developer Intern, Tools & Apps|Warrendale, PA|Sep 29#1"
     },
     "07207c569979": {
@@ -109492,9 +109492,9 @@
       "term": "Oct 20",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9836,
+      "message_id": 19282,
       "chat_id": 7582459199,
-      "seq": 8567,
+      "seq": 15962,
       "identity": "NOURL|Centene Corporation|Cybersecurity Intern|Remote in USA|Oct 20#1"
     },
     "54edbff12535": {
@@ -188396,6 +188396,30 @@
       "chat_id": 7582459199,
       "seq": 15959,
       "identity": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586?utm_source=Simplify&ref=Simplify|AeroVironment|Software Quality Assurance Engineering Intern|Melbourne, FL|Summer 2026#1"
+    },
+    "ca8fa6b37d00": {
+      "company": "Post Holdings",
+      "role": "SAP Programming/ABAP Intern",
+      "location": "Hopkins, MN",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1Xl?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19280,
+      "chat_id": 7582459199,
+      "seq": 15960,
+      "identity": "https://go.vansh.nyc/1Xl?s=y|Post Holdings|SAP Programming/ABAP Intern|Hopkins, MN|Dec 09#1"
+    },
+    "6a6f816a3a50": {
+      "company": "Mouser",
+      "role": "Software Engineer Intern",
+      "location": "Mansfield, TX",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1Xm?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19281,
+      "chat_id": 7582459199,
+      "seq": 15961,
+      "identity": "https://go.vansh.nyc/1Xm?s=y|Mouser|Software Engineer Intern|Mansfield, TX|Dec 09#1"
     }
   },
   "applied": {
@@ -188763,10 +188787,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15959,
+  "seq": 15965,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T00:10:21Z",
+    "last_ok_run": "2026-12-11T00:15:32Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -188774,8 +188798,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-10T23:45:27Z",
-      "duplicate-hash": "2026-12-10T22:45:29Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T00:15:30Z",
+      "duplicate-hash": "2026-12-11T00:15:24Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-11T00:05:27Z"
     }
   }
