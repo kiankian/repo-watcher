@@ -188732,6 +188732,30 @@
       "chat_id": 7582459199,
       "seq": 16002,
       "identity": "https://go.vansh.nyc/1XB?s=y|Lockheed Martin|Software Engineer Intern, Simulation \ud83c\uddfa\ud83c\uddf8|Orlando, FL|Dec 10#1"
+    },
+    "88fc7837f299": {
+      "company": "Planet Labs",
+      "role": "Software Engineer Intern - Enterprise AI",
+      "location": "SF",
+      "term": "Summer 2026",
+      "apply_url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 19337,
+      "chat_id": 7582459199,
+      "seq": 16006,
+      "identity": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489?utm_source=Simplify&ref=Simplify|Planet Labs|Software Engineer Intern - Enterprise AI|SF|Summer 2026#1"
+    },
+    "55227367d5b8": {
+      "company": "Booz Allen",
+      "role": "Systems Engineer Intern",
+      "location": "Fort Walton Beach, FL",
+      "term": "Summer 2026",
+      "apply_url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0255053?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 19338,
+      "chat_id": 7582459199,
+      "seq": 16007,
+      "identity": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0255053?utm_source=Simplify&ref=Simplify|Booz Allen|Systems Engineer Intern|Fort Walton Beach, FL|Summer 2026#1"
     }
   },
   "applied": {
@@ -189099,10 +189123,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16005,
+  "seq": 16007,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T02:30:22Z",
+    "last_ok_run": "2026-12-11T02:35:19Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
