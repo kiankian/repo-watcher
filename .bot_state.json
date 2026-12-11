@@ -189452,6 +189452,18 @@
       "chat_id": 7582459199,
       "seq": 16086,
       "identity": "https://go.vansh.nyc/1XY?s=y|Atlas Copco Group|Applications Engineer Intern, AI|Houston, TX|Dec 11#1"
+    },
+    "1877e0e5d28e": {
+      "company": "Universal Health Services",
+      "role": "Software Engineer Intern",
+      "location": "King of Prussia, PA",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.uhsinc.com/jobs/399410?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 19456,
+      "chat_id": 7582459199,
+      "seq": 16090,
+      "identity": "https://jobs.uhsinc.com/jobs/399410?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify|Universal Health Services|Software Engineer Intern|King of Prussia, PA|Summer 2026#1"
     }
   },
   "applied": {
@@ -189819,10 +189831,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16089,
+  "seq": 16090,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T11:30:26Z",
+    "last_ok_run": "2026-12-11T11:35:18Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
