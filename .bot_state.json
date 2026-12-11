@@ -189908,6 +189908,54 @@
       "chat_id": 7582459199,
       "seq": 16168,
       "identity": "NOURL|Wing|Machine Learning Engineering Intern|Palo Alto, CA|Oct 13#1"
+    },
+    "64858a96e074": {
+      "company": "T-Mobile",
+      "role": "Summer 2027 Software Engineering Internship",
+      "location": "Overland Park, Kansas",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-tmobile-external-REQ384171?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 19568,
+      "chat_id": 7582459199,
+      "seq": 16169,
+      "identity": "https://zapply.jobs/l/d/workday-tmobile-external-REQ384171?s=gh-internships-2027|T-Mobile|Summer 2027 Software Engineering Internship|Overland Park, Kansas|Summer 2027#1"
+    },
+    "7306b6e1f3ff": {
+      "company": "T-Mobile",
+      "role": "Summer 2027 Site Reliability Engineering Intern",
+      "location": "Atlanta, Georgia",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-tmobile-external-REQ383621?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 19569,
+      "chat_id": 7582459199,
+      "seq": 16170,
+      "identity": "https://zapply.jobs/l/d/workday-tmobile-external-REQ383621?s=gh-internships-2027|T-Mobile|Summer 2027 Site Reliability Engineering Intern|Atlanta, Georgia|Summer 2027#1"
+    },
+    "972be4ff78e2": {
+      "company": "T-Mobile",
+      "role": "Summer 2027 Software Engineering Internship",
+      "location": "Frisco, Texas",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-tmobile-external-REQ384375?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 19570,
+      "chat_id": 7582459199,
+      "seq": 16171,
+      "identity": "https://zapply.jobs/l/d/workday-tmobile-external-REQ384375?s=gh-internships-2027|T-Mobile|Summer 2027 Software Engineering Internship|Frisco, Texas|Summer 2027#1"
+    },
+    "475ffc8b66ea": {
+      "company": "Carrier Global",
+      "role": "Building Automation Systems Engineer Intern - Summer",
+      "location": "CAI26: ALC - Chicago, 2400...",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-carrier-jobs-30222065?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 19571,
+      "chat_id": 7582459199,
+      "seq": 16172,
+      "identity": "https://zapply.jobs/l/d/workday-carrier-jobs-30222065?s=gh-internships-2027|Carrier Global|Building Automation Systems Engineer Intern - Summer|CAI26: ALC - Chicago, 2400...|Summer 2027#1"
     }
   },
   "applied": {
@@ -190275,10 +190323,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16168,
+  "seq": 16172,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T19:30:22Z",
+    "last_ok_run": "2026-12-11T19:35:30Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
