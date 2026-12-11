@@ -111232,9 +111232,9 @@
       "term": "Oct 25",
       "apply_url": "https://go.vansh.nyc/W0?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9981,
+      "message_id": 19468,
       "chat_id": 7582459199,
-      "seq": 8712,
+      "seq": 16098,
       "identity": "https://go.vansh.nyc/W0?s=y|General Dynamics Mission Systems, Inc.|Software Test Engineering Intern, Space and Embedded Crypto \ud83c\uddfa\ud83c\uddf8|Scottsdale, AZ|Oct 25#1"
     },
     "2533fa3892e2": {
@@ -111244,9 +111244,9 @@
       "term": "Oct 23",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9982,
+      "message_id": 19473,
       "chat_id": 7582459199,
-      "seq": 8713,
+      "seq": 16103,
       "identity": "NOURL|Hewlett Packard Enterprise|Cybersecurity Engineering Intern|Spring, TX|Oct 23#1"
     },
     "5ce155bcef92": {
@@ -111256,9 +111256,9 @@
       "term": "Oct 19",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9983,
+      "message_id": 19474,
       "chat_id": 7582459199,
-      "seq": 8714,
+      "seq": 16104,
       "identity": "NOURL|Westinghouse Electric Company|Software Development Intern|Cranberry Township, PA|Oct 19#1"
     },
     "ab0656dcb115": {
@@ -111304,9 +111304,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/W4?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9987,
+      "message_id": 19467,
       "chat_id": 7582459199,
-      "seq": 8718,
+      "seq": 16097,
       "identity": "https://go.vansh.nyc/W4?s=y|Cboe Global Markets|Linux Engineer Intern|Chicago, IL Kansas City, MO New York, NY|Oct 27#1"
     },
     "06e2d07019b3": {
@@ -111784,9 +111784,9 @@
       "term": "Oct 06",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10027,
+      "message_id": 19475,
       "chat_id": 7582459199,
-      "seq": 8758,
+      "seq": 16105,
       "identity": "NOURL|CACI|Cyber Analyst Intern|Ashburn, VA|Oct 06#1"
     },
     "d6ad2c3ec2ff": {
@@ -189524,6 +189524,54 @@
       "chat_id": 7582459199,
       "seq": 16096,
       "identity": "NOURL|General Dynamics Mission Systems|Electrical Engineering Intern, FPGA|Middletown, RI|Nov 02#1"
+    },
+    "9b5bc02141ba": {
+      "company": "Dana",
+      "role": "Electrical Design and Embedded Software Intern",
+      "location": "Boucherville, Canada",
+      "term": "Dec 11",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19469,
+      "chat_id": 7582459199,
+      "seq": 16099,
+      "identity": "NOURL|Dana|Electrical Design and Embedded Software Intern|Boucherville, Canada|Dec 11#1"
+    },
+    "3becdc9b1ab0": {
+      "company": "Johns Hopkins Applied Physics Laboratory",
+      "role": "Security Analyst Intern",
+      "location": "United States",
+      "term": "Dec 09",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19470,
+      "chat_id": 7582459199,
+      "seq": 16100,
+      "identity": "NOURL|Johns Hopkins Applied Physics Laboratory|Security Analyst Intern|United States|Dec 09#1"
+    },
+    "82e0df3e25fc": {
+      "company": "Keysight Technologies",
+      "role": "Process AI Automation Intern",
+      "location": "Austin, TX",
+      "term": "Dec 08",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19471,
+      "chat_id": 7582459199,
+      "seq": 16101,
+      "identity": "NOURL|Keysight Technologies|Process AI Automation Intern|Austin, TX|Dec 08#1"
+    },
+    "49047f49e09c": {
+      "company": "Haskell",
+      "role": "System Analytics Intern",
+      "location": "Atlanta, GA",
+      "term": "Dec 07",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19472,
+      "chat_id": 7582459199,
+      "seq": 16102,
+      "identity": "NOURL|Haskell|System Analytics Intern|Atlanta, GA|Dec 07#1"
     }
   },
   "applied": {
@@ -189891,10 +189939,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16096,
+  "seq": 16105,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T12:25:27Z",
+    "last_ok_run": "2026-12-11T12:30:48Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
