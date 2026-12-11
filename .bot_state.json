@@ -112816,9 +112816,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/Xa?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10113,
+      "message_id": 19545,
       "chat_id": 7582459199,
-      "seq": 8844,
+      "seq": 16155,
       "identity": "https://go.vansh.nyc/Xa?s=y|Certa|Frontend Engineer Intern|San Francisco, CA|Oct 27#1"
     },
     "e8c45661a975": {
@@ -112840,9 +112840,9 @@
       "term": "Oct 20",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10115,
+      "message_id": 19549,
       "chat_id": 7582459199,
-      "seq": 8846,
+      "seq": 16158,
       "identity": "NOURL|Aerospace Corporation|Cloud Solutions Engineer Intern, Site Reliability \ud83c\uddfa\ud83c\uddf8|El Segundo, CA Chantilly, VA Colorado Springs, CO|Oct 20#1"
     },
     "888adc8d6356": {
@@ -112876,9 +112876,9 @@
       "term": "Oct 26",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10118,
+      "message_id": 19547,
       "chat_id": 7582459199,
-      "seq": 8849,
+      "seq": 16157,
       "identity": "NOURL|Apple|Software Engineer Intern, Core OS|United States|Oct 26#1"
     },
     "fe8d5ffad838": {
@@ -189836,6 +189836,18 @@
       "chat_id": 7582459199,
       "seq": 16154,
       "identity": "https://zapply.jobs/l/d/workday-motorolasolutions-careers-R70364?s=gh-internships-2027|Motorola Solutions|Software Engineer Cybersecurity Services - 2027 Summer Internship|Missouri, US Offsite, More...|Summer 2027#1"
+    },
+    "b9d6124d0836": {
+      "company": "Pathlabs",
+      "role": "Software and AI Engineering Intern",
+      "location": "Missoula, MT",
+      "term": "Nov 17",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19546,
+      "chat_id": 7582459199,
+      "seq": 16156,
+      "identity": "NOURL|Pathlabs|Software and AI Engineering Intern|Missoula, MT|Nov 17#1"
     }
   },
   "applied": {
@@ -190203,10 +190215,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16154,
+  "seq": 16158,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T18:10:28Z",
+    "last_ok_run": "2026-12-11T18:15:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -190214,8 +190226,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T17:15:32Z",
-      "duplicate-hash": "2026-12-11T17:45:25Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T18:15:27Z",
+      "duplicate-hash": "2026-12-11T18:15:25Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-11T17:50:19Z"
     }
   }
