@@ -112672,9 +112672,9 @@
       "term": "Oct 21",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10101,
+      "message_id": 19542,
       "chat_id": 7582459199,
-      "seq": 8832,
+      "seq": 16153,
       "identity": "NOURL|Smith+Nephew|Agentic AI Software Engineering Intern|Andover, MA|Oct 21#1"
     },
     "9cde43d9eec7": {
@@ -112720,9 +112720,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/X5?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10105,
+      "message_id": 19538,
       "chat_id": 7582459199,
-      "seq": 8836,
+      "seq": 16150,
       "identity": "https://go.vansh.nyc/X5?s=y|chathamfinancial|Software Engineering Intern|Denver, CO|Oct 27#1"
     },
     "5b1517c85fd9": {
@@ -112732,9 +112732,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/X6?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10106,
+      "message_id": 19540,
       "chat_id": 7582459199,
-      "seq": 8837,
+      "seq": 16151,
       "identity": "https://go.vansh.nyc/X6?s=y|chathamfinancial|Software Engineering Intern|Kennett Square, PA|Oct 27#1"
     },
     "6131f10292d1": {
@@ -112744,9 +112744,9 @@
       "term": "Oct 26",
       "apply_url": "https://go.vansh.nyc/X4?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10107,
+      "message_id": 19541,
       "chat_id": 7582459199,
-      "seq": 8838,
+      "seq": 16152,
       "identity": "https://go.vansh.nyc/X4?s=y|stealth-startup-community|Embedded Firmware and Controls Engineer Intern|Austin, TX|Oct 26#1"
     },
     "1ec5699633b3": {
@@ -189812,6 +189812,18 @@
       "chat_id": 7582459199,
       "seq": 16148,
       "identity": "https://zapply.jobs/l/d/greenhouse-rocketlab-8232634003?s=gh-internships-2027|Rocket Lab|Flight Software Intern Summer 2027|Long Beach, CA|Summer 2027#1"
+    },
+    "a1be0b0261c3": {
+      "company": "Rocket Lab",
+      "role": "Flight Software Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "Long Beach, CA",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1Yi?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19537,
+      "chat_id": 7582459199,
+      "seq": 16149,
+      "identity": "https://go.vansh.nyc/1Yi?s=y|Rocket Lab|Flight Software Intern \ud83c\uddfa\ud83c\uddf8|Long Beach, CA|Dec 11#1"
     }
   },
   "applied": {
@@ -190179,10 +190191,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16148,
+  "seq": 16153,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T17:40:21Z",
+    "last_ok_run": "2026-12-11T17:45:33Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -190191,7 +190203,7 @@
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T17:15:32Z",
-      "duplicate-hash": "2026-12-11T17:15:23Z",
+      "duplicate-hash": "2026-12-11T17:45:25Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-11T17:15:33Z"
     }
   }
