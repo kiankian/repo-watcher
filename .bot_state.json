@@ -109756,9 +109756,9 @@
       "term": "Oct 19",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9858,
+      "message_id": 19313,
       "chat_id": 7582459199,
-      "seq": 8589,
+      "seq": 15989,
       "identity": "NOURL|Altera|FPGA IP Design Engineer Intern|Toronto, ON, Canada|Oct 19#1"
     },
     "157538def564": {
@@ -109912,9 +109912,9 @@
       "term": "Oct 26",
       "apply_url": "https://go.vansh.nyc/Th?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9871,
+      "message_id": 19310,
       "chat_id": 7582459199,
-      "seq": 8602,
+      "seq": 15987,
       "identity": "https://go.vansh.nyc/Th?s=y|Toyota Research Institute|Robotics Intern, Trustworthy Learning under Uncertainty|Los Altos, CA|Oct 26#1"
     },
     "652a3e7794fa": {
@@ -109996,9 +109996,9 @@
       "term": "Oct 26",
       "apply_url": "https://go.vansh.nyc/UC?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9878,
+      "message_id": 19312,
       "chat_id": 7582459199,
-      "seq": 8609,
+      "seq": 15988,
       "identity": "https://go.vansh.nyc/UC?s=y|Lockheed Martin|Software Engineer Intern|Huntsville, AL|Oct 26#1"
     },
     "a127c35a3360": {
@@ -188576,6 +188576,54 @@
       "chat_id": 7582459199,
       "seq": 15982,
       "identity": "https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-21442?s=gh-internships-2027|Trane Technologies|Quality Engineering Co-op Intern|Pueblo, Colorado|Summer 2027#1"
+    },
+    "adca479e04ee": {
+      "company": "Lucid Motors",
+      "role": "ADAS Product Benchmarking & Analytics Intern",
+      "location": "Newark, CA",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1Xu?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19306,
+      "chat_id": 7582459199,
+      "seq": 15983,
+      "identity": "https://go.vansh.nyc/1Xu?s=y|Lucid Motors|ADAS Product Benchmarking & Analytics Intern|Newark, CA|Dec 10#1"
+    },
+    "d55b2104f265": {
+      "company": "Proofpoint",
+      "role": "AI Integration Intern",
+      "location": "Toronto, Canada",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1Xt?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19307,
+      "chat_id": 7582459199,
+      "seq": 15984,
+      "identity": "https://go.vansh.nyc/1Xt?s=y|Proofpoint|AI Integration Intern|Toronto, Canada|Dec 09#1"
+    },
+    "7d34e9f76bee": {
+      "company": "General Dynamics Information Technology",
+      "role": "Artificial Intelligence/Machine Learning Intern, Defense Agencies",
+      "location": "Falls Church, VA",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1Xs?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19308,
+      "chat_id": 7582459199,
+      "seq": 15985,
+      "identity": "https://go.vansh.nyc/1Xs?s=y|General Dynamics Information Technology|Artificial Intelligence/Machine Learning Intern, Defense Agencies|Falls Church, VA|Dec 09#1"
+    },
+    "4bf11d9ce1c9": {
+      "company": "Skyworks",
+      "role": "Validation Automation Intern",
+      "location": "Hillsboro, OR",
+      "term": "Dec 08",
+      "apply_url": "https://go.vansh.nyc/1Xv?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19309,
+      "chat_id": 7582459199,
+      "seq": 15986,
+      "identity": "https://go.vansh.nyc/1Xv?s=y|Skyworks|Validation Automation Intern|Hillsboro, OR|Dec 08#1"
     }
   },
   "applied": {
@@ -188943,10 +188991,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15982,
+  "seq": 15989,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T00:40:19Z",
+    "last_ok_run": "2026-12-11T00:45:30Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -188955,7 +189003,7 @@
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T00:15:30Z",
-      "duplicate-hash": "2026-12-11T00:15:24Z",
+      "duplicate-hash": "2026-12-11T00:45:25Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-11T00:35:29Z"
     }
   }
