@@ -110428,9 +110428,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/Vu?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9914,
+      "message_id": 19402,
       "chat_id": 7582459199,
-      "seq": 8645,
+      "seq": 16058,
       "identity": "https://go.vansh.nyc/Vu?s=y|Ericsson|Cybersecurity Analyst Intern \ud83d\udec2|Plano, TX|Oct 27#1"
     },
     "563164f42043": {
@@ -110440,9 +110440,9 @@
       "term": "Oct 05",
       "apply_url": "https://go.vansh.nyc/Vt?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9915,
+      "message_id": 19404,
       "chat_id": 7582459199,
-      "seq": 8646,
+      "seq": 16059,
       "identity": "https://go.vansh.nyc/Vt?s=y|Manitowoc|Cybersecurity Intern|Shady Grove, PA|Oct 05#1"
     },
     "4c0e3628b153": {
@@ -110452,9 +110452,9 @@
       "term": "Oct 27",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9916,
+      "message_id": 19408,
       "chat_id": 7582459199,
-      "seq": 8647,
+      "seq": 16063,
       "identity": "NOURL|NVIDIA|Software Engineering Intern, AI Agents & Backend Infrastructure|Berlin, DE|Oct 27#1"
     },
     "a122ec4e9864": {
@@ -110464,9 +110464,9 @@
       "term": "Oct 18",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9917,
+      "message_id": 19409,
       "chat_id": 7582459199,
-      "seq": 8648,
+      "seq": 16064,
       "identity": "NOURL|Qualcomm|AI Driven Test Automation Engineering Intern|Haifa District, IL|Oct 18#1"
     },
     "f9a45b1a3cb6": {
@@ -189260,6 +189260,42 @@
       "chat_id": 7582459199,
       "seq": 16057,
       "identity": "https://uscareers-idemia.icims.com/jobs/8707/full-stack-software-engineering-internship/job|IDEMIA|Full Stack Software Engineering Internship|Eden Prairie, MN|Other#1"
+    },
+    "d91f1950ea33": {
+      "company": "M.C. Dean",
+      "role": "Software Engineer Intern",
+      "location": "Tysons, VA",
+      "term": "Dec 09",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19405,
+      "chat_id": 7582459199,
+      "seq": 16060,
+      "identity": "NOURL|M.C. Dean|Software Engineer Intern|Tysons, VA|Dec 09#1"
+    },
+    "c1afb6b5babf": {
+      "company": "Johns Hopkins Applied Physics Laboratory",
+      "role": "Distributed Tactical Awareness & Decision-Making Group Intern",
+      "location": "Laurel, MD",
+      "term": "Dec 04",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19406,
+      "chat_id": 7582459199,
+      "seq": 16061,
+      "identity": "NOURL|Johns Hopkins Applied Physics Laboratory|Distributed Tactical Awareness & Decision-Making Group Intern|Laurel, MD|Dec 04#1"
+    },
+    "6be33a587b4c": {
+      "company": "Philadelphia Gas Works",
+      "role": "Data and Analytics Intern",
+      "location": "Philadelphia, PA",
+      "term": "Nov 08",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19407,
+      "chat_id": 7582459199,
+      "seq": 16062,
+      "identity": "NOURL|Philadelphia Gas Works|Data and Analytics Intern|Philadelphia, PA|Nov 08#1"
     }
   },
   "applied": {
@@ -189627,10 +189663,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16057,
+  "seq": 16064,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T06:10:23Z",
+    "last_ok_run": "2026-12-11T06:15:31Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -189638,8 +189674,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T05:15:25Z",
-      "duplicate-hash": "2026-12-11T05:15:20Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T06:15:29Z",
+      "duplicate-hash": "2026-12-11T06:15:19Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-11T05:55:17Z"
     }
   }
