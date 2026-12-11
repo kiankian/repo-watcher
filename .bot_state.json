@@ -189956,6 +189956,18 @@
       "chat_id": 7582459199,
       "seq": 16172,
       "identity": "https://zapply.jobs/l/d/workday-carrier-jobs-30222065?s=gh-internships-2027|Carrier Global|Building Automation Systems Engineer Intern - Summer|CAI26: ALC - Chicago, 2400...|Summer 2027#1"
+    },
+    "83be34bb679d": {
+      "company": "The Clearing House",
+      "role": "Infrastructure Intern, Windows & Unix Security Vulnerability Management",
+      "location": "Winston-Salem, NC",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1Yl?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19572,
+      "chat_id": 7582459199,
+      "seq": 16173,
+      "identity": "https://go.vansh.nyc/1Yl?s=y|The Clearing House|Infrastructure Intern, Windows & Unix Security Vulnerability Management|Winston-Salem, NC|Dec 11#1"
     }
   },
   "applied": {
@@ -190323,10 +190335,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16172,
+  "seq": 16173,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T19:40:19Z",
+    "last_ok_run": "2026-12-11T19:45:20Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
