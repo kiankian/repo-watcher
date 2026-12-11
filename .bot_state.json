@@ -113056,9 +113056,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/Xk?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10133,
+      "message_id": 19576,
       "chat_id": 7582459199,
-      "seq": 8864,
+      "seq": 16176,
       "identity": "https://go.vansh.nyc/Xk?s=y|Hive Financial Systems|Analytics Intern|Atlanta, GA|Oct 27#1"
     },
     "5ba4b1bb4483": {
@@ -189968,6 +189968,54 @@
       "chat_id": 7582459199,
       "seq": 16173,
       "identity": "https://go.vansh.nyc/1Yl?s=y|The Clearing House|Infrastructure Intern, Windows & Unix Security Vulnerability Management|Winston-Salem, NC|Dec 11#1"
+    },
+    "97466323b9ee": {
+      "company": "VT Industries",
+      "role": "Software QA Intern",
+      "location": "Holstein, IA",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1Yo?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19574,
+      "chat_id": 7582459199,
+      "seq": 16174,
+      "identity": "https://go.vansh.nyc/1Yo?s=y|VT Industries|Software QA Intern|Holstein, IA|Dec 11#1"
+    },
+    "bf9cbd5ce485": {
+      "company": "Smartsheet Job Ads",
+      "role": "Software Engineering Intern, AI Experience Team",
+      "location": "Bellevue, WA",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1Ym?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19575,
+      "chat_id": 7582459199,
+      "seq": 16175,
+      "identity": "https://go.vansh.nyc/1Ym?s=y|Smartsheet Job Ads|Software Engineering Intern, AI Experience Team|Bellevue, WA|Dec 11#1"
+    },
+    "81aa03f53702": {
+      "company": "SeatGeek",
+      "role": "Software Engineer Intern",
+      "location": "New York, NY",
+      "term": "Oct 28",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19578,
+      "chat_id": 7582459199,
+      "seq": 16177,
+      "identity": "NOURL|SeatGeek|Software Engineer Intern|New York, NY|Oct 28#1"
+    },
+    "4fa072e4aed0": {
+      "company": "Dynamic Catholic",
+      "role": "Front-End UX Intern \ud83d\udec2",
+      "location": "Erlanger, KY",
+      "term": "Sep 02",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19579,
+      "chat_id": 7582459199,
+      "seq": 16178,
+      "identity": "NOURL|Dynamic Catholic|Front-End UX Intern \ud83d\udec2|Erlanger, KY|Sep 02#1"
     }
   },
   "applied": {
@@ -190335,10 +190383,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16173,
+  "seq": 16178,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T20:10:25Z",
+    "last_ok_run": "2026-12-11T20:15:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -190346,8 +190394,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T19:15:29Z",
-      "duplicate-hash": "2026-12-11T19:15:27Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T20:15:24Z",
+      "duplicate-hash": "2026-12-11T20:15:21Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-11T19:55:17Z"
     }
   }
