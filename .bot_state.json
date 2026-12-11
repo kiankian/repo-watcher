@@ -113248,9 +113248,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/Xt?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10149,
+      "message_id": 19621,
       "chat_id": 7582459199,
-      "seq": 8880,
+      "seq": 16205,
       "identity": "https://go.vansh.nyc/Xt?s=y|Allegion|Software Engineering Intern, Quality Assurance|Golden, CO|Oct 27#1"
     },
     "19c441b7a5fb": {
@@ -113284,9 +113284,9 @@
       "term": "Oct 28",
       "apply_url": "https://go.vansh.nyc/Xv?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10152,
+      "message_id": 19618,
       "chat_id": 7582459199,
-      "seq": 8883,
+      "seq": 16203,
       "identity": "https://go.vansh.nyc/Xv?s=y|Allegion|Software Systems Engineering Intern|Golden, CO|Oct 28#1"
     },
     "6e574e3bd577": {
@@ -113332,9 +113332,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/Xy?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10156,
+      "message_id": 19620,
       "chat_id": 7582459199,
-      "seq": 8887,
+      "seq": 16204,
       "identity": "https://go.vansh.nyc/Xy?s=y|WorldEngine AI|Research Intern, Robotics Data - Real-to-Sim|San Francisco, CA|Oct 27#1"
     },
     "9725f70a9896": {
@@ -190232,6 +190232,18 @@
       "chat_id": 7582459199,
       "seq": 16202,
       "identity": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Engineering-and-Computer-Science-Focus_202612-131522?utm_source=Simplify&ref=Simplify|Genentech|Technical Development Intern - Pharma - Engineering and Computer Science Focus|South SF|Summer 2026#1"
+    },
+    "3b1c834906bd": {
+      "company": "Samsung Semiconductor",
+      "role": "Systems Software Engineering Intern",
+      "location": "San Jose, CA",
+      "term": "Oct 29",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19622,
+      "chat_id": 7582459199,
+      "seq": 16206,
+      "identity": "NOURL|Samsung Semiconductor|Systems Software Engineering Intern|San Jose, CA|Oct 29#1"
     }
   },
   "applied": {
@@ -190599,10 +190611,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16202,
+  "seq": 16206,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T23:40:25Z",
+    "last_ok_run": "2026-12-11T23:45:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -190610,8 +190622,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T22:45:29Z",
-      "duplicate-hash": "2026-12-11T22:45:23Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T23:45:24Z",
+      "duplicate-hash": "2026-12-11T23:45:18Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-11T23:40:24Z"
     }
   }
