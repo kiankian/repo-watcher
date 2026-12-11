@@ -110164,9 +110164,9 @@
       "term": "Oct 20",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9892,
+      "message_id": 19333,
       "chat_id": 7582459199,
-      "seq": 8623,
+      "seq": 16004,
       "identity": "NOURL|RTX|Software Engineer Intern|Tewksbury, MA|Oct 20#1"
     },
     "09c0e55a888f": {
@@ -110176,9 +110176,9 @@
       "term": "Oct 19",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9893,
+      "message_id": 19334,
       "chat_id": 7582459199,
-      "seq": 8624,
+      "seq": 16005,
       "identity": "NOURL|Applied Materials|Software Engineer Intern|Santa Clara, CA|Oct 19#1"
     },
     "0b81390dfcfd": {
@@ -110200,9 +110200,9 @@
       "term": "Oct 25",
       "apply_url": "https://go.vansh.nyc/UH?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9895,
+      "message_id": 19331,
       "chat_id": 7582459199,
-      "seq": 8626,
+      "seq": 16003,
       "identity": "https://go.vansh.nyc/UH?s=y|ADT|Cybersecurity & Risk Intern|Boca Raton, FL|Oct 25#1"
     },
     "b2215b708db4": {
@@ -188708,6 +188708,30 @@
       "chat_id": 7582459199,
       "seq": 16000,
       "identity": "https://zapply.jobs/l/d/workday-hpe-jobsathpe-1213075?s=gh-internships-2027|HPE (University)|Automation Engineering Intern|Chippewa Falls, Wisconsin,...|Summer 2027#1"
+    },
+    "63227da740ec": {
+      "company": "Planet",
+      "role": "Software Engineer Intern, Enterprise AI",
+      "location": "San Francisco, CA",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1XA?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19329,
+      "chat_id": 7582459199,
+      "seq": 16001,
+      "identity": "https://go.vansh.nyc/1XA?s=y|Planet|Software Engineer Intern, Enterprise AI|San Francisco, CA|Dec 10#1"
+    },
+    "41df56be50d8": {
+      "company": "Lockheed Martin",
+      "role": "Software Engineer Intern, Simulation \ud83c\uddfa\ud83c\uddf8",
+      "location": "Orlando, FL",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1XB?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19330,
+      "chat_id": 7582459199,
+      "seq": 16002,
+      "identity": "https://go.vansh.nyc/1XB?s=y|Lockheed Martin|Software Engineer Intern, Simulation \ud83c\uddfa\ud83c\uddf8|Orlando, FL|Dec 10#1"
     }
   },
   "applied": {
@@ -189075,10 +189099,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16000,
+  "seq": 16005,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T02:10:20Z",
+    "last_ok_run": "2026-12-11T02:15:34Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -189086,9 +189110,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T01:15:28Z",
-      "duplicate-hash": "2026-12-11T01:15:25Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-11T01:40:46Z"
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T02:15:31Z",
+      "duplicate-hash": "2026-12-11T02:15:27Z",
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-11T02:15:33Z"
     }
   }
 }
