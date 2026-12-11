@@ -112936,9 +112936,9 @@
       "term": "Oct 19",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10123,
+      "message_id": 19563,
       "chat_id": 7582459199,
-      "seq": 8854,
+      "seq": 16167,
       "identity": "NOURL|Apple|Aeon Modeling Software Intern|United States|Oct 19#1"
     },
     "aa9b8f6b4969": {
@@ -189860,6 +189860,54 @@
       "chat_id": 7582459199,
       "seq": 16159,
       "identity": "NOURL|AQR Capital Management|Arbitrage Micro-Intern|Greenwich, CT|Dec 01#1"
+    },
+    "412fab7a5e89": {
+      "company": "The Clearing House",
+      "role": "Technology DevOps Intern",
+      "location": "New York, NY Winston-Salem, NC",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1Yj?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19560,
+      "chat_id": 7582459199,
+      "seq": 16164,
+      "identity": "https://go.vansh.nyc/1Yj?s=y|The Clearing House|Technology DevOps Intern|New York, NY Winston-Salem, NC|Dec 11#1"
+    },
+    "cdb75d1fb31e": {
+      "company": "The Clearing House",
+      "role": "Data & AI Intern",
+      "location": "New York, NY",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1Yk?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19561,
+      "chat_id": 7582459199,
+      "seq": 16165,
+      "identity": "https://go.vansh.nyc/1Yk?s=y|The Clearing House|Data & AI Intern|New York, NY|Dec 11#1"
+    },
+    "d7f01e8bd0b6": {
+      "company": "Texas Instruments",
+      "role": "Digital Design Verification Engineer Intern",
+      "location": "Santa Clara, CA",
+      "term": "Nov 04",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19562,
+      "chat_id": 7582459199,
+      "seq": 16166,
+      "identity": "NOURL|Texas Instruments|Digital Design Verification Engineer Intern|Santa Clara, CA|Nov 04#1"
+    },
+    "6d3e190d42f1": {
+      "company": "Wing",
+      "role": "Machine Learning Engineering Intern",
+      "location": "Palo Alto, CA",
+      "term": "Oct 13",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19565,
+      "chat_id": 7582459199,
+      "seq": 16168,
+      "identity": "NOURL|Wing|Machine Learning Engineering Intern|Palo Alto, CA|Oct 13#1"
     }
   },
   "applied": {
@@ -190227,10 +190275,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16163,
+  "seq": 16168,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T19:10:18Z",
+    "last_ok_run": "2026-12-11T19:15:31Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -190238,8 +190286,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T18:45:27Z",
-      "duplicate-hash": "2026-12-11T18:45:25Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T19:15:29Z",
+      "duplicate-hash": "2026-12-11T19:15:27Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-11T18:50:21Z"
     }
   }
