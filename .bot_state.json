@@ -190434,7 +190434,7 @@
   "seq": 16184,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T22:00:28Z",
+    "last_ok_run": "2026-12-11T22:05:17Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -190444,7 +190444,7 @@
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T21:15:20Z",
       "duplicate-hash": "2026-12-11T21:15:19Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-11T21:30:31Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-11T22:05:16Z"
     }
   }
 }
