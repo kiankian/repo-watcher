@@ -111820,9 +111820,9 @@
       "term": "Oct 20",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10030,
+      "message_id": 19480,
       "chat_id": 7582459199,
-      "seq": 8761,
+      "seq": 16110,
       "identity": "NOURL|CoStar Group|Security Engineer Intern|Arlington, VA|Oct 20#1"
     },
     "5db0531294c3": {
@@ -111892,9 +111892,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/Wd?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10036,
+      "message_id": 19479,
       "chat_id": 7582459199,
-      "seq": 8767,
+      "seq": 16109,
       "identity": "https://go.vansh.nyc/Wd?s=y|National Interstate Insurance|Data Engineering Intern|Cincinnati, OH|Oct 27#1"
     },
     "b143e69ce61c": {
@@ -111940,9 +111940,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/Wg?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10040,
+      "message_id": 19477,
       "chat_id": 7582459199,
-      "seq": 8771,
+      "seq": 16107,
       "identity": "https://go.vansh.nyc/Wg?s=y|National Interstate Insurance|Data Automation Intern|Cincinnati, OH|Oct 27#1"
     },
     "c5099d89f88c": {
@@ -111952,9 +111952,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/Wh?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10041,
+      "message_id": 19478,
       "chat_id": 7582459199,
-      "seq": 8772,
+      "seq": 16108,
       "identity": "https://go.vansh.nyc/Wh?s=y|National Interstate Insurance|Emerging Technology Intern|Cincinnati, OH|Oct 27#1"
     },
     "13090a79b2a1": {
@@ -189572,6 +189572,18 @@
       "chat_id": 7582459199,
       "seq": 16102,
       "identity": "NOURL|Haskell|System Analytics Intern|Atlanta, GA|Dec 07#1"
+    },
+    "fdfd823f2de4": {
+      "company": "Allianz",
+      "role": "AIM Investment Systems Analyst Intern",
+      "location": "Minneapolis, MN",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1Y6?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19476,
+      "chat_id": 7582459199,
+      "seq": 16106,
+      "identity": "https://go.vansh.nyc/1Y6?s=y|Allianz|AIM Investment Systems Analyst Intern|Minneapolis, MN|Dec 11#1"
     }
   },
   "applied": {
@@ -189939,10 +189951,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16105,
+  "seq": 16110,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T12:30:48Z",
+    "last_ok_run": "2026-12-11T12:35:28Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
