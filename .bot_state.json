@@ -111064,9 +111064,9 @@
       "term": "Sep 22",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9967,
+      "message_id": 19454,
       "chat_id": 7582459199,
-      "seq": 8698,
+      "seq": 16089,
       "identity": "NOURL|Neuberger Berman|Quantitative Analyst Intern|New York, NY|Sep 22#1"
     },
     "cee519dcfc30": {
@@ -111112,9 +111112,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/VS?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9971,
+      "message_id": 19451,
       "chat_id": 7582459199,
-      "seq": 8702,
+      "seq": 16087,
       "identity": "https://go.vansh.nyc/VS?s=y|Delta Dental|Application Development Intern|Okemos, MI|Oct 27#1"
     },
     "239f3a1afb6a": {
@@ -111124,9 +111124,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/VV?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9972,
+      "message_id": 19453,
       "chat_id": 7582459199,
-      "seq": 8703,
+      "seq": 16088,
       "identity": "https://go.vansh.nyc/VV?s=y|Apple Bank|Information Security Intern \ud83d\udec2|New York, NY|Oct 27#1"
     },
     "d51ba8041a83": {
@@ -189428,6 +189428,30 @@
       "chat_id": 7582459199,
       "seq": 16084,
       "identity": "https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Investment-Systems-Analyst-Internship-Fully-Onsite-MN-55416/1451914333/?ats=successfactors&utm_source=Simplify&ref=Simplify|Allianz|AIM Investment Systems Analyst Intern|Minneapolis, MN|Summer 2026#1"
+    },
+    "90ef5cbd5955": {
+      "company": "Atlas Copco Group",
+      "role": "Business Intelligence Intern",
+      "location": "Rock Hill, SC",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1XZ?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19449,
+      "chat_id": 7582459199,
+      "seq": 16085,
+      "identity": "https://go.vansh.nyc/1XZ?s=y|Atlas Copco Group|Business Intelligence Intern|Rock Hill, SC|Dec 11#1"
+    },
+    "2d2edd3df738": {
+      "company": "Atlas Copco Group",
+      "role": "Applications Engineer Intern, AI",
+      "location": "Houston, TX",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1XY?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19450,
+      "chat_id": 7582459199,
+      "seq": 16086,
+      "identity": "https://go.vansh.nyc/1XY?s=y|Atlas Copco Group|Applications Engineer Intern, AI|Houston, TX|Dec 11#1"
     }
   },
   "applied": {
@@ -189795,10 +189819,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16084,
+  "seq": 16089,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T11:10:24Z",
+    "last_ok_run": "2026-12-11T11:15:30Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -189806,8 +189830,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T10:15:24Z",
-      "duplicate-hash": "2026-12-11T10:15:21Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T11:15:25Z",
+      "duplicate-hash": "2026-12-11T11:15:22Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-11T11:10:20Z"
     }
   }
