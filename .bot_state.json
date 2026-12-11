@@ -109696,9 +109696,9 @@
       "term": "Oct 26",
       "apply_url": "https://go.vansh.nyc/Ta?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9853,
+      "message_id": 19292,
       "chat_id": 7582459199,
-      "seq": 8584,
+      "seq": 15970,
       "identity": "https://go.vansh.nyc/Ta?s=y|Hive Financial Systems|Software Engineer Intern|Atlanta, GA|Oct 26#1"
     },
     "a5161649afd3": {
@@ -109708,9 +109708,9 @@
       "term": "Oct 26",
       "apply_url": "https://go.vansh.nyc/Tc?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9854,
+      "message_id": 19293,
       "chat_id": 7582459199,
-      "seq": 8585,
+      "seq": 15971,
       "identity": "https://go.vansh.nyc/Tc?s=y|Cohesity|Software Engineering Intern|Santa Clara, CA|Oct 26#1"
     },
     "75ad260f79c6": {
@@ -109732,9 +109732,9 @@
       "term": "Oct 25",
       "apply_url": "https://go.vansh.nyc/T7?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9856,
+      "message_id": 19294,
       "chat_id": 7582459199,
-      "seq": 8587,
+      "seq": 15972,
       "identity": "https://go.vansh.nyc/T7?s=y|HCSC|Product Engineer Intern|Chicago, IL Richardson, TX|Oct 25#1"
     },
     "a18f531118d7": {
@@ -109744,9 +109744,9 @@
       "term": "Oct 25",
       "apply_url": "https://go.vansh.nyc/T5?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 9857,
+      "message_id": 19295,
       "chat_id": 7582459199,
-      "seq": 8588,
+      "seq": 15973,
       "identity": "https://go.vansh.nyc/T5?s=y|General Dynamics Mission Systems|Software Test Engineer Intern \ud83c\uddfa\ud83c\uddf8|Pittsburgh, PA|Oct 25#1"
     },
     "be7cfc69b7e8": {
@@ -188420,6 +188420,54 @@
       "chat_id": 7582459199,
       "seq": 15961,
       "identity": "https://go.vansh.nyc/1Xm?s=y|Mouser|Software Engineer Intern|Mansfield, TX|Dec 09#1"
+    },
+    "edb459300c01": {
+      "company": "Tactile Medical",
+      "role": "Integration Engineer Intern",
+      "location": "Minneapolis, MN",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1Xo?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19288,
+      "chat_id": 7582459199,
+      "seq": 15966,
+      "identity": "https://go.vansh.nyc/1Xo?s=y|Tactile Medical|Integration Engineer Intern|Minneapolis, MN|Dec 10#1"
+    },
+    "400a7cf09a9b": {
+      "company": "Legend Biotech",
+      "role": "Master Data Management & Governance Intern",
+      "location": "Raritan, NJ",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1Xn?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19289,
+      "chat_id": 7582459199,
+      "seq": 15967,
+      "identity": "https://go.vansh.nyc/1Xn?s=y|Legend Biotech|Master Data Management & Governance Intern|Raritan, NJ|Dec 10#1"
+    },
+    "097c761972b6": {
+      "company": "Hyundai Motor Company",
+      "role": "ADAS Perception & Machine Learning Engineering Intern",
+      "location": "Superior Township, MI",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1Xr?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19290,
+      "chat_id": 7582459199,
+      "seq": 15968,
+      "identity": "https://go.vansh.nyc/1Xr?s=y|Hyundai Motor Company|ADAS Perception & Machine Learning Engineering Intern|Superior Township, MI|Dec 10#1"
+    },
+    "5444decd7f59": {
+      "company": "Mackenzie Investments",
+      "role": "Quantitative Developer Intern, Investment Management Fixed Income Platform Engineering",
+      "location": "Canada",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1Xq?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19291,
+      "chat_id": 7582459199,
+      "seq": 15969,
+      "identity": "https://go.vansh.nyc/1Xq?s=y|Mackenzie Investments|Quantitative Developer Intern, Investment Management Fixed Income Platform Engineering|Canada|Dec 09#1"
     }
   },
   "applied": {
@@ -188787,10 +188835,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 15965,
+  "seq": 15973,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T00:20:19Z",
+    "last_ok_run": "2026-12-11T00:25:31Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
