@@ -112408,9 +112408,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/WO?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10079,
+      "message_id": 19515,
       "chat_id": 7582459199,
-      "seq": 8810,
+      "seq": 16133,
       "identity": "https://go.vansh.nyc/WO?s=y|Nomad GCS|Software Engineer Intern|Columbia Falls, MT|Oct 27#1"
     },
     "1e270a11dadc": {
@@ -189704,6 +189704,30 @@
       "chat_id": 7582459199,
       "seq": 16130,
       "identity": "https://alayacare.com/open-positions?gh_jid=8982651002&utm_source=Simplify&ref=Simplify|Alayacare|Fullstack Developer Intern|Montreal, QC, Canada|Summer 2026#1"
+    },
+    "8e2370c61657": {
+      "company": "Passive Logic",
+      "role": "Embedded Systems Engineer Intern, Wireless Product",
+      "location": "Holladay, UT",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1Yc?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19513,
+      "chat_id": 7582459199,
+      "seq": 16131,
+      "identity": "https://go.vansh.nyc/1Yc?s=y|Passive Logic|Embedded Systems Engineer Intern, Wireless Product|Holladay, UT|Dec 11#1"
+    },
+    "82813b13bd21": {
+      "company": "Alayacare",
+      "role": "Fullstack Developer Intern",
+      "location": "Montreal, Canada",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1Yd?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19514,
+      "chat_id": 7582459199,
+      "seq": 16132,
+      "identity": "https://go.vansh.nyc/1Yd?s=y|Alayacare|Fullstack Developer Intern|Montreal, Canada|Dec 11#1"
     }
   },
   "applied": {
@@ -190071,10 +190095,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16130,
+  "seq": 16133,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T16:10:21Z",
+    "last_ok_run": "2026-12-11T16:15:24Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
