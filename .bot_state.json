@@ -110764,9 +110764,9 @@
       "term": "Oct 18",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9942,
+      "message_id": 19422,
       "chat_id": 7582459199,
-      "seq": 8673,
+      "seq": 16070,
       "identity": "NOURL|Creative Artists Agency|Data Analytics Intern|Denver, CO|Oct 18#1"
     },
     "ce97bbd0b944": {
@@ -110776,9 +110776,9 @@
       "term": "Oct 15",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 9943,
+      "message_id": 19424,
       "chat_id": 7582459199,
-      "seq": 8674,
+      "seq": 16071,
       "identity": "NOURL|Apple|SoC Machine Learning Software Engineer Intern|Sunnyvale, CA|Oct 15#1"
     },
     "fc718a178c1c": {
@@ -189320,6 +189320,30 @@
       "chat_id": 7582459199,
       "seq": 16067,
       "identity": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616?utm_source=Simplify&ref=Simplify|\ud83d\udd25 Adobe|Design Engineer Intern|SF San Jose, CA|Summer 2026#1"
+    },
+    "d9314ea29986": {
+      "company": "Lucas James Talent Partners",
+      "role": "Data Science Intern",
+      "location": "Columbia, SC",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1XP?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19420,
+      "chat_id": 7582459199,
+      "seq": 16068,
+      "identity": "https://go.vansh.nyc/1XP?s=y|Lucas James Talent Partners|Data Science Intern|Columbia, SC|Dec 09#1"
+    },
+    "bdc1d17c012e": {
+      "company": "Hewlett Packard Enterprise",
+      "role": "Cloud Developer Intern",
+      "location": "Sunnyvale, CA",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1XO?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19421,
+      "chat_id": 7582459199,
+      "seq": 16069,
+      "identity": "https://go.vansh.nyc/1XO?s=y|Hewlett Packard Enterprise|Cloud Developer Intern|Sunnyvale, CA|Dec 09#1"
     }
   },
   "applied": {
@@ -189687,10 +189711,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16067,
+  "seq": 16071,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-11T08:10:19Z",
+    "last_ok_run": "2026-12-11T08:15:36Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -189698,8 +189722,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T07:15:22Z",
-      "duplicate-hash": "2026-12-11T07:15:22Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T08:15:33Z",
+      "duplicate-hash": "2026-12-11T08:15:26Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-11T08:05:17Z"
     }
   }
