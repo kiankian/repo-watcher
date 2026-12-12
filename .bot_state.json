@@ -114412,9 +114412,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/XX?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10246,
+      "message_id": 19702,
       "chat_id": 7582459199,
-      "seq": 8977,
+      "seq": 16260,
       "identity": "https://go.vansh.nyc/XX?s=y|Micron Technology|Embedded Software Engineering Intern|Boise, ID|Oct 27#1"
     },
     "a928a835ad01": {
@@ -114424,9 +114424,9 @@
       "term": "Oct 27",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10247,
+      "message_id": 19706,
       "chat_id": 7582459199,
-      "seq": 8978,
+      "seq": 16263,
       "identity": "NOURL|Sonos|Software Engineering Intern \ud83d\udec2|Seattle, WA|Oct 27#1"
     },
     "a58ecaf5094e": {
@@ -114436,9 +114436,9 @@
       "term": "Oct 15",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10248,
+      "message_id": 19707,
       "chat_id": 7582459199,
-      "seq": 8979,
+      "seq": 16264,
       "identity": "NOURL|Salesforce|Solution Engineer Intern|New York, NY|Oct 15#1"
     },
     "612ca839d810": {
@@ -114448,9 +114448,9 @@
       "term": "Oct 27",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10249,
+      "message_id": 19704,
       "chat_id": 7582459199,
-      "seq": 8980,
+      "seq": 16261,
       "identity": "NOURL|Workiva|Machine Learning Engineering Intern|Remote United States|Oct 27#1"
     },
     "f285bde350c1": {
@@ -114460,9 +114460,9 @@
       "term": "Oct 27",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10250,
+      "message_id": 19705,
       "chat_id": 7582459199,
-      "seq": 8981,
+      "seq": 16262,
       "identity": "NOURL|VSP Vision|Software Engineer Intern|Remote United States|Oct 27#1"
     },
     "ef037fcc3df0": {
@@ -114472,9 +114472,9 @@
       "term": "Oct 14",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10251,
+      "message_id": 19708,
       "chat_id": 7582459199,
-      "seq": 8982,
+      "seq": 16265,
       "identity": "NOURL|QTS|Information Security Operations Analyst Intern \ud83c\uddfa\ud83c\uddf8|US GA Atlanta Suwanee 1 DC1|Oct 14#1"
     },
     "a59fe81c6206": {
@@ -114484,9 +114484,9 @@
       "term": "Oct 06",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10252,
+      "message_id": 19709,
       "chat_id": 7582459199,
-      "seq": 8983,
+      "seq": 16266,
       "identity": "NOURL|ICF International|Data Engineer Intern|Remote United States Reston, VA|Oct 06#1"
     },
     "224a06039253": {
@@ -190484,6 +190484,18 @@
       "chat_id": 7582459199,
       "seq": 16258,
       "identity": "https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Atlanta/GE-Vernova-GridOS--Software-Test-Engineer---Intern---Summer-2027_R5049907-2|GE Vernova|GE Vernova GridOS Software Test Engineer - Intern - Summer 2027|Atlanta, GA +1|Other#1"
+    },
+    "edf6eb022875": {
+      "company": "City of New York",
+      "role": "Business Analyst Intern, QA College Aide",
+      "location": "New York, NY",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1YJ?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19701,
+      "chat_id": 7582459199,
+      "seq": 16259,
+      "identity": "https://go.vansh.nyc/1YJ?s=y|City of New York|Business Analyst Intern, QA College Aide|New York, NY|Dec 10#1"
     }
   },
   "applied": {
@@ -190851,10 +190863,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16258,
+  "seq": 16266,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-12T08:15:18Z",
+    "last_ok_run": "2026-12-12T08:20:31Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -190862,9 +190874,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-12T04:25:30Z",
-      "duplicate-hash": "2026-12-12T04:25:18Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-12T07:45:19Z"
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-12T08:20:29Z",
+      "duplicate-hash": "2026-12-12T08:20:19Z",
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-12T08:20:30Z"
     }
   }
 }
