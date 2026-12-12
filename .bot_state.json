@@ -113704,9 +113704,9 @@
       "term": "Oct 26",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10187,
+      "message_id": 19669,
       "chat_id": 7582459199,
-      "seq": 8918,
+      "seq": 16239,
       "identity": "NOURL|Booz Allen Hamilton|Games Systems Engineer Intern \ud83c\uddfa\ud83c\uddf8|Lexington, MA|Oct 26#1"
     },
     "4ca8d057b59a": {
@@ -113716,9 +113716,9 @@
       "term": "Oct 26",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10188,
+      "message_id": 19670,
       "chat_id": 7582459199,
-      "seq": 8919,
+      "seq": 16240,
       "identity": "NOURL|Booz Allen Hamilton|Cyber Security Intern \ud83c\uddfa\ud83c\uddf8|Lexington, MA|Oct 26#1"
     },
     "3b98b785cd53": {
@@ -113728,9 +113728,9 @@
       "term": "Oct 26",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10189,
+      "message_id": 19671,
       "chat_id": 7582459199,
-      "seq": 8920,
+      "seq": 16241,
       "identity": "NOURL|Booz Allen Hamilton|Systems Engineer Intern, Games|Albuquerque, NM|Oct 26#1"
     },
     "209c72c681be": {
@@ -113740,9 +113740,9 @@
       "term": "Oct 18",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10190,
+      "message_id": 19672,
       "chat_id": 7582459199,
-      "seq": 8921,
+      "seq": 16242,
       "identity": "NOURL|Booz Allen Hamilton|Games Software Developer Intern|Lexington, MA|Oct 18#1"
     },
     "e7a7d2772202": {
@@ -113752,9 +113752,9 @@
       "term": "Oct 18",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10191,
+      "message_id": 19673,
       "chat_id": 7582459199,
-      "seq": 8922,
+      "seq": 16243,
       "identity": "NOURL|Booz Allen Hamilton|Games Data Scientist Intern|Lexington, MA|Oct 18#1"
     },
     "70d2b4124899": {
@@ -113764,9 +113764,9 @@
       "term": "Oct 12",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10192,
+      "message_id": 19674,
       "chat_id": 7582459199,
-      "seq": 8923,
+      "seq": 16244,
       "identity": "NOURL|7-Eleven|AI Analyst / AI Automation Specialist Intern|Irving, TX|Oct 12#1"
     },
     "7bb35b20abed": {
@@ -114220,9 +114220,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/XM?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10230,
+      "message_id": 19667,
       "chat_id": 7582459199,
-      "seq": 8961,
+      "seq": 16238,
       "identity": "https://go.vansh.nyc/XM?s=y|Berkshire Hathaway Energy|Intern, Data Systems|Bridgeport, WV|Oct 27#1"
     },
     "9de6619e875b": {
@@ -190400,6 +190400,18 @@
       "chat_id": 7582459199,
       "seq": 16229,
       "identity": "https://go.vansh.nyc/1YF?s=y|Synopsys|GPU-Accelerated Design Analysis & Verification Intern|Sunnyvale, CA|Dec 11#1"
+    },
+    "7347c0cca7f3": {
+      "company": "Zebra Technologies",
+      "role": "Software Engineer Intern",
+      "location": "Lincolnshire, IL",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1YG?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19666,
+      "chat_id": 7582459199,
+      "seq": 16237,
+      "identity": "https://go.vansh.nyc/1YG?s=y|Zebra Technologies|Software Engineer Intern|Lincolnshire, IL|Dec 10#1"
     }
   },
   "applied": {
@@ -190767,10 +190779,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16236,
+  "seq": 16244,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-12T03:10:19Z",
+    "last_ok_run": "2026-12-12T03:15:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -190778,8 +190790,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-12T01:15:35Z",
-      "duplicate-hash": "2026-12-12T01:15:24Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-12T03:15:28Z",
+      "duplicate-hash": "2026-12-12T03:15:18Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-12T02:50:21Z"
     }
   }
