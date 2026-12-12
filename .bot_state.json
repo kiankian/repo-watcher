@@ -114628,9 +114628,9 @@
       "term": "Oct 15",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10264,
+      "message_id": 19736,
       "chat_id": 7582459199,
-      "seq": 8995,
+      "seq": 16279,
       "identity": "NOURL|OpenSesame|Security Analyst Intern|Remote United States|Oct 15#1"
     },
     "a3b43bcd1930": {
@@ -114724,9 +114724,9 @@
       "term": "Oct 28",
       "apply_url": "https://go.vansh.nyc/Yh?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10272,
+      "message_id": 19733,
       "chat_id": 7582459199,
-      "seq": 9003,
+      "seq": 16277,
       "identity": "https://go.vansh.nyc/Yh?s=y|Qualcomm|Deep Learning Research Intern, Interim Engineering Systems|Markham, Canada|Oct 28#1"
     },
     "3f45f2cd7477": {
@@ -114736,9 +114736,9 @@
       "term": "Oct 28",
       "apply_url": "https://go.vansh.nyc/Yi?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10273,
+      "message_id": 19735,
       "chat_id": 7582459199,
-      "seq": 9004,
+      "seq": 16278,
       "identity": "https://go.vansh.nyc/Yi?s=y|Qualcomm|Camera Design Engineering Intern|Vancouver, Canada|Oct 28#1"
     },
     "0ce874174b87": {
@@ -190520,6 +190520,30 @@
       "chat_id": 7582459199,
       "seq": 16268,
       "identity": "NOURL|Wells Fargo|Technology Intern, Data Engineering|Iselin, NJ Charlotte, NC Irving, TX|Oct 25#1"
+    },
+    "a52d32982ea1": {
+      "company": "Tiffany & Co.",
+      "role": "Digital Product Analytics Intern",
+      "location": "New York, NY",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1YM?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19731,
+      "chat_id": 7582459199,
+      "seq": 16275,
+      "identity": "https://go.vansh.nyc/1YM?s=y|Tiffany & Co.|Digital Product Analytics Intern|New York, NY|Dec 11#1"
+    },
+    "1aaf50ccd1a1": {
+      "company": "Cantor Fitzgerald",
+      "role": "FPGA Technology Intern",
+      "location": "New York, NY",
+      "term": "Dec 03",
+      "apply_url": "https://go.vansh.nyc/1YL?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19732,
+      "chat_id": 7582459199,
+      "seq": 16276,
+      "identity": "https://go.vansh.nyc/1YL?s=y|Cantor Fitzgerald|FPGA Technology Intern|New York, NY|Dec 03#1"
     }
   },
   "applied": {
@@ -190887,10 +190911,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16274,
+  "seq": 16279,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-12T13:10:19Z",
+    "last_ok_run": "2026-12-12T13:15:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -190898,8 +190922,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-12T09:15:32Z",
-      "duplicate-hash": "2026-12-12T09:15:24Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-12T13:15:25Z",
+      "duplicate-hash": "2026-12-12T13:15:22Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-12T13:10:18Z"
     }
   }
