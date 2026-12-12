@@ -190424,6 +190424,66 @@
       "chat_id": 7582459199,
       "seq": 16245,
       "identity": "https://go.vansh.nyc/1YI?s=y|Philadelphia Gas Works|Data Science Intern, Engineering Services|Philadelphia, PA|Dec 10#1"
+    },
+    "983902d168c3": {
+      "company": "Meta",
+      "role": "Software Engineer Intern - Systems and Infrastructure - PhD",
+      "location": "Bellevue, WA +1",
+      "term": "FAANG+",
+      "apply_url": "https://www.metacareers.com/jobs/945520495299801",
+      "source": "Speedyapply Summer Repo",
+      "message_id": 19692,
+      "chat_id": 7582459199,
+      "seq": 16254,
+      "identity": "https://www.metacareers.com/jobs/945520495299801|Meta|Software Engineer Intern - Systems and Infrastructure - PhD|Bellevue, WA +1|FAANG+#1"
+    },
+    "7e00109bae53": {
+      "company": "Rescale",
+      "role": "Intern - Software Engineer - Agent Platform",
+      "location": "Remote - USA",
+      "term": "Other",
+      "apply_url": "https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f",
+      "source": "Speedyapply Summer Repo",
+      "message_id": 19693,
+      "chat_id": 7582459199,
+      "seq": 16255,
+      "identity": "https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f|Rescale|Intern - Software Engineer - Agent Platform|Remote - USA|Other#1"
+    },
+    "80b4b123a0b4": {
+      "company": "Smartsheet",
+      "role": "Software Engineering Internship - AI Experience Team",
+      "location": "Bellevue, WA",
+      "term": "Other",
+      "apply_url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285",
+      "source": "Speedyapply Summer Repo",
+      "message_id": 19694,
+      "chat_id": 7582459199,
+      "seq": 16256,
+      "identity": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285|Smartsheet|Software Engineering Internship - AI Experience Team|Bellevue, WA|Other#1"
+    },
+    "fc91376f4eca": {
+      "company": "American Family Insurance",
+      "role": "Summer 2027 Intern - Software Engineering - Hybrid",
+      "location": "Madison, WI +1",
+      "term": "Other",
+      "apply_url": "https://amfam.wd1.myworkdayjobs.com/en-US/amfam-private/job/WI-Madison/Summer-2027-Intern---Software-Engineering--Hybrid-_R39666",
+      "source": "Speedyapply Summer Repo",
+      "message_id": 19695,
+      "chat_id": 7582459199,
+      "seq": 16257,
+      "identity": "https://amfam.wd1.myworkdayjobs.com/en-US/amfam-private/job/WI-Madison/Summer-2027-Intern---Software-Engineering--Hybrid-_R39666|American Family Insurance|Summer 2027 Intern - Software Engineering - Hybrid|Madison, WI +1|Other#1"
+    },
+    "7e20c5fdd85c": {
+      "company": "GE Vernova",
+      "role": "GE Vernova GridOS Software Test Engineer - Intern - Summer 2027",
+      "location": "Atlanta, GA +1",
+      "term": "Other",
+      "apply_url": "https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Atlanta/GE-Vernova-GridOS--Software-Test-Engineer---Intern---Summer-2027_R5049907-2",
+      "source": "Speedyapply Summer Repo",
+      "message_id": 19696,
+      "chat_id": 7582459199,
+      "seq": 16258,
+      "identity": "https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Atlanta/GE-Vernova-GridOS--Software-Test-Engineer---Intern---Summer-2027_R5049907-2|GE Vernova|GE Vernova GridOS Software Test Engineer - Intern - Summer 2027|Atlanta, GA +1|Other#1"
     }
   },
   "applied": {
@@ -190791,10 +190851,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16253,
+  "seq": 16258,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-12T05:35:17Z",
+    "last_ok_run": "2026-12-12T05:40:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
