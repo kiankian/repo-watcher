@@ -113440,9 +113440,9 @@
       "term": "Oct 15",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10165,
+      "message_id": 19645,
       "chat_id": 7582459199,
-      "seq": 8896,
+      "seq": 16224,
       "identity": "NOURL|Booz Allen Hamilton|Digital Transformation Analyst Intern \ud83c\uddfa\ud83c\uddf8|Arlington, VA|Oct 15#1"
     },
     "5e2c1e48fc7b": {
@@ -113452,9 +113452,9 @@
       "term": "Oct 15",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10166,
+      "message_id": 19646,
       "chat_id": 7582459199,
-      "seq": 8897,
+      "seq": 16225,
       "identity": "NOURL|Booz Allen Hamilton|Digital Transformation Analyst Intern \ud83c\uddfa\ud83c\uddf8|Arlington, VA|Oct 15#2"
     },
     "c495b70cfc53": {
@@ -113464,9 +113464,9 @@
       "term": "Oct 14",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10167,
+      "message_id": 19647,
       "chat_id": 7582459199,
-      "seq": 8898,
+      "seq": 16226,
       "identity": "NOURL|Nasdaq|Intelligent Automation Intern|New York, NY|Oct 14#1"
     },
     "5fad2e5be107": {
@@ -113476,9 +113476,9 @@
       "term": "Oct 14",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10168,
+      "message_id": 19648,
       "chat_id": 7582459199,
-      "seq": 8899,
+      "seq": 16227,
       "identity": "NOURL|General Dynamics Mission Systems|Software Engineer Intern, Crypto and Cross Domain Solutions \ud83c\uddfa\ud83c\uddf8|Taunton, MA|Oct 14#1"
     },
     "fc35e70f44b0": {
@@ -113512,9 +113512,9 @@
       "term": "Jul 24",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10171,
+      "message_id": 19649,
       "chat_id": 7582459199,
-      "seq": 8902,
+      "seq": 16228,
       "identity": "NOURL|Akuna Capital|Software Engineer Intern, C++ \ud83c\uddfa\ud83c\uddf8|Chicago, IL|Jul 24#1"
     },
     "e2ea4f3b5f72": {
@@ -113572,9 +113572,9 @@
       "term": "Oct 22",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10176,
+      "message_id": 19643,
       "chat_id": 7582459199,
-      "seq": 8907,
+      "seq": 16223,
       "identity": "NOURL|Leidos|AI/ML Intern \ud83c\uddfa\ud83c\uddf8|Huntsville, AL|Oct 22#1"
     },
     "60a23e2c17e6": {
@@ -190364,6 +190364,30 @@
       "chat_id": 7582459199,
       "seq": 16220,
       "identity": "https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Intern--RTP-Tech_JR100259?utm_source=Simplify&ref=Simplify|The Clearing House|Real-Time Payments Intern|Winston-Salem, NC NYC|Summer 2026#1"
+    },
+    "8869256f6742": {
+      "company": "The Clearing House",
+      "role": "Real-Time Payments Intern",
+      "location": "Winston-Salem, NC New York, NY",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1YE?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19641,
+      "chat_id": 7582459199,
+      "seq": 16221,
+      "identity": "https://go.vansh.nyc/1YE?s=y|The Clearing House|Real-Time Payments Intern|Winston-Salem, NC New York, NY|Dec 10#1"
+    },
+    "f482b1e0c6e5": {
+      "company": "The Clearing House",
+      "role": "Chips Tech Intern",
+      "location": "Winston-Salem, NC New York, NY",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1YD?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19642,
+      "chat_id": 7582459199,
+      "seq": 16222,
+      "identity": "https://go.vansh.nyc/1YD?s=y|The Clearing House|Chips Tech Intern|Winston-Salem, NC New York, NY|Dec 10#1"
     }
   },
   "applied": {
@@ -190731,10 +190755,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16220,
+  "seq": 16228,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-12T00:40:18Z",
+    "last_ok_run": "2026-12-12T00:45:34Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -190742,9 +190766,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-12T00:15:28Z",
-      "duplicate-hash": "2026-12-12T00:15:23Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-12T00:15:29Z"
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-12T00:45:32Z",
+      "duplicate-hash": "2026-12-12T00:45:23Z",
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-12T00:45:34Z"
     }
   }
 }
