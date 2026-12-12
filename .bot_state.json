@@ -114952,9 +114952,9 @@
       "term": "Oct 16",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10291,
+      "message_id": 19773,
       "chat_id": 7582459199,
-      "seq": 9022,
+      "seq": 16296,
       "identity": "NOURL|Booz Allen Hamilton|Software Engineer Intern \ud83c\uddfa\ud83c\uddf8|Fayetteville, NC|Oct 16#1"
     },
     "47b9f45a2311": {
@@ -115036,9 +115036,9 @@
       "term": "Oct 28",
       "apply_url": "https://go.vansh.nyc/Yw?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10298,
+      "message_id": 19770,
       "chat_id": 7582459199,
-      "seq": 9029,
+      "seq": 16294,
       "identity": "https://go.vansh.nyc/Yw?s=y|L3Harris Technologies|Software Engineer Intern|Carlsbad, CA|Oct 28#1"
     },
     "d3194014cd92": {
@@ -190604,6 +190604,42 @@
       "chat_id": 7582459199,
       "seq": 16288,
       "identity": "https://go.vansh.nyc/1YR?s=y|DocuSign|Software Engineer Intern \ud83d\udec2|Chicago, IL|Dec 12#1"
+    },
+    "53091353c69f": {
+      "company": "KLA",
+      "role": "Software Engineer Intern",
+      "location": "Ann Arbor, MI",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1YT?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19768,
+      "chat_id": 7582459199,
+      "seq": 16292,
+      "identity": "https://go.vansh.nyc/1YT?s=y|KLA|Software Engineer Intern|Ann Arbor, MI|Dec 11#1"
+    },
+    "68b2e751b142": {
+      "company": "Genuine Parts Company",
+      "role": "Technology Intern, Cybersecurity",
+      "location": "United States",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1YS?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19769,
+      "chat_id": 7582459199,
+      "seq": 16293,
+      "identity": "https://go.vansh.nyc/1YS?s=y|Genuine Parts Company|Technology Intern, Cybersecurity|United States|Dec 11#1"
+    },
+    "6f8bcd106fee": {
+      "company": "Planet",
+      "role": "Software Engineer Intern, Enterprise AI",
+      "location": "San Francisco, CA",
+      "term": "Dec 10",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19772,
+      "chat_id": 7582459199,
+      "seq": 16295,
+      "identity": "NOURL|Planet|Software Engineer Intern, Enterprise AI|San Francisco, CA|Dec 10#1"
     }
   },
   "applied": {
@@ -190971,10 +191007,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16291,
+  "seq": 16296,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-12T21:10:19Z",
+    "last_ok_run": "2026-12-12T21:15:34Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -190982,8 +191018,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-12T20:15:24Z",
-      "duplicate-hash": "2026-12-12T20:15:21Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-12T21:15:32Z",
+      "duplicate-hash": "2026-12-12T21:15:26Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-12T20:50:17Z"
     }
   }
