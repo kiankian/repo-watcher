@@ -190244,6 +190244,54 @@
       "chat_id": 7582459199,
       "seq": 16206,
       "identity": "NOURL|Samsung Semiconductor|Systems Software Engineering Intern|San Jose, CA|Oct 29#1"
+    },
+    "acf1b723ba2b": {
+      "company": "Zebra Technologies",
+      "role": "Software Engineer Intern",
+      "location": "Lincolnshire, IL",
+      "term": "Summer 2026",
+      "apply_url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 19624,
+      "chat_id": 7582459199,
+      "seq": 16207,
+      "identity": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651?utm_source=Simplify&ref=Simplify|Zebra Technologies|Software Engineer Intern|Lincolnshire, IL|Summer 2026#1"
+    },
+    "b224b9e08948": {
+      "company": "Motorola Solutions",
+      "role": "Software Engineer Cybersecurity Services Intern",
+      "location": "6 locationsSalt Lake City, UT Remote in USA Chicago, IL Ashburn, VA Schaumburg, IL Plantation, FL",
+      "term": "Summer 2026",
+      "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Missouri-US-Offsite/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R70364-1?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 19625,
+      "chat_id": 7582459199,
+      "seq": 16208,
+      "identity": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Missouri-US-Offsite/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R70364-1?utm_source=Simplify&ref=Simplify|Motorola Solutions|Software Engineer Cybersecurity Services Intern|6 locationsSalt Lake City, UT Remote in USA Chicago, IL Ashburn, VA Schaumburg, IL Plantation, FL|Summer 2026#1"
+    },
+    "4499d21db2f7": {
+      "company": "General Dynamics Information Technology",
+      "role": "Artificial Intelligence / Software Developer Intern",
+      "location": "Sterling, VA",
+      "term": "Summer 2026",
+      "apply_url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 19626,
+      "chat_id": 7582459199,
+      "seq": 16209,
+      "identity": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1?utm_source=Simplify&ref=Simplify|General Dynamics Information Technology|Artificial Intelligence / Software Developer Intern|Sterling, VA|Summer 2026#1"
+    },
+    "948279438013": {
+      "company": "\ud83d\udd25 Asana",
+      "role": "Software Engineer Intern",
+      "location": "Vancouver, BC, Canada",
+      "term": "Summer 2026",
+      "apply_url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 19627,
+      "chat_id": 7582459199,
+      "seq": 16210,
+      "identity": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370&utm_source=Simplify&ref=Simplify|\ud83d\udd25 Asana|Software Engineer Intern|Vancouver, BC, Canada|Summer 2026#1"
     }
   },
   "applied": {
@@ -190611,10 +190659,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16206,
+  "seq": 16210,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-12T00:00:26Z",
+    "last_ok_run": "2026-12-12T00:05:25Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
