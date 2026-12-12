@@ -114796,9 +114796,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/Yf?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10278,
+      "message_id": 19749,
       "chat_id": 7582459199,
-      "seq": 9009,
+      "seq": 16284,
       "identity": "https://go.vansh.nyc/Yf?s=y|T-Mobile|Associate AI Engineer Intern|Frisco, TX Overland Park, KS|Oct 27#1"
     },
     "9da1d1b728f5": {
@@ -114820,9 +114820,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/Yc?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10280,
+      "message_id": 19751,
       "chat_id": 7582459199,
-      "seq": 9011,
+      "seq": 16285,
       "identity": "https://go.vansh.nyc/Yc?s=y|Subtotal|Software Engineer Intern|Remote United States|Oct 27#1"
     },
     "a64eb96d3d28": {
@@ -114832,9 +114832,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/Y7?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10281,
+      "message_id": 19752,
       "chat_id": 7582459199,
-      "seq": 9012,
+      "seq": 16286,
       "identity": "https://go.vansh.nyc/Y7?s=y|Revantage Corporate Services|Insurance Technology & AI Analytics Intern|Dallas, TX Chicago, IL|Oct 27#1"
     },
     "520da8da2768": {
@@ -114844,9 +114844,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/Yd?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10282,
+      "message_id": 19753,
       "chat_id": 7582459199,
-      "seq": 9013,
+      "seq": 16287,
       "identity": "https://go.vansh.nyc/Yd?s=y|Pennsylvania State University|Research and Development Engineer Intern|State College, PA|Oct 27#1"
     },
     "f47da7889b56": {
@@ -190544,6 +190544,54 @@
       "chat_id": 7582459199,
       "seq": 16276,
       "identity": "https://go.vansh.nyc/1YL?s=y|Cantor Fitzgerald|FPGA Technology Intern|New York, NY|Dec 03#1"
+    },
+    "e01557160660": {
+      "company": "Hubcareers Docusign",
+      "role": "Software Engineer Intern \ud83d\udec2",
+      "location": "Chicago, IL",
+      "term": "Dec 12",
+      "apply_url": "https://go.vansh.nyc/1YR?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19745,
+      "chat_id": 7582459199,
+      "seq": 16280,
+      "identity": "https://go.vansh.nyc/1YR?s=y|Hubcareers Docusign|Software Engineer Intern \ud83d\udec2|Chicago, IL|Dec 12#1"
+    },
+    "e0042d01bdb5": {
+      "company": "Leidos",
+      "role": "Software Engineering Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "Huntsville, AL",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1YO?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19746,
+      "chat_id": 7582459199,
+      "seq": 16281,
+      "identity": "https://go.vansh.nyc/1YO?s=y|Leidos|Software Engineering Intern \ud83c\uddfa\ud83c\uddf8|Huntsville, AL|Dec 11#1"
+    },
+    "2fa801fe8be0": {
+      "company": "WGU",
+      "role": "Software Product Intern",
+      "location": "Salt Lake City, UT",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1YP?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19747,
+      "chat_id": 7582459199,
+      "seq": 16282,
+      "identity": "https://go.vansh.nyc/1YP?s=y|WGU|Software Product Intern|Salt Lake City, UT|Dec 10#1"
+    },
+    "c7220d8576ec": {
+      "company": "General Dynamics Information Technology",
+      "role": "Artificial Intelligence / Software Developer Intern",
+      "location": "Sterling, VA",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1YQ?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19748,
+      "chat_id": 7582459199,
+      "seq": 16283,
+      "identity": "https://go.vansh.nyc/1YQ?s=y|General Dynamics Information Technology|Artificial Intelligence / Software Developer Intern|Sterling, VA|Dec 10#1"
     }
   },
   "applied": {
@@ -190911,10 +190959,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16279,
+  "seq": 16287,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-12T17:10:19Z",
+    "last_ok_run": "2026-12-12T17:15:39Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -190922,8 +190970,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-12T13:15:25Z",
-      "duplicate-hash": "2026-12-12T13:15:22Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-12T17:15:36Z",
+      "duplicate-hash": "2026-12-12T17:15:31Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-12T17:00:25Z"
     }
   }
