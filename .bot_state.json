@@ -113344,9 +113344,9 @@
       "term": "Oct 21",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10157,
+      "message_id": 19634,
       "chat_id": 7582459199,
-      "seq": 8888,
+      "seq": 16216,
       "identity": "NOURL|CVS Health|Product & Agile Delivery Intern, Innovation & Technology|**4 locations**Hartford, CT Dallas, TX Scottsdale, AZ Woonsocket, RI|Oct 21#1"
     },
     "40dcb57ee85e": {
@@ -113356,9 +113356,9 @@
       "term": "Oct 21",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10158,
+      "message_id": 19635,
       "chat_id": 7582459199,
-      "seq": 8889,
+      "seq": 16217,
       "identity": "NOURL|CVS Health|Software Engineer Intern, Platform & Applications|**4 locations**Scottsdale, AZ Dallas, TX Hartford, CT Woonsocket, RI|Oct 21#1"
     },
     "baea5eedaaaf": {
@@ -113368,9 +113368,9 @@
       "term": "Oct 13",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10159,
+      "message_id": 19636,
       "chat_id": 7582459199,
-      "seq": 8890,
+      "seq": 16218,
       "identity": "NOURL|Draper|Classified Cybersecurity/IT Intern \ud83c\uddfa\ud83c\uddf8|Cambridge, MA|Oct 13#1"
     },
     "290f4fbc7d05": {
@@ -113428,9 +113428,9 @@
       "term": "Oct 22",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10164,
+      "message_id": 19632,
       "chat_id": 7582459199,
-      "seq": 8895,
+      "seq": 16215,
       "identity": "NOURL|Texas Instruments|Software Engineering Intern \ud83d\udec2|Remote Canada|Oct 22#1"
     },
     "7537b7bcddad": {
@@ -190292,6 +190292,54 @@
       "chat_id": 7582459199,
       "seq": 16210,
       "identity": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370&utm_source=Simplify&ref=Simplify|\ud83d\udd25 Asana|Software Engineer Intern|Vancouver, BC, Canada|Summer 2026#1"
+    },
+    "dc761dee7994": {
+      "company": "Space Kinetic",
+      "role": "Software Engineer Intern, Firmware",
+      "location": "El Segundo, CA",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1Yz?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19628,
+      "chat_id": 7582459199,
+      "seq": 16211,
+      "identity": "https://go.vansh.nyc/1Yz?s=y|Space Kinetic|Software Engineer Intern, Firmware|El Segundo, CA|Dec 11#1"
+    },
+    "c1bb91aa92ea": {
+      "company": "Space Kinetic",
+      "role": "Software Engineering Development Program Intern, Path to Hire",
+      "location": "El Segundo, CA",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1Yx?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19629,
+      "chat_id": 7582459199,
+      "seq": 16212,
+      "identity": "https://go.vansh.nyc/1Yx?s=y|Space Kinetic|Software Engineering Development Program Intern, Path to Hire|El Segundo, CA|Dec 11#1"
+    },
+    "dcd818fe59cd": {
+      "company": "Blue Sky Innovators",
+      "role": "DevSecOps and Cybersecurity Intern, CCI \ud83c\uddfa\ud83c\uddf8",
+      "location": "Reston, VA",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1YA?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19630,
+      "chat_id": 7582459199,
+      "seq": 16213,
+      "identity": "https://go.vansh.nyc/1YA?s=y|Blue Sky Innovators|DevSecOps and Cybersecurity Intern, CCI \ud83c\uddfa\ud83c\uddf8|Reston, VA|Dec 11#1"
+    },
+    "ea0f4dcfd512": {
+      "company": "Amazon",
+      "role": "Software Engineer Intern",
+      "location": "San Francisco, CA",
+      "term": "Dec 04",
+      "apply_url": "https://go.vansh.nyc/1Yy?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19631,
+      "chat_id": 7582459199,
+      "seq": 16214,
+      "identity": "https://go.vansh.nyc/1Yy?s=y|Amazon|Software Engineer Intern|San Francisco, CA|Dec 04#1"
     }
   },
   "applied": {
@@ -190659,10 +190707,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16210,
+  "seq": 16218,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-12T00:10:21Z",
+    "last_ok_run": "2026-12-12T00:15:30Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -190670,9 +190718,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-11T23:45:24Z",
-      "duplicate-hash": "2026-12-11T23:45:18Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-11T23:40:24Z"
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-12T00:15:28Z",
+      "duplicate-hash": "2026-12-12T00:15:23Z",
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-12T00:15:29Z"
     }
   }
 }
