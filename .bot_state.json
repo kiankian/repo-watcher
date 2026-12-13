@@ -115372,9 +115372,9 @@
       "term": "Oct 28",
       "apply_url": "https://go.vansh.nyc/YO?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10326,
+      "message_id": 19854,
       "chat_id": 7582459199,
-      "seq": 9057,
+      "seq": 16342,
       "identity": "https://go.vansh.nyc/YO?s=y|L3Harris Technologies|Software Engineering Intern \ud83c\uddfa\ud83c\uddf8|Carlsbad, CA|Oct 28#1"
     },
     "b36a5c211c4e": {
@@ -115432,9 +115432,9 @@
       "term": "Oct 28",
       "apply_url": "https://go.vansh.nyc/YR?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10331,
+      "message_id": 19857,
       "chat_id": 7582459199,
-      "seq": 9062,
+      "seq": 16344,
       "identity": "https://go.vansh.nyc/YR?s=y|Boston Scientific|AI Solutions Engineering Intern|Arden Hills, MN|Oct 28#1"
     },
     "0caa607d1c1f": {
@@ -115492,9 +115492,9 @@
       "term": "Oct 28",
       "apply_url": "https://go.vansh.nyc/YS?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10336,
+      "message_id": 19856,
       "chat_id": 7582459199,
-      "seq": 9067,
+      "seq": 16343,
       "identity": "https://go.vansh.nyc/YS?s=y|KLA|Software Engineer Intern|Milpitas, CA|Oct 28#1"
     },
     "8de8c76c6b37": {
@@ -191036,6 +191036,78 @@
       "chat_id": 7582459199,
       "seq": 16332,
       "identity": "https://go.vansh.nyc/1Z3?s=y|Paccar|Vehicle Software and Diagnostics Engineer Intern|Mount Vernon, WA|Dec 09#1"
+    },
+    "6e20a89ac83c": {
+      "company": "M3 Insurance Solutions",
+      "role": "Cybersecurity Intern",
+      "location": "Wauwatosa, WI Madison, WI",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1Z8?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19848,
+      "chat_id": 7582459199,
+      "seq": 16336,
+      "identity": "https://go.vansh.nyc/1Z8?s=y|M3 Insurance Solutions|Cybersecurity Intern|Wauwatosa, WI Madison, WI|Dec 11#1"
+    },
+    "e492119ceea9": {
+      "company": "Crocs and HEYDUDE",
+      "role": "Business Intelligence Intern",
+      "location": "Broomfield, CO",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1Z9?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19849,
+      "chat_id": 7582459199,
+      "seq": 16337,
+      "identity": "https://go.vansh.nyc/1Z9?s=y|Crocs and HEYDUDE|Business Intelligence Intern|Broomfield, CO|Dec 11#1"
+    },
+    "073349e0b7c5": {
+      "company": "Crocs and HEYDUDE",
+      "role": "Cybersecurity Intern",
+      "location": "Broomfield, CO",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1Za?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19850,
+      "chat_id": 7582459199,
+      "seq": 16338,
+      "identity": "https://go.vansh.nyc/1Za?s=y|Crocs and HEYDUDE|Cybersecurity Intern|Broomfield, CO|Dec 11#1"
+    },
+    "ef16c5cbba4d": {
+      "company": "Siemens",
+      "role": "Software & Quality Assurance Intern, EBS \ud83d\udec2",
+      "location": "Huntsville, AL",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1Z7?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19851,
+      "chat_id": 7582459199,
+      "seq": 16339,
+      "identity": "https://go.vansh.nyc/1Z7?s=y|Siemens|Software & Quality Assurance Intern, EBS \ud83d\udec2|Huntsville, AL|Dec 10#1"
+    },
+    "e4a2255289e0": {
+      "company": "Hyundai Motor Company",
+      "role": "ADAS Perception & ML Engineering Intern",
+      "location": "Superior Charter Township, MI",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1Z4?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19852,
+      "chat_id": 7582459199,
+      "seq": 16340,
+      "identity": "https://go.vansh.nyc/1Z4?s=y|Hyundai Motor Company|ADAS Perception & ML Engineering Intern|Superior Charter Township, MI|Dec 10#1"
+    },
+    "48591d4af7ec": {
+      "company": "B. Braun Group",
+      "role": "Software Engineering Intern",
+      "location": "Allentown, PA",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1Z5?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19853,
+      "chat_id": 7582459199,
+      "seq": 16341,
+      "identity": "https://go.vansh.nyc/1Z5?s=y|B. Braun Group|Software Engineering Intern|Allentown, PA|Dec 10#1"
     }
   },
   "applied": {
@@ -191403,10 +191475,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16335,
+  "seq": 16344,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-13T12:10:24Z",
+    "last_ok_run": "2026-12-13T12:15:37Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -191414,8 +191486,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-13T07:50:25Z",
-      "duplicate-hash": "2026-12-13T07:50:21Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-13T12:15:30Z",
+      "duplicate-hash": "2026-12-13T12:15:27Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-13T11:55:19Z"
     }
   }
