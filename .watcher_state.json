@@ -8453,7 +8453,7 @@
     "outbox": []
   },
   "zapplyjobs/Internships-2027#swe": {
-    "last_sha": "36fe017e8847aa4981917b8859284e446230de16",
+    "last_sha": "ad050255b9eaddcc7b9e0c13101f184295b81c72",
     "seen": [
       "https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007|Anduril|2027 Software Engineer Intern|Atlanta, Georgia,...|Summer 2027#1",
       "https://boards.greenhouse.io/apptronik/jobs/5985132004?gh_jid=5985132004|Apptronik|Robotics Software Intern \u2013 Real-Time ...|Austin, TX|Summer 2027#1",
@@ -11691,7 +11691,7 @@
     "outbox": []
   },
   "speedyapply/2027-SWE-College-Jobs#faang": {
-    "last_sha": "e88f68a98174cfb1eb4c871d4b4f86171d17fcf2",
+    "last_sha": "36badd2f82d9613d1734311a427ea439e245e9b3",
     "seen": [
       "https://boards.greenhouse.io/apptronik/jobs/6128057004?gh_jid=6128057004|Apptronik|Software Engineer Intern - ML Systems|Austin, TX|Other#1",
       "https://careers-sri.icims.com/jobs/6432/drexel-university-co-op%3a-software-engineering-full-stack-development/job|SRI International|Drexel University Co-op: Software Engineering/Full stack development|Princeton, NJ|Other#1",
@@ -11963,7 +11963,7 @@
       "https://www.google.com/about/careers/applications/jobs/results/95141459539174086",
       "https://www.metacareers.com/jobs/2160167211413098"
     ],
-    "last_row_count": 92,
+    "last_row_count": 88,
     "outbox": []
   },
   "speedyapply/2027-SWE-College-Jobs#quant": {
@@ -12009,7 +12009,7 @@
     "outbox": []
   },
   "speedyapply/2027-SWE-College-Jobs#other": {
-    "last_sha": "e88f68a98174cfb1eb4c871d4b4f86171d17fcf2",
+    "last_sha": "36badd2f82d9613d1734311a427ea439e245e9b3",
     "seen": [
       "https://boards.greenhouse.io/apptronik/jobs/6128057004?gh_jid=6128057004|Apptronik|Software Engineer Intern - ML Systems|Austin, TX|Other#1",
       "https://careers-sri.icims.com/jobs/6432/drexel-university-co-op%3a-software-engineering-full-stack-development/job|SRI International|Drexel University Co-op: Software Engineering/Full stack development|Princeton, NJ|Other#1",
@@ -14472,7 +14472,26 @@
       "https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f|Rescale|Intern - Software Engineer - Agent Platform|Remote - USA|Other#1",
       "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285|Smartsheet|Software Engineering Internship - AI Experience Team|Bellevue, WA|Other#1",
       "https://amfam.wd1.myworkdayjobs.com/en-US/amfam-private/job/WI-Madison/Summer-2027-Intern---Software-Engineering--Hybrid-_R39666|American Family Insurance|Summer 2027 Intern - Software Engineering - Hybrid|Madison, WI +1|Other#1",
-      "https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Atlanta/GE-Vernova-GridOS--Software-Test-Engineer---Intern---Summer-2027_R5049907-2|GE Vernova|GE Vernova GridOS Software Test Engineer - Intern - Summer 2027|Atlanta, GA +1|Other#1"
+      "https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Atlanta/GE-Vernova-GridOS--Software-Test-Engineer---Intern---Summer-2027_R5049907-2|GE Vernova|GE Vernova GridOS Software Test Engineer - Intern - Summer 2027|Atlanta, GA +1|Other#1",
+      "https://jobs.ashbyhq.com/Terranova/8d28627e-0828-4acc-833d-cf53c4cce31f|Terranova|Embedded Systems Intern - Summer 2027|Berkeley, CA|Other#1",
+      "https://job-boards.greenhouse.io/rocketlab/jobs/8232634003|Rocket Lab|Flight Software Intern Summer 2027|Long Beach, CA|Other#1",
+      "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439|ASML|Internship-EUV Software Engineer|San Diego, CA|Other#1",
+      "https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1|GDIT|Summer 2027 Artificial Intelligence / Software Developer Internship|Sterling, VA|Other#1",
+      "https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014|KLA|Software Engineer Intern|Ann Arbor, MI|Other#1",
+      "https://kla.wd1.myworkdayjobs.com/en-US/annarbor/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014-1|KLA|Software Engineer Intern|Ann Arbor, MI|Other#1",
+      "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014-2|KLA|Software Engineer Intern|Ann Arbor, MI|Other#1",
+      "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Missouri-US-Offsite/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R70364-1|Motorola Solutions|Software Engineer Cybersecurity Services - 2027 Summer Internship|Remote - Missouri, USA +37|Other#1",
+      "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Virginia-Chantilly/XMLNAME-2027--Software-Engineer-Intern---Chantilly-VA_R10263870|Northrop Grumman|2027 Software Engineer Intern - Chantilly VA|Chantilly, VA|Other#1",
+      "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10263952|Northrop Grumman|2027 Intern Software Engineer|Melbourne, FL|Other#1",
+      "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383437|T-Mobile|Summer 2027 Software Engineering Internship|Atlanta, GA|Other#1",
+      "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Frisco-Texas/Summer-2027-Software-Engineering-Internship_REQ384375|T-Mobile|Summer 2027 Software Engineering Internship|Frisco, TX|Other#1",
+      "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ384171|T-Mobile|Summer 2027 Software Engineering Internship|Overland Park, KS|Other#1",
+      "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Atlanta-Georgia/Summer-2027-Site-Reliability-Engineering-Intern_REQ383621|T-Mobile|Summer 2027 Site Reliability Engineering Intern|Atlanta, GA|Other#1",
+      "https://veradigm.wd12.myworkdayjobs.com/en-US/vr/job/Raleigh-NC/Software-Development-Intern_JR11267|Veradigm|Software Development Intern|Raleigh, NC|Other#1",
+      "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651|Zebra Technologies|2027 Summer Internship - US - Software Engineer|Lincolnshire, IL|Other#1",
+      "https://www.comeet.com/jobs/penlink/E5.002/software-support-intern/97.675|Penlink|Software Support Intern|Lincoln, NE|Other#1",
+      "https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4|HRL Laboratories|GNC Embedded Software Engineer - Co-Op|Malibu, CA|Other#1",
+      "https://beli.breezy.hr/p/2fc40eefdc15-software-engineer-intern-summer-2027|Beli|Software Engineer Intern - Summer 2027|New York City, NY|Other#1"
     ],
     "seen_legacy_urls": [
       "http://blackcape.applytojob.com/apply/7o6mmAYryt/US-Military-Skillbridge-Internship-Software-EngineerArlington-VA",
@@ -14616,7 +14635,7 @@
       "https://www.zipline.com/open-roles?gh_jid=7767667003",
       "https://www.zipline.com/open-roles?gh_jid=7787509003"
     ],
-    "last_row_count": 677,
+    "last_row_count": 665,
     "outbox": []
   }
 }
