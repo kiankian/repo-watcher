@@ -116740,9 +116740,9 @@
       "term": "Oct 29",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10440,
+      "message_id": 19922,
       "chat_id": 7582459199,
-      "seq": 9171,
+      "seq": 16381,
       "identity": "NOURL|Toyota Research Institute|Human Interactive Driving Research Intern, Perception for Driving at the Limits|Los Altos, CA|Oct 29#1"
     },
     "2c151e91737c": {
@@ -116752,9 +116752,9 @@
       "term": "Oct 29",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10441,
+      "message_id": 19923,
       "chat_id": 7582459199,
-      "seq": 9172,
+      "seq": 16382,
       "identity": "NOURL|Toyota Research Institute|Robotics Intern, Human-Machine Interaction Research|Los Altos, CA|Oct 29#1"
     },
     "28741d40233b": {
@@ -116848,9 +116848,9 @@
       "term": "Oct 29",
       "apply_url": "https://go.vansh.nyc/ZK?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10449,
+      "message_id": 19920,
       "chat_id": 7582459199,
-      "seq": 9180,
+      "seq": 16379,
       "identity": "https://go.vansh.nyc/ZK?s=y|Qualcomm|AI Software Engineering Co-op|Toronto, Canada|Oct 29#1"
     },
     "5967ef6e844c": {
@@ -116860,9 +116860,9 @@
       "term": "Oct 29",
       "apply_url": "https://go.vansh.nyc/ZL?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10450,
+      "message_id": 19921,
       "chat_id": 7582459199,
-      "seq": 9181,
+      "seq": 16380,
       "identity": "https://go.vansh.nyc/ZL?s=y|Qualcomm|AI Software Systems Co-op|Toronto, Canada|Oct 29#1"
     },
     "06b256efa75c": {
@@ -191252,6 +191252,18 @@
       "chat_id": 7582459199,
       "seq": 16368,
       "identity": "NOURL|Siemens Digital Industries Software|Strategic Student Program Software Quality Assurance Intern, Ebs|Huntsville, AL|Dec 13#1"
+    },
+    "b16490dc1d0e": {
+      "company": "Divergent Technologies",
+      "role": "Business Intelligence Intern",
+      "location": "Torrance, CA",
+      "term": "Oct 30",
+      "apply_url": "https://go.vansh.nyc/1Zn?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19919,
+      "chat_id": 7582459199,
+      "seq": 16378,
+      "identity": "https://go.vansh.nyc/1Zn?s=y|Divergent Technologies|Business Intelligence Intern|Torrance, CA|Oct 30#1"
     }
   },
   "applied": {
@@ -191619,10 +191631,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16377,
+  "seq": 16382,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-13T21:10:28Z",
+    "last_ok_run": "2026-12-13T21:15:24Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
