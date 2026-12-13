@@ -116020,9 +116020,9 @@
       "term": "Oct 27",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10380,
+      "message_id": 19905,
       "chat_id": 7582459199,
-      "seq": 9111,
+      "seq": 16369,
       "identity": "NOURL|Perspective Therapeutics|AI Innovation Intern|Seattle, WA|Oct 27#1"
     },
     "a37330926f12": {
@@ -116500,9 +116500,9 @@
       "term": "Oct 25",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10420,
+      "message_id": 19906,
       "chat_id": 7582459199,
-      "seq": 9151,
+      "seq": 16370,
       "identity": "NOURL|CVS Health|Innovation & Technology Intern, Data Engineering|Irving, TX|Oct 25#1"
     },
     "87d31304c897": {
@@ -116512,9 +116512,9 @@
       "term": "Oct 21",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10421,
+      "message_id": 19907,
       "chat_id": 7582459199,
-      "seq": 9152,
+      "seq": 16371,
       "identity": "NOURL|CVS Health|Data Engineering Intern, Innovation & Technology|New York, NY|Oct 21#1"
     },
     "c23667c8f311": {
@@ -116536,9 +116536,9 @@
       "term": "Oct 19",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10423,
+      "message_id": 19908,
       "chat_id": 7582459199,
-      "seq": 9154,
+      "seq": 16372,
       "identity": "NOURL|NetApp|Software Engineer Intern|Wichita, KS|Oct 19#1"
     },
     "f30777886d51": {
@@ -116560,9 +116560,9 @@
       "term": "Sep 01",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10425,
+      "message_id": 19909,
       "chat_id": 7582459199,
-      "seq": 9156,
+      "seq": 16373,
       "identity": "NOURL|Johns Hopkins Applied Physics Laboratory|Cyber Software Engineer Intern, Capabilities Development|Laurel, MD|Sep 01#1"
     },
     "62078ffa3b9f": {
@@ -116608,9 +116608,9 @@
       "term": "Oct 29",
       "apply_url": "https://go.vansh.nyc/Zt?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10429,
+      "message_id": 19902,
       "chat_id": 7582459199,
-      "seq": 9160,
+      "seq": 16367,
       "identity": "https://go.vansh.nyc/Zt?s=y|Hewlett Packard Enterprise|ASIC Verification Engineering Intern|Roseville, CA|Oct 29#1"
     },
     "b50504b9fe77": {
@@ -191240,6 +191240,18 @@
       "chat_id": 7582459199,
       "seq": 16364,
       "identity": "https://go.vansh.nyc/1Zf?s=y|TE Connectivity|Product Management Intern|Middletown, PA|Dec 03#1"
+    },
+    "a1d53702d753": {
+      "company": "Siemens Digital Industries Software",
+      "role": "Strategic Student Program Software Quality Assurance Intern, Ebs",
+      "location": "Huntsville, AL",
+      "term": "Dec 13",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19904,
+      "chat_id": 7582459199,
+      "seq": 16368,
+      "identity": "NOURL|Siemens Digital Industries Software|Strategic Student Program Software Quality Assurance Intern, Ebs|Huntsville, AL|Dec 13#1"
     }
   },
   "applied": {
@@ -191607,10 +191619,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16366,
+  "seq": 16373,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-13T20:05:19Z",
+    "last_ok_run": "2026-12-13T20:10:33Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -191618,8 +191630,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-13T17:15:33Z",
-      "duplicate-hash": "2026-12-13T17:15:31Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-13T20:10:30Z",
+      "duplicate-hash": "2026-12-13T20:10:17Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-13T20:05:19Z"
     }
   }
