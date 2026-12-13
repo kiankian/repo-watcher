@@ -115264,9 +115264,9 @@
       "term": "Oct 28",
       "apply_url": "https://go.vansh.nyc/YD?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10317,
+      "message_id": 19822,
       "chat_id": 7582459199,
-      "seq": 9048,
+      "seq": 16327,
       "identity": "https://go.vansh.nyc/YD?s=y|Boston Scientific|R&D Software Design Intern|Arden Hills, MN|Oct 28#1"
     },
     "3bb3a530ca22": {
@@ -115312,9 +115312,9 @@
       "term": "Oct 27",
       "apply_url": "https://go.vansh.nyc/YC?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10321,
+      "message_id": 19824,
       "chat_id": 7582459199,
-      "seq": 9052,
+      "seq": 16328,
       "identity": "https://go.vansh.nyc/YC?s=y|Hewlett Packard (HP)|Software Engineer Intern, Connectivity|San Francisco, CA|Oct 27#1"
     },
     "7ee0556c7500": {
@@ -190976,6 +190976,30 @@
       "chat_id": 7582459199,
       "seq": 16325,
       "identity": "https://zapply.jobs/l/d/workday-kla-search-2643014?s=gh-internships-2027|KLA|Software Engineer Intern|Ann Arbor, MI|Summer 2027#1"
+    },
+    "99b3304d7a76": {
+      "company": "Port Authority NY NJ",
+      "role": "Engineering Technology Solutions Intern",
+      "location": "Jersey City, NJ",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1YZ?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19821,
+      "chat_id": 7582459199,
+      "seq": 16326,
+      "identity": "https://go.vansh.nyc/1YZ?s=y|Port Authority NY NJ|Engineering Technology Solutions Intern|Jersey City, NJ|Dec 11#1"
+    },
+    "68b4841f2cbd": {
+      "company": "Rodriguez Services",
+      "role": "Full-Stack Software Engineer Intern",
+      "location": "Remote United States",
+      "term": "Dec 01",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19825,
+      "chat_id": 7582459199,
+      "seq": 16329,
+      "identity": "NOURL|Rodriguez Services|Full-Stack Software Engineer Intern|Remote United States|Dec 01#1"
     }
   },
   "applied": {
@@ -191343,10 +191367,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16325,
+  "seq": 16329,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-13T05:10:18Z",
+    "last_ok_run": "2026-12-13T05:15:25Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -191354,8 +191378,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-13T01:15:24Z",
-      "duplicate-hash": "2026-12-13T01:15:24Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-13T05:15:24Z",
+      "duplicate-hash": "2026-12-13T05:15:20Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-13T05:00:23Z"
     }
   }
