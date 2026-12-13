@@ -115768,9 +115768,9 @@
       "term": "Oct 22",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10359,
+      "message_id": 19873,
       "chat_id": 7582459199,
-      "seq": 9090,
+      "seq": 16355,
       "identity": "NOURL|Carrier Global|Software Engineer Intern|East Syracuse, NY|Oct 22#1"
     },
     "8242751ff7c9": {
@@ -115864,9 +115864,9 @@
       "term": "Oct 28",
       "apply_url": "https://go.vansh.nyc/Z8?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10367,
+      "message_id": 19872,
       "chat_id": 7582459199,
-      "seq": 9098,
+      "seq": 16354,
       "identity": "https://go.vansh.nyc/Z8?s=y|Micron Technology|ASIC Digital Design Intern|Minneapolis, MN|Oct 28#1"
     },
     "dd12d9fc3601": {
@@ -115912,9 +115912,9 @@
       "term": "Oct 29",
       "apply_url": "https://go.vansh.nyc/Zd?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10371,
+      "message_id": 19871,
       "chat_id": 7582459199,
-      "seq": 9102,
+      "seq": 16353,
       "identity": "https://go.vansh.nyc/Zd?s=y|National Interstate Insurance|Extreme Programming Engineer Intern|Cincinnati, OH|Oct 29#1"
     },
     "c9b828c6ccb2": {
@@ -191108,6 +191108,42 @@
       "chat_id": 7582459199,
       "seq": 16341,
       "identity": "https://go.vansh.nyc/1Z5?s=y|B. Braun Group|Software Engineering Intern|Allentown, PA|Dec 10#1"
+    },
+    "e35d6409e5c2": {
+      "company": "CarMax",
+      "role": "Technology Intern, Auto Finance",
+      "location": "Atlanta, GA",
+      "term": "Dec 12",
+      "apply_url": "https://go.vansh.nyc/1Zc?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19868,
+      "chat_id": 7582459199,
+      "seq": 16350,
+      "identity": "https://go.vansh.nyc/1Zc?s=y|CarMax|Technology Intern, Auto Finance|Atlanta, GA|Dec 12#1"
+    },
+    "f7c1c916eb27": {
+      "company": "PACCAR Technical Center",
+      "role": "Vehicle Software and Diagnostics Engineer Intern",
+      "location": "Mount Vernon, WA",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1Ze?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19869,
+      "chat_id": 7582459199,
+      "seq": 16351,
+      "identity": "https://go.vansh.nyc/1Ze?s=y|PACCAR Technical Center|Vehicle Software and Diagnostics Engineer Intern|Mount Vernon, WA|Dec 10#1"
+    },
+    "d36836d2bf17": {
+      "company": "Menasha Corporation",
+      "role": "Data Analyst Intern",
+      "location": "Neenah, WI",
+      "term": "Dec 10",
+      "apply_url": "https://go.vansh.nyc/1Zd?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19870,
+      "chat_id": 7582459199,
+      "seq": 16352,
+      "identity": "https://go.vansh.nyc/1Zd?s=y|Menasha Corporation|Data Analyst Intern|Neenah, WI|Dec 10#1"
     }
   },
   "applied": {
@@ -191475,10 +191511,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16349,
+  "seq": 16355,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-13T13:10:27Z",
+    "last_ok_run": "2026-12-13T13:15:35Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
