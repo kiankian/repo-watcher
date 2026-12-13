@@ -115252,9 +115252,9 @@
       "term": "Oct 28",
       "apply_url": "https://go.vansh.nyc/YE?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10316,
+      "message_id": 19789,
       "chat_id": 7582459199,
-      "seq": 9047,
+      "seq": 16303,
       "identity": "https://go.vansh.nyc/YE?s=y|HP Inc.|Software Product Security Intern, HP IQ|San Francisco, CA|Oct 28#1"
     },
     "7c35d4ccd122": {
@@ -190664,6 +190664,54 @@
       "chat_id": 7582459199,
       "seq": 16298,
       "identity": "https://zapply.jobs/l/d/greenhouse-tactilemedical-4530529009?s=gh-internships-2027|Tactile Medical|Salesforce Software Engineer Intern|Minneapolis, Minnesota|Summer 2027#1"
+    },
+    "69b131cacde0": {
+      "company": "Venerable",
+      "role": "IT Intern",
+      "location": "West Chester, PA",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1YV?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19785,
+      "chat_id": 7582459199,
+      "seq": 16299,
+      "identity": "https://go.vansh.nyc/1YV?s=y|Venerable|IT Intern|West Chester, PA|Dec 11#1"
+    },
+    "a7ea67cc2448": {
+      "company": "Terranova",
+      "role": "Embedded Systems Engineer Intern",
+      "location": "Berkeley, CA",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1YW?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19786,
+      "chat_id": 7582459199,
+      "seq": 16300,
+      "identity": "https://go.vansh.nyc/1YW?s=y|Terranova|Embedded Systems Engineer Intern|Berkeley, CA|Dec 11#1"
+    },
+    "ea957d97cf2a": {
+      "company": "DocuSign",
+      "role": "Product Manager Intern, Abuse Protection \ud83d\udec2",
+      "location": "San Francisco, CA",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1YX?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19787,
+      "chat_id": 7582459199,
+      "seq": 16301,
+      "identity": "https://go.vansh.nyc/1YX?s=y|DocuSign|Product Manager Intern, Abuse Protection \ud83d\udec2|San Francisco, CA|Dec 11#1"
+    },
+    "3323f008d41e": {
+      "company": "DocuSign",
+      "role": "Product Manager Intern, Innovation \ud83d\udec2",
+      "location": "San Francisco, CA",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1YY?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19788,
+      "chat_id": 7582459199,
+      "seq": 16302,
+      "identity": "https://go.vansh.nyc/1YY?s=y|DocuSign|Product Manager Intern, Innovation \ud83d\udec2|San Francisco, CA|Dec 11#1"
     }
   },
   "applied": {
@@ -191031,10 +191079,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16298,
+  "seq": 16303,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-13T01:10:22Z",
+    "last_ok_run": "2026-12-13T01:15:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -191042,8 +191090,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-12T21:15:32Z",
-      "duplicate-hash": "2026-12-12T21:15:26Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-13T01:15:24Z",
+      "duplicate-hash": "2026-12-13T01:15:24Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-13T01:10:21Z"
     }
   }
