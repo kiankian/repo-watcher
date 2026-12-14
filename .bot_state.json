@@ -192524,6 +192524,18 @@
       "chat_id": 7582459199,
       "seq": 16543,
       "identity": "https://go.vansh.nyc/1ZS?s=y|Ascend Learning|Software Engineer Intern|Leawood, KS|Dec 14#1"
+    },
+    "f82cee51b5d2": {
+      "company": "Skydio",
+      "role": "Wireless Software Engineer Intern - Summer 2027",
+      "location": "San Mateo, California, United...",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/ashby-skydio-2282be30-b1b5-41d5-b0b3-d72215338639?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 20152,
+      "chat_id": 7582459199,
+      "seq": 16545,
+      "identity": "https://zapply.jobs/l/d/ashby-skydio-2282be30-b1b5-41d5-b0b3-d72215338639?s=gh-internships-2027|Skydio|Wireless Software Engineer Intern - Summer 2027|San Mateo, California, United...|Summer 2027#1"
     }
   },
   "applied": {
@@ -192891,10 +192903,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16544,
+  "seq": 16545,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-14T19:20:18Z",
+    "last_ok_run": "2026-12-14T19:25:20Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -192904,7 +192916,7 @@
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-14T19:15:33Z",
       "duplicate-hash": "2026-12-14T19:15:32Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-14T18:55:18Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-14T19:25:20Z"
     }
   }
 }
