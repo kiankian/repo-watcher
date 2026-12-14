@@ -118984,9 +118984,9 @@
       "term": "Oct 29",
       "apply_url": "https://go.vansh.nyc/117?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10627,
+      "message_id": 20149,
       "chat_id": 7582459199,
-      "seq": 9358,
+      "seq": 16544,
       "identity": "https://go.vansh.nyc/117?s=y|Life Fitness|IT Intern|Rosemont, IL|Oct 29#1"
     },
     "1c9ee0b5a603": {
@@ -192488,6 +192488,42 @@
       "chat_id": 7582459199,
       "seq": 16536,
       "identity": "https://ascendlearning.jobs.hr.cloud.sap/job/Leawood-Intern-Software-Engineering-KS-66211/1433027500/?ats=successfactors&utm_source=Simplify&ref=Simplify|Ascend Learning|Software Engineer Intern|Leawood, KS|Summer 2026#1"
+    },
+    "aaa438487281": {
+      "company": "Scotiabank",
+      "role": "Global Banking and Markets Co-op, Global Analytic Financial Engineering (GAFE)",
+      "location": "Toronto, Canada",
+      "term": "Dec 14",
+      "apply_url": "https://go.vansh.nyc/1ZQ?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20146,
+      "chat_id": 7582459199,
+      "seq": 16541,
+      "identity": "https://go.vansh.nyc/1ZQ?s=y|Scotiabank|Global Banking and Markets Co-op, Global Analytic Financial Engineering (GAFE)|Toronto, Canada|Dec 14#1"
+    },
+    "b7982b18618f": {
+      "company": "Mistral AI",
+      "role": "Applied Scientist Intern",
+      "location": "San Francisco, CA Palo Alto, CA New York, NY",
+      "term": "Dec 14",
+      "apply_url": "https://go.vansh.nyc/1ZT?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20147,
+      "chat_id": 7582459199,
+      "seq": 16542,
+      "identity": "https://go.vansh.nyc/1ZT?s=y|Mistral AI|Applied Scientist Intern|San Francisco, CA Palo Alto, CA New York, NY|Dec 14#1"
+    },
+    "249a0c15b442": {
+      "company": "Ascend Learning",
+      "role": "Software Engineer Intern",
+      "location": "Leawood, KS",
+      "term": "Dec 14",
+      "apply_url": "https://go.vansh.nyc/1ZS?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20148,
+      "chat_id": 7582459199,
+      "seq": 16543,
+      "identity": "https://go.vansh.nyc/1ZS?s=y|Ascend Learning|Software Engineer Intern|Leawood, KS|Dec 14#1"
     }
   },
   "applied": {
@@ -192855,10 +192891,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16540,
+  "seq": 16544,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-14T19:10:32Z",
+    "last_ok_run": "2026-12-14T19:15:35Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -192866,8 +192902,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-14T18:45:30Z",
-      "duplicate-hash": "2026-12-14T18:45:22Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-14T19:15:33Z",
+      "duplicate-hash": "2026-12-14T19:15:32Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-14T18:55:18Z"
     }
   }
