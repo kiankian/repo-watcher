@@ -116872,9 +116872,9 @@
       "term": "Oct 29",
       "apply_url": "https://go.vansh.nyc/ZM?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10451,
+      "message_id": 19934,
       "chat_id": 7582459199,
-      "seq": 9182,
+      "seq": 16386,
       "identity": "https://go.vansh.nyc/ZM?s=y|Qualcomm|Deep Learning Research Intern, Embodied AI Systems|Markham, Canada|Oct 29#1"
     },
     "6bf7b8ddd399": {
@@ -116920,9 +116920,9 @@
       "term": "Oct 28",
       "apply_url": "https://go.vansh.nyc/ZG?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10455,
+      "message_id": 19936,
       "chat_id": 7582459199,
-      "seq": 9186,
+      "seq": 16387,
       "identity": "https://go.vansh.nyc/ZG?s=y|General Motors|AI/ML Engineer Intern, Autonomous Vehicles|Seattle, WA Sunnyvale, CA|Oct 28#1"
     },
     "350401b2dc44": {
@@ -191276,6 +191276,42 @@
       "chat_id": 7582459199,
       "seq": 16383,
       "identity": "https://zapply.jobs/l/d/eightfold-lockheedmartin-996477855362?s=gh-internships-2027|Lockheed Martin|Systems Engineering Intern|Sunnyvale, CA|Summer 2027#1"
+    },
+    "b82a65357fad": {
+      "company": "Connelly Partners",
+      "role": "Data & Analytics Intern",
+      "location": "Boston, MA",
+      "term": "Dec 13",
+      "apply_url": "https://go.vansh.nyc/1Zo?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19932,
+      "chat_id": 7582459199,
+      "seq": 16384,
+      "identity": "https://go.vansh.nyc/1Zo?s=y|Connelly Partners|Data & Analytics Intern|Boston, MA|Dec 13#1"
+    },
+    "fed2c991b433": {
+      "company": "Fanatics",
+      "role": "People Intelligence Intern",
+      "location": "New York, NY",
+      "term": "Nov 15",
+      "apply_url": "https://go.vansh.nyc/1Zp?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19933,
+      "chat_id": 7582459199,
+      "seq": 16385,
+      "identity": "https://go.vansh.nyc/1Zp?s=y|Fanatics|People Intelligence Intern|New York, NY|Nov 15#1"
+    },
+    "69a83891b735": {
+      "company": "Persona AI",
+      "role": "Humanoid Robotics Software Intern",
+      "location": "Pensacola, FL Houston, TX",
+      "term": "Nov 09",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19937,
+      "chat_id": 7582459199,
+      "seq": 16388,
+      "identity": "NOURL|Persona AI|Humanoid Robotics Software Intern|Pensacola, FL Houston, TX|Nov 09#1"
     }
   },
   "applied": {
@@ -191643,10 +191679,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16383,
+  "seq": 16388,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-14T01:10:19Z",
+    "last_ok_run": "2026-12-14T01:15:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -191654,8 +191690,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-13T21:10:26Z",
-      "duplicate-hash": "2026-12-13T21:10:20Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-14T01:15:25Z",
+      "duplicate-hash": "2026-12-14T01:15:21Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-14T01:00:24Z"
     }
   }
