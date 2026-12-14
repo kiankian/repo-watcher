@@ -117496,9 +117496,9 @@
       "term": "Oct 26",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10503,
+      "message_id": 20031,
       "chat_id": 7582459199,
-      "seq": 9234,
+      "seq": 16448,
       "identity": "NOURL|Manhattan Associates|Cloud Intern|Atlanta, GA|Oct 26#1"
     },
     "4b4d01bafc49": {
@@ -117508,9 +117508,9 @@
       "term": "Oct 23",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10504,
+      "message_id": 20032,
       "chat_id": 7582459199,
-      "seq": 9235,
+      "seq": 16449,
       "identity": "NOURL|Thermo Fisher Scientific|IT & Digital Intern|**4 locations**Pittsburgh, PA Frederick, MD Carlsbad, CA Morrisville, NC|Oct 23#1"
     },
     "a7fedfcbae69": {
@@ -191888,6 +191888,18 @@
       "chat_id": 7582459199,
       "seq": 16443,
       "identity": "https://go.vansh.nyc/1ZC?s=y|Scotiabank|Data Analytics Co-op, Wealth Management|Toronto, Canada|Dec 14#1"
+    },
+    "e80d1636cafa": {
+      "company": "Dana",
+      "role": "Electrical Design and Embedded Software Engineer Intern",
+      "location": "Boucherville, Canada",
+      "term": "Dec 11",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20030,
+      "chat_id": 7582459199,
+      "seq": 16447,
+      "identity": "NOURL|Dana|Electrical Design and Embedded Software Engineer Intern|Boucherville, Canada|Dec 11#1"
     }
   },
   "applied": {
@@ -192255,10 +192267,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16446,
+  "seq": 16449,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-14T12:10:24Z",
+    "last_ok_run": "2026-12-14T12:15:22Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
