@@ -3474,22 +3474,8 @@
     "outbox": []
   },
   "vanshb03/Summer2027-Internships#summer": {
-    "last_sha": "392be404ba88bd58748bdbd8141eedd1031c4b8f",
+    "last_sha": "9b1f15105ea77a942bf09e0ee57bcc21f1cbf801",
     "seen": [
-      "https://go.vansh.nyc/12f?s=y|Tevora|Cybersecurity Intern, Threat|Irvine, CA Fairfax, VA|Oct 30#1",
-      "https://go.vansh.nyc/12a?s=y|NVIDIA|Enterprise Platform Technical Marketing Engineer Intern|Santa Clara, CA|Oct 30#1",
-      "https://go.vansh.nyc/129?s=y|First Citizens BancShares|AI Innovation Intern|Raleigh, NC|Oct 30#1",
-      "https://go.vansh.nyc/128?s=y|Systems Planning and Analysis|Data Engineer Intern|Alexandria, VA|Oct 28#1",
-      "NOURL|Gilead Sciences|Research Intern, Discovery Sciences and Technologies, AI|Foster City, CA|Oct 29#1",
-      "NOURL|Gilead Sciences|Research Intern, Inflammation, AI|Foster City, CA|Oct 29#1",
-      "NOURL|Gilead Sciences|Research Intern, Oncology Biomarker - AI|Foster City, CA|Oct 29#1",
-      "NOURL|RTX|Software Engineering Intern \ud83c\uddfa\ud83c\uddf8|San Diego, CA|Oct 26#1",
-      "NOURL|RTX|Embedded Software Engineer Intern|Goleta, CA|Oct 26#1",
-      "NOURL|Genentech|Product Technical Development Intern, Digital Sciences Focus|South San Francisco, CA|Oct 20#1",
-      "NOURL|Gilead Sciences|Research Intern, Data Sciences - AI|Foster City, CA|Oct 16#1",
-      "NOURL|Gilead Sciences|Research Intern, Strategy, Innovation & Portfolio - AI|Foster City, CA|Oct 16#1",
-      "NOURL|Gilead Sciences|Research Intern, Clinical Virology - AI|Foster City, CA|Oct 16#1",
-      "NOURL|RTX|FPGA Engineer Intern|McKinney, TX|Oct 05#1",
       "NOURL|Trane Technologies|Software Development Engineering Intern|St Paul, MN|Sep 15#1",
       "NOURL|RTX|FPGA Electrical Design Engineer Intern|Tucson, AZ|Sep 07#1",
       "NOURL|RTX|Digital Design Electrical Engineer Intern|Tucson, AZ|Sep 07#1",
@@ -8475,14 +8461,28 @@
       "NOURL|Qualcomm|Firmware/Embedded Software Engineering Intern|Toronto, Canada|Oct 18#1",
       "NOURL|Qualcomm|PAL Firmware Development Intern|Markham, Canada|Oct 18#1",
       "NOURL|Keysight Technologies|Software Engineering Intern|Calabasas, CA|Oct 18#1",
-      "NOURL|Bedrock Robotics|Onboard Infrastructure Engineer Intern, ML Inference|San Francisco, CA|Sep 10#1"
+      "NOURL|Bedrock Robotics|Onboard Infrastructure Engineer Intern, ML Inference|San Francisco, CA|Sep 10#1",
+      "https://go.vansh.nyc/12b?s=y|Tevora|Cybersecurity Intern, Federal|Fairfax, VA Irvine, CA|Oct 30#1",
+      "https://go.vansh.nyc/12c?s=y|Tevora|Cybersecurity Intern, Healthcare|Irvine, CA Fairfax, VA|Oct 30#1",
+      "https://go.vansh.nyc/12d?s=y|Tevora|Cybersecurity Intern, Payments|Fairfax, VA Irvine, CA|Oct 30#1",
+      "https://go.vansh.nyc/12e?s=y|Tevora|Cybersecurity Intern, Solutions|Irvine, CA Fairfax, VA|Oct 30#1",
+      "NOURL|RTX|Sustainment Data and Analytics Intern \ud83c\uddfa\ud83c\uddf8|East Hartford, CT|Oct 29#1",
+      "NOURL|RTX|Secure Software Intern \ud83c\uddfa\ud83c\uddf8|Woburn, MA|Oct 27#1",
+      "NOURL|Northrop Grumman|Software Engineering Intern \ud83c\uddfa\ud83c\uddf8|Beavercreek, OH|Oct 26#1",
+      "NOURL|Duke Energy Corporation|Nuclear Cybersecurity Intern|Hartsville, SC|Oct 21#1",
+      "NOURL|Stifel|Data Analyst Intern|Saint Louis, MO|Oct 20#1",
+      "NOURL|Stifel|Information Security Intern|Saint Louis, MO|Oct 20#1",
+      "NOURL|Rolls-Royce|Integrated Control Systems Engineer Intern, Software|Indianapolis, IN|Oct 12#1",
+      "NOURL|Amazon|Software Engineer Intern, Embedded Systems|Redmond, WA Northridge, CA|Oct 06#1",
+      "NOURL|Elevance Health|Data Analytics Intern|**4 locations**Indianapolis, IN Richmond, VA Chicago, IL Atlanta, GA|Oct 01#1",
+      "NOURL|Elevance Health|Engineering Intern|**4 locations**Indianapolis, IN Richmond, VA Chicago, IL Atlanta, GA|Oct 01#1"
     ],
     "seen_legacy_urls": [],
     "last_row_count": 4091,
     "outbox": []
   },
   "zapplyjobs/Internships-2027#swe": {
-    "last_sha": "0dcbde68abf80327c96ff734e672b751b24fad96",
+    "last_sha": "4e69857688fdfcb4dde83510ce670f0788ed1dd0",
     "seen": [
       "https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007|Anduril|2027 Software Engineer Intern|Atlanta, Georgia,...|Summer 2027#1",
       "https://boards.greenhouse.io/apptronik/jobs/5985132004?gh_jid=5985132004|Apptronik|Robotics Software Intern \u2013 Real-Time ...|Austin, TX|Summer 2027#1",
@@ -11600,7 +11600,8 @@
       "https://zapply.jobs/l/d/workday-trimble-trimblecareers-R58763?s=gh-internships-2027|Trimble|Hardware/Software Test Engineer Intern|OH, Dayton|Summer 2027#1",
       "https://zapply.jobs/l/d/workday-leidos-external-R-00199155?s=gh-internships-2027|Leidos|Cybersecurity Intern|Camp Springs, MD|Summer 2027#1",
       "https://zapply.jobs/l/d/workday-leidos-external-R-00199060?s=gh-internships-2027|Leidos|Missile Systems Engineer Intern|Huntsville, AL|Summer 2027#1",
-      "https://zapply.jobs/l/d/greenhouse-amperesand-4548479009?s=gh-internships-2027|Amperesand|Quality Engineering Internship Spring 2027|Reno, Nevada, United States|Summer 2027#1"
+      "https://zapply.jobs/l/d/greenhouse-amperesand-4548479009?s=gh-internships-2027|Amperesand|Quality Engineering Internship Spring 2027|Reno, Nevada, United States|Summer 2027#1",
+      "https://zapply.jobs/l/d/ashby-heron-power-db650c10-6375-4fdf-a246-6e32f47c819f?s=gh-internships-2027|Heron Power|Intern, Software Engineering, Connected Systems|Scotts Valley|Summer 2027#1"
     ],
     "seen_legacy_urls": [
       "https://agilent.wd5.myworkdayjobs.com/Agilent_Student_Careers/job/US-DE-Wilmington/Intern---R-D-Software-Engineering--AI---Test-Automation-_4038437",
