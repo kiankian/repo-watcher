@@ -192380,6 +192380,66 @@
       "chat_id": 7582459199,
       "seq": 16522,
       "identity": "https://zapply.jobs/l/d/lever-xcimer-90cbe0ea-243b-452a-b132-5806fdcf0e84?s=gh-internships-2027|Xcimer Energy|Summer 2027 Internship - Systems Engineering|Denver, CO|Summer 2027#1"
+    },
+    "9e6422b0c413": {
+      "company": "NetJets",
+      "role": "Software Engineer Intern",
+      "location": "Columbus, OH",
+      "term": "Summer 2026",
+      "apply_url": "https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426878200/?ats=successfactors&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 20125,
+      "chat_id": 7582459199,
+      "seq": 16523,
+      "identity": "https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426878200/?ats=successfactors&utm_source=Simplify&ref=Simplify|NetJets|Software Engineer Intern|Columbus, OH|Summer 2026#1"
+    },
+    "5fd72da1f41a": {
+      "company": "NetJets",
+      "role": "Software Engineer Intern",
+      "location": "Columbus, OH",
+      "term": "Summer 2026",
+      "apply_url": "https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426880100/?ats=successfactors&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 20126,
+      "chat_id": 7582459199,
+      "seq": 16524,
+      "identity": "https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426880100/?ats=successfactors&utm_source=Simplify&ref=Simplify|NetJets|Software Engineer Intern|Columbus, OH|Summer 2026#1"
+    },
+    "5adb2bb1d81b": {
+      "company": "ASRC Federal",
+      "role": "Software Development Intern - Data Applications",
+      "location": "Aberdeen Proving Ground, MD",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31986?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 20127,
+      "chat_id": 7582459199,
+      "seq": 16525,
+      "identity": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31986?utm_source=Simplify&ref=Simplify|ASRC Federal|Software Development Intern - Data Applications|Aberdeen Proving Ground, MD|Summer 2026#1"
+    },
+    "6c93b883e855": {
+      "company": "ASRC Federal",
+      "role": "Super Intelligence Engineering Intern",
+      "location": "Aberdeen Proving Ground, MD",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31988?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 20128,
+      "chat_id": 7582459199,
+      "seq": 16526,
+      "identity": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31988?utm_source=Simplify&ref=Simplify|ASRC Federal|Super Intelligence Engineering Intern|Aberdeen Proving Ground, MD|Summer 2026#1"
+    },
+    "e48b303679f3": {
+      "company": "Legence",
+      "role": "Software Development Intern - Summer 2027",
+      "location": "Long Beach, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.dayforcehcm.com/en-US/legence/studentportal/jobs/35127?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 20129,
+      "chat_id": 7582459199,
+      "seq": 16527,
+      "identity": "https://jobs.dayforcehcm.com/en-US/legence/studentportal/jobs/35127?utm_source=Simplify&ref=Simplify|Legence|Software Development Intern - Summer 2027|Long Beach, CA|Summer 2026#1"
     }
   },
   "applied": {
@@ -192747,10 +192807,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16522,
+  "seq": 16527,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-14T18:30:23Z",
+    "last_ok_run": "2026-12-14T18:35:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
