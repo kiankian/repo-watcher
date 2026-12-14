@@ -117280,9 +117280,9 @@
       "term": "Oct 28",
       "apply_url": "https://go.vansh.nyc/107?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10485,
+      "message_id": 20000,
       "chat_id": 7582459199,
-      "seq": 9216,
+      "seq": 16433,
       "identity": "https://go.vansh.nyc/107?s=y|Genius AI|Engineering Intern|New York, NY|Oct 28#1"
     },
     "f426959c349f": {
@@ -191780,6 +191780,30 @@
       "chat_id": 7582459199,
       "seq": 16431,
       "identity": "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1?utm_source=Simplify&ref=Simplify|Invenergy|Applied AI Intern - Enterprise Analytics & AI|Chicago, IL|Summer 2026#1"
+    },
+    "17987e8a7cb1": {
+      "company": "RTX",
+      "role": "Statistics & Data Analytics Intern",
+      "location": "East Hartford, CT",
+      "term": "Dec 05",
+      "apply_url": "https://go.vansh.nyc/1Zv?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19999,
+      "chat_id": 7582459199,
+      "seq": 16432,
+      "identity": "https://go.vansh.nyc/1Zv?s=y|RTX|Statistics & Data Analytics Intern|East Hartford, CT|Dec 05#1"
+    },
+    "faedc868e418": {
+      "company": "Idaho National Laboratory",
+      "role": "Digital Twin Development Intern",
+      "location": "Idaho Falls, ID",
+      "term": "Nov 29",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20002,
+      "chat_id": 7582459199,
+      "seq": 16434,
+      "identity": "NOURL|Idaho National Laboratory|Digital Twin Development Intern|Idaho Falls, ID|Nov 29#1"
     }
   },
   "applied": {
@@ -192147,10 +192171,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16431,
+  "seq": 16434,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-14T08:10:24Z",
+    "last_ok_run": "2026-12-14T08:15:24Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -192158,8 +192182,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-14T06:10:28Z",
-      "duplicate-hash": "2026-12-14T06:10:26Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-14T08:15:23Z",
+      "duplicate-hash": "2026-12-14T08:15:20Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-14T08:00:26Z"
     }
   }
