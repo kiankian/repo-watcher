@@ -192128,6 +192128,30 @@
       "chat_id": 7582459199,
       "seq": 16471,
       "identity": "https://zapply.jobs/l/d/ashby-terranova-9839405f-c1f8-4a98-8801-0ec5bf603ccf?s=gh-internships-2027|Terranova|Mechanical/Test Engineering Intern \u2013 Summer 2027|Berkeley|Summer 2027#1"
+    },
+    "46aad8c21e83": {
+      "company": "Northrop Grumman",
+      "role": "Software Engineer Intern",
+      "location": "Linthicum Heights, MD",
+      "term": "Summer 2026",
+      "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Baltimore-MD_R10264008?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 20063,
+      "chat_id": 7582459199,
+      "seq": 16472,
+      "identity": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Baltimore-MD_R10264008?utm_source=Simplify&ref=Simplify|Northrop Grumman|Software Engineer Intern|Linthicum Heights, MD|Summer 2026#1"
+    },
+    "19e01455a38a": {
+      "company": "Freddie Mac",
+      "role": "Software Engineering and Data Intern",
+      "location": "McLean, VA",
+      "term": "Summer 2026",
+      "apply_url": "https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 20064,
+      "chat_id": 7582459199,
+      "seq": 16473,
+      "identity": "https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892?utm_source=Simplify&ref=Simplify|Freddie Mac|Software Engineering and Data Intern|McLean, VA|Summer 2026#1"
     }
   },
   "applied": {
@@ -192495,10 +192519,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16471,
+  "seq": 16473,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-14T15:30:30Z",
+    "last_ok_run": "2026-12-14T15:35:21Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
