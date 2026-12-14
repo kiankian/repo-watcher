@@ -117520,9 +117520,9 @@
       "term": "Sep 16",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10505,
+      "message_id": 20059,
       "chat_id": 7582459199,
-      "seq": 9236,
+      "seq": 16469,
       "identity": "NOURL|LSEG|Engineering Intern, Multiple Teams|Boston, MA|Sep 16#1"
     },
     "7fd354ad8fbe": {
@@ -117544,9 +117544,9 @@
       "term": "Oct 28",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10507,
+      "message_id": 20057,
       "chat_id": 7582459199,
-      "seq": 9238,
+      "seq": 16468,
       "identity": "NOURL|Centene Corporation|AI Engineer Intern|United States|Oct 28#1"
     },
     "fb606422b5e7": {
@@ -117556,9 +117556,9 @@
       "term": "Aug 31",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10508,
+      "message_id": 20060,
       "chat_id": 7582459199,
-      "seq": 9239,
+      "seq": 16470,
       "identity": "NOURL|American Express|Data Engineer Intern, Enterprise Technology Services|Sunrise, FL|Aug 31#1"
     },
     "fb77647a48e1": {
@@ -192044,6 +192044,78 @@
       "chat_id": 7582459199,
       "seq": 16461,
       "identity": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10264008?s=gh-internships-2027|Northrop Grumman|2027 Software Engineer Intern - Baltimore MD|United States-Maryland-Linthicum|Summer 2027#1"
+    },
+    "2fd59fd0a9df": {
+      "company": "Invenergy",
+      "role": "Applied AI Intern, Enterprise Analytics & AI",
+      "location": "Chicago, IL",
+      "term": "Dec 13",
+      "apply_url": "https://go.vansh.nyc/1ZE?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20051,
+      "chat_id": 7582459199,
+      "seq": 16462,
+      "identity": "https://go.vansh.nyc/1ZE?s=y|Invenergy|Applied AI Intern, Enterprise Analytics & AI|Chicago, IL|Dec 13#1"
+    },
+    "68d8d96a311c": {
+      "company": "Capital Blue Cross",
+      "role": "AI-Assisted Development Intern",
+      "location": "Harrisburg, PA",
+      "term": "Dec 05",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20052,
+      "chat_id": 7582459199,
+      "seq": 16463,
+      "identity": "NOURL|Capital Blue Cross|AI-Assisted Development Intern|Harrisburg, PA|Dec 05#1"
+    },
+    "f31054ea7757": {
+      "company": "Capital Blue Cross",
+      "role": "Data Science, Analytics & AI Intern",
+      "location": "Harrisburg, PA",
+      "term": "Nov 24",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20053,
+      "chat_id": 7582459199,
+      "seq": 16464,
+      "identity": "NOURL|Capital Blue Cross|Data Science, Analytics & AI Intern|Harrisburg, PA|Nov 24#1"
+    },
+    "78ccecd6e879": {
+      "company": "Capital Blue Cross",
+      "role": "Data Engineering Intern",
+      "location": "Harrisburg, PA",
+      "term": "Nov 24",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20054,
+      "chat_id": 7582459199,
+      "seq": 16465,
+      "identity": "NOURL|Capital Blue Cross|Data Engineering Intern|Harrisburg, PA|Nov 24#1"
+    },
+    "4e7098744206": {
+      "company": "Method",
+      "role": "Engineering Resident Intern",
+      "location": "**6 locations**Remote United States Canada Santa Clara, CA Charlotte, NC New York, NY",
+      "term": "Nov 20",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20055,
+      "chat_id": 7582459199,
+      "seq": 16466,
+      "identity": "NOURL|Method|Engineering Resident Intern|**6 locations**Remote United States Canada Santa Clara, CA Charlotte, NC New York, NY|Nov 20#1"
+    },
+    "10d9f49107e9": {
+      "company": "Acumatica",
+      "role": "Developer Intern",
+      "location": "Montreal, Canada",
+      "term": "Nov 05",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20056,
+      "chat_id": 7582459199,
+      "seq": 16467,
+      "identity": "NOURL|Acumatica|Developer Intern|Montreal, Canada|Nov 05#1"
     }
   },
   "applied": {
@@ -192411,10 +192483,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16461,
+  "seq": 16470,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-14T15:05:24Z",
+    "last_ok_run": "2026-12-14T15:10:43Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -192422,8 +192494,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-14T12:10:22Z",
-      "duplicate-hash": "2026-12-14T12:10:19Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-14T15:10:41Z",
+      "duplicate-hash": "2026-12-14T15:10:37Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-14T15:05:23Z"
     }
   }
