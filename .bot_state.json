@@ -117220,9 +117220,9 @@
       "term": "Oct 28",
       "apply_url": "https://go.vansh.nyc/ZV?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10480,
+      "message_id": 19979,
       "chat_id": 7582459199,
-      "seq": 9211,
+      "seq": 16418,
       "identity": "https://go.vansh.nyc/ZV?s=y|SOTI|Software Developer Intern, XSight|Mississauga, Canada|Oct 28#1"
     },
     "47b1bdf3aa60": {
@@ -191612,6 +191612,30 @@
       "chat_id": 7582459199,
       "seq": 16416,
       "identity": "https://go.vansh.nyc/1Zq?s=y|WITF|Data Analytics Intern|Harrisburg, PA|Dec 11#1"
+    },
+    "f3974e7e0fbc": {
+      "company": "Medical Associates",
+      "role": "IT AI Development Intern",
+      "location": "Dubuque, IA",
+      "term": "Dec 13",
+      "apply_url": "https://go.vansh.nyc/1Zu?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 19978,
+      "chat_id": 7582459199,
+      "seq": 16417,
+      "identity": "https://go.vansh.nyc/1Zu?s=y|Medical Associates|IT AI Development Intern|Dubuque, IA|Dec 13#1"
+    },
+    "9941884848dc": {
+      "company": "TikTok",
+      "role": "Frontend Software Engineer Intern, Ads Measurement Signal and Privacy",
+      "location": "San Jose, CA",
+      "term": "Aug 04",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 19981,
+      "chat_id": 7582459199,
+      "seq": 16419,
+      "identity": "NOURL|TikTok|Frontend Software Engineer Intern, Ads Measurement Signal and Privacy|San Jose, CA|Aug 04#1"
     }
   },
   "applied": {
@@ -191979,10 +192003,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16416,
+  "seq": 16419,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-14T06:05:17Z",
+    "last_ok_run": "2026-12-14T06:10:30Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -191990,8 +192014,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-14T05:10:21Z",
-      "duplicate-hash": "2026-12-14T05:10:18Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-14T06:10:28Z",
+      "duplicate-hash": "2026-12-14T06:10:26Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-14T05:55:16Z"
     }
   }
