@@ -191348,6 +191348,54 @@
       "chat_id": 7582459199,
       "seq": 16391,
       "identity": "https://zapply.jobs/l/d/workday-oclc-oclc-careers-R0003995?s=gh-internships-2027|OCLC|Software Engineer Intern|Dublin, OH / Hybrid|Summer 2027#1"
+    },
+    "1028bd53f785": {
+      "company": "Forward Networks",
+      "role": "Software Engineer Intern, Java \u2013 Apps Team",
+      "location": "Santa Clara",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/greenhouse-forwardnetworks-8228746003?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 19943,
+      "chat_id": 7582459199,
+      "seq": 16392,
+      "identity": "https://zapply.jobs/l/d/greenhouse-forwardnetworks-8228746003?s=gh-internships-2027|Forward Networks|Software Engineer Intern, Java \u2013 Apps Team|Santa Clara|Summer 2027#1"
+    },
+    "070f4099dd42": {
+      "company": "Austin Sensing Company",
+      "role": "Software Test Engineer Intern",
+      "location": "Austin, TX",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/ashby-austinsensing-d22b37f7-0d13-406b-a7aa-527f824d036d?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 19944,
+      "chat_id": 7582459199,
+      "seq": 16393,
+      "identity": "https://zapply.jobs/l/d/ashby-austinsensing-d22b37f7-0d13-406b-a7aa-527f824d036d?s=gh-internships-2027|Austin Sensing Company|Software Test Engineer Intern|Austin, TX|Summer 2027#1"
+    },
+    "77d514258c47": {
+      "company": "RAVE Aerospace",
+      "role": "Intern - Software Engineering",
+      "location": "Brea, California",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workable-raveaerospace-0BCE5B00A6?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 19945,
+      "chat_id": 7582459199,
+      "seq": 16394,
+      "identity": "https://zapply.jobs/l/d/workable-raveaerospace-0BCE5B00A6?s=gh-internships-2027|RAVE Aerospace|Intern - Software Engineering|Brea, California|Summer 2027#1"
+    },
+    "7084178dd381": {
+      "company": "RAVE Aerospace",
+      "role": "Intern - Software Engineering (Test Automation)",
+      "location": "Laramie, Wyoming",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workable-raveaerospace-CB75F1E391?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 19946,
+      "chat_id": 7582459199,
+      "seq": 16395,
+      "identity": "https://zapply.jobs/l/d/workable-raveaerospace-CB75F1E391?s=gh-internships-2027|RAVE Aerospace|Intern - Software Engineering (Test Automation)|Laramie, Wyoming|Summer 2027#1"
     }
   },
   "applied": {
@@ -191715,10 +191763,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16391,
+  "seq": 16395,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-14T01:45:20Z",
+    "last_ok_run": "2026-12-14T01:50:23Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
