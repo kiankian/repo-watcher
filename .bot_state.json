@@ -191312,6 +191312,42 @@
       "chat_id": 7582459199,
       "seq": 16388,
       "identity": "NOURL|Persona AI|Humanoid Robotics Software Intern|Pensacola, FL Houston, TX|Nov 09#1"
+    },
+    "03b481469f8e": {
+      "company": "OCLC",
+      "role": "Software Engineer Intern",
+      "location": "Dublin, OH / Hybrid",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-oclc-oclc-careers-R0003996?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 19939,
+      "chat_id": 7582459199,
+      "seq": 16389,
+      "identity": "https://zapply.jobs/l/d/workday-oclc-oclc-careers-R0003996?s=gh-internships-2027|OCLC|Software Engineer Intern|Dublin, OH / Hybrid|Summer 2027#1"
+    },
+    "dd14524fdff8": {
+      "company": "OCLC",
+      "role": "Security Engineer Intern",
+      "location": "Dublin, OH / Hybrid",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-oclc-oclc-careers-R0003992?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 19940,
+      "chat_id": 7582459199,
+      "seq": 16390,
+      "identity": "https://zapply.jobs/l/d/workday-oclc-oclc-careers-R0003992?s=gh-internships-2027|OCLC|Security Engineer Intern|Dublin, OH / Hybrid|Summer 2027#1"
+    },
+    "60559d0dadb9": {
+      "company": "OCLC",
+      "role": "Software Engineer Intern",
+      "location": "Dublin, OH / Hybrid",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-oclc-oclc-careers-R0003995?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 19941,
+      "chat_id": 7582459199,
+      "seq": 16391,
+      "identity": "https://zapply.jobs/l/d/workday-oclc-oclc-careers-R0003995?s=gh-internships-2027|OCLC|Software Engineer Intern|Dublin, OH / Hybrid|Summer 2027#1"
     }
   },
   "applied": {
@@ -191679,10 +191715,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16388,
+  "seq": 16391,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-14T01:20:23Z",
+    "last_ok_run": "2026-12-14T01:25:21Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
