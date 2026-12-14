@@ -192716,6 +192716,42 @@
       "chat_id": 7582459199,
       "seq": 16576,
       "identity": "https://go.vansh.nyc/205?s=y|Capital One|Full Stack Software Engineer Intern, Tachyon One|Toronto, Canada|Dec 14#1"
+    },
+    "27252aa3f9f5": {
+      "company": "Leidos",
+      "role": "Cybersecurity Intern",
+      "location": "Camp Springs, MD",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-leidos-external-R-00199155?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 20200,
+      "chat_id": 7582459199,
+      "seq": 16583,
+      "identity": "https://zapply.jobs/l/d/workday-leidos-external-R-00199155?s=gh-internships-2027|Leidos|Cybersecurity Intern|Camp Springs, MD|Summer 2027#1"
+    },
+    "6b72787b289a": {
+      "company": "Leidos",
+      "role": "Missile Systems Engineer Intern",
+      "location": "Huntsville, AL",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-leidos-external-R-00199060?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 20201,
+      "chat_id": 7582459199,
+      "seq": 16584,
+      "identity": "https://zapply.jobs/l/d/workday-leidos-external-R-00199060?s=gh-internships-2027|Leidos|Missile Systems Engineer Intern|Huntsville, AL|Summer 2027#1"
+    },
+    "8372b2a703e0": {
+      "company": "Amperesand",
+      "role": "Quality Engineering Internship Spring 2027",
+      "location": "Reno, Nevada, United States",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/greenhouse-amperesand-4548479009?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 20202,
+      "chat_id": 7582459199,
+      "seq": 16585,
+      "identity": "https://zapply.jobs/l/d/greenhouse-amperesand-4548479009?s=gh-internships-2027|Amperesand|Quality Engineering Internship Spring 2027|Reno, Nevada, United States|Summer 2027#1"
     }
   },
   "applied": {
@@ -193083,10 +193119,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16582,
+  "seq": 16585,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-14T21:30:23Z",
+    "last_ok_run": "2026-12-14T21:35:20Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -193096,7 +193132,7 @@
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-14T21:15:35Z",
       "duplicate-hash": "2026-12-14T21:15:28Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-14T21:05:19Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-14T21:35:20Z"
     }
   }
 }
