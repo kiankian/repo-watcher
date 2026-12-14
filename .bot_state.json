@@ -192260,6 +192260,30 @@
       "chat_id": 7582459199,
       "seq": 16491,
       "identity": "https://zapply.jobs/l/d/workday-baxter-baxter-JR-214592?s=gh-internships-2027|Baxter International|Intern - Software Systems Engineer|Raleigh, North Carolina|Summer 2027#1"
+    },
+    "52442540174a": {
+      "company": "Royal Bank of Canada",
+      "role": "AI Engineer Intern",
+      "location": "Toronto, ON, Canada",
+      "term": "Summer 2026",
+      "apply_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 20086,
+      "chat_id": 7582459199,
+      "seq": 16492,
+      "identity": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607?utm_source=Simplify&ref=Simplify|Royal Bank of Canada|AI Engineer Intern|Toronto, ON, Canada|Summer 2026#1"
+    },
+    "121b41e39e94": {
+      "company": "Genentech",
+      "role": "Computational Sciences Intern - Center of Excellence \ud83c\udf93",
+      "location": "South SF",
+      "term": "Summer 2026",
+      "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genentech-gRED-Computational-Sciences---Center-of-Excellence_202612-131742?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 20087,
+      "chat_id": 7582459199,
+      "seq": 16493,
+      "identity": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genentech-gRED-Computational-Sciences---Center-of-Excellence_202612-131742?utm_source=Simplify&ref=Simplify|Genentech|Computational Sciences Intern - Center of Excellence \ud83c\udf93|South SF|Summer 2026#1"
     }
   },
   "applied": {
@@ -192627,10 +192651,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16491,
+  "seq": 16493,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-14T16:00:31Z",
+    "last_ok_run": "2026-12-14T16:05:22Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
