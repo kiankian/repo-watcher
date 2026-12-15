@@ -194564,6 +194564,30 @@
       "chat_id": 7582459199,
       "seq": 16955,
       "identity": "NOURL|i3|Cybersecurity Intern \ud83c\uddfa\ud83c\uddf8|Huntsville, AL|Nov 09#1"
+    },
+    "798c58490945": {
+      "company": "The Toro Company",
+      "role": "Test Engineering Intern - Ditch Witch",
+      "location": "Perry, OK",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-ttc-toro-external-careers-JR17320?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 20655,
+      "chat_id": 7582459199,
+      "seq": 16958,
+      "identity": "https://zapply.jobs/l/d/workday-ttc-toro-external-careers-JR17320?s=gh-internships-2027|The Toro Company|Test Engineering Intern - Ditch Witch|Perry, OK|Summer 2027#1"
+    },
+    "af4f3aa9be12": {
+      "company": "RAVE Aerospace",
+      "role": "Intern - Manufacturing Software Engineering",
+      "location": "Brea, California",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workable-raveaerospace-D583C1C288?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 20656,
+      "chat_id": 7582459199,
+      "seq": 16959,
+      "identity": "https://zapply.jobs/l/d/workable-raveaerospace-D583C1C288?s=gh-internships-2027|RAVE Aerospace|Intern - Manufacturing Software Engineering|Brea, California|Summer 2027#1"
     }
   },
   "applied": {
@@ -194931,10 +194955,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16957,
+  "seq": 16959,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-15T18:10:39Z",
+    "last_ok_run": "2026-12-15T18:15:25Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
