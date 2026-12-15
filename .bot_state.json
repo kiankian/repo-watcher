@@ -125068,9 +125068,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/1bM?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11134,
+      "message_id": 20749,
       "chat_id": 7582459199,
-      "seq": 9865,
+      "seq": 17033,
       "identity": "https://go.vansh.nyc/1bM?s=y|ID.me|Product Security Engineering Intern|Mountain View, CA|Nov 02#1"
     },
     "dbfa87b821bc": {
@@ -125080,9 +125080,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/1bK?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11135,
+      "message_id": 20750,
       "chat_id": 7582459199,
-      "seq": 9866,
+      "seq": 17034,
       "identity": "https://go.vansh.nyc/1bK?s=y|GenMD|Member of Technical Staff Intern, Applied AI|Palo Alto, CA|Nov 02#1"
     },
     "255121f3a075": {
@@ -195008,6 +195008,42 @@
       "chat_id": 7582459199,
       "seq": 17028,
       "identity": "https://zapply.jobs/l/d/ashby-cobot-e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a?s=gh-internships-2027|CoBot|SWE Intern, Platform|Santa Clara|Summer 2027#1"
+    },
+    "1c744e35d566": {
+      "company": "CoBot",
+      "role": "SWE Intern, Platform",
+      "location": "Santa Clara, CA",
+      "term": "Dec 15",
+      "apply_url": "https://go.vansh.nyc/21H?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20748,
+      "chat_id": 7582459199,
+      "seq": 17032,
+      "identity": "https://go.vansh.nyc/21H?s=y|CoBot|SWE Intern, Platform|Santa Clara, CA|Dec 15#1"
+    },
+    "e58351b59352": {
+      "company": "General Dynamics Mission Systems, Inc.",
+      "role": "Cybersecurity Engineering Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "Scottsdale, AZ",
+      "term": "Dec 15",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20751,
+      "chat_id": 7582459199,
+      "seq": 17035,
+      "identity": "NOURL|General Dynamics Mission Systems, Inc.|Cybersecurity Engineering Intern \ud83c\uddfa\ud83c\uddf8|Scottsdale, AZ|Dec 15#1"
+    },
+    "9eecf912e525": {
+      "company": "Western & Southern Financial Group",
+      "role": "Cloud Infrastructure Intern",
+      "location": "Cincinnati, OH",
+      "term": "Nov 06",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20752,
+      "chat_id": 7582459199,
+      "seq": 17036,
+      "identity": "NOURL|Western & Southern Financial Group|Cloud Infrastructure Intern|Cincinnati, OH|Nov 06#1"
     }
   },
   "applied": {
@@ -195375,10 +195411,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17031,
+  "seq": 17036,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-15T22:10:25Z",
+    "last_ok_run": "2026-12-15T22:15:30Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
