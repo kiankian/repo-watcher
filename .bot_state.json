@@ -123760,9 +123760,9 @@
       "term": "Oct 24",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11025,
+      "message_id": 20682,
       "chat_id": 7582459199,
-      "seq": 9756,
+      "seq": 16980,
       "identity": "NOURL|Express|Information Security Intern \ud83d\udec2|Columbus, OH|Oct 24#1"
     },
     "ab22222b64e4": {
@@ -123820,9 +123820,9 @@
       "term": "Sep 15",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11030,
+      "message_id": 20681,
       "chat_id": 7582459199,
-      "seq": 9761,
+      "seq": 16979,
       "identity": "NOURL|Keysight Technologies|ASIC Design-for-Test Engineer Intern, DFT|Colorado Springs, CO|Sep 15#1"
     },
     "d83da3a59eec": {
@@ -123880,9 +123880,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/19K?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11035,
+      "message_id": 20671,
       "chat_id": 7582459199,
-      "seq": 9766,
+      "seq": 16970,
       "identity": "https://go.vansh.nyc/19K?s=y|NXP|HW/SW System and Application Engineer Intern|Chandler, AZ|Nov 02#1"
     },
     "9e2ac5c49554": {
@@ -123892,9 +123892,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/19J?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11036,
+      "message_id": 20672,
       "chat_id": 7582459199,
-      "seq": 9767,
+      "seq": 16971,
       "identity": "https://go.vansh.nyc/19J?s=y|Flagship Pioneering|ML Intern|Cambridge, MA|Nov 02#1"
     },
     "c3f44bb93fde": {
@@ -123916,9 +123916,9 @@
       "term": "Oct 21",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11038,
+      "message_id": 20679,
       "chat_id": 7582459199,
-      "seq": 9769,
+      "seq": 16977,
       "identity": "NOURL|FedEx Freight|Media & Web Development Intern, Marketing|United States|Oct 21#1"
     },
     "efcdff3fd97d": {
@@ -194648,6 +194648,78 @@
       "chat_id": 7582459199,
       "seq": 16969,
       "identity": "https://zapply.jobs/l/d/eightfold-lockheedmartin-996477358272?s=gh-internships-2027|Lockheed Martin|Flight Test Engineering Intern|Patuxent River, MD|Summer 2027#1"
+    },
+    "6ffbc812e7b4": {
+      "company": "Shield",
+      "role": "Software Engineering Intern",
+      "location": "Dallas, TX",
+      "term": "Nov 23",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20674,
+      "chat_id": 7582459199,
+      "seq": 16972,
+      "identity": "NOURL|Shield|Software Engineering Intern|Dallas, TX|Nov 23#1"
+    },
+    "1231c6e77b41": {
+      "company": "Artefact",
+      "role": "AI Engineer Intern",
+      "location": "New York, NY",
+      "term": "Nov 22",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20675,
+      "chat_id": 7582459199,
+      "seq": 16973,
+      "identity": "NOURL|Artefact|AI Engineer Intern|New York, NY|Nov 22#1"
+    },
+    "264f0c4c62f0": {
+      "company": "Artefact",
+      "role": "AI Engineering Intern",
+      "location": "New York, NY",
+      "term": "Nov 22",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20676,
+      "chat_id": 7582459199,
+      "seq": 16974,
+      "identity": "NOURL|Artefact|AI Engineering Intern|New York, NY|Nov 22#1"
+    },
+    "b55c176ce442": {
+      "company": "Artefact",
+      "role": "AI Builder Intern",
+      "location": "New York, NY",
+      "term": "Nov 22",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20677,
+      "chat_id": 7582459199,
+      "seq": 16975,
+      "identity": "NOURL|Artefact|AI Builder Intern|New York, NY|Nov 22#1"
+    },
+    "2a79a476c9a3": {
+      "company": "Skydio",
+      "role": "Hardware Test and Reliability Intern",
+      "location": "San Mateo, CA",
+      "term": "Oct 25",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20678,
+      "chat_id": 7582459199,
+      "seq": 16976,
+      "identity": "NOURL|Skydio|Hardware Test and Reliability Intern|San Mateo, CA|Oct 25#1"
+    },
+    "66a327bb0205": {
+      "company": "Arc",
+      "role": "Software Engineer Intern",
+      "location": "Torrance, CA",
+      "term": "Oct 02",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20680,
+      "chat_id": 7582459199,
+      "seq": 16978,
+      "identity": "NOURL|Arc|Software Engineer Intern|Torrance, CA|Oct 02#1"
     }
   },
   "applied": {
@@ -195015,10 +195087,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16969,
+  "seq": 16980,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-15T19:10:28Z",
+    "last_ok_run": "2026-12-15T19:15:39Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -195026,8 +195098,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-15T18:45:34Z",
-      "duplicate-hash": "2026-12-15T18:45:21Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-15T19:15:37Z",
+      "duplicate-hash": "2026-12-15T19:15:21Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-15T18:50:22Z"
     }
   }
