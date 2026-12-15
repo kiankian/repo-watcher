@@ -124156,9 +124156,9 @@
       "term": "May 21",
       "apply_url": "https://go.vansh.nyc/19Z?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11058,
+      "message_id": 20698,
       "chat_id": 7582459199,
-      "seq": 9789,
+      "seq": 16993,
       "identity": "https://go.vansh.nyc/19Z?s=y|Apple|Machine Learning and Artificial Intelligence Undergrad Intern|United States|May 21#1"
     },
     "789f91613703": {
@@ -124168,9 +124168,9 @@
       "term": "Oct 30",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11059,
+      "message_id": 20701,
       "chat_id": 7582459199,
-      "seq": 9790,
+      "seq": 16996,
       "identity": "NOURL|TensorWave|Software Engineering Intern|Las Vegas, NV|Oct 30#1"
     },
     "94765ef461f0": {
@@ -124180,9 +124180,9 @@
       "term": "Oct 05",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11060,
+      "message_id": 20703,
       "chat_id": 7582459199,
-      "seq": 9791,
+      "seq": 16998,
       "identity": "NOURL|TensorWave|Security Engineer Intern|Las Vegas, NV|Oct 05#1"
     },
     "08d6784164f5": {
@@ -124396,9 +124396,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/1bl?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11078,
+      "message_id": 20695,
       "chat_id": 7582459199,
-      "seq": 9809,
+      "seq": 16991,
       "identity": "https://go.vansh.nyc/1bl?s=y|Wellmark|Software Engineer Intern, AI Platform Team|Des Moines, IA|Nov 02#1"
     },
     "c689d8396929": {
@@ -124408,9 +124408,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/1as?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11079,
+      "message_id": 20697,
       "chat_id": 7582459199,
-      "seq": 9810,
+      "seq": 16992,
       "identity": "https://go.vansh.nyc/1as?s=y|Tesla|Software Engineering Intern, People Products|Palo Alto, CA|Nov 02#1"
     },
     "81fb399d5c5f": {
@@ -194756,6 +194756,54 @@
       "chat_id": 7582459199,
       "seq": 16983,
       "identity": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD?utm_source=Simplify&ref=Simplify|PricewaterhouseCoopers (PwC)|Tax Technology Enabled Delivery Co-op - Non-Cpa|Toronto, ON, Canada|Summer 2026#1"
+    },
+    "13e5a5a80e7c": {
+      "company": "TerraPower",
+      "role": "AI Developer Intern, HR Technology and Workforce Intelligence",
+      "location": "Bellevue, WA",
+      "term": "Dec 04",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20699,
+      "chat_id": 7582459199,
+      "seq": 16994,
+      "identity": "NOURL|TerraPower|AI Developer Intern, HR Technology and Workforce Intelligence|Bellevue, WA|Dec 04#1"
+    },
+    "1b256c7dedb6": {
+      "company": "TerraPower",
+      "role": "AI Developer Intern, Finance",
+      "location": "Bellevue, WA",
+      "term": "Dec 04",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20700,
+      "chat_id": 7582459199,
+      "seq": 16995,
+      "identity": "NOURL|TerraPower|AI Developer Intern, Finance|Bellevue, WA|Dec 04#1"
+    },
+    "a94934e5f70d": {
+      "company": "Toshiba International Corporation",
+      "role": "Firmware Engineer Intern",
+      "location": "San Jose, CA",
+      "term": "Oct 27",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20702,
+      "chat_id": 7582459199,
+      "seq": 16997,
+      "identity": "NOURL|Toshiba International Corporation|Firmware Engineer Intern|San Jose, CA|Oct 27#1"
+    },
+    "41ee00b51d02": {
+      "company": "CACI",
+      "role": "Application Developer Intern - Summer 2027",
+      "location": "King George, VA, US",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-caci-external-336149?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 20704,
+      "chat_id": 7582459199,
+      "seq": 16999,
+      "identity": "https://zapply.jobs/l/d/workday-caci-external-336149?s=gh-internships-2027|CACI|Application Developer Intern - Summer 2027|King George, VA, US|Summer 2027#1"
     }
   },
   "applied": {
@@ -195123,10 +195171,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16990,
+  "seq": 16999,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-15T19:40:35Z",
+    "last_ok_run": "2026-12-15T19:45:36Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -195135,7 +195183,7 @@
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-15T19:15:37Z",
-      "duplicate-hash": "2026-12-15T19:15:21Z",
+      "duplicate-hash": "2026-12-15T19:45:22Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-15T19:20:23Z"
     }
   }
