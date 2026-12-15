@@ -124828,9 +124828,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/1bu?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11114,
+      "message_id": 20724,
       "chat_id": 7582459199,
-      "seq": 9845,
+      "seq": 17015,
       "identity": "https://go.vansh.nyc/1bu?s=y|Qualcomm|Verification Engineer Intern|Toronto, Canada|Nov 02#1"
     },
     "b043cc5e25e1": {
@@ -194924,6 +194924,30 @@
       "chat_id": 7582459199,
       "seq": 17011,
       "identity": "https://caci.wd1.myworkdayjobs.com/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149?utm_source=Simplify&ref=Simplify|CACI|Application Developer Intern|King George, VA|Summer 2026#1"
+    },
+    "8d04192f84ce": {
+      "company": "Shield",
+      "role": "Software Engineer Co-op, Hardware Test",
+      "location": "Seattle, WA",
+      "term": "Dec 15",
+      "apply_url": "https://go.vansh.nyc/21D?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20723,
+      "chat_id": 7582459199,
+      "seq": 17014,
+      "identity": "https://go.vansh.nyc/21D?s=y|Shield|Software Engineer Co-op, Hardware Test|Seattle, WA|Dec 15#1"
+    },
+    "027cb6af8224": {
+      "company": "ICD",
+      "role": "Cyber Security Intern",
+      "location": "New York, NY",
+      "term": "Nov 02",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20725,
+      "chat_id": 7582459199,
+      "seq": 17016,
+      "identity": "NOURL|ICD|Cyber Security Intern|New York, NY|Nov 02#1"
     }
   },
   "applied": {
@@ -195291,10 +195315,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17013,
+  "seq": 17016,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-15T20:40:22Z",
+    "last_ok_run": "2026-12-15T20:45:24Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
