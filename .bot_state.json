@@ -122632,9 +122632,9 @@
       "term": "Sep 11",
       "apply_url": "https://go.vansh.nyc/17x?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10931,
+      "message_id": 20520,
       "chat_id": 7582459199,
-      "seq": 9662,
+      "seq": 16861,
       "identity": "https://go.vansh.nyc/17x?s=y|Microsoft|Software Engineering Intern|Redmond, WA|Sep 11#1"
     },
     "5b03660606b7": {
@@ -122644,9 +122644,9 @@
       "term": "Sep 11",
       "apply_url": "https://go.vansh.nyc/17y?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10932,
+      "message_id": 20522,
       "chat_id": 7582459199,
-      "seq": 9663,
+      "seq": 16862,
       "identity": "https://go.vansh.nyc/17y?s=y|Microsoft|Software Engineering Intern|Reston, VA|Sep 11#1"
     },
     "3d8d1d73dd07": {
@@ -122656,9 +122656,9 @@
       "term": "Sep 05",
       "apply_url": "https://go.vansh.nyc/17w?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10933,
+      "message_id": 20523,
       "chat_id": 7582459199,
-      "seq": 9664,
+      "seq": 16863,
       "identity": "https://go.vansh.nyc/17w?s=y|Powertown|Forward Deployed Engineer Intern|Boston, MA|Sep 05#1"
     },
     "f323f058bb71": {
@@ -122668,9 +122668,9 @@
       "term": "Aug 27",
       "apply_url": "https://go.vansh.nyc/17v?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10934,
+      "message_id": 20524,
       "chat_id": 7582459199,
-      "seq": 9665,
+      "seq": 16864,
       "identity": "https://go.vansh.nyc/17v?s=y|Apple|Applied Data Solutions Program Intern|Austin, TX Cupertino, CA|Aug 27#1"
     },
     "8278234e260f": {
@@ -122680,9 +122680,9 @@
       "term": "Aug 26",
       "apply_url": "https://go.vansh.nyc/17u?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10935,
+      "message_id": 20525,
       "chat_id": 7582459199,
-      "seq": 9666,
+      "seq": 16865,
       "identity": "https://go.vansh.nyc/17u?s=y|Amazon|Software Development Engineer Intern, Annapurna Labs|Cupertino, CA|Aug 26#1"
     },
     "43f3c7e2d766": {
@@ -122692,9 +122692,9 @@
       "term": "Aug 25",
       "apply_url": "https://go.vansh.nyc/17t?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10936,
+      "message_id": 20526,
       "chat_id": 7582459199,
-      "seq": 9667,
+      "seq": 16866,
       "identity": "https://go.vansh.nyc/17t?s=y|Hyphenate|Software Engineering Intern|New York, NY|Aug 25#1"
     },
     "3795527ce1f2": {
@@ -193916,6 +193916,30 @@
       "chat_id": 7582459199,
       "seq": 16854,
       "identity": "https://go.vansh.nyc/21a?s=y|Infleqtion|Software Engineering Intern|Madison, WI|Dec 14#1"
+    },
+    "9fef15a74b01": {
+      "company": "Infleqtion",
+      "role": "Software Engineering Intern",
+      "location": "Boulder, CO",
+      "term": "Dec 14",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20527,
+      "chat_id": 7582459199,
+      "seq": 16867,
+      "identity": "NOURL|Infleqtion|Software Engineering Intern|Boulder, CO|Dec 14#1"
+    },
+    "03571a6f1f91": {
+      "company": "Infleqtion",
+      "role": "Software Engineering Intern",
+      "location": "Madison, WI",
+      "term": "Dec 14",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20528,
+      "chat_id": 7582459199,
+      "seq": 16868,
+      "identity": "NOURL|Infleqtion|Software Engineering Intern|Madison, WI|Dec 14#1"
     }
   },
   "applied": {
@@ -194283,10 +194307,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16860,
+  "seq": 16868,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-15T08:05:16Z",
+    "last_ok_run": "2026-12-15T08:10:34Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -194294,8 +194318,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-15T07:10:47Z",
-      "duplicate-hash": "2026-12-15T07:10:29Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-15T08:10:33Z",
+      "duplicate-hash": "2026-12-15T08:10:18Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-15T07:55:19Z"
     }
   }
