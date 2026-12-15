@@ -125104,9 +125104,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/1bR?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11137,
+      "message_id": 20755,
       "chat_id": 7582459199,
-      "seq": 9868,
+      "seq": 17037,
       "identity": "https://go.vansh.nyc/1bR?s=y|NVIDIA|AI Compiler and Kernel Intern|Austin, TX|Nov 02#1"
     },
     "8d3cf1cff909": {
@@ -125140,9 +125140,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/1bW?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11140,
+      "message_id": 20757,
       "chat_id": 7582459199,
-      "seq": 9871,
+      "seq": 17038,
       "identity": "https://go.vansh.nyc/1bW?s=y|Booz Allen Hamilton|Data Scientist Intern|Colorado Springs, CO|Nov 02#1"
     },
     "d3ec229df68e": {
@@ -125152,9 +125152,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/1bT?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11141,
+      "message_id": 20758,
       "chat_id": 7582459199,
-      "seq": 9872,
+      "seq": 17039,
       "identity": "https://go.vansh.nyc/1bT?s=y|Axos Bank|Software Development Intern|San Diego, CA|Nov 02#1"
     },
     "1e6854d7164c": {
@@ -195044,6 +195044,30 @@
       "chat_id": 7582459199,
       "seq": 17036,
       "identity": "NOURL|Western & Southern Financial Group|Cloud Infrastructure Intern|Cincinnati, OH|Nov 06#1"
+    },
+    "e3c04cd33ac7": {
+      "company": "Redapt, Inc.",
+      "role": "Artificial Intelligence (AI) Intern",
+      "location": "Las Vegas, NV",
+      "term": "Dec 09",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20759,
+      "chat_id": 7582459199,
+      "seq": 17040,
+      "identity": "NOURL|Redapt, Inc.|Artificial Intelligence (AI) Intern|Las Vegas, NV|Dec 09#1"
+    },
+    "db117dcca81d": {
+      "company": "Astera Labs",
+      "role": "Applied AI Intern, Non-Silicon",
+      "location": "San Jose, CA",
+      "term": "Oct 05",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20760,
+      "chat_id": 7582459199,
+      "seq": 17041,
+      "identity": "NOURL|Astera Labs|Applied AI Intern, Non-Silicon|San Jose, CA|Oct 05#1"
     }
   },
   "applied": {
@@ -195411,10 +195435,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17036,
+  "seq": 17041,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-15T23:10:31Z",
+    "last_ok_run": "2026-12-15T23:15:28Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -195422,8 +195446,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-15T22:10:23Z",
-      "duplicate-hash": "2026-12-15T22:10:19Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-15T23:15:26Z",
+      "duplicate-hash": "2026-12-15T23:15:19Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-15T23:10:30Z"
     }
   }
