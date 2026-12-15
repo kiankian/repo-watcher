@@ -121204,9 +121204,9 @@
       "term": "Oct 30",
       "apply_url": "https://go.vansh.nyc/12D?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10812,
+      "message_id": 20364,
       "chat_id": 7582459199,
-      "seq": 9543,
+      "seq": 16733,
       "identity": "https://go.vansh.nyc/12D?s=y|Braze|Software Engineering Intern|New York, NY|Oct 30#1"
     },
     "307e77004c47": {
@@ -121240,9 +121240,9 @@
       "term": "Oct 30",
       "apply_url": "https://go.vansh.nyc/12A?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10815,
+      "message_id": 20365,
       "chat_id": 7582459199,
-      "seq": 9546,
+      "seq": 16734,
       "identity": "https://go.vansh.nyc/12A?s=y|Architect Labs|Member of Technical Staff Intern, Research|Palo Alto, CA|Oct 30#1"
     },
     "d3e533c6f4fd": {
@@ -193448,6 +193448,54 @@
       "chat_id": 7582459199,
       "seq": 16723,
       "identity": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U1&utm_source=Simplify&ref=Simplify|Commonwealth of Massachusetts|AI Engineering Co-op Intern|Boston, MA|Summer 2026#1"
+    },
+    "08d5e7cfb12c": {
+      "company": "Panasonic North America",
+      "role": "Data Analytics Internal Audit Intern",
+      "location": "Newark, NJ",
+      "term": "Dec 14",
+      "apply_url": "https://go.vansh.nyc/20D?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20360,
+      "chat_id": 7582459199,
+      "seq": 16729,
+      "identity": "https://go.vansh.nyc/20D?s=y|Panasonic North America|Data Analytics Internal Audit Intern|Newark, NJ|Dec 14#1"
+    },
+    "31afa79b6a26": {
+      "company": "Bombardier",
+      "role": "Strategy & Data Analyst Intern",
+      "location": "Wichita, KS",
+      "term": "Dec 14",
+      "apply_url": "https://go.vansh.nyc/20E?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20361,
+      "chat_id": 7582459199,
+      "seq": 16730,
+      "identity": "https://go.vansh.nyc/20E?s=y|Bombardier|Strategy & Data Analyst Intern|Wichita, KS|Dec 14#1"
+    },
+    "83fe33369daf": {
+      "company": "University of Phoenix",
+      "role": "Application Engineer Intern",
+      "location": "Remote United States",
+      "term": "Dec 07",
+      "apply_url": "https://go.vansh.nyc/20G?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20362,
+      "chat_id": 7582459199,
+      "seq": 16731,
+      "identity": "https://go.vansh.nyc/20G?s=y|University of Phoenix|Application Engineer Intern|Remote United States|Dec 07#1"
+    },
+    "0e2df291da01": {
+      "company": "Parspec",
+      "role": "Application Engineer Intern",
+      "location": "San Mateo, CA",
+      "term": "Dec 06",
+      "apply_url": "https://go.vansh.nyc/20F?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20363,
+      "chat_id": 7582459199,
+      "seq": 16732,
+      "identity": "https://go.vansh.nyc/20F?s=y|Parspec|Application Engineer Intern|San Mateo, CA|Dec 06#1"
     }
   },
   "applied": {
@@ -193815,10 +193863,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16728,
+  "seq": 16734,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-15T00:40:27Z",
+    "last_ok_run": "2026-12-15T00:45:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
