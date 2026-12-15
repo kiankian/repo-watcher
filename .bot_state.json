@@ -122824,9 +122824,9 @@
       "term": "Oct 31",
       "apply_url": "https://go.vansh.nyc/18M?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10947,
+      "message_id": 20539,
       "chat_id": 7582459199,
-      "seq": 9678,
+      "seq": 16874,
       "identity": "https://go.vansh.nyc/18M?s=y|Everest|Technology Intern|Warren, NJ|Oct 31#1"
     },
     "5964c6aa4988": {
@@ -193940,6 +193940,42 @@
       "chat_id": 7582459199,
       "seq": 16868,
       "identity": "NOURL|Infleqtion|Software Engineering Intern|Madison, WI|Dec 14#1"
+    },
+    "6fc3fb0b6c0f": {
+      "company": "CarMax",
+      "role": "Software Engineering Intern, HR Platform",
+      "location": "Richmond, VA",
+      "term": "Dec 14",
+      "apply_url": "https://go.vansh.nyc/21b?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20536,
+      "chat_id": 7582459199,
+      "seq": 16871,
+      "identity": "https://go.vansh.nyc/21b?s=y|CarMax|Software Engineering Intern, HR Platform|Richmond, VA|Dec 14#1"
+    },
+    "e6bc0508e805": {
+      "company": "CarMax",
+      "role": "Software Engineering & AI Intern",
+      "location": "Richmond, VA",
+      "term": "Dec 14",
+      "apply_url": "https://go.vansh.nyc/21c?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20537,
+      "chat_id": 7582459199,
+      "seq": 16872,
+      "identity": "https://go.vansh.nyc/21c?s=y|CarMax|Software Engineering & AI Intern|Richmond, VA|Dec 14#1"
+    },
+    "a744e180ca6f": {
+      "company": "Johns Hopkins Applied Physics Laboratory",
+      "role": "Software Development Intern, Multi-Mission Planning Development \ud83c\uddfa\ud83c\uddf8",
+      "location": "United States",
+      "term": "Dec 12",
+      "apply_url": "https://go.vansh.nyc/21d?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20538,
+      "chat_id": 7582459199,
+      "seq": 16873,
+      "identity": "https://go.vansh.nyc/21d?s=y|Johns Hopkins Applied Physics Laboratory|Software Development Intern, Multi-Mission Planning Development \ud83c\uddfa\ud83c\uddf8|United States|Dec 12#1"
     }
   },
   "applied": {
@@ -194307,10 +194343,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16870,
+  "seq": 16874,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-15T09:10:29Z",
+    "last_ok_run": "2026-12-15T09:15:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
