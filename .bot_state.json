@@ -194456,6 +194456,30 @@
       "chat_id": 7582459199,
       "seq": 16936,
       "identity": "https://go.vansh.nyc/21o?s=y|Quest Analytics|Data Engineer Intern \ud83d\udec2|Overland Park, KS|Oct 20#1"
+    },
+    "cf17bd497022": {
+      "company": "Shield AI",
+      "role": "June 2027 Co-Op Software Engineer - Hardware Test - 6381",
+      "location": "Seattle, WA, US",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/ashby-shield-489116f1-7611-4c12-949e-b03bfc36b333?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 20633,
+      "chat_id": 7582459199,
+      "seq": 16939,
+      "identity": "https://zapply.jobs/l/d/ashby-shield-489116f1-7611-4c12-949e-b03bfc36b333?s=gh-internships-2027|Shield AI|June 2027 Co-Op Software Engineer - Hardware Test - 6381|Seattle, WA, US|Summer 2027#1"
+    },
+    "a42e3251157e": {
+      "company": "Woven by Toyota",
+      "role": "Machine Learning Platform Engineer (Internship)",
+      "location": "Palo Alto, CA",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/lever-woven-by-toyota-bdfc9bba-b623-4c73-a45e-88341a15bc4c?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 20634,
+      "chat_id": 7582459199,
+      "seq": 16940,
+      "identity": "https://zapply.jobs/l/d/lever-woven-by-toyota-bdfc9bba-b623-4c73-a45e-88341a15bc4c?s=gh-internships-2027|Woven by Toyota|Machine Learning Platform Engineer (Internship)|Palo Alto, CA|Summer 2027#1"
     }
   },
   "applied": {
@@ -194823,10 +194847,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16938,
+  "seq": 16940,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-15T17:35:17Z",
+    "last_ok_run": "2026-12-15T17:40:21Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
