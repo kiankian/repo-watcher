@@ -124420,9 +124420,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/1aT?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11080,
+      "message_id": 20714,
       "chat_id": 7582459199,
-      "seq": 9811,
+      "seq": 17008,
       "identity": "https://go.vansh.nyc/1aT?s=y|Tesla|Physics Engine Development Engineer Intern, Optimus|Palo Alto, CA|Nov 02#1"
     },
     "90080eeb60ac": {
@@ -124456,9 +124456,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/1bi?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11083,
+      "message_id": 20716,
       "chat_id": 7582459199,
-      "seq": 9814,
+      "seq": 17009,
       "identity": "https://go.vansh.nyc/1bi?s=y|Divergent Technologies|Production Business Intelligence Intern|Torrance, CA|Nov 02#1"
     },
     "0284509b3b94": {
@@ -194828,6 +194828,90 @@
       "chat_id": 7582459199,
       "seq": 17001,
       "identity": "https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018/application?embed=true&utm_source=Simplify&ref=Simplify|Air Space Intelligence|Software Engineer Intern|Boston, MA|Summer 2026#1"
+    },
+    "964e1ba2f206": {
+      "company": "Scotiabank",
+      "role": "Full Stack Developer Co-op, GBM Trade Floor Technology Consultant",
+      "location": "Toronto, Canada",
+      "term": "Dec 15",
+      "apply_url": "https://go.vansh.nyc/21B?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20708,
+      "chat_id": 7582459199,
+      "seq": 17002,
+      "identity": "https://go.vansh.nyc/21B?s=y|Scotiabank|Full Stack Developer Co-op, GBM Trade Floor Technology Consultant|Toronto, Canada|Dec 15#1"
+    },
+    "807e57f253d6": {
+      "company": "General Dynamics Mission Systems, Inc.",
+      "role": "Cybersecurity Engineering Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "Scottsdale, AZ",
+      "term": "Dec 15",
+      "apply_url": "https://go.vansh.nyc/21C?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20709,
+      "chat_id": 7582459199,
+      "seq": 17003,
+      "identity": "https://go.vansh.nyc/21C?s=y|General Dynamics Mission Systems, Inc.|Cybersecurity Engineering Intern \ud83c\uddfa\ud83c\uddf8|Scottsdale, AZ|Dec 15#1"
+    },
+    "01532313b68d": {
+      "company": "Corcept Therapeutics",
+      "role": "Data Science & Engineering Intern, Market Planning & Operations",
+      "location": "Redwood City, CA",
+      "term": "Dec 15",
+      "apply_url": "https://go.vansh.nyc/21A?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20710,
+      "chat_id": 7582459199,
+      "seq": 17004,
+      "identity": "https://go.vansh.nyc/21A?s=y|Corcept Therapeutics|Data Science & Engineering Intern, Market Planning & Operations|Redwood City, CA|Dec 15#1"
+    },
+    "d17e079cf468": {
+      "company": "Businessolver",
+      "role": "Software Engineer Intern",
+      "location": "Remote United States",
+      "term": "Dec 15",
+      "apply_url": "https://go.vansh.nyc/21z?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20711,
+      "chat_id": 7582459199,
+      "seq": 17005,
+      "identity": "https://go.vansh.nyc/21z?s=y|Businessolver|Software Engineer Intern|Remote United States|Dec 15#1"
+    },
+    "5ba90e7786cd": {
+      "company": "Silna Health",
+      "role": "Applied AI Engineer Intern",
+      "location": "New York, NY",
+      "term": "Dec 14",
+      "apply_url": "https://go.vansh.nyc/21x?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20712,
+      "chat_id": 7582459199,
+      "seq": 17006,
+      "identity": "https://go.vansh.nyc/21x?s=y|Silna Health|Applied AI Engineer Intern|New York, NY|Dec 14#1"
+    },
+    "91d70f037854": {
+      "company": "Air Space Intelligence",
+      "role": "Software Engineer Intern",
+      "location": "Boston, MA",
+      "term": "Dec 14",
+      "apply_url": "https://go.vansh.nyc/21y?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20713,
+      "chat_id": 7582459199,
+      "seq": 17007,
+      "identity": "https://go.vansh.nyc/21y?s=y|Air Space Intelligence|Software Engineer Intern|Boston, MA|Dec 14#1"
+    },
+    "6db0cfaee1d4": {
+      "company": "Point72",
+      "role": "Quantitative Developer Intern",
+      "location": "NYC",
+      "term": "Oct 19",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20717,
+      "chat_id": 7582459199,
+      "seq": 17010,
+      "identity": "NOURL|Point72|Quantitative Developer Intern|NYC|Oct 19#1"
     }
   },
   "applied": {
@@ -195195,10 +195279,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17001,
+  "seq": 17010,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-15T20:10:20Z",
+    "last_ok_run": "2026-12-15T20:15:37Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -195206,8 +195290,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-15T19:15:37Z",
-      "duplicate-hash": "2026-12-15T19:45:22Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-15T20:15:36Z",
+      "duplicate-hash": "2026-12-15T20:15:28Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-15T19:55:20Z"
     }
   }
