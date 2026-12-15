@@ -123328,9 +123328,9 @@
       "term": "Oct 30",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10989,
+      "message_id": 20621,
       "chat_id": 7582459199,
-      "seq": 9720,
+      "seq": 16930,
       "identity": "NOURL|The New York Times|Backend Engineering Intern, Wirecutter|New York, NY|Oct 30#1"
     },
     "c7d6d9fdaa51": {
@@ -123340,9 +123340,9 @@
       "term": "Oct 28",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10990,
+      "message_id": 20623,
       "chat_id": 7582459199,
-      "seq": 9721,
+      "seq": 16931,
       "identity": "NOURL|Sonos|Software Engineering Intern \ud83d\udec2|Seattle, WA|Oct 28#1"
     },
     "c7c08a9bafd4": {
@@ -194763,10 +194763,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16929,
+  "seq": 16931,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-15T17:05:18Z",
+    "last_ok_run": "2026-12-15T17:10:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -194775,7 +194775,7 @@
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-15T16:40:28Z",
-      "duplicate-hash": "2026-12-15T16:40:23Z",
+      "duplicate-hash": "2026-12-15T17:10:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-15T16:40:33Z"
     }
   }
