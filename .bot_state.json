@@ -121264,9 +121264,9 @@
       "term": "Oct 30",
       "apply_url": "https://go.vansh.nyc/12y?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10817,
+      "message_id": 20376,
       "chat_id": 7582459199,
-      "seq": 9548,
+      "seq": 16743,
       "identity": "https://go.vansh.nyc/12y?s=y|ADT|Technology & Engineering Intern \ud83d\udec2|Boca Raton, FL|Oct 30#1"
     },
     "4c9bbb872011": {
@@ -121288,9 +121288,9 @@
       "term": "Oct 19",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10819,
+      "message_id": 20377,
       "chat_id": 7582459199,
-      "seq": 9550,
+      "seq": 16744,
       "identity": "NOURL|Johnson & Johnson|Quality Data Science Co-op|Cincinnati, OH|Oct 19#1"
     },
     "ebd77f2699cb": {
@@ -121300,9 +121300,9 @@
       "term": "Nov 01",
       "apply_url": "https://go.vansh.nyc/140?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10820,
+      "message_id": 20372,
       "chat_id": 7582459199,
-      "seq": 9551,
+      "seq": 16740,
       "identity": "https://go.vansh.nyc/140?s=y|ByteDance|Student Researcher Intern, Seed Model - AI Foundation Model Infrastructure|San Jose, CA|Nov 01#1"
     },
     "8a80dabcdc8e": {
@@ -121312,9 +121312,9 @@
       "term": "Nov 01",
       "apply_url": "https://go.vansh.nyc/141?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10821,
+      "message_id": 20374,
       "chat_id": 7582459199,
-      "seq": 9552,
+      "seq": 16741,
       "identity": "https://go.vansh.nyc/141?s=y|ByteDance|Student Researcher Intern, Seed Model - Speech \ud83d\udec2|San Jose, CA|Nov 01#1"
     },
     "f614936fe563": {
@@ -121324,9 +121324,9 @@
       "term": "Nov 01",
       "apply_url": "https://go.vansh.nyc/142?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10822,
+      "message_id": 20375,
       "chat_id": 7582459199,
-      "seq": 9553,
+      "seq": 16742,
       "identity": "https://go.vansh.nyc/142?s=y|ByteDance|Student Researcher Intern, Seed Model - LLM \ud83d\udec2|San Jose, CA|Nov 01#1"
     },
     "a6fa77c5e3e8": {
@@ -193508,6 +193508,54 @@
       "chat_id": 7582459199,
       "seq": 16735,
       "identity": "https://zapply.jobs/l/d/ashby-skydio-d0434556-f668-45f5-a20f-8cebc9565a52?s=gh-internships-2027|Skydio|Camera Systems Engineering Intern - Summer 2027|San Mateo, California, United...|Summer 2027#1"
+    },
+    "f0a25e624f62": {
+      "company": "Commonwealth of Massachusetts",
+      "role": "AI Engineering Co-op",
+      "location": "Boston, MA",
+      "term": "Dec 14",
+      "apply_url": "https://go.vansh.nyc/20O?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20368,
+      "chat_id": 7582459199,
+      "seq": 16736,
+      "identity": "https://go.vansh.nyc/20O?s=y|Commonwealth of Massachusetts|AI Engineering Co-op|Boston, MA|Dec 14#1"
+    },
+    "88411dbcc56d": {
+      "company": "Workday",
+      "role": "Data Scientist Intern",
+      "location": "Pleasanton, CA",
+      "term": "Dec 13",
+      "apply_url": "https://go.vansh.nyc/20K?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20369,
+      "chat_id": 7582459199,
+      "seq": 16737,
+      "identity": "https://go.vansh.nyc/20K?s=y|Workday|Data Scientist Intern|Pleasanton, CA|Dec 13#1"
+    },
+    "dbf96721fb14": {
+      "company": "Parsons",
+      "role": "Computer Engineer Intern",
+      "location": "Huntsville, AL",
+      "term": "Dec 13",
+      "apply_url": "https://go.vansh.nyc/20I?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20370,
+      "chat_id": 7582459199,
+      "seq": 16738,
+      "identity": "https://go.vansh.nyc/20I?s=y|Parsons|Computer Engineer Intern|Huntsville, AL|Dec 13#1"
+    },
+    "7f694935d28a": {
+      "company": "Intel",
+      "role": "Firmware Development Undergraduate Engineer Intern",
+      "location": "Santa Clara, CA Hillsboro, OR Folsom, CA",
+      "term": "Dec 13",
+      "apply_url": "https://go.vansh.nyc/20J?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20371,
+      "chat_id": 7582459199,
+      "seq": 16739,
+      "identity": "https://go.vansh.nyc/20J?s=y|Intel|Firmware Development Undergraduate Engineer Intern|Santa Clara, CA Hillsboro, OR Folsom, CA|Dec 13#1"
     }
   },
   "applied": {
@@ -193875,10 +193923,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16735,
+  "seq": 16744,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-15T01:10:22Z",
+    "last_ok_run": "2026-12-15T01:15:39Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -193886,8 +193934,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-15T00:40:25Z",
-      "duplicate-hash": "2026-12-15T00:15:32Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-15T01:15:37Z",
+      "duplicate-hash": "2026-12-15T01:15:30Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-15T00:50:22Z"
     }
   }
