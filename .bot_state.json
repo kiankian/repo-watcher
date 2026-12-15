@@ -195104,6 +195104,30 @@
       "chat_id": 7582459199,
       "seq": 17048,
       "identity": "NOURL|Samsung Semiconductor|AI Application Engineer Intern|Folsom, CA|Nov 02#1"
+    },
+    "fc9332638404": {
+      "company": "LLNL",
+      "role": "National Security Engineering Division (NSED) Graduate Intern - Summer 2027",
+      "location": "Livermore, CA",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/sr-llnl-3743990017471956?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 20772,
+      "chat_id": 7582459199,
+      "seq": 17049,
+      "identity": "https://zapply.jobs/l/d/sr-llnl-3743990017471956?s=gh-internships-2027|LLNL|National Security Engineering Division (NSED) Graduate Intern - Summer 2027|Livermore, CA|Summer 2027#1"
+    },
+    "b384267184ec": {
+      "company": "LLNL",
+      "role": "National Security Engineering Division (NSED) Undergraduate Intern - Summer 2027",
+      "location": "Livermore, CA",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/sr-llnl-3743990017471946?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 20773,
+      "chat_id": 7582459199,
+      "seq": 17050,
+      "identity": "https://zapply.jobs/l/d/sr-llnl-3743990017471946?s=gh-internships-2027|LLNL|National Security Engineering Division (NSED) Undergraduate Intern - Summer 2027|Livermore, CA|Summer 2027#1"
     }
   },
   "applied": {
@@ -195471,10 +195495,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17048,
+  "seq": 17050,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-15T23:50:21Z",
+    "last_ok_run": "2026-12-15T23:55:23Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
