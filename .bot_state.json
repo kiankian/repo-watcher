@@ -125164,9 +125164,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/1bU?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11142,
+      "message_id": 20764,
       "chat_id": 7582459199,
-      "seq": 9873,
+      "seq": 17044,
       "identity": "https://go.vansh.nyc/1bU?s=y|Axos Bank|AI Engineer Intern|San Diego, CA|Nov 02#1"
     },
     "24bcb974675c": {
@@ -125176,9 +125176,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/1c4?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11143,
+      "message_id": 20766,
       "chat_id": 7582459199,
-      "seq": 9874,
+      "seq": 17045,
       "identity": "https://go.vansh.nyc/1c4?s=y|Auto-Owners Insurance|Analytics Web Systems Developer Intern \ud83d\udec2|Lansing, MI|Nov 02#1"
     },
     "27ae19b07c6b": {
@@ -125188,9 +125188,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/1c5?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11144,
+      "message_id": 20767,
       "chat_id": 7582459199,
-      "seq": 9875,
+      "seq": 17046,
       "identity": "https://go.vansh.nyc/1c5?s=y|Auto-Owners Insurance|Intelligent Automation Developer Intern \ud83d\udec2|Lansing, MI|Nov 02#1"
     },
     "75677e80422e": {
@@ -125200,9 +125200,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/1c6?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11145,
+      "message_id": 20768,
       "chat_id": 7582459199,
-      "seq": 9876,
+      "seq": 17047,
       "identity": "https://go.vansh.nyc/1c6?s=y|Auto-Owners Insurance|IT Security Engineer Intern \ud83d\udec2|Lansing, MI|Nov 02#1"
     },
     "ec7a27a15ea8": {
@@ -195080,6 +195080,30 @@
       "chat_id": 7582459199,
       "seq": 17042,
       "identity": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333?utm_source=Simplify&ref=Simplify|Ralliant|AI Product Quality & Innovation Intern|Beaverton, OR|Summer 2026#1"
+    },
+    "699e92653b2c": {
+      "company": "W.R. Berkley",
+      "role": "Software Developer Intern, Java",
+      "location": "Urbandale, IA",
+      "term": "Dec 15",
+      "apply_url": "https://go.vansh.nyc/21I?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20763,
+      "chat_id": 7582459199,
+      "seq": 17043,
+      "identity": "https://go.vansh.nyc/21I?s=y|W.R. Berkley|Software Developer Intern, Java|Urbandale, IA|Dec 15#1"
+    },
+    "79979d164e49": {
+      "company": "Samsung Semiconductor",
+      "role": "AI Application Engineer Intern",
+      "location": "Folsom, CA",
+      "term": "Nov 02",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20769,
+      "chat_id": 7582459199,
+      "seq": 17048,
+      "identity": "NOURL|Samsung Semiconductor|AI Application Engineer Intern|Folsom, CA|Nov 02#1"
     }
   },
   "applied": {
@@ -195447,10 +195471,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17042,
+  "seq": 17048,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-15T23:40:20Z",
+    "last_ok_run": "2026-12-15T23:45:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -195458,9 +195482,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-15T23:15:26Z",
-      "duplicate-hash": "2026-12-15T23:15:19Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-15T23:10:30Z"
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-15T23:45:26Z",
+      "duplicate-hash": "2026-12-15T23:45:19Z",
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-15T23:45:28Z"
     }
   }
 }
