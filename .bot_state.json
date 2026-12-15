@@ -124876,9 +124876,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/1bD?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11118,
+      "message_id": 20736,
       "chat_id": 7582459199,
-      "seq": 9849,
+      "seq": 17023,
       "identity": "https://go.vansh.nyc/1bD?s=y|Costco|Innovation Intern|Issaquah, WA|Nov 02#1"
     },
     "79cc8d3ab829": {
@@ -124888,9 +124888,9 @@
       "term": "Nov 01",
       "apply_url": "https://go.vansh.nyc/1br?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11119,
+      "message_id": 20737,
       "chat_id": 7582459199,
-      "seq": 9850,
+      "seq": 17024,
       "identity": "https://go.vansh.nyc/1br?s=y|Valmont|Embedded Systems Engineer Intern|Valley, NE|Nov 01#1"
     },
     "3260c64f37b4": {
@@ -124912,9 +124912,9 @@
       "term": "Nov 01",
       "apply_url": "https://go.vansh.nyc/1bs?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11121,
+      "message_id": 20738,
       "chat_id": 7582459199,
-      "seq": 9852,
+      "seq": 17025,
       "identity": "https://go.vansh.nyc/1bs?s=y|Constellation Brands|Full Stack Engineer Intern|Rochester, NY|Nov 01#1"
     },
     "9134684e799a": {
@@ -124924,9 +124924,9 @@
       "term": "Oct 28",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11122,
+      "message_id": 20739,
       "chat_id": 7582459199,
-      "seq": 9853,
+      "seq": 17026,
       "identity": "NOURL|Apple|Design Verification Engineer Intern|Beaverton, OR|Oct 28#1"
     },
     "edce796affe6": {
@@ -194972,6 +194972,18 @@
       "chat_id": 7582459199,
       "seq": 17021,
       "identity": "NOURL|Election Systems & Software|Software Development Intern|Omaha, NE|Sep 30#1"
+    },
+    "29e8210f329c": {
+      "company": "Keysight Technologies",
+      "role": "Software Verification Engineering Intern",
+      "location": "Santa Rosa, CA",
+      "term": "Dec 15",
+      "apply_url": "https://go.vansh.nyc/21G?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20735,
+      "chat_id": 7582459199,
+      "seq": 17022,
+      "identity": "https://go.vansh.nyc/21G?s=y|Keysight Technologies|Software Verification Engineering Intern|Santa Rosa, CA|Dec 15#1"
     }
   },
   "applied": {
@@ -195339,10 +195351,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17021,
+  "seq": 17026,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-15T21:35:17Z",
+    "last_ok_run": "2026-12-15T21:40:30Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
