@@ -123460,9 +123460,9 @@
       "term": "Oct 05",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11000,
+      "message_id": 20654,
       "chat_id": 7582459199,
-      "seq": 9731,
+      "seq": 16957,
       "identity": "NOURL|Alston & Bird Law Firm|Developer Intern|Atlanta, GA|Oct 05#1"
     },
     "cc46b656ad4e": {
@@ -123520,9 +123520,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/19t?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11005,
+      "message_id": 20648,
       "chat_id": 7582459199,
-      "seq": 9736,
+      "seq": 16951,
       "identity": "https://go.vansh.nyc/19t?s=y|Microsoft|Software Engineer Intern, CoreAI|Redmond, WA|Nov 02#1"
     },
     "32dcede0ca1d": {
@@ -123532,9 +123532,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/19s?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11006,
+      "message_id": 20649,
       "chat_id": 7582459199,
-      "seq": 9737,
+      "seq": 16952,
       "identity": "https://go.vansh.nyc/19s?s=y|Booz Allen Hamilton|Data Scientist Intern|Detroit, MI|Nov 02#1"
     },
     "220b867f2549": {
@@ -123544,9 +123544,9 @@
       "term": "Oct 26",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11007,
+      "message_id": 20653,
       "chat_id": 7582459199,
-      "seq": 9738,
+      "seq": 16956,
       "identity": "NOURL|RTX|Software Engineering Intern|Cedar Rapids, IA|Oct 26#1"
     },
     "7dcd4c391454": {
@@ -123592,9 +123592,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/19u?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11011,
+      "message_id": 20647,
       "chat_id": 7582459199,
-      "seq": 9742,
+      "seq": 16950,
       "identity": "https://go.vansh.nyc/19u?s=y|Sierra Nevada Corporation|DevOps Engineer Intern \ud83c\uddfa\ud83c\uddf8|Southern Pines, NC|Nov 02#1"
     },
     "6b60861a1296": {
@@ -194528,6 +194528,42 @@
       "chat_id": 7582459199,
       "seq": 16947,
       "identity": "NOURL|Amplify|Software Engineer Intern|Remote in USA|Oct 19#1"
+    },
+    "787c0daba796": {
+      "company": "GRVTY",
+      "role": "AI Scientist Intern",
+      "location": "Cambridge, MA",
+      "term": "Dec 07",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20650,
+      "chat_id": 7582459199,
+      "seq": 16953,
+      "identity": "NOURL|GRVTY|AI Scientist Intern|Cambridge, MA|Dec 07#1"
+    },
+    "d1d430ab22c4": {
+      "company": "Integration Innovation (i3)",
+      "role": "Cybersecurity Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "Huntsville, AL",
+      "term": "Dec 01",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20651,
+      "chat_id": 7582459199,
+      "seq": 16954,
+      "identity": "NOURL|Integration Innovation (i3)|Cybersecurity Intern \ud83c\uddfa\ud83c\uddf8|Huntsville, AL|Dec 01#1"
+    },
+    "59f446fdefd9": {
+      "company": "i3",
+      "role": "Cybersecurity Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "Huntsville, AL",
+      "term": "Nov 09",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20652,
+      "chat_id": 7582459199,
+      "seq": 16955,
+      "identity": "NOURL|i3|Cybersecurity Intern \ud83c\uddfa\ud83c\uddf8|Huntsville, AL|Nov 09#1"
     }
   },
   "applied": {
@@ -194895,10 +194931,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16949,
+  "seq": 16957,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-15T18:05:22Z",
+    "last_ok_run": "2026-12-15T18:10:39Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
