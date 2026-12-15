@@ -122512,9 +122512,9 @@
       "term": "Nov 01",
       "apply_url": "https://go.vansh.nyc/17J?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10921,
+      "message_id": 20512,
       "chat_id": 7582459199,
-      "seq": 9652,
+      "seq": 16855,
       "identity": "https://go.vansh.nyc/17J?s=y|ByteDance|Student Researcher Intern, Seed Model: Multimodal Interaction & World Model \ud83d\udec2|San Jose, CA|Nov 01#1"
     },
     "3c8538f12bd4": {
@@ -122524,9 +122524,9 @@
       "term": "Nov 01",
       "apply_url": "https://go.vansh.nyc/17K?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10922,
+      "message_id": 20513,
       "chat_id": 7582459199,
-      "seq": 9653,
+      "seq": 16856,
       "identity": "https://go.vansh.nyc/17K?s=y|ByteDance|Machine Learning Engineer Intern, AML-Engine-Orchestration|Seattle, WA|Nov 01#1"
     },
     "470bef4d4a11": {
@@ -122536,9 +122536,9 @@
       "term": "Nov 01",
       "apply_url": "https://go.vansh.nyc/17L?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10923,
+      "message_id": 20514,
       "chat_id": 7582459199,
-      "seq": 9654,
+      "seq": 16857,
       "identity": "https://go.vansh.nyc/17L?s=y|ByteDance|Backend Development Engineer Intern, Infrastructure Platform Delivery|San Jose, CA|Nov 01#1"
     },
     "f34b77c26a10": {
@@ -122548,9 +122548,9 @@
       "term": "Nov 01",
       "apply_url": "https://go.vansh.nyc/17M?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10924,
+      "message_id": 20515,
       "chat_id": 7582459199,
-      "seq": 9655,
+      "seq": 16858,
       "identity": "https://go.vansh.nyc/17M?s=y|ByteDance|Software Development Engineer Intern, Network Automation|San Jose, CA|Nov 01#1"
     },
     "11f3e45705f2": {
@@ -122560,9 +122560,9 @@
       "term": "Oct 30",
       "apply_url": "https://go.vansh.nyc/17H?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10925,
+      "message_id": 20516,
       "chat_id": 7582459199,
-      "seq": 9656,
+      "seq": 16859,
       "identity": "https://go.vansh.nyc/17H?s=y|Intuit|Software Engineering Intern, Full Stack|United States|Oct 30#1"
     },
     "d5fe97f3bc96": {
@@ -122584,9 +122584,9 @@
       "term": "Oct 07",
       "apply_url": "https://go.vansh.nyc/17D?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10927,
+      "message_id": 20517,
       "chat_id": 7582459199,
-      "seq": 9658,
+      "seq": 16860,
       "identity": "https://go.vansh.nyc/17D?s=y|IXL Learning|Software Engineer Intern|San Mateo, CA|Oct 07#1"
     },
     "6e1508df88d2": {
@@ -193892,6 +193892,30 @@
       "chat_id": 7582459199,
       "seq": 16828,
       "identity": "https://go.vansh.nyc/218?s=y|Infleqtion|Software Engineer Intern|Madison, WI|Dec 14#1"
+    },
+    "e8025a4ec39a": {
+      "company": "Infleqtion",
+      "role": "Software Engineering Intern",
+      "location": "Boulder, CO",
+      "term": "Dec 14",
+      "apply_url": "https://go.vansh.nyc/219?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20510,
+      "chat_id": 7582459199,
+      "seq": 16853,
+      "identity": "https://go.vansh.nyc/219?s=y|Infleqtion|Software Engineering Intern|Boulder, CO|Dec 14#1"
+    },
+    "1b5bb70d6e0b": {
+      "company": "Infleqtion",
+      "role": "Software Engineering Intern",
+      "location": "Madison, WI",
+      "term": "Dec 14",
+      "apply_url": "https://go.vansh.nyc/21a?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20511,
+      "chat_id": 7582459199,
+      "seq": 16854,
+      "identity": "https://go.vansh.nyc/21a?s=y|Infleqtion|Software Engineering Intern|Madison, WI|Dec 14#1"
     }
   },
   "applied": {
@@ -194259,10 +194283,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16852,
+  "seq": 16860,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-15T07:10:48Z",
+    "last_ok_run": "2026-12-15T07:15:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
