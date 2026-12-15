@@ -193496,6 +193496,18 @@
       "chat_id": 7582459199,
       "seq": 16732,
       "identity": "https://go.vansh.nyc/20F?s=y|Parspec|Application Engineer Intern|San Mateo, CA|Dec 06#1"
+    },
+    "82d2aaa2ecb2": {
+      "company": "Skydio",
+      "role": "Camera Systems Engineering Intern - Summer 2027",
+      "location": "San Mateo, California, United...",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/ashby-skydio-d0434556-f668-45f5-a20f-8cebc9565a52?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 20366,
+      "chat_id": 7582459199,
+      "seq": 16735,
+      "identity": "https://zapply.jobs/l/d/ashby-skydio-d0434556-f668-45f5-a20f-8cebc9565a52?s=gh-internships-2027|Skydio|Camera Systems Engineering Intern - Summer 2027|San Mateo, California, United...|Summer 2027#1"
     }
   },
   "applied": {
@@ -193863,10 +193875,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16734,
+  "seq": 16735,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-15T00:45:26Z",
+    "last_ok_run": "2026-12-15T00:50:23Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -193876,7 +193888,7 @@
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-15T00:40:25Z",
       "duplicate-hash": "2026-12-15T00:15:32Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-15T00:20:19Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-15T00:50:22Z"
     }
   }
 }
