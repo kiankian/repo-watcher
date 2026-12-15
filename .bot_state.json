@@ -123388,9 +123388,9 @@
       "term": "Oct 07",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10994,
+      "message_id": 20644,
       "chat_id": 7582459199,
-      "seq": 9725,
+      "seq": 16949,
       "identity": "NOURL|HCSC|Security Data Classification Intern|Richardson, TX|Oct 07#1"
     },
     "150b4121f591": {
@@ -123400,9 +123400,9 @@
       "term": "Oct 13",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10995,
+      "message_id": 20643,
       "chat_id": 7582459199,
-      "seq": 9726,
+      "seq": 16948,
       "identity": "NOURL|CoStar Group|Product Intern|Richmond, VA|Oct 13#1"
     },
     "d3376d818512": {
@@ -123424,9 +123424,9 @@
       "term": "Oct 23",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10997,
+      "message_id": 20637,
       "chat_id": 7582459199,
-      "seq": 9728,
+      "seq": 16943,
       "identity": "NOURL|DocuSign|Software Developer Intern \ud83d\udec2|San Francisco, CA|Oct 23#1"
     },
     "2f178bee9bef": {
@@ -123436,9 +123436,9 @@
       "term": "Oct 22",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10998,
+      "message_id": 20639,
       "chat_id": 7582459199,
-      "seq": 9729,
+      "seq": 16944,
       "identity": "NOURL|DocuSign|AI Platform Engineer Intern \ud83d\udec2|San Francisco, CA|Oct 22#1"
     },
     "ed162ef9a05d": {
@@ -123448,9 +123448,9 @@
       "term": "Oct 22",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10999,
+      "message_id": 20640,
       "chat_id": 7582459199,
-      "seq": 9730,
+      "seq": 16945,
       "identity": "NOURL|DocuSign|Agentic AI Engineer Intern \ud83d\udec2|San Francisco, CA|Oct 22#1"
     },
     "f5a463dbfae5": {
@@ -194480,6 +194480,54 @@
       "chat_id": 7582459199,
       "seq": 16940,
       "identity": "https://zapply.jobs/l/d/lever-woven-by-toyota-bdfc9bba-b623-4c73-a45e-88341a15bc4c?s=gh-internships-2027|Woven by Toyota|Machine Learning Platform Engineer (Internship)|Palo Alto, CA|Summer 2027#1"
+    },
+    "78516b45be9c": {
+      "company": "Woven by Toyota",
+      "role": "Machine Learning Platform Engineer Intern",
+      "location": "Palo Alto, CA",
+      "term": "Dec 15",
+      "apply_url": "https://go.vansh.nyc/21t?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20635,
+      "chat_id": 7582459199,
+      "seq": 16941,
+      "identity": "https://go.vansh.nyc/21t?s=y|Woven by Toyota|Machine Learning Platform Engineer Intern|Palo Alto, CA|Dec 15#1"
+    },
+    "426845a243ac": {
+      "company": "Lands' End",
+      "role": "IT Security and AI Intern",
+      "location": "Dodgeville, WI",
+      "term": "Dec 15",
+      "apply_url": "https://go.vansh.nyc/21u?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20636,
+      "chat_id": 7582459199,
+      "seq": 16942,
+      "identity": "https://go.vansh.nyc/21u?s=y|Lands' End|IT Security and AI Intern|Dodgeville, WI|Dec 15#1"
+    },
+    "76fac6aac3ef": {
+      "company": "Amplify",
+      "role": "AI Scientist Intern",
+      "location": "Remote in USA",
+      "term": "Oct 19",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20641,
+      "chat_id": 7582459199,
+      "seq": 16946,
+      "identity": "NOURL|Amplify|AI Scientist Intern|Remote in USA|Oct 19#1"
+    },
+    "ce568b24e874": {
+      "company": "Amplify",
+      "role": "Software Engineer Intern",
+      "location": "Remote in USA",
+      "term": "Oct 19",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20642,
+      "chat_id": 7582459199,
+      "seq": 16947,
+      "identity": "NOURL|Amplify|Software Engineer Intern|Remote in USA|Oct 19#1"
     }
   },
   "applied": {
@@ -194847,10 +194895,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16940,
+  "seq": 16949,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-15T17:40:21Z",
+    "last_ok_run": "2026-12-15T17:45:37Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -194858,9 +194906,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-15T17:15:28Z",
-      "duplicate-hash": "2026-12-15T17:10:23Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-15T17:15:30Z"
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-15T17:45:35Z",
+      "duplicate-hash": "2026-12-15T17:45:22Z",
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-15T17:45:37Z"
     }
   }
 }
