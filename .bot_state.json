@@ -194252,6 +194252,18 @@
       "chat_id": 7582459199,
       "seq": 16897,
       "identity": "https://go.vansh.nyc/21e?s=y|Ericsson|Verification Intern \ud83d\udec2|Austin, TX|Dec 14#1"
+    },
+    "78b21bfabc7e": {
+      "company": "Johns Hopkins Applied Physics Laboratory",
+      "role": "Software Development Intern, Multi-Mission Planning Development \ud83c\uddfa\ud83c\uddf8",
+      "location": "Laurel, MD",
+      "term": "Dec 12",
+      "apply_url": "https://go.vansh.nyc/21d?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20575,
+      "chat_id": 7582459199,
+      "seq": 16901,
+      "identity": "https://go.vansh.nyc/21d?s=y|Johns Hopkins Applied Physics Laboratory|Software Development Intern, Multi-Mission Planning Development \ud83c\uddfa\ud83c\uddf8|Laurel, MD|Dec 12#1"
     }
   },
   "applied": {
@@ -194619,10 +194631,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16900,
+  "seq": 16901,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-15T12:10:22Z",
+    "last_ok_run": "2026-12-15T12:15:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -194632,7 +194644,7 @@
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-15T12:10:20Z",
       "duplicate-hash": "2026-12-15T12:10:19Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-15T11:45:20Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-15T12:15:26Z"
     }
   }
 }
