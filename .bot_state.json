@@ -194984,6 +194984,30 @@
       "chat_id": 7582459199,
       "seq": 17022,
       "identity": "https://go.vansh.nyc/21G?s=y|Keysight Technologies|Software Verification Engineering Intern|Santa Rosa, CA|Dec 15#1"
+    },
+    "9ed47128978e": {
+      "company": "Motorola Solutions",
+      "role": "Communications Systems Engineering Intern (2027 Internship) - In Office",
+      "location": "Allen, TX",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-motorolasolutions-careers-R70065?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 20740,
+      "chat_id": 7582459199,
+      "seq": 17027,
+      "identity": "https://zapply.jobs/l/d/workday-motorolasolutions-careers-R70065?s=gh-internships-2027|Motorola Solutions|Communications Systems Engineering Intern (2027 Internship) - In Office|Allen, TX|Summer 2027#1"
+    },
+    "6d36626b7f17": {
+      "company": "CoBot",
+      "role": "SWE Intern, Platform",
+      "location": "Santa Clara",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/ashby-cobot-e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 20741,
+      "chat_id": 7582459199,
+      "seq": 17028,
+      "identity": "https://zapply.jobs/l/d/ashby-cobot-e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a?s=gh-internships-2027|CoBot|SWE Intern, Platform|Santa Clara|Summer 2027#1"
     }
   },
   "applied": {
@@ -195351,10 +195375,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17026,
+  "seq": 17028,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-15T21:55:17Z",
+    "last_ok_run": "2026-12-15T22:00:28Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
