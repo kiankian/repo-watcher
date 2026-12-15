@@ -123004,9 +123004,9 @@
       "term": "Oct 31",
       "apply_url": "https://go.vansh.nyc/192?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10962,
+      "message_id": 20594,
       "chat_id": 7582459199,
-      "seq": 9693,
+      "seq": 16910,
       "identity": "https://go.vansh.nyc/192?s=y|1st Source|Information Security Intern|South Bend, IN|Oct 31#1"
     },
     "7e3ccc241bd3": {
@@ -123028,9 +123028,9 @@
       "term": "Oct 31",
       "apply_url": "https://go.vansh.nyc/198?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10964,
+      "message_id": 20592,
       "chat_id": 7582459199,
-      "seq": 9695,
+      "seq": 16909,
       "identity": "https://go.vansh.nyc/198?s=y|Standard Aero|IT Analyst Intern|Cincinnati, OH|Oct 31#1"
     },
     "1ad6e4218934": {
@@ -194312,6 +194312,30 @@
       "chat_id": 7582459199,
       "seq": 16906,
       "identity": "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752?utm_source=Simplify&ref=Simplify|CACI|Software Development/Engineer Intern|Remote in USA|Summer 2026#1"
+    },
+    "7d0ef9394d25": {
+      "company": "Whisker",
+      "role": "Machine Learning Engineer Intern",
+      "location": "Auburn Hills, MI",
+      "term": "Dec 15",
+      "apply_url": "https://go.vansh.nyc/21j?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20590,
+      "chat_id": 7582459199,
+      "seq": 16907,
+      "identity": "https://go.vansh.nyc/21j?s=y|Whisker|Machine Learning Engineer Intern|Auburn Hills, MI|Dec 15#1"
+    },
+    "71bb4b9c872e": {
+      "company": "sephora.com",
+      "role": "eCommerce Engineering Intern",
+      "location": "San Francisco, CA",
+      "term": "Dec 14",
+      "apply_url": "https://go.vansh.nyc/21k?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20591,
+      "chat_id": 7582459199,
+      "seq": 16908,
+      "identity": "https://go.vansh.nyc/21k?s=y|sephora.com|eCommerce Engineering Intern|San Francisco, CA|Dec 14#1"
     }
   },
   "applied": {
@@ -194679,10 +194703,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16906,
+  "seq": 16910,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-15T15:35:24Z",
+    "last_ok_run": "2026-12-15T15:40:25Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -194690,8 +194714,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-15T14:40:22Z",
-      "duplicate-hash": "2026-12-15T14:40:21Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-15T15:40:24Z",
+      "duplicate-hash": "2026-12-15T15:40:22Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-15T15:35:22Z"
     }
   }
