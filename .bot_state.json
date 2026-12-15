@@ -193820,6 +193820,54 @@
       "chat_id": 7582459199,
       "seq": 16796,
       "identity": "https://go.vansh.nyc/215?s=y|Tahoe Therapeutics|Machine Learning Research Intern|San Francisco, CA|Mar 17#1"
+    },
+    "5c900d0f7462": {
+      "company": "Infleqtion",
+      "role": "Software Engineer Intern",
+      "location": "Madison, WI",
+      "term": "Summer 2026",
+      "apply_url": "https://apply.workable.com/coldquanta/j/762CA7A812/apply?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 20459,
+      "chat_id": 7582459199,
+      "seq": 16808,
+      "identity": "https://apply.workable.com/coldquanta/j/762CA7A812/apply?utm_source=Simplify&ref=Simplify|Infleqtion|Software Engineer Intern|Madison, WI|Summer 2026#1"
+    },
+    "f0ea41b916e2": {
+      "company": "Infleqtion",
+      "role": "Software Engineer Intern",
+      "location": "Boulder, CO",
+      "term": "Summer 2026",
+      "apply_url": "https://apply.workable.com/coldquanta/j/C9C9A6A200/apply?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 20460,
+      "chat_id": 7582459199,
+      "seq": 16809,
+      "identity": "https://apply.workable.com/coldquanta/j/C9C9A6A200/apply?utm_source=Simplify&ref=Simplify|Infleqtion|Software Engineer Intern|Boulder, CO|Summer 2026#1"
+    },
+    "20f5c0090052": {
+      "company": "\ud83d\udd25 Snap",
+      "role": "Software Engineer Intern - Summer 2027",
+      "location": "4 locationsLA NYC Bellevue, WA Sunnyvale, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 20461,
+      "chat_id": 7582459199,
+      "seq": 16810,
+      "identity": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI?utm_source=Simplify&ref=Simplify|\ud83d\udd25 Snap|Software Engineer Intern - Summer 2027|4 locationsLA NYC Bellevue, WA Sunnyvale, CA|Summer 2026#1"
+    },
+    "a4ef38fe5105": {
+      "company": "Marmon Holdings",
+      "role": "AI Development Intern - Data Services",
+      "location": "Chicago, IL",
+      "term": "Summer 2026",
+      "apply_url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 20462,
+      "chat_id": 7582459199,
+      "seq": 16811,
+      "identity": "https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460?utm_source=Simplify&ref=Simplify|Marmon Holdings|AI Development Intern - Data Services|Chicago, IL|Summer 2026#1"
     }
   },
   "applied": {
@@ -194187,10 +194235,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16807,
+  "seq": 16811,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-15T06:00:28Z",
+    "last_ok_run": "2026-12-15T06:05:23Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
