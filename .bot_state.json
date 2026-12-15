@@ -122872,9 +122872,9 @@
       "term": "Oct 31",
       "apply_url": "https://go.vansh.nyc/18I?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10951,
+      "message_id": 20568,
       "chat_id": 7582459199,
-      "seq": 9682,
+      "seq": 16899,
       "identity": "https://go.vansh.nyc/18I?s=y|AeroVect|Autonomy Intern|San Francisco, CA|Oct 31#1"
     },
     "ede9451faf0e": {
@@ -122884,9 +122884,9 @@
       "term": "Nov 01",
       "apply_url": "https://go.vansh.nyc/18U?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 10952,
+      "message_id": 20566,
       "chat_id": 7582459199,
-      "seq": 9683,
+      "seq": 16898,
       "identity": "https://go.vansh.nyc/18U?s=y|Siemens Digital Industries Software|Strategic Student Program Digital Enterprise Software Applications Intern|Charlotte, MI|Nov 01#1"
     },
     "c4e2127854dd": {
@@ -194240,6 +194240,18 @@
       "chat_id": 7582459199,
       "seq": 16896,
       "identity": "https://zapply.jobs/l/d/workday-unisys-external-REQ575422?s=gh-internships-2027|Unisys|Software Engineer Intern|Eagan, MN, United States of America|Summer 2027#1"
+    },
+    "73091dcfe3ed": {
+      "company": "Ericsson",
+      "role": "Verification Intern \ud83d\udec2",
+      "location": "Austin, TX",
+      "term": "Dec 14",
+      "apply_url": "https://go.vansh.nyc/21e?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20565,
+      "chat_id": 7582459199,
+      "seq": 16897,
+      "identity": "https://go.vansh.nyc/21e?s=y|Ericsson|Verification Intern \ud83d\udec2|Austin, TX|Dec 14#1"
     }
   },
   "applied": {
@@ -194607,10 +194619,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16896,
+  "seq": 16899,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-15T11:05:17Z",
+    "last_ok_run": "2026-12-15T11:10:31Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -194618,9 +194630,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-15T09:10:27Z",
-      "duplicate-hash": "2026-12-15T09:10:24Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-15T10:40:20Z"
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-15T11:10:27Z",
+      "duplicate-hash": "2026-12-15T11:10:25Z",
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-15T11:10:29Z"
     }
   }
 }
