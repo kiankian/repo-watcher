@@ -123352,9 +123352,9 @@
       "term": "Oct 26",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10991,
+      "message_id": 20629,
       "chat_id": 7582459199,
-      "seq": 9722,
+      "seq": 16937,
       "identity": "NOURL|CHS|Data Engineer Intern|Inver Grove Heights, MN|Oct 26#1"
     },
     "5a1d9990cdb1": {
@@ -123364,9 +123364,9 @@
       "term": "Sep 08",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 10992,
+      "message_id": 20630,
       "chat_id": 7582459199,
-      "seq": 9723,
+      "seq": 16938,
       "identity": "NOURL|Gallup|DevOps Engineer Intern|Omaha, NE|Sep 08#1"
     },
     "929e662d70e8": {
@@ -194396,6 +194396,66 @@
       "chat_id": 7582459199,
       "seq": 16923,
       "identity": "https://zapply.jobs/l/d/workday-motorolasolutions-careers-R70446?s=gh-internships-2027|Motorola Solutions|Software Development Intern - Summer 2027 Internship|Utah Remote Work|Summer 2027#1"
+    },
+    "8bdc7f9e3937": {
+      "company": "General Dynamics Mission Systems, Inc.",
+      "role": "Software Engineer Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "Dedham, MA",
+      "term": "Dec 15",
+      "apply_url": "https://go.vansh.nyc/21r?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20624,
+      "chat_id": 7582459199,
+      "seq": 16932,
+      "identity": "https://go.vansh.nyc/21r?s=y|General Dynamics Mission Systems, Inc.|Software Engineer Intern \ud83c\uddfa\ud83c\uddf8|Dedham, MA|Dec 15#1"
+    },
+    "e844cf055dc9": {
+      "company": "ATSG",
+      "role": "Enterprise Data Analytics Intern, ATG",
+      "location": "Wilmington, OH",
+      "term": "Dec 15",
+      "apply_url": "https://go.vansh.nyc/21s?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20625,
+      "chat_id": 7582459199,
+      "seq": 16933,
+      "identity": "https://go.vansh.nyc/21s?s=y|ATSG|Enterprise Data Analytics Intern, ATG|Wilmington, OH|Dec 15#1"
+    },
+    "5056a0faae71": {
+      "company": "Savannah River National Laboratory",
+      "role": "Undergraduate Software Developer Intern, ASPIRE \ud83c\uddfa\ud83c\uddf8",
+      "location": "Aiken, SC",
+      "term": "Dec 14",
+      "apply_url": "https://go.vansh.nyc/21q?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20626,
+      "chat_id": 7582459199,
+      "seq": 16934,
+      "identity": "https://go.vansh.nyc/21q?s=y|Savannah River National Laboratory|Undergraduate Software Developer Intern, ASPIRE \ud83c\uddfa\ud83c\uddf8|Aiken, SC|Dec 14#1"
+    },
+    "2a22ee3cc95f": {
+      "company": "Nemours",
+      "role": "Information Security Intern",
+      "location": "Jacksonville, FL",
+      "term": "Dec 14",
+      "apply_url": "https://go.vansh.nyc/21p?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20627,
+      "chat_id": 7582459199,
+      "seq": 16935,
+      "identity": "https://go.vansh.nyc/21p?s=y|Nemours|Information Security Intern|Jacksonville, FL|Dec 14#1"
+    },
+    "aa471bbf72b0": {
+      "company": "Quest Analytics",
+      "role": "Data Engineer Intern \ud83d\udec2",
+      "location": "Overland Park, KS",
+      "term": "Oct 20",
+      "apply_url": "https://go.vansh.nyc/21o?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20628,
+      "chat_id": 7582459199,
+      "seq": 16936,
+      "identity": "https://go.vansh.nyc/21o?s=y|Quest Analytics|Data Engineer Intern \ud83d\udec2|Overland Park, KS|Oct 20#1"
     }
   },
   "applied": {
@@ -194763,10 +194823,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 16931,
+  "seq": 16938,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-15T17:10:26Z",
+    "last_ok_run": "2026-12-15T17:15:30Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -194774,9 +194834,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-15T16:40:28Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-15T17:15:28Z",
       "duplicate-hash": "2026-12-15T17:10:23Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-15T16:40:33Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-15T17:15:30Z"
     }
   }
 }
