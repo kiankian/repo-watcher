@@ -128380,9 +128380,9 @@
       "term": "Sep 16",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11410,
+      "message_id": 21118,
       "chat_id": 7582459199,
-      "seq": 10141,
+      "seq": 17309,
       "identity": "NOURL|Waymo|Software Engineering Intern, Maneuvering Tech|San Francisco, CA|Sep 16#1"
     },
     "fbfed1328d8d": {
@@ -196892,6 +196892,30 @@
       "chat_id": 7582459199,
       "seq": 17307,
       "identity": "NOURL|Keysight Technologies|R&D Software Engineer Intern|Austin, TX|Oct 16#1"
+    },
+    "b37bcbf93bfa": {
+      "company": "General Dynamics Mission Systems, Inc.",
+      "role": "Cybersecurity Intern Engineer \ud83c\uddfa\ud83c\uddf8",
+      "location": "Huntsville, AL",
+      "term": "Dec 16",
+      "apply_url": "https://go.vansh.nyc/233?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21117,
+      "chat_id": 7582459199,
+      "seq": 17308,
+      "identity": "https://go.vansh.nyc/233?s=y|General Dynamics Mission Systems, Inc.|Cybersecurity Intern Engineer \ud83c\uddfa\ud83c\uddf8|Huntsville, AL|Dec 16#1"
+    },
+    "4b98f2bf1cd4": {
+      "company": "PTC",
+      "role": "Onshape Security Engineering Intern (Summer 2027)",
+      "location": "Boston, MA, USA",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-ptc-ptc-JR113303?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 21120,
+      "chat_id": 7582459199,
+      "seq": 17310,
+      "identity": "https://zapply.jobs/l/d/workday-ptc-ptc-JR113303?s=gh-internships-2027|PTC|Onshape Security Engineering Intern (Summer 2027)|Boston, MA, USA|Summer 2027#1"
     }
   },
   "applied": {
@@ -197259,10 +197283,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17307,
+  "seq": 17310,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T22:10:20Z",
+    "last_ok_run": "2026-12-16T22:15:21Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -197271,7 +197295,7 @@
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T21:45:45Z",
-      "duplicate-hash": "2026-12-16T21:15:29Z",
+      "duplicate-hash": "2026-12-16T22:15:19Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-16T21:55:22Z"
     }
   }
