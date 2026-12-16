@@ -127564,9 +127564,9 @@
       "term": "Jan 22",
       "apply_url": "https://go.vansh.nyc/1ek?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11342,
+      "message_id": 21029,
       "chat_id": 7582459199,
-      "seq": 10073,
+      "seq": 17240,
       "identity": "https://go.vansh.nyc/1ek?s=y|Colonist|Product Developer Intern|Remote United States Canada|Jan 22#1"
     },
     "d033d0b3064f": {
@@ -127576,9 +127576,9 @@
       "term": "Nov 01",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11343,
+      "message_id": 21030,
       "chat_id": 7582459199,
-      "seq": 10074,
+      "seq": 17241,
       "identity": "NOURL|Marriott Vacations Worldwide|Corporate Information Technology Intern|Orlando, FL|Nov 01#1"
     },
     "cc18ff1ad861": {
@@ -127624,9 +127624,9 @@
       "term": "Nov 03",
       "apply_url": "https://go.vansh.nyc/1eY?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11347,
+      "message_id": 21026,
       "chat_id": 7582459199,
-      "seq": 10078,
+      "seq": 17238,
       "identity": "https://go.vansh.nyc/1eY?s=y|TWG Global|AI Engineering Intern|Santa Monica, CA|Nov 03#1"
     },
     "a0846c671ecf": {
@@ -127660,9 +127660,9 @@
       "term": "Nov 03",
       "apply_url": "https://go.vansh.nyc/1eX?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11350,
+      "message_id": 21028,
       "chat_id": 7582459199,
-      "seq": 10081,
+      "seq": 17239,
       "identity": "https://go.vansh.nyc/1eX?s=y|RAVE Aerospace|Software Engineering Intern|Laramie, WY|Nov 03#1"
     },
     "7e988ef93046": {
@@ -196280,6 +196280,30 @@
       "chat_id": 7582459199,
       "seq": 17227,
       "identity": "https://go.vansh.nyc/22E?s=y|B. Braun Group|Software Engineering Intern, Active Devices Pump|Allentown, PA|Dec 15#1"
+    },
+    "4011c657507f": {
+      "company": "General Dynamics Mission Systems",
+      "role": "Enterprise Software Asset Management Data Quality Intern",
+      "location": "**4 locations**McLeansville, NC Chantilly, VA Pittsfield, MA Scottsdale, AZ",
+      "term": "Dec 01",
+      "apply_url": "https://go.vansh.nyc/22G?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21025,
+      "chat_id": 7582459199,
+      "seq": 17237,
+      "identity": "https://go.vansh.nyc/22G?s=y|General Dynamics Mission Systems|Enterprise Software Asset Management Data Quality Intern|**4 locations**McLeansville, NC Chantilly, VA Pittsfield, MA Scottsdale, AZ|Dec 01#1"
+    },
+    "786501d96299": {
+      "company": "Nightwing",
+      "role": "Software Developer Intern/Coop",
+      "location": "AL600: 600 Boulevard South,...",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-nwis-nw-JR102348?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 21032,
+      "chat_id": 7582459199,
+      "seq": 17242,
+      "identity": "https://zapply.jobs/l/d/workday-nwis-nw-JR102348?s=gh-internships-2027|Nightwing|Software Developer Intern/Coop|AL600: 600 Boulevard South,...|Summer 2027#1"
     }
   },
   "applied": {
@@ -196647,10 +196671,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17236,
+  "seq": 17242,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T17:10:33Z",
+    "last_ok_run": "2026-12-16T17:15:35Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -196658,8 +196682,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T16:45:27Z",
-      "duplicate-hash": "2026-12-16T16:45:26Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T17:15:32Z",
+      "duplicate-hash": "2026-12-16T17:15:26Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-16T17:10:32Z"
     }
   }
