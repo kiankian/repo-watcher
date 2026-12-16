@@ -126016,9 +126016,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/1cN?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11213,
+      "message_id": 20873,
       "chat_id": 7582459199,
-      "seq": 9944,
+      "seq": 17127,
       "identity": "https://go.vansh.nyc/1cN?s=y|FHLBank Chicago|Cybersecurity Intern|Chicago, IL|Nov 02#1"
     },
     "c60ea8ca8e58": {
@@ -126028,9 +126028,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/1cr?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11214,
+      "message_id": 20875,
       "chat_id": 7582459199,
-      "seq": 9945,
+      "seq": 17128,
       "identity": "https://go.vansh.nyc/1cr?s=y|DriveTime|Software Engineering Intern|Tempe, AZ|Nov 02#1"
     },
     "1b5d62b08c4d": {
@@ -126052,9 +126052,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/1ct?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11216,
+      "message_id": 20876,
       "chat_id": 7582459199,
-      "seq": 9947,
+      "seq": 17129,
       "identity": "https://go.vansh.nyc/1ct?s=y|DriveTime|Data Science Intern|Tempe, AZ Dallas, TX|Nov 02#1"
     },
     "cb1a10e3a3cc": {
@@ -195584,6 +195584,30 @@
       "chat_id": 7582459199,
       "seq": 17124,
       "identity": "https://go.vansh.nyc/22e?s=y|Mouser|Artificial Intelligence Development Intern|Mansfield, TX|Dec 14#1"
+    },
+    "fddca7b59bcd": {
+      "company": "WPS Health Solutions",
+      "role": "Data Analyst Intern",
+      "location": "Madison, WI",
+      "term": "Dec 15",
+      "apply_url": "https://go.vansh.nyc/22g?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20871,
+      "chat_id": 7582459199,
+      "seq": 17125,
+      "identity": "https://go.vansh.nyc/22g?s=y|WPS Health Solutions|Data Analyst Intern|Madison, WI|Dec 15#1"
+    },
+    "604d6d246562": {
+      "company": "Intuitive",
+      "role": "Manufacturing Software Engineering Intern",
+      "location": "Sunnyvale, CA",
+      "term": "Dec 15",
+      "apply_url": "https://go.vansh.nyc/22h?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20872,
+      "chat_id": 7582459199,
+      "seq": 17126,
+      "identity": "https://go.vansh.nyc/22h?s=y|Intuitive|Manufacturing Software Engineering Intern|Sunnyvale, CA|Dec 15#1"
     }
   },
   "applied": {
@@ -195951,10 +195975,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17124,
+  "seq": 17129,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T05:10:21Z",
+    "last_ok_run": "2026-12-16T05:15:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -195962,8 +195986,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T03:15:23Z",
-      "duplicate-hash": "2026-12-16T01:55:21Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T05:15:24Z",
+      "duplicate-hash": "2026-12-16T05:15:20Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-16T05:10:20Z"
     }
   }
