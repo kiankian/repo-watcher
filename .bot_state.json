@@ -126364,9 +126364,9 @@
       "term": "Sep 04",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11242,
+      "message_id": 20944,
       "chat_id": 7582459199,
-      "seq": 9973,
+      "seq": 17184,
       "identity": "NOURL|Westinghouse Electric Company|Application Development Intern|Cranberry Township, PA|Sep 04#1"
     },
     "468a2d1a47f7": {
@@ -126388,9 +126388,9 @@
       "term": "Nov 03",
       "apply_url": "https://go.vansh.nyc/1dI?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11244,
+      "message_id": 20939,
       "chat_id": 7582459199,
-      "seq": 9975,
+      "seq": 17180,
       "identity": "https://go.vansh.nyc/1dI?s=y|Two Six Technologies|Security Operations Intern|Arlington, VA|Nov 03#1"
     },
     "6309c6973441": {
@@ -126412,9 +126412,9 @@
       "term": "Nov 03",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11246,
+      "message_id": 20942,
       "chat_id": 7582459199,
-      "seq": 9977,
+      "seq": 17182,
       "identity": "NOURL|Cox|Software Engineering Intern \ud83d\udec2|Austin, TX|Nov 03#1"
     },
     "e0c07b64678f": {
@@ -126472,9 +126472,9 @@
       "term": "Nov 03",
       "apply_url": "https://go.vansh.nyc/1dK?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11251,
+      "message_id": 20941,
       "chat_id": 7582459199,
-      "seq": 9982,
+      "seq": 17181,
       "identity": "https://go.vansh.nyc/1dK?s=y|Arrowstreet Capital|Software Engineer Intern|Boston, MA|Nov 03#1"
     },
     "3b9ed0a368db": {
@@ -126484,9 +126484,9 @@
       "term": "Nov 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11252,
+      "message_id": 20943,
       "chat_id": 7582459199,
-      "seq": 9983,
+      "seq": 17183,
       "identity": "NOURL|RTX|Software Engineering Intern \ud83c\uddfa\ud83c\uddf8|East Hartford, CT|Nov 02#1"
     },
     "b654824ef745": {
@@ -196052,6 +196052,18 @@
       "chat_id": 7582459199,
       "seq": 17175,
       "identity": "NOURL|PPL|Information Technology Intern|Allentown, PA|Nov 06#1"
+    },
+    "156f5ef70061": {
+      "company": "Smartsheet Job Ads",
+      "role": "Revenue Operations Analytics Intern",
+      "location": "Bellevue, WA",
+      "term": "Dec 14",
+      "apply_url": "https://go.vansh.nyc/22w?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20938,
+      "chat_id": 7582459199,
+      "seq": 17179,
+      "identity": "https://go.vansh.nyc/22w?s=y|Smartsheet Job Ads|Revenue Operations Analytics Intern|Bellevue, WA|Dec 14#1"
     }
   },
   "applied": {
@@ -196419,10 +196431,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17178,
+  "seq": 17184,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T09:10:22Z",
+    "last_ok_run": "2026-12-16T09:15:34Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -196430,8 +196442,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T08:15:34Z",
-      "duplicate-hash": "2026-12-16T08:15:27Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T09:15:32Z",
+      "duplicate-hash": "2026-12-16T09:15:24Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-16T09:05:21Z"
     }
   }
