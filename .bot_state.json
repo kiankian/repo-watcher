@@ -195992,6 +195992,18 @@
       "chat_id": 7582459199,
       "seq": 17165,
       "identity": "https://go.vansh.nyc/22u?s=y|Sephora|AI Analyst Intern, Merchandising|San Francisco, CA|Dec 14#1"
+    },
+    "00876a00c4fd": {
+      "company": "Crane Co.",
+      "role": "Test Engineering Intern (Electrical Test)",
+      "location": "Burbank, California",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR103012?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 20928,
+      "chat_id": 7582459199,
+      "seq": 17171,
+      "identity": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR103012?s=gh-internships-2027|Crane Co.|Test Engineering Intern (Electrical Test)|Burbank, California|Summer 2027#1"
     }
   },
   "applied": {
@@ -196359,10 +196371,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17170,
+  "seq": 17171,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T08:25:19Z",
+    "last_ok_run": "2026-12-16T08:30:32Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -196372,7 +196384,7 @@
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T08:15:34Z",
       "duplicate-hash": "2026-12-16T08:15:27Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-16T07:55:20Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-16T08:30:31Z"
     }
   }
 }
