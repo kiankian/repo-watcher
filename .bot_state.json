@@ -125308,9 +125308,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/1cp?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11154,
+      "message_id": 20788,
       "chat_id": 7582459199,
-      "seq": 9885,
+      "seq": 17062,
       "identity": "https://go.vansh.nyc/1cp?s=y|onepot|Research Intern, Machine Learning|South San Francisco, CA|Nov 02#1"
     },
     "f05df8df4962": {
@@ -125320,9 +125320,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/1cl?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11155,
+      "message_id": 20789,
       "chat_id": 7582459199,
-      "seq": 9886,
+      "seq": 17063,
       "identity": "https://go.vansh.nyc/1cl?s=y|CWAN|Software Development Intern|Boise, ID|Nov 02#1"
     },
     "5bbecc16ea2c": {
@@ -125332,9 +125332,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/1cm?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11156,
+      "message_id": 20790,
       "chat_id": 7582459199,
-      "seq": 9887,
+      "seq": 17064,
       "identity": "https://go.vansh.nyc/1cm?s=y|CWAN|Software Development Intern|Chicago, IL|Nov 02#1"
     },
     "ed9bd45f85d9": {
@@ -125344,9 +125344,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/1cn?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11157,
+      "message_id": 20791,
       "chat_id": 7582459199,
-      "seq": 9888,
+      "seq": 17065,
       "identity": "https://go.vansh.nyc/1cn?s=y|CWAN|Gen AI Intern|Seattle, WA|Nov 02#1"
     },
     "3e29db2c6d6d": {
@@ -125356,9 +125356,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/1c9?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11158,
+      "message_id": 20792,
       "chat_id": 7582459199,
-      "seq": 9889,
+      "seq": 17066,
       "identity": "https://go.vansh.nyc/1c9?s=y|CNA Insurance|Software Engineering Intern, Technology \ud83d\udec2|Chicago, IL|Nov 02#1"
     },
     "d4dbaac89e36": {
@@ -195200,6 +195200,30 @@
       "chat_id": 7582459199,
       "seq": 17056,
       "identity": "https://go.vansh.nyc/21P?s=y|Eulerity|Finance Data Analyst Intern|New York, NY|Nov 24#1"
+    },
+    "c6f4c05006ff": {
+      "company": "Empire State Realty Trust",
+      "role": "AI Intern",
+      "location": "NYC",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d/apply?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 20786,
+      "chat_id": 7582459199,
+      "seq": 17060,
+      "identity": "https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d/apply?utm_source=Simplify&ref=Simplify|Empire State Realty Trust|AI Intern|NYC|Summer 2026#1"
+    },
+    "4d3bd511bec7": {
+      "company": "Sparksoft",
+      "role": "Business/Data Analyst Intern",
+      "location": "Remote United States",
+      "term": "Nov 24",
+      "apply_url": "https://go.vansh.nyc/21Q?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20787,
+      "chat_id": 7582459199,
+      "seq": 17061,
+      "identity": "https://go.vansh.nyc/21Q?s=y|Sparksoft|Business/Data Analyst Intern|Remote United States|Nov 24#1"
     }
   },
   "applied": {
@@ -195567,10 +195591,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17059,
+  "seq": 17066,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T00:30:26Z",
+    "last_ok_run": "2026-12-16T00:35:28Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
