@@ -195440,6 +195440,18 @@
       "chat_id": 7582459199,
       "seq": 17088,
       "identity": "https://go.vansh.nyc/229?s=y|CoBot|AI Research Engineer Intern|Santa Clara, CA|Dec 15#1"
+    },
+    "39b7bec9df2e": {
+      "company": "Intuitive",
+      "role": "Manufacturing Software Engineering Intern",
+      "location": "Sunnyvale, CA",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/sr-Intuitive-744000167342199?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 20833,
+      "chat_id": 7582459199,
+      "seq": 17101,
+      "identity": "https://zapply.jobs/l/d/sr-Intuitive-744000167342199?s=gh-internships-2027|Intuitive|Manufacturing Software Engineering Intern|Sunnyvale, CA|Summer 2027#1"
     }
   },
   "applied": {
@@ -195807,10 +195819,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17100,
+  "seq": 17101,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T01:35:15Z",
+    "last_ok_run": "2026-12-16T01:40:21Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
