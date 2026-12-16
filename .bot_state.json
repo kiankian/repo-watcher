@@ -196352,6 +196352,54 @@
       "chat_id": 7582459199,
       "seq": 17248,
       "identity": "https://go.vansh.nyc/22I?s=y|Riverside Research|Cyber Scientist Intern \ud83c\uddfa\ud83c\uddf8|Beavercreek, OH|Dec 15#1"
+    },
+    "918a89828d46": {
+      "company": "Lockheed Martin",
+      "role": "Data Engineer Intern",
+      "location": "Remote United States",
+      "term": "Dec 15",
+      "apply_url": "https://go.vansh.nyc/22J?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21042,
+      "chat_id": 7582459199,
+      "seq": 17249,
+      "identity": "https://go.vansh.nyc/22J?s=y|Lockheed Martin|Data Engineer Intern|Remote United States|Dec 15#1"
+    },
+    "ce058bb47fbc": {
+      "company": "ViaSat",
+      "role": "Software Engineer Intern",
+      "location": "San Jose, CA Carlsbad, CA New York, NY",
+      "term": "Dec 08",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21043,
+      "chat_id": 7582459199,
+      "seq": 17250,
+      "identity": "NOURL|ViaSat|Software Engineer Intern|San Jose, CA Carlsbad, CA New York, NY|Dec 08#1"
+    },
+    "d0abaa7bc86d": {
+      "company": "ViaSat",
+      "role": "Cybersecurity Software Engineer Intern",
+      "location": "Carlsbad, CA",
+      "term": "Dec 07",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21044,
+      "chat_id": 7582459199,
+      "seq": 17251,
+      "identity": "NOURL|ViaSat|Cybersecurity Software Engineer Intern|Carlsbad, CA|Dec 07#1"
+    },
+    "0349e65919f9": {
+      "company": "Podium Automation",
+      "role": "Software Engineer Intern",
+      "location": "New York, NY",
+      "term": "Dec 02",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21045,
+      "chat_id": 7582459199,
+      "seq": 17252,
+      "identity": "NOURL|Podium Automation|Software Engineer Intern|New York, NY|Dec 02#1"
     }
   },
   "applied": {
@@ -196719,10 +196767,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17248,
+  "seq": 17252,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T18:40:19Z",
+    "last_ok_run": "2026-12-16T18:45:32Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -196730,9 +196778,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T18:15:22Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T18:45:29Z",
       "duplicate-hash": "2026-12-16T17:15:26Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-16T18:15:24Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-16T18:45:31Z"
     }
   }
 }
