@@ -127396,9 +127396,9 @@
       "term": "Nov 03",
       "apply_url": "https://go.vansh.nyc/1e4?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11328,
+      "message_id": 21006,
       "chat_id": 7582459199,
-      "seq": 10059,
+      "seq": 17222,
       "identity": "https://go.vansh.nyc/1e4?s=y|Hewlett Packard (HP)|Software Engineering Intern, Product & Developer Productivity|San Francisco, CA|Nov 03#1"
     },
     "5db899fc5d71": {
@@ -127420,9 +127420,9 @@
       "term": "Oct 06",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11330,
+      "message_id": 21008,
       "chat_id": 7582459199,
-      "seq": 10061,
+      "seq": 17224,
       "identity": "NOURL|McKesson|Software Engineer Intern|Pittsburgh, PA Columbus, OH Irving, TX|Oct 06#1"
     },
     "cbb1cca2ab0b": {
@@ -127432,9 +127432,9 @@
       "term": "Oct 19",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11331,
+      "message_id": 21007,
       "chat_id": 7582459199,
-      "seq": 10062,
+      "seq": 17223,
       "identity": "NOURL|Highmark Health|Data Analyst Intern|Pittsburgh, PA|Oct 19#1"
     },
     "e0cb2a200fe0": {
@@ -196220,6 +196220,30 @@
       "chat_id": 7582459199,
       "seq": 17218,
       "identity": "NOURL|ViaSat|System Test Automation Engineer Intern \ud83c\uddfa\ud83c\uddf8|Carlsbad, CA|Dec 10#1"
+    },
+    "9392a1276f1e": {
+      "company": "Arthrex",
+      "role": "3D Application Developer Intern",
+      "location": "Naples, FL",
+      "term": "Summer 2026",
+      "apply_url": "https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 21004,
+      "chat_id": 7582459199,
+      "seq": 17220,
+      "identity": "https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors&utm_source=Simplify&ref=Simplify|Arthrex|3D Application Developer Intern|Naples, FL|Summer 2026#1"
+    },
+    "bd5d28feb387": {
+      "company": "Lockheed Martin",
+      "role": "Data Engineer Intern",
+      "location": "Colorado Springs, CO",
+      "term": "Dec 15",
+      "apply_url": "https://go.vansh.nyc/22C?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21005,
+      "chat_id": 7582459199,
+      "seq": 17221,
+      "identity": "https://go.vansh.nyc/22C?s=y|Lockheed Martin|Data Engineer Intern|Colorado Springs, CO|Dec 15#1"
     }
   },
   "applied": {
@@ -196587,10 +196611,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17219,
+  "seq": 17224,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T16:30:24Z",
+    "last_ok_run": "2026-12-16T16:35:23Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
