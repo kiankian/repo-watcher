@@ -128548,9 +128548,9 @@
       "term": "Oct 21",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11424,
+      "message_id": 21141,
       "chat_id": 7582459199,
-      "seq": 10155,
+      "seq": 17325,
       "identity": "NOURL|Keysight Technologies|Software Engineer Intern|Calabasas, CA|Oct 21#1"
     },
     "58cea3c4b9e5": {
@@ -128584,9 +128584,9 @@
       "term": "Nov 03",
       "apply_url": "https://go.vansh.nyc/1fR?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11427,
+      "message_id": 21139,
       "chat_id": 7582459199,
-      "seq": 10158,
+      "seq": 17324,
       "identity": "https://go.vansh.nyc/1fR?s=y|LLNL|Cybersecurity Undergraduate Intern, Cyber and Critical Infrastructure|Livermore, CA|Nov 03#1"
     },
     "9801bdd1f895": {
@@ -197000,6 +197000,54 @@
       "chat_id": 7582459199,
       "seq": 17319,
       "identity": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01895078?s=gh-internships-2027|RTX|IMAT Systems Engineering Co-op (Summer/Fall 2027)|IA-CEDAR RAPIDS|Summer 2027#1"
+    },
+    "4c7216fd927b": {
+      "company": "Schneider Electric",
+      "role": "Software Engineer Intern",
+      "location": "Irvine, CA",
+      "term": "Dec 16",
+      "apply_url": "https://go.vansh.nyc/234?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21135,
+      "chat_id": 7582459199,
+      "seq": 17320,
+      "identity": "https://go.vansh.nyc/234?s=y|Schneider Electric|Software Engineer Intern|Irvine, CA|Dec 16#1"
+    },
+    "559c987fbc31": {
+      "company": "Port Authority NY NJ",
+      "role": "Data Analytics and Business Intelligence Intern",
+      "location": "New York, NY",
+      "term": "Dec 16",
+      "apply_url": "https://go.vansh.nyc/236?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21136,
+      "chat_id": 7582459199,
+      "seq": 17321,
+      "identity": "https://go.vansh.nyc/236?s=y|Port Authority NY NJ|Data Analytics and Business Intelligence Intern|New York, NY|Dec 16#1"
+    },
+    "6efa3e34ec2e": {
+      "company": "Figure AI",
+      "role": "Developer Productivity Intern",
+      "location": "San Jose, CA",
+      "term": "Dec 16",
+      "apply_url": "https://go.vansh.nyc/235?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21137,
+      "chat_id": 7582459199,
+      "seq": 17322,
+      "identity": "https://go.vansh.nyc/235?s=y|Figure AI|Developer Productivity Intern|San Jose, CA|Dec 16#1"
+    },
+    "070be5476346": {
+      "company": "Copart",
+      "role": "AI Engineer Intern",
+      "location": "Dallas, TX",
+      "term": "Dec 16",
+      "apply_url": "https://go.vansh.nyc/237?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21138,
+      "chat_id": 7582459199,
+      "seq": 17323,
+      "identity": "https://go.vansh.nyc/237?s=y|Copart|AI Engineer Intern|Dallas, TX|Dec 16#1"
     }
   },
   "applied": {
@@ -197367,10 +197415,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17319,
+  "seq": 17325,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T23:40:23Z",
+    "last_ok_run": "2026-12-16T23:45:35Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -197378,8 +197426,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T23:15:23Z",
-      "duplicate-hash": "2026-12-16T23:15:20Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T23:45:33Z",
+      "duplicate-hash": "2026-12-16T23:45:30Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-16T23:35:17Z"
     }
   }
