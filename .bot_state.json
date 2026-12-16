@@ -126496,9 +126496,9 @@
       "term": "Oct 27",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11253,
+      "message_id": 20956,
       "chat_id": 7582459199,
-      "seq": 9984,
+      "seq": 17191,
       "identity": "NOURL|Workday|Analytics Engineer Intern|Pleasanton, CA|Oct 27#1"
     },
     "00f9207672a7": {
@@ -126508,9 +126508,9 @@
       "term": "Nov 03",
       "apply_url": "https://go.vansh.nyc/1dM?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11254,
+      "message_id": 20951,
       "chat_id": 7582459199,
-      "seq": 9985,
+      "seq": 17187,
       "identity": "https://go.vansh.nyc/1dM?s=y|Trimble|AI Developer Intern|Westminster, CO Dayton, OH|Nov 03#1"
     },
     "2f005b43c353": {
@@ -126532,9 +126532,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/1dN?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11256,
+      "message_id": 20953,
       "chat_id": 7582459199,
-      "seq": 9987,
+      "seq": 17188,
       "identity": "https://go.vansh.nyc/1dN?s=y|Dell Technologies|Software Engineering Undergraduate Intern, CSG|United States|Nov 02#1"
     },
     "49cc3f4b3dd3": {
@@ -126544,9 +126544,9 @@
       "term": "Nov 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11257,
+      "message_id": 20954,
       "chat_id": 7582459199,
-      "seq": 9988,
+      "seq": 17189,
       "identity": "NOURL|NJM Insurance Group|IT Data Science Intern|Trenton, NJ|Nov 02#1"
     },
     "f96c9683883d": {
@@ -126556,9 +126556,9 @@
       "term": "Nov 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11258,
+      "message_id": 20955,
       "chat_id": 7582459199,
-      "seq": 9989,
+      "seq": 17190,
       "identity": "NOURL|Gordon Food Service|Data Engineering Intern|Atlanta, GA|Nov 02#1"
     },
     "94b84c3fee2d": {
@@ -196076,6 +196076,18 @@
       "chat_id": 7582459199,
       "seq": 17185,
       "identity": "https://amazon.jobs/en/jobs/10572959/associate-delivery-consultant-intern-professional-services-a2c-delivery-2027?utm_source=Simplify&ref=Simplify|\ud83d\udd25 Amazon|Associate Delivery Consultant Intern - Professional Services A2C Delivery|London, UK|Summer 2026#1"
+    },
+    "ef42e534b361": {
+      "company": "Philo Labs",
+      "role": "Member of Technical Staff Intern",
+      "location": "San Francisco, CA",
+      "term": "Dec 07",
+      "apply_url": "https://go.vansh.nyc/22x?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20950,
+      "chat_id": 7582459199,
+      "seq": 17186,
+      "identity": "https://go.vansh.nyc/22x?s=y|Philo Labs|Member of Technical Staff Intern|San Francisco, CA|Dec 07#1"
     }
   },
   "applied": {
@@ -196443,10 +196455,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17185,
+  "seq": 17191,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T11:10:20Z",
+    "last_ok_run": "2026-12-16T11:15:33Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -196454,9 +196466,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T09:15:32Z",
-      "duplicate-hash": "2026-12-16T09:15:24Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-16T10:40:21Z"
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T11:15:30Z",
+      "duplicate-hash": "2026-12-16T11:15:23Z",
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-16T11:15:32Z"
     }
   }
 }
