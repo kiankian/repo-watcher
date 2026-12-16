@@ -196124,6 +196124,66 @@
       "chat_id": 7582459199,
       "seq": 17207,
       "identity": "https://go.vansh.nyc/22A?s=y|Mouser|ERP Software Engineer Intern|Mansfield, TX|Dec 15#1"
+    },
+    "9a44c03f1ed5": {
+      "company": "CareSource",
+      "role": "AI Healthcare Operations Intern",
+      "location": "Remote in USA",
+      "term": "Summer 2026",
+      "apply_url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 20992,
+      "chat_id": 7582459199,
+      "seq": 17211,
+      "identity": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126?utm_source=Simplify&ref=Simplify|CareSource|AI Healthcare Operations Intern|Remote in USA|Summer 2026#1"
+    },
+    "eccf9885f39f": {
+      "company": "Synopsys",
+      "role": "AI Engineering Intern",
+      "location": "Mississauga, ON, Canada",
+      "term": "Summer 2026",
+      "apply_url": "https://synopsys.avature.net/careers/JobDetail/20043?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 20993,
+      "chat_id": 7582459199,
+      "seq": 17212,
+      "identity": "https://synopsys.avature.net/careers/JobDetail/20043?utm_source=Simplify&ref=Simplify|Synopsys|AI Engineering Intern|Mississauga, ON, Canada|Summer 2026#1"
+    },
+    "5e46752d0eac": {
+      "company": "Cencora",
+      "role": "IT Software Development Intern",
+      "location": "Conshohocken, PA",
+      "term": "Summer 2026",
+      "apply_url": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 20994,
+      "chat_id": 7582459199,
+      "seq": 17213,
+      "identity": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039?utm_source=Simplify&ref=Simplify|Cencora|IT Software Development Intern|Conshohocken, PA|Summer 2026#1"
+    },
+    "048fae073510": {
+      "company": "TD Bank",
+      "role": "Technology Industry Placement Intern",
+      "location": "Belfast, UK",
+      "term": "Summer 2026",
+      "apply_url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Belfast-United-Kingdom/XMLNAME-2027-Technology-Industry-Placement---Belfast--12-Month-Placement-_R_1528160?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 20995,
+      "chat_id": 7582459199,
+      "seq": 17214,
+      "identity": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Belfast-United-Kingdom/XMLNAME-2027-Technology-Industry-Placement---Belfast--12-Month-Placement-_R_1528160?utm_source=Simplify&ref=Simplify|TD Bank|Technology Industry Placement Intern|Belfast, UK|Summer 2026#1"
+    },
+    "79a08cf137eb": {
+      "company": "T-Mobile",
+      "role": "AI Product Innovation Intern \ud83c\udf93",
+      "location": "Bellevue, WA",
+      "term": "Summer 2026",
+      "apply_url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 20996,
+      "chat_id": 7582459199,
+      "seq": 17215,
+      "identity": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135?utm_source=Simplify&ref=Simplify|T-Mobile|AI Product Innovation Intern \ud83c\udf93|Bellevue, WA|Summer 2026#1"
     }
   },
   "applied": {
@@ -196491,10 +196551,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17210,
+  "seq": 17215,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T16:00:29Z",
+    "last_ok_run": "2026-12-16T16:05:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -196504,7 +196564,7 @@
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T15:40:30Z",
       "duplicate-hash": "2026-12-16T15:40:26Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-16T15:35:19Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-16T16:05:27Z"
     }
   }
 }
