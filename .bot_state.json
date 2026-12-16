@@ -195356,6 +195356,42 @@
       "chat_id": 7582459199,
       "seq": 17077,
       "identity": "https://go.vansh.nyc/221?s=y|Baxter International|Data Science Intern|Round Lake, IL|Dec 07#1"
+    },
+    "5f61e72697e1": {
+      "company": "CoBot",
+      "role": "SWE Intern, Agentic Robotics - Rising Senior Undergraduate",
+      "location": "Santa Clara",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/ashby-cobot-413b33ca-8093-484e-9fc7-a434ed1e2686?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 20811,
+      "chat_id": 7582459199,
+      "seq": 17082,
+      "identity": "https://zapply.jobs/l/d/ashby-cobot-413b33ca-8093-484e-9fc7-a434ed1e2686?s=gh-internships-2027|CoBot|SWE Intern, Agentic Robotics - Rising Senior Undergraduate|Santa Clara|Summer 2027#1"
+    },
+    "6a0b68609b86": {
+      "company": "CoBot",
+      "role": "SWE Intern, Autonomy - Rising Senior",
+      "location": "Santa Clara",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/ashby-cobot-bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 20812,
+      "chat_id": 7582459199,
+      "seq": 17083,
+      "identity": "https://zapply.jobs/l/d/ashby-cobot-bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0?s=gh-internships-2027|CoBot|SWE Intern, Autonomy - Rising Senior|Santa Clara|Summer 2027#1"
+    },
+    "f8bc8f023735": {
+      "company": "CoBot",
+      "role": "SWE Intern, Autonomy",
+      "location": "Santa Clara",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/ashby-cobot-bd9e3402-4d7f-48ad-8ce8-febb81364b56?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 20813,
+      "chat_id": 7582459199,
+      "seq": 17084,
+      "identity": "https://zapply.jobs/l/d/ashby-cobot-bd9e3402-4d7f-48ad-8ce8-febb81364b56?s=gh-internships-2027|CoBot|SWE Intern, Autonomy|Santa Clara|Summer 2027#1"
     }
   },
   "applied": {
@@ -195723,10 +195759,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17081,
+  "seq": 17084,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T00:55:22Z",
+    "last_ok_run": "2026-12-16T01:00:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
