@@ -196700,6 +196700,78 @@
       "chat_id": 7582459199,
       "seq": 17290,
       "identity": "https://zapply.jobs/l/d/ashby-cobot-413b33ca-8093-484e-9fc7-a434ed1e2686?s=gh-internships-2027|CoBot|SWE Intern, Agentic Robotics - Rising Senior|Santa Clara|Summer 2027#1"
+    },
+    "bcab52d9b2ac": {
+      "company": "Collaborative Robotics",
+      "role": "SWE Intern - Autonomy",
+      "location": "Santa Clara, CA",
+      "term": "Other",
+      "apply_url": "https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56",
+      "source": "Speedyapply Summer Repo",
+      "message_id": 21095,
+      "chat_id": 7582459199,
+      "seq": 17291,
+      "identity": "https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56|Collaborative Robotics|SWE Intern - Autonomy|Santa Clara, CA|Other#1"
+    },
+    "2d82771a5249": {
+      "company": "Collaborative Robotics",
+      "role": "SWE Intern - Agentic Robotics - Graduate",
+      "location": "Santa Clara, CA",
+      "term": "Other",
+      "apply_url": "https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5",
+      "source": "Speedyapply Summer Repo",
+      "message_id": 21096,
+      "chat_id": 7582459199,
+      "seq": 17292,
+      "identity": "https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5|Collaborative Robotics|SWE Intern - Agentic Robotics - Graduate|Santa Clara, CA|Other#1"
+    },
+    "fedab032590e": {
+      "company": "Collaborative Robotics",
+      "role": "SWE Intern - Agentic Robotics - Rising Senior Undergraduate",
+      "location": "Santa Clara, CA",
+      "term": "Other",
+      "apply_url": "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686",
+      "source": "Speedyapply Summer Repo",
+      "message_id": 21097,
+      "chat_id": 7582459199,
+      "seq": 17293,
+      "identity": "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686|Collaborative Robotics|SWE Intern - Agentic Robotics - Rising Senior Undergraduate|Santa Clara, CA|Other#1"
+    },
+    "a15a120c5ce8": {
+      "company": "Collaborative Robotics",
+      "role": "SWE Intern - Autonomy - Rising Senior",
+      "location": "Santa Clara, CA",
+      "term": "Other",
+      "apply_url": "https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0",
+      "source": "Speedyapply Summer Repo",
+      "message_id": 21098,
+      "chat_id": 7582459199,
+      "seq": 17294,
+      "identity": "https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0|Collaborative Robotics|SWE Intern - Autonomy - Rising Senior|Santa Clara, CA|Other#1"
+    },
+    "51883e4865b3": {
+      "company": "Nightwing",
+      "role": "Software Developer Intern/Coop",
+      "location": "Huntsville, AL",
+      "term": "Other",
+      "apply_url": "https://nwis.wd12.myworkdayjobs.com/en-US/nw/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348",
+      "source": "Speedyapply Summer Repo",
+      "message_id": 21099,
+      "chat_id": 7582459199,
+      "seq": 17295,
+      "identity": "https://nwis.wd12.myworkdayjobs.com/en-US/nw/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348|Nightwing|Software Developer Intern/Coop|Huntsville, AL|Other#1"
+    },
+    "5ae21aa8037c": {
+      "company": "Reliance Matrix",
+      "role": "Software Engineering Co-Op",
+      "location": "Philadelphia, PA",
+      "term": "Other",
+      "apply_url": "https://rsli.wd503.myworkdayjobs.com/en-US/rsli-confidential/job/Philadelphia-PA/Software-Engineering-Co-Op_R6932",
+      "source": "Speedyapply Summer Repo",
+      "message_id": 21100,
+      "chat_id": 7582459199,
+      "seq": 17296,
+      "identity": "https://rsli.wd503.myworkdayjobs.com/en-US/rsli-confidential/job/Philadelphia-PA/Software-Engineering-Co-Op_R6932|Reliance Matrix|Software Engineering Co-Op|Philadelphia, PA|Other#1"
     }
   },
   "applied": {
@@ -197067,10 +197139,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17290,
+  "seq": 17296,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T20:55:17Z",
+    "last_ok_run": "2026-12-16T21:00:33Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
