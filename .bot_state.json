@@ -127864,9 +127864,9 @@
       "term": "Sep 14",
       "apply_url": "https://go.vansh.nyc/1eK?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11367,
+      "message_id": 21066,
       "chat_id": 7582459199,
-      "seq": 10098,
+      "seq": 17268,
       "identity": "https://go.vansh.nyc/1eK?s=y|Pace|Forward Deployed Engineer Intern|New York, NY|Sep 14#1"
     },
     "3b73ed2bdb91": {
@@ -127888,9 +127888,9 @@
       "term": "Sep 11",
       "apply_url": "https://go.vansh.nyc/1eH?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11369,
+      "message_id": 21068,
       "chat_id": 7582459199,
-      "seq": 10100,
+      "seq": 17269,
       "identity": "https://go.vansh.nyc/1eH?s=y|Xcimer Energy|Computational and Software Engineering Intern \ud83c\uddfa\ud83c\uddf8|Denver, CO|Sep 11#1"
     },
     "68c1980676d3": {
@@ -196460,6 +196460,78 @@
       "chat_id": 7582459199,
       "seq": 17261,
       "identity": "https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348?utm_source=Simplify&ref=Simplify|Nightwing Intelligence Solutions|Software Developer Intern/Co-op|Huntsville, AL|Summer 2026#1"
+    },
+    "95c07bac9818": {
+      "company": "The Wonderful Company",
+      "role": "CSR Intern, Health and Wellness Data and Analytics",
+      "location": "Los Angeles, CA",
+      "term": "Dec 16",
+      "apply_url": "https://go.vansh.nyc/22O?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21060,
+      "chat_id": 7582459199,
+      "seq": 17262,
+      "identity": "https://go.vansh.nyc/22O?s=y|The Wonderful Company|CSR Intern, Health and Wellness Data and Analytics|Los Angeles, CA|Dec 16#1"
+    },
+    "2cb4080e6f32": {
+      "company": "Barracuda Networks",
+      "role": "Data Engineer Intern",
+      "location": "Campbell, CA",
+      "term": "Dec 16",
+      "apply_url": "https://go.vansh.nyc/22P?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21061,
+      "chat_id": 7582459199,
+      "seq": 17263,
+      "identity": "https://go.vansh.nyc/22P?s=y|Barracuda Networks|Data Engineer Intern|Campbell, CA|Dec 16#1"
+    },
+    "9ace5147460b": {
+      "company": "Amtrak",
+      "role": "System Engineer Intern",
+      "location": "Wilmington, DE",
+      "term": "Dec 16",
+      "apply_url": "https://go.vansh.nyc/22M?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21062,
+      "chat_id": 7582459199,
+      "seq": 17264,
+      "identity": "https://go.vansh.nyc/22M?s=y|Amtrak|System Engineer Intern|Wilmington, DE|Dec 16#1"
+    },
+    "d546d3d3e6a3": {
+      "company": "The Church of Jesus Christ of Latter-day Saints",
+      "role": "Data Scientist Intern",
+      "location": "Salt Lake City, UT",
+      "term": "Dec 15",
+      "apply_url": "https://go.vansh.nyc/22N?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21063,
+      "chat_id": 7582459199,
+      "seq": 17265,
+      "identity": "https://go.vansh.nyc/22N?s=y|The Church of Jesus Christ of Latter-day Saints|Data Scientist Intern|Salt Lake City, UT|Dec 15#1"
+    },
+    "7116c775edb6": {
+      "company": "Superhuman",
+      "role": "Machine Learning Research Intern",
+      "location": "Toronto, Canada New York, NY",
+      "term": "Dec 15",
+      "apply_url": "https://go.vansh.nyc/22L?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21064,
+      "chat_id": 7582459199,
+      "seq": 17266,
+      "identity": "https://go.vansh.nyc/22L?s=y|Superhuman|Machine Learning Research Intern|Toronto, Canada New York, NY|Dec 15#1"
+    },
+    "eb27bb98b4d5": {
+      "company": "Plains",
+      "role": "Cybersecurity and Risk Intern",
+      "location": "Houston, TX",
+      "term": "Dec 15",
+      "apply_url": "https://go.vansh.nyc/22K?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21065,
+      "chat_id": 7582459199,
+      "seq": 17267,
+      "identity": "https://go.vansh.nyc/22K?s=y|Plains|Cybersecurity and Risk Intern|Houston, TX|Dec 15#1"
     }
   },
   "applied": {
@@ -196827,10 +196899,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17261,
+  "seq": 17269,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T19:40:21Z",
+    "last_ok_run": "2026-12-16T19:45:34Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -196839,7 +196911,7 @@
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T19:15:44Z",
-      "duplicate-hash": "2026-12-16T19:10:20Z",
+      "duplicate-hash": "2026-12-16T19:45:31Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-16T19:15:46Z"
     }
   }
