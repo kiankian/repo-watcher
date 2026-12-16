@@ -127444,9 +127444,9 @@
       "term": "Sep 10",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11332,
+      "message_id": 21015,
       "chat_id": 7582459199,
-      "seq": 10063,
+      "seq": 17230,
       "identity": "NOURL|The MJ Companies|Enterprise Data Intern|Carmel, IN|Sep 10#1"
     },
     "06965bad5e1f": {
@@ -127456,9 +127456,9 @@
       "term": "Nov 03",
       "apply_url": "https://go.vansh.nyc/1ed?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11333,
+      "message_id": 21013,
       "chat_id": 7582459199,
-      "seq": 10064,
+      "seq": 17228,
       "identity": "https://go.vansh.nyc/1ed?s=y|Hewlett Packard Enterprise|Hardware Engineering Intern|Westford, MA|Nov 03#1"
     },
     "5e5c15908071": {
@@ -127468,9 +127468,9 @@
       "term": "Nov 03",
       "apply_url": "https://go.vansh.nyc/1ei?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11334,
+      "message_id": 21014,
       "chat_id": 7582459199,
-      "seq": 10065,
+      "seq": 17229,
       "identity": "https://go.vansh.nyc/1ei?s=y|EMC Insurance|Cybersecurity Intern|United States|Nov 03#1"
     },
     "8bbfc16b6003": {
@@ -196244,6 +196244,42 @@
       "chat_id": 7582459199,
       "seq": 17221,
       "identity": "https://go.vansh.nyc/22C?s=y|Lockheed Martin|Data Engineer Intern|Colorado Springs, CO|Dec 15#1"
+    },
+    "ff3b170d2c6c": {
+      "company": "TikTok",
+      "role": "Software Engineer Intern, Video-on-Demand Algorithm",
+      "location": "San Jose, CA",
+      "term": "Dec 16",
+      "apply_url": "https://go.vansh.nyc/22F?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21010,
+      "chat_id": 7582459199,
+      "seq": 17225,
+      "identity": "https://go.vansh.nyc/22F?s=y|TikTok|Software Engineer Intern, Video-on-Demand Algorithm|San Jose, CA|Dec 16#1"
+    },
+    "0d8bb789d4a7": {
+      "company": "Arthrex",
+      "role": "3D Application Developer Intern",
+      "location": "Naples, FL",
+      "term": "Dec 16",
+      "apply_url": "https://go.vansh.nyc/22D?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21011,
+      "chat_id": 7582459199,
+      "seq": 17226,
+      "identity": "https://go.vansh.nyc/22D?s=y|Arthrex|3D Application Developer Intern|Naples, FL|Dec 16#1"
+    },
+    "4be781655127": {
+      "company": "B. Braun Group",
+      "role": "Software Engineering Intern, Active Devices Pump",
+      "location": "Allentown, PA",
+      "term": "Dec 15",
+      "apply_url": "https://go.vansh.nyc/22E?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21012,
+      "chat_id": 7582459199,
+      "seq": 17227,
+      "identity": "https://go.vansh.nyc/22E?s=y|B. Braun Group|Software Engineering Intern, Active Devices Pump|Allentown, PA|Dec 15#1"
     }
   },
   "applied": {
@@ -196611,10 +196647,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17224,
+  "seq": 17230,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T16:40:22Z",
+    "last_ok_run": "2026-12-16T16:45:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -196622,8 +196658,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T16:15:27Z",
-      "duplicate-hash": "2026-12-16T16:15:26Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T16:45:27Z",
+      "duplicate-hash": "2026-12-16T16:45:26Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-16T16:40:21Z"
     }
   }
