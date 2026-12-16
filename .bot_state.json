@@ -195536,6 +195536,54 @@
       "chat_id": 7582459199,
       "seq": 17120,
       "identity": "https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56/application?embed=true&utm_source=Simplify&ref=Simplify|Collaborative Robotics|Software Engineer Intern - Autonomy|Santa Clara, CA|Summer 2026#1"
+    },
+    "80f56cd6f6b5": {
+      "company": "NVIDIA",
+      "role": "Industrial Automation and Simulation Intern, Omniverse Product Management",
+      "location": "Canada Santa Clara, CA United States",
+      "term": "Dec 14",
+      "apply_url": "https://go.vansh.nyc/22b?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20862,
+      "chat_id": 7582459199,
+      "seq": 17121,
+      "identity": "https://go.vansh.nyc/22b?s=y|NVIDIA|Industrial Automation and Simulation Intern, Omniverse Product Management|Canada Santa Clara, CA United States|Dec 14#1"
+    },
+    "d6f8ae114091": {
+      "company": "Mouser",
+      "role": "Software Development Engineer Intern",
+      "location": "Mansfield, TX",
+      "term": "Dec 14",
+      "apply_url": "https://go.vansh.nyc/22c?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20863,
+      "chat_id": 7582459199,
+      "seq": 17122,
+      "identity": "https://go.vansh.nyc/22c?s=y|Mouser|Software Development Engineer Intern|Mansfield, TX|Dec 14#1"
+    },
+    "b2d1030e310d": {
+      "company": "Mouser",
+      "role": "Systems Engineer Intern",
+      "location": "Mansfield, TX",
+      "term": "Dec 14",
+      "apply_url": "https://go.vansh.nyc/22d?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20864,
+      "chat_id": 7582459199,
+      "seq": 17123,
+      "identity": "https://go.vansh.nyc/22d?s=y|Mouser|Systems Engineer Intern|Mansfield, TX|Dec 14#1"
+    },
+    "201039aad438": {
+      "company": "Mouser",
+      "role": "Artificial Intelligence Development Intern",
+      "location": "Mansfield, TX",
+      "term": "Dec 14",
+      "apply_url": "https://go.vansh.nyc/22e?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20865,
+      "chat_id": 7582459199,
+      "seq": 17124,
+      "identity": "https://go.vansh.nyc/22e?s=y|Mouser|Artificial Intelligence Development Intern|Mansfield, TX|Dec 14#1"
     }
   },
   "applied": {
@@ -195903,10 +195951,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17120,
+  "seq": 17124,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T03:10:20Z",
+    "last_ok_run": "2026-12-16T03:15:25Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -195914,7 +195962,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T01:55:35Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T03:15:23Z",
       "duplicate-hash": "2026-12-16T01:55:21Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-16T03:00:32Z"
     }
