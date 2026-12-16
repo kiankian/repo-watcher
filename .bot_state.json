@@ -127900,9 +127900,9 @@
       "term": "Sep 10",
       "apply_url": "https://go.vansh.nyc/1eF?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11370,
+      "message_id": 21078,
       "chat_id": 7582459199,
-      "seq": 10101,
+      "seq": 17278,
       "identity": "https://go.vansh.nyc/1eF?s=y|Bedrock Robotics|Behavior Machine Learning Engineer Intern, World Models|San Francisco, CA|Sep 10#1"
     },
     "09a9817f6cde": {
@@ -127948,9 +127948,9 @@
       "term": "Sep 07",
       "apply_url": "https://go.vansh.nyc/1eC?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11374,
+      "message_id": 21079,
       "chat_id": 7582459199,
-      "seq": 10105,
+      "seq": 17279,
       "identity": "https://go.vansh.nyc/1eC?s=y|Hoffman Construction|Data Analyst Intern|Amarillo, TX|Sep 07#1"
     },
     "45c40fe42f68": {
@@ -127984,9 +127984,9 @@
       "term": "Sep 02",
       "apply_url": "https://go.vansh.nyc/1eB?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11377,
+      "message_id": 21081,
       "chat_id": 7582459199,
-      "seq": 10108,
+      "seq": 17280,
       "identity": "https://go.vansh.nyc/1eB?s=y|Dynamic Catholic|Software Developer Intern, Commerce Cloud|Erlanger, KY|Sep 02#1"
     },
     "c2be1df4b302": {
@@ -196592,6 +196592,78 @@
       "chat_id": 7582459199,
       "seq": 17274,
       "identity": "https://zapply.jobs/l/d/workday-jabil-jabil-careers-J2471651?s=gh-internships-2027|Jabil|Automation Engineer (MDC) Intern|Clinton, MA|Summer 2027#1"
+    },
+    "1c408ab0874b": {
+      "company": "Renesas Electronics",
+      "role": "Design Verification Intern",
+      "location": "Duluth, GA",
+      "term": "Dec 16",
+      "apply_url": "https://go.vansh.nyc/22T?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21075,
+      "chat_id": 7582459199,
+      "seq": 17275,
+      "identity": "https://go.vansh.nyc/22T?s=y|Renesas Electronics|Design Verification Intern|Duluth, GA|Dec 16#1"
+    },
+    "70a6e6a7d126": {
+      "company": "Port Authority NY NJ",
+      "role": "Data Analytics and Digital Products Intern",
+      "location": "New York, NY",
+      "term": "Dec 16",
+      "apply_url": "https://go.vansh.nyc/22U?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21076,
+      "chat_id": 7582459199,
+      "seq": 17276,
+      "identity": "https://go.vansh.nyc/22U?s=y|Port Authority NY NJ|Data Analytics and Digital Products Intern|New York, NY|Dec 16#1"
+    },
+    "3a86710c7a04": {
+      "company": "UTA",
+      "role": "Data Reporting and Analytics Intern",
+      "location": "Salt Lake City, UT",
+      "term": "Dec 15",
+      "apply_url": "https://go.vansh.nyc/22S?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21077,
+      "chat_id": 7582459199,
+      "seq": 17277,
+      "identity": "https://go.vansh.nyc/22S?s=y|UTA|Data Reporting and Analytics Intern|Salt Lake City, UT|Dec 15#1"
+    },
+    "336ab3d24b2b": {
+      "company": "Businessolver",
+      "role": "Software Engineer Intern",
+      "location": "Remote United States",
+      "term": "Dec 15",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21082,
+      "chat_id": 7582459199,
+      "seq": 17281,
+      "identity": "NOURL|Businessolver|Software Engineer Intern|Remote United States|Dec 15#1"
+    },
+    "6d12e746bcb2": {
+      "company": "Systems Planning and Analysis",
+      "role": "Data Engineering Intern",
+      "location": "Alexandria, VA",
+      "term": "Nov 11",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21083,
+      "chat_id": 7582459199,
+      "seq": 17282,
+      "identity": "NOURL|Systems Planning and Analysis|Data Engineering Intern|Alexandria, VA|Nov 11#1"
+    },
+    "449437f806b9": {
+      "company": "Systems Planning and Analysis",
+      "role": "Data Engineer Intern",
+      "location": "Alexandria, VA",
+      "term": "Oct 28",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21084,
+      "chat_id": 7582459199,
+      "seq": 17283,
+      "identity": "NOURL|Systems Planning and Analysis|Data Engineer Intern|Alexandria, VA|Oct 28#1"
     }
   },
   "applied": {
@@ -196959,10 +197031,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17274,
+  "seq": 17283,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T20:10:27Z",
+    "last_ok_run": "2026-12-16T20:15:40Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -196970,8 +197042,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T19:15:44Z",
-      "duplicate-hash": "2026-12-16T19:45:31Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T20:15:38Z",
+      "duplicate-hash": "2026-12-16T20:15:31Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-16T19:50:18Z"
     }
   }
