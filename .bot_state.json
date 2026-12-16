@@ -128008,9 +128008,9 @@
       "term": "Aug 27",
       "apply_url": "https://go.vansh.nyc/1ex?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11379,
+      "message_id": 21090,
       "chat_id": 7582459199,
-      "seq": 10110,
+      "seq": 17287,
       "identity": "https://go.vansh.nyc/1ex?s=y|Charta Health|Software Engineer Intern, FDE / Platform|San Francisco, CA New York, NY|Aug 27#1"
     },
     "0066e04b3f47": {
@@ -128032,9 +128032,9 @@
       "term": "Mar 26",
       "apply_url": "https://go.vansh.nyc/1ev?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11381,
+      "message_id": 21091,
       "chat_id": 7582459199,
-      "seq": 10112,
+      "seq": 17288,
       "identity": "https://go.vansh.nyc/1ev?s=y|Odys Aviation|Robotics & Embedded Systems Intern|Long Beach, CA|Mar 26#1"
     },
     "27719346b29c": {
@@ -128044,9 +128044,9 @@
       "term": "Nov 03",
       "apply_url": "https://go.vansh.nyc/1fm?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11382,
+      "message_id": 21088,
       "chat_id": 7582459199,
-      "seq": 10113,
+      "seq": 17285,
       "identity": "https://go.vansh.nyc/1fm?s=y|TruStage|IT Intern, Innovation & AI Technology|Madison, WI|Nov 03#1"
     },
     "fdcd046cb8ef": {
@@ -128056,9 +128056,9 @@
       "term": "Nov 03",
       "apply_url": "https://go.vansh.nyc/1fd?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11383,
+      "message_id": 21089,
       "chat_id": 7582459199,
-      "seq": 10114,
+      "seq": 17286,
       "identity": "https://go.vansh.nyc/1fd?s=y|Ketjen|Data Science Intern|Houston, TX|Nov 03#1"
     },
     "533844937031": {
@@ -196664,6 +196664,42 @@
       "chat_id": 7582459199,
       "seq": 17283,
       "identity": "NOURL|Systems Planning and Analysis|Data Engineer Intern|Alexandria, VA|Oct 28#1"
+    },
+    "9a04730b3efc": {
+      "company": "Amazon",
+      "role": "NLP Engineer Intern, Artificial General Intelligence",
+      "location": "Boston, MA",
+      "term": "Dec 15",
+      "apply_url": "https://go.vansh.nyc/22V?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21087,
+      "chat_id": 7582459199,
+      "seq": 17284,
+      "identity": "https://go.vansh.nyc/22V?s=y|Amazon|NLP Engineer Intern, Artificial General Intelligence|Boston, MA|Dec 15#1"
+    },
+    "974a7eddd037": {
+      "company": "General Dynamics Mission Systems",
+      "role": "Cyber Engineering Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "Middletown, RI",
+      "term": "Oct 13",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21092,
+      "chat_id": 7582459199,
+      "seq": 17289,
+      "identity": "NOURL|General Dynamics Mission Systems|Cyber Engineering Intern \ud83c\uddfa\ud83c\uddf8|Middletown, RI|Oct 13#1"
+    },
+    "a361eab2dc31": {
+      "company": "CoBot",
+      "role": "SWE Intern, Agentic Robotics - Rising Senior",
+      "location": "Santa Clara",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/ashby-cobot-413b33ca-8093-484e-9fc7-a434ed1e2686?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 21093,
+      "chat_id": 7582459199,
+      "seq": 17290,
+      "identity": "https://zapply.jobs/l/d/ashby-cobot-413b33ca-8093-484e-9fc7-a434ed1e2686?s=gh-internships-2027|CoBot|SWE Intern, Agentic Robotics - Rising Senior|Santa Clara|Summer 2027#1"
     }
   },
   "applied": {
@@ -197031,10 +197067,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17283,
+  "seq": 17290,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T20:40:19Z",
+    "last_ok_run": "2026-12-16T20:45:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
