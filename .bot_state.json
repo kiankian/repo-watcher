@@ -126280,9 +126280,9 @@
       "term": "Nov 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11235,
+      "message_id": 20934,
       "chat_id": 7582459199,
-      "seq": 9966,
+      "seq": 17176,
       "identity": "NOURL|AllianceBernstein|Software Development Intern \ud83c\uddfa\ud83c\uddf8|Nashville, TN|Nov 02#1"
     },
     "4341e4ba7d72": {
@@ -126292,9 +126292,9 @@
       "term": "Oct 20",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11236,
+      "message_id": 20935,
       "chat_id": 7582459199,
-      "seq": 9967,
+      "seq": 17177,
       "identity": "NOURL|SOTI|Software Developer Intern|Mississauga, ON|Oct 20#1"
     },
     "0fa4b24de2ce": {
@@ -126328,9 +126328,9 @@
       "term": "Oct 16",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11239,
+      "message_id": 20936,
       "chat_id": 7582459199,
-      "seq": 9970,
+      "seq": 17178,
       "identity": "NOURL|Leidos|Cloud Engineering Intern \ud83c\uddfa\ud83c\uddf8|Remote in USA|Oct 16#1"
     },
     "e7bdd5728822": {
@@ -196004,6 +196004,54 @@
       "chat_id": 7582459199,
       "seq": 17171,
       "identity": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR103012?s=gh-internships-2027|Crane Co.|Test Engineering Intern (Electrical Test)|Burbank, California|Summer 2027#1"
+    },
+    "6cdb8109a8f0": {
+      "company": "Foot Locker",
+      "role": "iOS Mobile Engineering Intern, Technology",
+      "location": "New York, NY",
+      "term": "Dec 15",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20930,
+      "chat_id": 7582459199,
+      "seq": 17172,
+      "identity": "NOURL|Foot Locker|iOS Mobile Engineering Intern, Technology|New York, NY|Dec 15#1"
+    },
+    "9ad326402336": {
+      "company": "Foot Locker",
+      "role": "GenAI & Automation Intern, Technology",
+      "location": "New York, NY",
+      "term": "Dec 15",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20931,
+      "chat_id": 7582459199,
+      "seq": 17173,
+      "identity": "NOURL|Foot Locker|GenAI & Automation Intern, Technology|New York, NY|Dec 15#1"
+    },
+    "a1fc7e7efd5b": {
+      "company": "DocuSign",
+      "role": "Product Manager Intern, Innovation \ud83d\udec2",
+      "location": "San Francisco, CA",
+      "term": "Dec 11",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20932,
+      "chat_id": 7582459199,
+      "seq": 17174,
+      "identity": "NOURL|DocuSign|Product Manager Intern, Innovation \ud83d\udec2|San Francisco, CA|Dec 11#1"
+    },
+    "341b9722e85f": {
+      "company": "PPL",
+      "role": "Information Technology Intern",
+      "location": "Allentown, PA",
+      "term": "Nov 06",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20933,
+      "chat_id": 7582459199,
+      "seq": 17175,
+      "identity": "NOURL|PPL|Information Technology Intern|Allentown, PA|Nov 06#1"
     }
   },
   "applied": {
@@ -196371,10 +196419,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17171,
+  "seq": 17178,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T08:30:32Z",
+    "last_ok_run": "2026-12-16T08:35:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
