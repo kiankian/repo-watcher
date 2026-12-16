@@ -126796,9 +126796,9 @@
       "term": "Nov 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11278,
+      "message_id": 20990,
       "chat_id": 7582459199,
-      "seq": 10009,
+      "seq": 17209,
       "identity": "NOURL|KLA|Digital Twin Eng Apps Intern|Ann Arbor, MI|Nov 02#1"
     },
     "f0dbb6464b83": {
@@ -126808,9 +126808,9 @@
       "term": "Oct 28",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11279,
+      "message_id": 20991,
       "chat_id": 7582459199,
-      "seq": 10010,
+      "seq": 17210,
       "identity": "NOURL|Ace Hardware Corporation|IT Associate Software Engineer Intern|Oak Brook, IL|Oct 28#1"
     },
     "5ec0eb8533e3": {
@@ -127264,9 +127264,9 @@
       "term": "Nov 03",
       "apply_url": "https://go.vansh.nyc/1e0?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11317,
+      "message_id": 20989,
       "chat_id": 7582459199,
-      "seq": 10048,
+      "seq": 17208,
       "identity": "https://go.vansh.nyc/1e0?s=y|Hewlett Packard (HP)|Software Engineering Intern, AIML Platform|San Francisco, CA|Nov 03#1"
     },
     "dcf88f6646f4": {
@@ -196112,6 +196112,18 @@
       "chat_id": 7582459199,
       "seq": 17198,
       "identity": "NOURL|SAIC|SOC AI Cybersecurity Intern|United States|Dec 10#1"
+    },
+    "895d94afb693": {
+      "company": "Mouser",
+      "role": "ERP Software Engineer Intern",
+      "location": "Mansfield, TX",
+      "term": "Dec 15",
+      "apply_url": "https://go.vansh.nyc/22A?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20988,
+      "chat_id": 7582459199,
+      "seq": 17207,
+      "identity": "https://go.vansh.nyc/22A?s=y|Mouser|ERP Software Engineer Intern|Mansfield, TX|Dec 15#1"
     }
   },
   "applied": {
@@ -196479,10 +196491,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17206,
+  "seq": 17210,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T15:40:32Z",
+    "last_ok_run": "2026-12-16T15:45:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
