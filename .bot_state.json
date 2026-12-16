@@ -127816,9 +127816,9 @@
       "term": "Oct 02",
       "apply_url": "https://go.vansh.nyc/1eQ?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11363,
+      "message_id": 21049,
       "chat_id": 7582459199,
-      "seq": 10094,
+      "seq": 17254,
       "identity": "https://go.vansh.nyc/1eQ?s=y|Bedrock Robotics|Behavior ML Engineer Intern, Learned Manipulation Policies|San Francisco, CA|Oct 02#1"
     },
     "fd01fa7317b3": {
@@ -127828,9 +127828,9 @@
       "term": "Sep 28",
       "apply_url": "https://go.vansh.nyc/1eO?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11364,
+      "message_id": 21051,
       "chat_id": 7582459199,
-      "seq": 10095,
+      "seq": 17255,
       "identity": "https://go.vansh.nyc/1eO?s=y|Bedrock Robotics|Simulation Engineer Intern, Neural Rendering|San Francisco, CA|Sep 28#1"
     },
     "a0ca99a6326e": {
@@ -196779,10 +196779,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17253,
+  "seq": 17255,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T19:05:17Z",
+    "last_ok_run": "2026-12-16T19:10:24Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -196791,7 +196791,7 @@
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T18:45:29Z",
-      "duplicate-hash": "2026-12-16T17:15:26Z",
+      "duplicate-hash": "2026-12-16T19:10:20Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-16T18:45:31Z"
     }
   }
