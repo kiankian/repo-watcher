@@ -195488,6 +195488,54 @@
       "chat_id": 7582459199,
       "seq": 17113,
       "identity": "https://go.vansh.nyc/22a?s=y|Lucid Motors|IT Applications Engineering Intern|Newark, CA|Dec 15#1"
+    },
+    "1c1b571581c0": {
+      "company": "Intuitive Surgical",
+      "role": "Manufacturing Software Engineer Intern",
+      "location": "Sunnyvale, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000167342199?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 20853,
+      "chat_id": 7582459199,
+      "seq": 17117,
+      "identity": "https://jobs.smartrecruiters.com/Intuitive/744000167342199?utm_source=Simplify&ref=Simplify|Intuitive Surgical|Manufacturing Software Engineer Intern|Sunnyvale, CA|Summer 2026#1"
+    },
+    "8f3b04a116fc": {
+      "company": "Collaborative Robotics",
+      "role": "Software Engineer Intern - Rising Senior Undergraduate - Agentic Robotics",
+      "location": "Santa Clara, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application?embed=true&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 20854,
+      "chat_id": 7582459199,
+      "seq": 17118,
+      "identity": "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application?embed=true&utm_source=Simplify&ref=Simplify|Collaborative Robotics|Software Engineer Intern - Rising Senior Undergraduate - Agentic Robotics|Santa Clara, CA|Summer 2026#1"
+    },
+    "094c34275ac6": {
+      "company": "Collaborative Robotics",
+      "role": "Software Engineer Intern - Agentic Robotics \ud83c\udf93",
+      "location": "Santa Clara, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5/application?embed=true&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 20855,
+      "chat_id": 7582459199,
+      "seq": 17119,
+      "identity": "https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5/application?embed=true&utm_source=Simplify&ref=Simplify|Collaborative Robotics|Software Engineer Intern - Agentic Robotics \ud83c\udf93|Santa Clara, CA|Summer 2026#1"
+    },
+    "d62bf807e670": {
+      "company": "Collaborative Robotics",
+      "role": "Software Engineer Intern - Autonomy",
+      "location": "Santa Clara, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56/application?embed=true&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 20856,
+      "chat_id": 7582459199,
+      "seq": 17120,
+      "identity": "https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56/application?embed=true&utm_source=Simplify&ref=Simplify|Collaborative Robotics|Software Engineer Intern - Autonomy|Santa Clara, CA|Summer 2026#1"
     }
   },
   "applied": {
@@ -195855,10 +195903,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17116,
+  "seq": 17120,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T02:25:19Z",
+    "last_ok_run": "2026-12-16T02:35:33Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
