@@ -128188,9 +128188,9 @@
       "term": "Nov 03",
       "apply_url": "https://go.vansh.nyc/1fr?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11394,
+      "message_id": 21103,
       "chat_id": 7582459199,
-      "seq": 10125,
+      "seq": 17299,
       "identity": "https://go.vansh.nyc/1fr?s=y|Simon Property Group|Project Delivery Intern|Indianapolis, IN|Nov 03#1"
     },
     "e00fe27d21c0": {
@@ -196772,6 +196772,42 @@
       "chat_id": 7582459199,
       "seq": 17296,
       "identity": "https://rsli.wd503.myworkdayjobs.com/en-US/rsli-confidential/job/Philadelphia-PA/Software-Engineering-Co-Op_R6932|Reliance Matrix|Software Engineering Co-Op|Philadelphia, PA|Other#1"
+    },
+    "78dba9184049": {
+      "company": "TerraPower",
+      "role": "AI Developer Intern",
+      "location": "Bellevue, WA",
+      "term": "Dec 16",
+      "apply_url": "https://go.vansh.nyc/22Y?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21101,
+      "chat_id": 7582459199,
+      "seq": 17297,
+      "identity": "https://go.vansh.nyc/22Y?s=y|TerraPower|AI Developer Intern|Bellevue, WA|Dec 16#1"
+    },
+    "ad27ed9df4df": {
+      "company": "T-Mobile",
+      "role": "AI Engineering Intern",
+      "location": "Overland Park, KS",
+      "term": "Dec 15",
+      "apply_url": "https://go.vansh.nyc/22X?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21102,
+      "chat_id": 7582459199,
+      "seq": 17298,
+      "identity": "https://go.vansh.nyc/22X?s=y|T-Mobile|AI Engineering Intern|Overland Park, KS|Dec 15#1"
+    },
+    "972db85c1858": {
+      "company": "Garmin",
+      "role": "Cyber Security Engineer Intern",
+      "location": "Olathe, KS",
+      "term": "Oct 18",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21105,
+      "chat_id": 7582459199,
+      "seq": 17300,
+      "identity": "NOURL|Garmin|Cyber Security Engineer Intern|Olathe, KS|Oct 18#1"
     }
   },
   "applied": {
@@ -197139,10 +197175,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17296,
+  "seq": 17300,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T21:10:21Z",
+    "last_ok_run": "2026-12-16T21:15:33Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -197150,8 +197186,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T20:15:38Z",
-      "duplicate-hash": "2026-12-16T20:15:31Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T21:15:31Z",
+      "duplicate-hash": "2026-12-16T21:15:29Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-16T20:50:23Z"
     }
   }
