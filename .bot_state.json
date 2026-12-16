@@ -196340,6 +196340,18 @@
       "chat_id": 7582459199,
       "seq": 17247,
       "identity": "https://zapply.jobs/l/d/greenhouse-olsson-5512567008?s=gh-internships-2027|Olsson|Quality Assurance/Commissioning Student Internship|Pampa, TX|Summer 2027#1"
+    },
+    "f6a1b0b45b61": {
+      "company": "Riverside Research",
+      "role": "Cyber Scientist Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "Beavercreek, OH",
+      "term": "Dec 15",
+      "apply_url": "https://go.vansh.nyc/22I?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21039,
+      "chat_id": 7582459199,
+      "seq": 17248,
+      "identity": "https://go.vansh.nyc/22I?s=y|Riverside Research|Cyber Scientist Intern \ud83c\uddfa\ud83c\uddf8|Beavercreek, OH|Dec 15#1"
     }
   },
   "applied": {
@@ -196707,10 +196719,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17247,
+  "seq": 17248,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T18:10:21Z",
+    "last_ok_run": "2026-12-16T18:15:25Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -196718,9 +196730,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T17:15:32Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T18:15:22Z",
       "duplicate-hash": "2026-12-16T17:15:26Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-16T17:45:24Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-16T18:15:24Z"
     }
   }
 }
