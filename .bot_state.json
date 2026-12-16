@@ -127492,9 +127492,9 @@
       "term": "Oct 20",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11336,
+      "message_id": 21022,
       "chat_id": 7582459199,
-      "seq": 10067,
+      "seq": 17235,
       "identity": "NOURL|Insomniac Games|Engine and Tools Programming Intern|Burbank, CA|Oct 20#1"
     },
     "356adeff6759": {
@@ -127504,9 +127504,9 @@
       "term": "Sep 22",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11337,
+      "message_id": 21023,
       "chat_id": 7582459199,
-      "seq": 10068,
+      "seq": 17236,
       "identity": "NOURL|Oceaneering|ROV Software Intern \ud83c\uddfa\ud83c\uddf8|Austin, TX|Sep 22#1"
     },
     "e784cd899c30": {
@@ -127516,9 +127516,9 @@
       "term": "Nov 03",
       "apply_url": "https://go.vansh.nyc/1eo?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11338,
+      "message_id": 21018,
       "chat_id": 7582459199,
-      "seq": 10069,
+      "seq": 17231,
       "identity": "https://go.vansh.nyc/1eo?s=y|ENFOS|Software Engineer Intern|Chicago, IL|Nov 03#1"
     },
     "67a9966b6327": {
@@ -127528,9 +127528,9 @@
       "term": "Nov 03",
       "apply_url": "https://go.vansh.nyc/1ep?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11339,
+      "message_id": 21019,
       "chat_id": 7582459199,
-      "seq": 10070,
+      "seq": 17232,
       "identity": "https://go.vansh.nyc/1ep?s=y|Direct Supply|AI Engineer Intern|Milwaukee, WI|Nov 03#1"
     },
     "0d2fe199fdc7": {
@@ -127540,9 +127540,9 @@
       "term": "Nov 03",
       "apply_url": "https://go.vansh.nyc/1eq?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11340,
+      "message_id": 21020,
       "chat_id": 7582459199,
-      "seq": 10071,
+      "seq": 17233,
       "identity": "https://go.vansh.nyc/1eq?s=y|Direct Supply|Software Engineer Intern|Milwaukee, WI Durham, NC|Nov 03#1"
     },
     "69d471cdbdb1": {
@@ -127552,9 +127552,9 @@
       "term": "Sep 02",
       "apply_url": "https://go.vansh.nyc/1em?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11341,
+      "message_id": 21021,
       "chat_id": 7582459199,
-      "seq": 10072,
+      "seq": 17234,
       "identity": "https://go.vansh.nyc/1em?s=y|Hadrian|Robotics Engineer Intern \ud83c\uddfa\ud83c\uddf8|Los Angeles, CA|Sep 02#1"
     },
     "84df2a29f726": {
@@ -196647,10 +196647,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17230,
+  "seq": 17236,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T17:05:22Z",
+    "last_ok_run": "2026-12-16T17:10:33Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -196660,7 +196660,7 @@
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T16:45:27Z",
       "duplicate-hash": "2026-12-16T16:45:26Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-16T16:40:21Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-16T17:10:32Z"
     }
   }
 }
