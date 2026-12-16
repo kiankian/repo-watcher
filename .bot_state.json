@@ -126148,9 +126148,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/1do?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11224,
+      "message_id": 20926,
       "chat_id": 7582459199,
-      "seq": 9955,
+      "seq": 17170,
       "identity": "https://go.vansh.nyc/1do?s=y|Ingredion|Global Supply Chain Data Science Intern|Westchester, IL|Nov 02#1"
     },
     "534bfe5c7421": {
@@ -126196,9 +126196,9 @@
       "term": "Nov 03",
       "apply_url": "https://go.vansh.nyc/1dt?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11228,
+      "message_id": 20923,
       "chat_id": 7582459199,
-      "seq": 9959,
+      "seq": 17167,
       "identity": "https://go.vansh.nyc/1dt?s=y|Keysight Technologies|DevSecOps Intern|Colorado Springs, CO|Nov 03#1"
     },
     "5fc45eb0b45d": {
@@ -126220,9 +126220,9 @@
       "term": "Nov 03",
       "apply_url": "https://go.vansh.nyc/1dB?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11230,
+      "message_id": 20921,
       "chat_id": 7582459199,
-      "seq": 9961,
+      "seq": 17166,
       "identity": "https://go.vansh.nyc/1dB?s=y|The Mosaic Company|Artificial Intelligence Co-op|Tampa, FL|Nov 03#1"
     },
     "30e3656dbcd5": {
@@ -126244,9 +126244,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/1dy?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11232,
+      "message_id": 20924,
       "chat_id": 7582459199,
-      "seq": 9963,
+      "seq": 17168,
       "identity": "https://go.vansh.nyc/1dy?s=y|Marvell|Security Verification/Validation Engineer Intern|Chandler, AZ|Nov 02#1"
     },
     "c9cf66a40f31": {
@@ -126256,9 +126256,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/1dx?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11233,
+      "message_id": 20925,
       "chat_id": 7582459199,
-      "seq": 9964,
+      "seq": 17169,
       "identity": "https://go.vansh.nyc/1dx?s=y|Maricopa Association of Governments|Socioeconomic Data Intern|Phoenix, AZ|Nov 02#1"
     },
     "c537cac13ba0": {
@@ -195968,6 +195968,30 @@
       "chat_id": 7582459199,
       "seq": 17163,
       "identity": "https://zapply.jobs/l/d/eightfold-lockheedmartin-996477783263?s=gh-internships-2027|Lockheed Martin|Software Engineer Intern - Summer 2027|Huntsville, AL|Summer 2027#1"
+    },
+    "7d4de08dfc9c": {
+      "company": "Corcept Therapeutics",
+      "role": "Biostatistics Intern",
+      "location": "Redwood City, CA",
+      "term": "Dec 15",
+      "apply_url": "https://go.vansh.nyc/22v?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20919,
+      "chat_id": 7582459199,
+      "seq": 17164,
+      "identity": "https://go.vansh.nyc/22v?s=y|Corcept Therapeutics|Biostatistics Intern|Redwood City, CA|Dec 15#1"
+    },
+    "f19259938d6b": {
+      "company": "Sephora",
+      "role": "AI Analyst Intern, Merchandising",
+      "location": "San Francisco, CA",
+      "term": "Dec 14",
+      "apply_url": "https://go.vansh.nyc/22u?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 20920,
+      "chat_id": 7582459199,
+      "seq": 17165,
+      "identity": "https://go.vansh.nyc/22u?s=y|Sephora|AI Analyst Intern, Merchandising|San Francisco, CA|Dec 14#1"
     }
   },
   "applied": {
@@ -196335,10 +196359,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17163,
+  "seq": 17170,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T08:10:23Z",
+    "last_ok_run": "2026-12-16T08:15:37Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -196346,8 +196370,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T06:15:37Z",
-      "duplicate-hash": "2026-12-16T06:15:31Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T08:15:34Z",
+      "duplicate-hash": "2026-12-16T08:15:27Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-16T07:55:20Z"
     }
   }
