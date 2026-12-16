@@ -126640,9 +126640,9 @@
       "term": "Oct 13",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11265,
+      "message_id": 20977,
       "chat_id": 7582459199,
-      "seq": 9996,
+      "seq": 17201,
       "identity": "NOURL|Phillips 66|ERI Analytical Solutions Intern|Bartlesville, OK|Oct 13#1"
     },
     "02b98ea1a399": {
@@ -126652,9 +126652,9 @@
       "term": "Oct 12",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11266,
+      "message_id": 20978,
       "chat_id": 7582459199,
-      "seq": 9997,
+      "seq": 17202,
       "identity": "NOURL|KLA|AI/ML Software Engineer Intern|Ann Arbor, MI|Oct 12#1"
     },
     "16cb96f42466": {
@@ -126664,9 +126664,9 @@
       "term": "Sep 09",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11267,
+      "message_id": 20979,
       "chat_id": 7582459199,
-      "seq": 9998,
+      "seq": 17203,
       "identity": "NOURL|Publicis Groupe|Software Engineer Intern|Chicago, IL|Sep 09#1"
     },
     "8b9bf549dff2": {
@@ -126688,9 +126688,9 @@
       "term": "Oct 25",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11269,
+      "message_id": 20974,
       "chat_id": 7582459199,
-      "seq": 10000,
+      "seq": 17199,
       "identity": "NOURL|Niantic Spatial|Software Engineer Intern, Native SDK & Mobile Platforms|San Francisco, CA|Oct 25#1"
     },
     "18f144ebe339": {
@@ -126700,9 +126700,9 @@
       "term": "Oct 18",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11270,
+      "message_id": 20976,
       "chat_id": 7582459199,
-      "seq": 10001,
+      "seq": 17200,
       "identity": "NOURL|Keysight Technologies|Enterprise Software Development Intern, EDA Tools|Santa Rosa, CA|Oct 18#1"
     },
     "7dc675f80418": {
@@ -196100,6 +196100,18 @@
       "chat_id": 7582459199,
       "seq": 17192,
       "identity": "https://go.vansh.nyc/22y?s=y|HUD|Research Engineer Intern|San Francisco, CA|Dec 15#1"
+    },
+    "e7d4c0d7aed3": {
+      "company": "SAIC",
+      "role": "SOC AI Cybersecurity Intern",
+      "location": "United States",
+      "term": "Dec 10",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 20973,
+      "chat_id": 7582459199,
+      "seq": 17198,
+      "identity": "NOURL|SAIC|SOC AI Cybersecurity Intern|United States|Dec 10#1"
     }
   },
   "applied": {
@@ -196467,10 +196479,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17197,
+  "seq": 17203,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T14:40:23Z",
+    "last_ok_run": "2026-12-16T14:45:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -196478,8 +196490,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T12:15:33Z",
-      "duplicate-hash": "2026-12-16T12:15:26Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T14:45:27Z",
+      "duplicate-hash": "2026-12-16T14:45:20Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-16T14:25:20Z"
     }
   }
