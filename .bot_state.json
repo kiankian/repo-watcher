@@ -196424,6 +196424,42 @@
       "chat_id": 7582459199,
       "seq": 17258,
       "identity": "NOURL|Keysight Technologies|R&D DSP/FPGA Design Automation Intern|Santa Rosa, CA|Nov 04#1"
+    },
+    "ca6797de1cee": {
+      "company": "Synopsys",
+      "role": "R&D Engineering Intern \ud83c\udf93",
+      "location": "Sunnyvale, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://synopsys.avature.net/careers/JobDetail/20028?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 21057,
+      "chat_id": 7582459199,
+      "seq": 17259,
+      "identity": "https://synopsys.avature.net/careers/JobDetail/20028?utm_source=Simplify&ref=Simplify|Synopsys|R&D Engineering Intern \ud83c\udf93|Sunnyvale, CA|Summer 2026#1"
+    },
+    "f0ae992a18c1": {
+      "company": "Amtrak",
+      "role": "System Engineer Intern",
+      "location": "Wilmington, DE",
+      "term": "Summer 2026",
+      "apply_url": "https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/?ats=successfactors&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 21058,
+      "chat_id": 7582459199,
+      "seq": 17260,
+      "identity": "https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/?ats=successfactors&utm_source=Simplify&ref=Simplify|Amtrak|System Engineer Intern|Wilmington, DE|Summer 2026#1"
+    },
+    "9e5d9812f4e9": {
+      "company": "Nightwing Intelligence Solutions",
+      "role": "Software Developer Intern/Co-op",
+      "location": "Huntsville, AL",
+      "term": "Summer 2026",
+      "apply_url": "https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 21059,
+      "chat_id": 7582459199,
+      "seq": 17261,
+      "identity": "https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348?utm_source=Simplify&ref=Simplify|Nightwing Intelligence Solutions|Software Developer Intern/Co-op|Huntsville, AL|Summer 2026#1"
     }
   },
   "applied": {
@@ -196791,10 +196827,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17258,
+  "seq": 17261,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-16T19:30:26Z",
+    "last_ok_run": "2026-12-16T19:35:24Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
