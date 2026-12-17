@@ -197468,6 +197468,18 @@
       "chat_id": 7582459199,
       "seq": 17384,
       "identity": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037-1?utm_source=Simplify&ref=Simplify|Royal Bank of Canada|Capital Markets Co-op - QTS, Software Developer|Bedford, NS, Canada|Summer 2026#1"
+    },
+    "2dfd8948ecd1": {
+      "company": "Innovative Defense Technologies",
+      "role": "AI Software Engineer Intern",
+      "location": "Mount Laurel, New Jersey",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/pinpoint-idtus-633573?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 21214,
+      "chat_id": 7582459199,
+      "seq": 17385,
+      "identity": "https://zapply.jobs/l/d/pinpoint-idtus-633573?s=gh-internships-2027|Innovative Defense Technologies|AI Software Engineer Intern|Mount Laurel, New Jersey|Summer 2027#1"
     }
   },
   "applied": {
@@ -197835,10 +197847,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17384,
+  "seq": 17385,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-17T02:50:18Z",
+    "last_ok_run": "2026-12-17T02:55:16Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -197848,7 +197860,7 @@
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T02:15:28Z",
       "duplicate-hash": "2026-12-17T02:15:21Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-17T02:20:24Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-17T02:55:15Z"
     }
   }
 }
