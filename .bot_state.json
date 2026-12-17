@@ -130072,9 +130072,9 @@
       "term": "Nov 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11551,
+      "message_id": 21259,
       "chat_id": 7582459199,
-      "seq": 10282,
+      "seq": 17422,
       "identity": "NOURL|First Citizens BancShares|Data Analyst Intern, Enterprise Data Products|Raleigh, NC|Nov 02#1"
     },
     "f29e89a48374": {
@@ -130108,9 +130108,9 @@
       "term": "Oct 20",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11554,
+      "message_id": 21262,
       "chat_id": 7582459199,
-      "seq": 10285,
+      "seq": 17425,
       "identity": "NOURL|Sycamore|Member of Technical Staff Intern, Infrastructure|Palo Alto, CA|Oct 20#1"
     },
     "afc09a7053ad": {
@@ -130120,9 +130120,9 @@
       "term": "Oct 16",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11555,
+      "message_id": 21263,
       "chat_id": 7582459199,
-      "seq": 10286,
+      "seq": 17426,
       "identity": "NOURL|Together AI|Hardware Security Engineer Intern|San Francisco, CA|Oct 16#1"
     },
     "3ecf415680db": {
@@ -130156,9 +130156,9 @@
       "term": "Nov 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11558,
+      "message_id": 21258,
       "chat_id": 7582459199,
-      "seq": 10289,
+      "seq": 17421,
       "identity": "NOURL|Gordon Food Service|Cloud DevOps Intern|Atlanta, GA|Nov 02#1"
     },
     "3a4cde9d380c": {
@@ -130228,9 +130228,9 @@
       "term": "Oct 30",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11564,
+      "message_id": 21260,
       "chat_id": 7582459199,
-      "seq": 10295,
+      "seq": 17423,
       "identity": "NOURL|West Bend Insurance|Data Scientist Intern|West Bend, WI|Oct 30#1"
     },
     "b4e35de1dfd2": {
@@ -130264,9 +130264,9 @@
       "term": "Nov 04",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11567,
+      "message_id": 21255,
       "chat_id": 7582459199,
-      "seq": 10298,
+      "seq": 17419,
       "identity": "NOURL|RTX|FPGA Design Intern \ud83c\uddfa\ud83c\uddf8|Cedar Rapids, IA|Nov 04#1"
     },
     "d94539344472": {
@@ -130276,9 +130276,9 @@
       "term": "Nov 04",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11568,
+      "message_id": 21257,
       "chat_id": 7582459199,
-      "seq": 10299,
+      "seq": 17420,
       "identity": "NOURL|Cigna|Cybersecurity Intern, Technology Development Program|Bloomfield, CT St. Louis, MO|Nov 04#1"
     },
     "267943992fbb": {
@@ -130288,9 +130288,9 @@
       "term": "Oct 26",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11569,
+      "message_id": 21261,
       "chat_id": 7582459199,
-      "seq": 10300,
+      "seq": 17424,
       "identity": "NOURL|Altera|Undergrad Technical Intern|Toronto, Canada|Oct 26#1"
     },
     "866f6b4d3c65": {
@@ -197660,6 +197660,18 @@
       "chat_id": 7582459199,
       "seq": 17411,
       "identity": "NOURL|Innovative Defense Technologies|AI Software Engineer Intern|Mt Laurel, NJ Arlington, VA|Dec 08#1"
+    },
+    "74091098fc08": {
+      "company": "Mackenzie Investments",
+      "role": "AI Program Intern",
+      "location": "Toronto, Canada",
+      "term": "Dec 15",
+      "apply_url": "https://go.vansh.nyc/23o?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21254,
+      "chat_id": 7582459199,
+      "seq": 17418,
+      "identity": "https://go.vansh.nyc/23o?s=y|Mackenzie Investments|AI Program Intern|Toronto, Canada|Dec 15#1"
     }
   },
   "applied": {
@@ -198027,10 +198039,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17417,
+  "seq": 17426,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-17T04:30:23Z",
+    "last_ok_run": "2026-12-17T04:35:33Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -198038,9 +198050,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T04:05:19Z",
-      "duplicate-hash": "2026-12-17T04:05:15Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-17T04:00:24Z"
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T04:35:30Z",
+      "duplicate-hash": "2026-12-17T04:35:18Z",
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-17T04:35:32Z"
     }
   }
 }
