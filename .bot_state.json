@@ -198152,6 +198152,30 @@
       "chat_id": 7582459199,
       "seq": 17502,
       "identity": "NOURL|Vertiv|Software Engineering Intern|Austin, TX|Dec 02#1"
+    },
+    "9a3136853248": {
+      "company": "NinjaHoldings",
+      "role": "Software Engineer Intern",
+      "location": "Chicago, IL",
+      "term": "Summer 2026",
+      "apply_url": "https://ninjaholdings.breezy.hr/p/23a015fea536/apply?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 21382,
+      "chat_id": 7582459199,
+      "seq": 17503,
+      "identity": "https://ninjaholdings.breezy.hr/p/23a015fea536/apply?utm_source=Simplify&ref=Simplify|NinjaHoldings|Software Engineer Intern|Chicago, IL|Summer 2026#1"
+    },
+    "fb3afc1dd624": {
+      "company": "Camping World",
+      "role": "Junior AI Engineer Intern",
+      "location": "Chicago, IL",
+      "term": "Summer 2026",
+      "apply_url": "https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Junior-AI-Engineering-Intern_26_09290?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 21383,
+      "chat_id": 7582459199,
+      "seq": 17504,
+      "identity": "https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Junior-AI-Engineering-Intern_26_09290?utm_source=Simplify&ref=Simplify|Camping World|Junior AI Engineer Intern|Chicago, IL|Summer 2026#1"
     }
   },
   "applied": {
@@ -198519,10 +198543,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17502,
+  "seq": 17504,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-17T17:30:22Z",
+    "last_ok_run": "2026-12-17T17:35:23Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
