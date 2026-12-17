@@ -131200,9 +131200,9 @@
       "term": "Nov 05",
       "apply_url": "https://go.vansh.nyc/1ia?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11645,
+      "message_id": 21356,
       "chat_id": 7582459199,
-      "seq": 10376,
+      "seq": 17486,
       "identity": "https://go.vansh.nyc/1ia?s=y|Prospect Equities|Backend / Frontend Developer Intern|Chicago, IL|Nov 05#1"
     },
     "2cd9ca90ab48": {
@@ -131224,9 +131224,9 @@
       "term": "Nov 05",
       "apply_url": "https://go.vansh.nyc/1i6?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11647,
+      "message_id": 21358,
       "chat_id": 7582459199,
-      "seq": 10378,
+      "seq": 17487,
       "identity": "https://go.vansh.nyc/1i6?s=y|Nebo|Web Development Intern|Atlanta, GA|Nov 05#1"
     },
     "c607a8699e94": {
@@ -198008,6 +198008,66 @@
       "chat_id": 7582459199,
       "seq": 17484,
       "identity": "https://zapply.jobs/l/d/greenhouse-thenewyorktimes-4765079005?s=gh-internships-2027|The New York Times|Cybersecurity Intern|New York, NY|Summer 2027#1"
+    },
+    "fd5c31a666ad": {
+      "company": "The New York Times",
+      "role": "Cybersecurity Intern",
+      "location": "New York, NY",
+      "term": "Dec 17",
+      "apply_url": "https://go.vansh.nyc/23y?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21355,
+      "chat_id": 7582459199,
+      "seq": 17485,
+      "identity": "https://go.vansh.nyc/23y?s=y|The New York Times|Cybersecurity Intern|New York, NY|Dec 17#1"
+    },
+    "22bbbe473a3d": {
+      "company": "Mouser",
+      "role": "ERP Software Engineer Intern",
+      "location": "Mansfield, TX",
+      "term": "Dec 15",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21359,
+      "chat_id": 7582459199,
+      "seq": 17488,
+      "identity": "NOURL|Mouser|ERP Software Engineer Intern|Mansfield, TX|Dec 15#1"
+    },
+    "295af8fc0fbb": {
+      "company": "Lutron",
+      "role": "Software Engineering Intern",
+      "location": "Coopersburg, PA",
+      "term": "Nov 19",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21360,
+      "chat_id": 7582459199,
+      "seq": 17489,
+      "identity": "NOURL|Lutron|Software Engineering Intern|Coopersburg, PA|Nov 19#1"
+    },
+    "31adf342d0a3": {
+      "company": "Garmin",
+      "role": "Software Engineer Intern",
+      "location": "Tucson, AZ",
+      "term": "Oct 06",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21361,
+      "chat_id": 7582459199,
+      "seq": 17490,
+      "identity": "NOURL|Garmin|Software Engineer Intern|Tucson, AZ|Oct 06#1"
+    },
+    "22a340699109": {
+      "company": "Navy Federal",
+      "role": "Associate Zero Trust Information Security Analyst Intern",
+      "location": "Vienna, VA",
+      "term": "Sep 08",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21362,
+      "chat_id": 7582459199,
+      "seq": 17491,
+      "identity": "NOURL|Navy Federal|Associate Zero Trust Information Security Analyst Intern|Vienna, VA|Sep 08#1"
     }
   },
   "applied": {
@@ -198375,10 +198435,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17484,
+  "seq": 17491,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-17T15:10:21Z",
+    "last_ok_run": "2026-12-17T15:15:39Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -198386,8 +198446,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T14:40:20Z",
-      "duplicate-hash": "2026-12-17T14:40:20Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T15:15:35Z",
+      "duplicate-hash": "2026-12-17T15:15:26Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-17T14:50:22Z"
     }
   }
