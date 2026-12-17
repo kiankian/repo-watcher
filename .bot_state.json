@@ -130624,9 +130624,9 @@
       "term": "Nov 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11597,
+      "message_id": 21310,
       "chat_id": 7582459199,
-      "seq": 10328,
+      "seq": 17460,
       "identity": "NOURL|RTX|Systems Security Engineer Intern, Raytheon \ud83c\uddfa\ud83c\uddf8|Woburn, MA|Nov 02#1"
     },
     "3257aa2f4270": {
@@ -130636,9 +130636,9 @@
       "term": "Oct 28",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11598,
+      "message_id": 21312,
       "chat_id": 7582459199,
-      "seq": 10329,
+      "seq": 17462,
       "identity": "NOURL|Sanofi|Advanced Analytics Intern|Cambridge, MA Morristown, NJ|Oct 28#1"
     },
     "193baa77cace": {
@@ -130648,9 +130648,9 @@
       "term": "Oct 27",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11599,
+      "message_id": 21314,
       "chat_id": 7582459199,
-      "seq": 10330,
+      "seq": 17464,
       "identity": "NOURL|Florida Atlantic University|Data Analyst Intern|Boca Raton, FL|Oct 27#1"
     },
     "6164d5dd4ed2": {
@@ -130672,9 +130672,9 @@
       "term": "Oct 28",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11601,
+      "message_id": 21311,
       "chat_id": 7582459199,
-      "seq": 10332,
+      "seq": 17461,
       "identity": "NOURL|T-Mobile|Associate Product Manager Intern|Overland Park, KS|Oct 28#1"
     },
     "a51f30ae0196": {
@@ -130684,9 +130684,9 @@
       "term": "Oct 27",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11602,
+      "message_id": 21313,
       "chat_id": 7582459199,
-      "seq": 10333,
+      "seq": 17463,
       "identity": "NOURL|Visa|Sophomore Program Software Engineer Intern \ud83d\udec2|Denver, CO|Oct 27#1"
     },
     "47760b5b961a": {
@@ -130696,9 +130696,9 @@
       "term": "Oct 26",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11603,
+      "message_id": 21315,
       "chat_id": 7582459199,
-      "seq": 10334,
+      "seq": 17465,
       "identity": "NOURL|Visa|Network and Security Engineering Intern \ud83d\udec2|Denver, CO|Oct 26#1"
     },
     "ee71393197a0": {
@@ -130720,9 +130720,9 @@
       "term": "Nov 05",
       "apply_url": "https://go.vansh.nyc/1hN?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11605,
+      "message_id": 21308,
       "chat_id": 7582459199,
-      "seq": 10336,
+      "seq": 17459,
       "identity": "https://go.vansh.nyc/1hN?s=y|Tencent|Game Research & Development Intern, Engine Research|Los Angeles, CA|Nov 05#1"
     },
     "ec8e5655f906": {
@@ -197900,6 +197900,30 @@
       "chat_id": 7582459199,
       "seq": 17456,
       "identity": "https://jobs.ashbyhq.com/rivianvw.tech/b142f138-e300-4e84-8aa5-50ed506d288b/application?embed=true&utm_source=Simplify&ref=Simplify|Rivian and Volkswagen Group Technologies|Software Engineering Intern - Applications, Infotainment & Mobile|Toronto, ON, Canada Vancouver, BC, Canada|Summer 2026#1"
+    },
+    "e2d228ce0ee1": {
+      "company": "Clario",
+      "role": "Software Engineer Intern",
+      "location": "Menlo Park, CA",
+      "term": "Dec 17",
+      "apply_url": "https://go.vansh.nyc/23x?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21306,
+      "chat_id": 7582459199,
+      "seq": 17457,
+      "identity": "https://go.vansh.nyc/23x?s=y|Clario|Software Engineer Intern|Menlo Park, CA|Dec 17#1"
+    },
+    "0c9adc25bca8": {
+      "company": "NetApp",
+      "role": "Data Analyst Intern",
+      "location": "Morrisville, NC",
+      "term": "Nov 13",
+      "apply_url": "https://go.vansh.nyc/23w?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21307,
+      "chat_id": 7582459199,
+      "seq": 17458,
+      "identity": "https://go.vansh.nyc/23w?s=y|NetApp|Data Analyst Intern|Morrisville, NC|Nov 13#1"
     }
   },
   "applied": {
@@ -198267,10 +198291,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17456,
+  "seq": 17465,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-17T08:10:20Z",
+    "last_ok_run": "2026-12-17T08:15:36Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -198278,8 +198302,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T07:15:27Z",
-      "duplicate-hash": "2026-12-17T07:15:19Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T08:15:34Z",
+      "duplicate-hash": "2026-12-17T08:15:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-17T07:50:21Z"
     }
   }
