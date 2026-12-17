@@ -198524,6 +198524,54 @@
       "chat_id": 7582459199,
       "seq": 17542,
       "identity": "https://zapply.jobs/l/d/sr-Intuitive-744000167742699?s=gh-internships-2027|Intuitive|Software Engineering Intern|Sunnyvale, CA|Summer 2027#1"
+    },
+    "424e55bc5058": {
+      "company": "Skyworks",
+      "role": "AI Engineering Co-op \ud83c\udf93",
+      "location": "United States",
+      "term": "Summer 2026",
+      "apply_url": "https://careers.skyworksinc.com/job/Woburn-AI-Engineering-SummerFall-Co-Op-MA-01801/1459638700/?ats=successfactors&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 21431,
+      "chat_id": 7582459199,
+      "seq": 17543,
+      "identity": "https://careers.skyworksinc.com/job/Woburn-AI-Engineering-SummerFall-Co-Op-MA-01801/1459638700/?ats=successfactors&utm_source=Simplify&ref=Simplify|Skyworks|AI Engineering Co-op \ud83c\udf93|United States|Summer 2026#1"
+    },
+    "f910fd798604": {
+      "company": "Synopsys",
+      "role": "Simulation and Analysis Design Intern",
+      "location": "Canonsburg, PA",
+      "term": "Summer 2026",
+      "apply_url": "https://synopsys.avature.net/careers/JobDetail/20126?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 21432,
+      "chat_id": 7582459199,
+      "seq": 17544,
+      "identity": "https://synopsys.avature.net/careers/JobDetail/20126?utm_source=Simplify&ref=Simplify|Synopsys|Simulation and Analysis Design Intern|Canonsburg, PA|Summer 2026#1"
+    },
+    "676af7cb2aa3": {
+      "company": "RTX",
+      "role": "Networking and Machine Learning Research Intern",
+      "location": "Cambridge, MA",
+      "term": "Summer 2026",
+      "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 21433,
+      "chat_id": 7582459199,
+      "seq": 17545,
+      "identity": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566?utm_source=Simplify&ref=Simplify|RTX|Networking and Machine Learning Research Intern|Cambridge, MA|Summer 2026#1"
+    },
+    "9bbcafcffd8d": {
+      "company": "Motorola Solutions",
+      "role": "Android Platform Software Engineer Intern",
+      "location": "Schaumburg, IL Plantation, FL",
+      "term": "Summer 2026",
+      "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 21434,
+      "chat_id": 7582459199,
+      "seq": 17546,
+      "identity": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365?utm_source=Simplify&ref=Simplify|Motorola Solutions|Android Platform Software Engineer Intern|Schaumburg, IL Plantation, FL|Summer 2026#1"
     }
   },
   "applied": {
@@ -198891,10 +198939,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17542,
+  "seq": 17546,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-17T19:30:31Z",
+    "last_ok_run": "2026-12-17T19:35:24Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
