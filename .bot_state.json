@@ -131524,9 +131524,9 @@
       "term": "Nov 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11672,
+      "message_id": 21426,
       "chat_id": 7582459199,
-      "seq": 10403,
+      "seq": 17539,
       "identity": "NOURL|Cincinnati Children\u2019s Hospital and Medical Center|Student II Security Analyst Intern|Remote United States|Nov 02#1"
     },
     "2dd93d9f1d52": {
@@ -131536,9 +131536,9 @@
       "term": "Oct 28",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11673,
+      "message_id": 21428,
       "chat_id": 7582459199,
-      "seq": 10404,
+      "seq": 17541,
       "identity": "NOURL|Schonfeld|Enterprise AI Intern|New York, NY|Oct 28#1"
     },
     "515aa1768e2a": {
@@ -131560,9 +131560,9 @@
       "term": "Nov 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11675,
+      "message_id": 21424,
       "chat_id": 7582459199,
-      "seq": 10406,
+      "seq": 17538,
       "identity": "NOURL|CoStar Group|Data Science Intern|Richmond, VA|Nov 02#1"
     },
     "43816f3d158d": {
@@ -131572,9 +131572,9 @@
       "term": "Nov 01",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11676,
+      "message_id": 21427,
       "chat_id": 7582459199,
-      "seq": 10407,
+      "seq": 17540,
       "identity": "NOURL|Cincinnati Children\u2019s Hospital and Medical Center|Software Engineer Intern|Remote United States|Nov 01#1"
     },
     "26532410afec": {
@@ -198500,6 +198500,18 @@
       "chat_id": 7582459199,
       "seq": 17536,
       "identity": "https://zapply.jobs/l/d/greenhouse-planetlabs-8458485?s=gh-internships-2027|Planet|Intern, Geometric Software Engineer|San Francisco, CA|Summer 2027#1"
+    },
+    "1ef829b3bcc3": {
+      "company": "Planet",
+      "role": "Geometric Software Engineer Intern",
+      "location": "San Francisco, CA",
+      "term": "Dec 17",
+      "apply_url": "https://go.vansh.nyc/23O?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21423,
+      "chat_id": 7582459199,
+      "seq": 17537,
+      "identity": "https://go.vansh.nyc/23O?s=y|Planet|Geometric Software Engineer Intern|San Francisco, CA|Dec 17#1"
     }
   },
   "applied": {
@@ -198867,10 +198879,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17536,
+  "seq": 17541,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-17T19:15:23Z",
+    "last_ok_run": "2026-12-17T19:20:37Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -198878,8 +198890,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T18:50:26Z",
-      "duplicate-hash": "2026-12-17T18:50:21Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T19:20:35Z",
+      "duplicate-hash": "2026-12-17T19:20:28Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-17T19:10:19Z"
     }
   }
