@@ -130336,9 +130336,9 @@
       "term": "Nov 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11573,
+      "message_id": 21277,
       "chat_id": 7582459199,
-      "seq": 10304,
+      "seq": 17435,
       "identity": "NOURL|Bracco|Software Engineering Intern|Eden Prairie, MN|Nov 02#1"
     },
     "e6255ae8d0a0": {
@@ -130348,9 +130348,9 @@
       "term": "Nov 04",
       "apply_url": "https://go.vansh.nyc/1hi?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11574,
+      "message_id": 21272,
       "chat_id": 7582459199,
-      "seq": 10305,
+      "seq": 17430,
       "identity": "https://go.vansh.nyc/1hi?s=y|Badger Meter|Firmware Test Engineer Intern|Milwaukee, WI|Nov 04#1"
     },
     "f91cc3edecda": {
@@ -130372,9 +130372,9 @@
       "term": "Nov 04",
       "apply_url": "https://go.vansh.nyc/1ho?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11576,
+      "message_id": 21269,
       "chat_id": 7582459199,
-      "seq": 10307,
+      "seq": 17428,
       "identity": "https://go.vansh.nyc/1ho?s=y|Qualcomm|Machine Learning Engineering Intern|Markham, Canada|Nov 04#1"
     },
     "fd9f7aa8ec06": {
@@ -130384,9 +130384,9 @@
       "term": "Nov 04",
       "apply_url": "https://go.vansh.nyc/1hp?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11577,
+      "message_id": 21271,
       "chat_id": 7582459199,
-      "seq": 10308,
+      "seq": 17429,
       "identity": "https://go.vansh.nyc/1hp?s=y|Qualcomm|Display IP FPGA Emulation Intern|Markham, Canada|Nov 04#1"
     },
     "8325fac4135b": {
@@ -130408,9 +130408,9 @@
       "term": "Nov 03",
       "apply_url": "https://go.vansh.nyc/1hm?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11579,
+      "message_id": 21273,
       "chat_id": 7582459199,
-      "seq": 10310,
+      "seq": 17431,
       "identity": "https://go.vansh.nyc/1hm?s=y|University Corporation for Atmospheric Research|SIParCS Undergraduate Student Intern|Boulder, CO|Nov 03#1"
     },
     "75e1b665e560": {
@@ -197684,6 +197684,42 @@
       "chat_id": 7582459199,
       "seq": 17427,
       "identity": "https://zapply.jobs/l/d/oracle-texas-instruments-25020908?s=gh-internships-2027|Texas Instruments|Magnetics Systems Engineering Intern|Dallas, TX, United States|Summer 2027#1"
+    },
+    "f98b34be7e11": {
+      "company": "Mouser",
+      "role": "Software Development Engineer Intern",
+      "location": "Mansfield, TX",
+      "term": "Dec 14",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21274,
+      "chat_id": 7582459199,
+      "seq": 17432,
+      "identity": "NOURL|Mouser|Software Development Engineer Intern|Mansfield, TX|Dec 14#1"
+    },
+    "e1e3f73eb02c": {
+      "company": "Mouser",
+      "role": "Systems Engineer Intern",
+      "location": "Mansfield, TX",
+      "term": "Dec 14",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21275,
+      "chat_id": 7582459199,
+      "seq": 17433,
+      "identity": "NOURL|Mouser|Systems Engineer Intern|Mansfield, TX|Dec 14#1"
+    },
+    "bfe599f7e413": {
+      "company": "Mouser",
+      "role": "Artificial Intelligence Development Intern",
+      "location": "Mansfield, TX",
+      "term": "Dec 14",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21276,
+      "chat_id": 7582459199,
+      "seq": 17434,
+      "identity": "NOURL|Mouser|Artificial Intelligence Development Intern|Mansfield, TX|Dec 14#1"
     }
   },
   "applied": {
@@ -198051,10 +198087,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17427,
+  "seq": 17435,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-17T06:05:16Z",
+    "last_ok_run": "2026-12-17T06:10:37Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -198062,8 +198098,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T04:35:30Z",
-      "duplicate-hash": "2026-12-17T04:35:18Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T06:10:35Z",
+      "duplicate-hash": "2026-12-17T06:10:22Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-17T05:45:20Z"
     }
   }
