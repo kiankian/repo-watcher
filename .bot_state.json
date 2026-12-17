@@ -130852,9 +130852,9 @@
       "term": "Nov 05",
       "apply_url": "https://go.vansh.nyc/1hI?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11616,
+      "message_id": 21337,
       "chat_id": 7582459199,
-      "seq": 10347,
+      "seq": 17474,
       "identity": "https://go.vansh.nyc/1hI?s=y|DraftKings|Software Engineer Intern|Boston, MA|Nov 05#1"
     },
     "3e934347ebfc": {
@@ -130864,9 +130864,9 @@
       "term": "Nov 05",
       "apply_url": "https://go.vansh.nyc/1hH?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11617,
+      "message_id": 21339,
       "chat_id": 7582459199,
-      "seq": 10348,
+      "seq": 17475,
       "identity": "https://go.vansh.nyc/1hH?s=y|American Family Insurance Group|Enterprise Data Intern|Madison, WI|Nov 05#1"
     },
     "651595395f87": {
@@ -130876,9 +130876,9 @@
       "term": "Nov 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11618,
+      "message_id": 21342,
       "chat_id": 7582459199,
-      "seq": 10349,
+      "seq": 17478,
       "identity": "NOURL|RTX|Systems Security Engineering Intern \ud83c\uddfa\ud83c\uddf8|Fullerton, CA|Nov 02#1"
     },
     "6b52359a6baa": {
@@ -130888,9 +130888,9 @@
       "term": "Nov 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11619,
+      "message_id": 21343,
       "chat_id": 7582459199,
-      "seq": 10350,
+      "seq": 17479,
       "identity": "NOURL|Northrop Grumman|Engineering Software and Analysis Intern \ud83c\uddfa\ud83c\uddf8|Sunnyvale, CA|Nov 02#1"
     },
     "7f00a7c827fb": {
@@ -197948,6 +197948,30 @@
       "chat_id": 7582459199,
       "seq": 17473,
       "identity": "NOURL|TikTok|Backend Software Engineer Intern, Social Friending|San Jose, CA|Aug 04#1"
+    },
+    "15aa614d6574": {
+      "company": "Renesas Electronics",
+      "role": "Design Verification Intern",
+      "location": "Duluth, GA",
+      "term": "Dec 16",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21340,
+      "chat_id": 7582459199,
+      "seq": 17476,
+      "identity": "NOURL|Renesas Electronics|Design Verification Intern|Duluth, GA|Dec 16#1"
+    },
+    "653a9fa4bf10": {
+      "company": "CarGurus",
+      "role": "Data Analytics Engineer Intern",
+      "location": "Boston, MA",
+      "term": "Nov 11",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21341,
+      "chat_id": 7582459199,
+      "seq": 17477,
+      "identity": "NOURL|CarGurus|Data Analytics Engineer Intern|Boston, MA|Nov 11#1"
     }
   },
   "applied": {
@@ -198315,10 +198339,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17473,
+  "seq": 17479,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-17T13:35:23Z",
+    "last_ok_run": "2026-12-17T13:40:36Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -198326,9 +198350,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T11:15:33Z",
-      "duplicate-hash": "2026-12-17T11:15:19Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-17T13:10:25Z"
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T13:40:33Z",
+      "duplicate-hash": "2026-12-17T13:40:24Z",
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-17T13:40:35Z"
     }
   }
 }
