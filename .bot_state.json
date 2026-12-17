@@ -130420,9 +130420,9 @@
       "term": "Nov 03",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11580,
+      "message_id": 21288,
       "chat_id": 7582459199,
-      "seq": 10311,
+      "seq": 17442,
       "identity": "NOURL|IDEMIA|Information Technology Intern|Remote United States|Nov 03#1"
     },
     "462a5a97f12d": {
@@ -130552,9 +130552,9 @@
       "term": "Nov 04",
       "apply_url": "https://go.vansh.nyc/1hw?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11591,
+      "message_id": 21282,
       "chat_id": 7582459199,
-      "seq": 10322,
+      "seq": 17437,
       "identity": "https://go.vansh.nyc/1hw?s=y|PayPal|Software Engineer Intern|**5 locations**Austin, TX San Jose, CA Chicago, IL Omaha, NE Scottsdale, AZ|Nov 04#1"
     },
     "46107a2692ce": {
@@ -130564,9 +130564,9 @@
       "term": "Nov 04",
       "apply_url": "https://go.vansh.nyc/1hx?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11592,
+      "message_id": 21284,
       "chat_id": 7582459199,
-      "seq": 10323,
+      "seq": 17438,
       "identity": "https://go.vansh.nyc/1hx?s=y|PayPal|Mobile Engineer Intern|**5 locations**Austin, TX San Jose, CA Chicago, IL Omaha, NE Scottsdale, AZ|Nov 04#1"
     },
     "7288cac3d587": {
@@ -130576,9 +130576,9 @@
       "term": "Nov 04",
       "apply_url": "https://go.vansh.nyc/1hy?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11593,
+      "message_id": 21285,
       "chat_id": 7582459199,
-      "seq": 10324,
+      "seq": 17439,
       "identity": "https://go.vansh.nyc/1hy?s=y|PayPal|Data Scientist Intern|San Jose, CA|Nov 04#1"
     },
     "129a51b0b3ea": {
@@ -130588,9 +130588,9 @@
       "term": "Nov 04",
       "apply_url": "https://go.vansh.nyc/1hz?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11594,
+      "message_id": 21286,
       "chat_id": 7582459199,
-      "seq": 10325,
+      "seq": 17440,
       "identity": "https://go.vansh.nyc/1hz?s=y|PayPal|Machine Learning Engineer Intern|San Jose, CA|Nov 04#1"
     },
     "9cd25ff1ddd7": {
@@ -130600,9 +130600,9 @@
       "term": "Nov 04",
       "apply_url": "https://go.vansh.nyc/1hv?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11595,
+      "message_id": 21287,
       "chat_id": 7582459199,
-      "seq": 10326,
+      "seq": 17441,
       "identity": "https://go.vansh.nyc/1hv?s=y|John Deere|Product Engineering Student Intern|Urbandale, IA|Nov 04#1"
     },
     "c83afb68c591": {
@@ -197720,6 +197720,18 @@
       "chat_id": 7582459199,
       "seq": 17434,
       "identity": "NOURL|Mouser|Artificial Intelligence Development Intern|Mansfield, TX|Dec 14#1"
+    },
+    "f0849f6d4ca4": {
+      "company": "NVIDIA",
+      "role": "Developer Relations Intern, Physical AI",
+      "location": "Santa Clara, CA",
+      "term": "Dec 14",
+      "apply_url": "https://go.vansh.nyc/23v?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21281,
+      "chat_id": 7582459199,
+      "seq": 17436,
+      "identity": "https://go.vansh.nyc/23v?s=y|NVIDIA|Developer Relations Intern, Physical AI|Santa Clara, CA|Dec 14#1"
     }
   },
   "applied": {
@@ -198087,10 +198099,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17435,
+  "seq": 17442,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-17T07:10:18Z",
+    "last_ok_run": "2026-12-17T07:15:28Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -198098,8 +198110,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T06:10:35Z",
-      "duplicate-hash": "2026-12-17T06:10:22Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T07:15:27Z",
+      "duplicate-hash": "2026-12-17T07:15:19Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-17T06:50:17Z"
     }
   }
