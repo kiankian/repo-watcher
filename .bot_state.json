@@ -197396,6 +197396,18 @@
       "chat_id": 7582459199,
       "seq": 17373,
       "identity": "https://zapply.jobs/l/d/ashby-handshake-6741d7db-47e5-4ccf-835c-0abb2d03d774?s=gh-internships-2027|Handshake|Software Engineer Intern|San Francisco, CA|Summer 2027#1"
+    },
+    "4e0bba15aab3": {
+      "company": "Antares",
+      "role": "Systems Engineering Intern - Summer 2027",
+      "location": "Los Angeles",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/ashby-antares-08f923d7-9989-4e4e-8e45-81dbfb95e483?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 21199,
+      "chat_id": 7582459199,
+      "seq": 17374,
+      "identity": "https://zapply.jobs/l/d/ashby-antares-08f923d7-9989-4e4e-8e45-81dbfb95e483?s=gh-internships-2027|Antares|Systems Engineering Intern - Summer 2027|Los Angeles|Summer 2027#1"
     }
   },
   "applied": {
@@ -197763,10 +197775,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17373,
+  "seq": 17374,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-17T01:20:21Z",
+    "last_ok_run": "2026-12-17T01:25:17Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
