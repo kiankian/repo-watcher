@@ -131644,9 +131644,9 @@
       "term": "Nov 04",
       "apply_url": "https://go.vansh.nyc/1iD?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11682,
+      "message_id": 21448,
       "chat_id": 7582459199,
-      "seq": 10413,
+      "seq": 17557,
       "identity": "https://go.vansh.nyc/1iD?s=y|BiblioCommons|Junior Full-Stack Engineer Intern|Canada|Nov 04#1"
     },
     "75cea1a92272": {
@@ -131776,9 +131776,9 @@
       "term": "Oct 26",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11693,
+      "message_id": 21450,
       "chat_id": 7582459199,
-      "seq": 10424,
+      "seq": 17559,
       "identity": "NOURL|Highmark Health|Software Engineer Intern|Remote United States|Oct 26#1"
     },
     "69055a3fd5a9": {
@@ -198632,6 +198632,30 @@
       "chat_id": 7582459199,
       "seq": 17556,
       "identity": "https://zapply.jobs/l/d/workday-bostondynamics-boston-dynamics-R3543?s=gh-internships-2027|Boston Dynamics|Systems Test Engineer Intern|Waltham|Summer 2027#1"
+    },
+    "33f682ee4afa": {
+      "company": "Smartsheet",
+      "role": "Software Engineering Intern, Table Team",
+      "location": "Bellevue, WA",
+      "term": "Dec 06",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21449,
+      "chat_id": 7582459199,
+      "seq": 17558,
+      "identity": "NOURL|Smartsheet|Software Engineering Intern, Table Team|Bellevue, WA|Dec 06#1"
+    },
+    "b12bf8d6ca50": {
+      "company": "Dell Technologies",
+      "role": "Hardware Engineering Intern, Infrastructure Solutions Group",
+      "location": "Round Rock, TX Hopkinton, MA",
+      "term": "Sep 14",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21451,
+      "chat_id": 7582459199,
+      "seq": 17560,
+      "identity": "NOURL|Dell Technologies|Hardware Engineering Intern, Infrastructure Solutions Group|Round Rock, TX Hopkinton, MA|Sep 14#1"
     }
   },
   "applied": {
@@ -198999,10 +199023,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17556,
+  "seq": 17560,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-17T20:15:19Z",
+    "last_ok_run": "2026-12-17T20:20:25Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -199010,7 +199034,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T19:20:35Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T20:20:23Z",
       "duplicate-hash": "2026-12-17T19:50:29Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-17T20:10:24Z"
     }
