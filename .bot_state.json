@@ -129544,9 +129544,9 @@
       "term": "Oct 01",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11507,
+      "message_id": 21239,
       "chat_id": 7582459199,
-      "seq": 10238,
+      "seq": 17403,
       "identity": "NOURL|Principal Financial Group|Quantitative Analyst Intern, Quantitative Research|Des Moines, IA New York, NY|Oct 01#1"
     },
     "b602ddaeba76": {
@@ -129556,9 +129556,9 @@
       "term": "Sep 30",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11508,
+      "message_id": 21240,
       "chat_id": 7582459199,
-      "seq": 10239,
+      "seq": 17404,
       "identity": "NOURL|CoStar Group|Embedded Software Engineer Intern|Sunnyvale, CA|Sep 30#1"
     },
     "380d6ab937c8": {
@@ -197504,6 +197504,114 @@
       "chat_id": 7582459199,
       "seq": 17387,
       "identity": "https://go.vansh.nyc/23s?s=y|Smartsheet Job Ads|Software Engineer Intern, Create, Onboarding & Learning Team|Bellevue, WA|Dec 16#1"
+    },
+    "08f71744ca09": {
+      "company": "Smartsheet",
+      "role": "Software Engineer Intern, Create, Onboarding & Learning Team",
+      "location": "Bellevue, WA",
+      "term": "Dec 16",
+      "apply_url": "https://go.vansh.nyc/23s?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21230,
+      "chat_id": 7582459199,
+      "seq": 17394,
+      "identity": "https://go.vansh.nyc/23s?s=y|Smartsheet|Software Engineer Intern, Create, Onboarding & Learning Team|Bellevue, WA|Dec 16#1"
+    },
+    "c08cd7a263f8": {
+      "company": "Smartsheet",
+      "role": "Revenue Operations Analytics Intern",
+      "location": "Bellevue, WA",
+      "term": "Dec 14",
+      "apply_url": "https://go.vansh.nyc/22w?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21231,
+      "chat_id": 7582459199,
+      "seq": 17395,
+      "identity": "https://go.vansh.nyc/22w?s=y|Smartsheet|Revenue Operations Analytics Intern|Bellevue, WA|Dec 14#1"
+    },
+    "afd2460333a8": {
+      "company": "Smartsheet",
+      "role": "Software Engineering Intern, AI Experience Team",
+      "location": "Bellevue, WA",
+      "term": "Dec 11",
+      "apply_url": "https://go.vansh.nyc/1Ym?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21232,
+      "chat_id": 7582459199,
+      "seq": 17396,
+      "identity": "https://go.vansh.nyc/1Ym?s=y|Smartsheet|Software Engineering Intern, AI Experience Team|Bellevue, WA|Dec 11#1"
+    },
+    "4d0063ec492d": {
+      "company": "Smartsheet",
+      "role": "Software Engineering Intern, Resource Management Team",
+      "location": "Bellevue, WA",
+      "term": "Dec 09",
+      "apply_url": "https://go.vansh.nyc/1X9?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21233,
+      "chat_id": 7582459199,
+      "seq": 17397,
+      "identity": "https://go.vansh.nyc/1X9?s=y|Smartsheet|Software Engineering Intern, Resource Management Team|Bellevue, WA|Dec 09#1"
+    },
+    "1b221a8fe3a2": {
+      "company": "Smartsheet",
+      "role": "Software Engineering Intern, Agent Engineering",
+      "location": "Bellevue, WA",
+      "term": "Dec 08",
+      "apply_url": "https://go.vansh.nyc/1Wc?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21234,
+      "chat_id": 7582459199,
+      "seq": 17398,
+      "identity": "https://go.vansh.nyc/1Wc?s=y|Smartsheet|Software Engineering Intern, Agent Engineering|Bellevue, WA|Dec 08#1"
+    },
+    "920b34f15034": {
+      "company": "Smartsheet",
+      "role": "Software Engineering Intern, Knowledge Graph",
+      "location": "Bellevue, WA",
+      "term": "Dec 08",
+      "apply_url": "https://go.vansh.nyc/1V5?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21235,
+      "chat_id": 7582459199,
+      "seq": 17399,
+      "identity": "https://go.vansh.nyc/1V5?s=y|Smartsheet|Software Engineering Intern, Knowledge Graph|Bellevue, WA|Dec 08#1"
+    },
+    "4562a1ee9360": {
+      "company": "Smartsheet",
+      "role": "Software Engineering Intern, Vsactual",
+      "location": "Bellevue, WA",
+      "term": "Dec 07",
+      "apply_url": "https://go.vansh.nyc/1UF?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21236,
+      "chat_id": 7582459199,
+      "seq": 17400,
+      "identity": "https://go.vansh.nyc/1UF?s=y|Smartsheet|Software Engineering Intern, Vsactual|Bellevue, WA|Dec 07#1"
+    },
+    "c28bf6e61b87": {
+      "company": "Smartsheet",
+      "role": "Software Engineering Intern, Table Team",
+      "location": "Bellevue, WA",
+      "term": "Dec 06",
+      "apply_url": "https://go.vansh.nyc/1Ue?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21237,
+      "chat_id": 7582459199,
+      "seq": 17401,
+      "identity": "https://go.vansh.nyc/1Ue?s=y|Smartsheet|Software Engineering Intern, Table Team|Bellevue, WA|Dec 06#1"
+    },
+    "17d20682d2e2": {
+      "company": "Smartsheet",
+      "role": "Software Engineer Intern, Find Team",
+      "location": "Bellevue, WA",
+      "term": "Dec 07",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21238,
+      "chat_id": 7582459199,
+      "seq": 17402,
+      "identity": "NOURL|Smartsheet|Software Engineer Intern, Find Team|Bellevue, WA|Dec 07#1"
     }
   },
   "applied": {
@@ -197871,10 +197979,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17393,
+  "seq": 17404,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-17T04:05:21Z",
+    "last_ok_run": "2026-12-17T04:10:36Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
