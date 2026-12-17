@@ -197060,6 +197060,66 @@
       "chat_id": 7582459199,
       "seq": 17326,
       "identity": "https://zapply.jobs/l/d/greenhouse-figureai-4736969006?s=gh-internships-2027|Figure AI|Embedded Software Engineering Intern \\[Summer 2027\\]|San Jose, CA|Summer 2027#1"
+    },
+    "e210567ad8c5": {
+      "company": "Synopsys",
+      "role": "S&D Design Intern - Computational Geometry",
+      "location": "Boulder, CO",
+      "term": "Summer 2026",
+      "apply_url": "https://synopsys.avature.net/careers/JobDetail/20125?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 21144,
+      "chat_id": 7582459199,
+      "seq": 17327,
+      "identity": "https://synopsys.avature.net/careers/JobDetail/20125?utm_source=Simplify&ref=Simplify|Synopsys|S&D Design Intern - Computational Geometry|Boulder, CO|Summer 2026#1"
+    },
+    "9c37855dd904": {
+      "company": "Figure",
+      "role": "Middleware Intern",
+      "location": "San Jose, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://job-boards.greenhouse.io/figureai/jobs/4736967006?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 21145,
+      "chat_id": 7582459199,
+      "seq": 17328,
+      "identity": "https://job-boards.greenhouse.io/figureai/jobs/4736967006?utm_source=Simplify&ref=Simplify|Figure|Middleware Intern|San Jose, CA|Summer 2026#1"
+    },
+    "b42a3127d9fa": {
+      "company": "Anduril",
+      "role": "Software Engineer Intern - Connected Warfare",
+      "location": "Washington, DC",
+      "term": "Summer 2026",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5275839007?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 21146,
+      "chat_id": 7582459199,
+      "seq": 17329,
+      "identity": "https://boards.greenhouse.io/andurilindustries/jobs/5275839007?utm_source=Simplify&ref=Simplify|Anduril|Software Engineer Intern - Connected Warfare|Washington, DC|Summer 2026#1"
+    },
+    "87e6978c6e18": {
+      "company": "TerraPower",
+      "role": "AI Developer Intern",
+      "location": "Bellevue, WA",
+      "term": "Summer 2026",
+      "apply_url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 21147,
+      "chat_id": 7582459199,
+      "seq": 17330,
+      "identity": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009?utm_source=Simplify&ref=Simplify|TerraPower|AI Developer Intern|Bellevue, WA|Summer 2026#1"
+    },
+    "dbd81f8269a0": {
+      "company": "Genentech",
+      "role": "Computational Sciences Center of Excellence Intern - Analytics and Workflows \ud83c\udf93",
+      "location": "South SF",
+      "term": "Summer 2026",
+      "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Sciences-Center-of-Excellence--CsCOE----Analytics-and-Workflows--A-W-_202612-132040?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 21148,
+      "chat_id": 7582459199,
+      "seq": 17331,
+      "identity": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Sciences-Center-of-Excellence--CsCOE----Analytics-and-Workflows--A-W-_202612-132040?utm_source=Simplify&ref=Simplify|Genentech|Computational Sciences Center of Excellence Intern - Analytics and Workflows \ud83c\udf93|South SF|Summer 2026#1"
     }
   },
   "applied": {
@@ -197427,10 +197487,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17326,
+  "seq": 17331,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-17T00:00:46Z",
+    "last_ok_run": "2026-12-17T00:05:28Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -197440,7 +197500,7 @@
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-16T23:45:33Z",
       "duplicate-hash": "2026-12-16T23:45:30Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-16T23:35:17Z"
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-17T00:05:27Z"
     }
   }
 }
