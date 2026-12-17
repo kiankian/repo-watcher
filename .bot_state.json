@@ -198692,6 +198692,18 @@
       "chat_id": 7582459199,
       "seq": 17563,
       "identity": "https://go.vansh.nyc/23S?s=y|Intel|High Speed SerDes Logic Design Intern|Toronto, Canada|Dec 16#1"
+    },
+    "24c5c7008502": {
+      "company": "Schonfeld",
+      "role": "2027 Software Engineering Intern",
+      "location": "Greenwich, Connecticut, United...",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/greenhouse-schonfeld-8498389?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 21462,
+      "chat_id": 7582459199,
+      "seq": 17567,
+      "identity": "https://zapply.jobs/l/d/greenhouse-schonfeld-8498389?s=gh-internships-2027|Schonfeld|2027 Software Engineering Intern|Greenwich, Connecticut, United...|Summer 2027#1"
     }
   },
   "applied": {
@@ -199059,10 +199071,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17566,
+  "seq": 17567,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-17T20:55:21Z",
+    "last_ok_run": "2026-12-17T21:00:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
