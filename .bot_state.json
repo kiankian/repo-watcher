@@ -129400,9 +129400,9 @@
       "term": "Nov 04",
       "apply_url": "https://go.vansh.nyc/1gK?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11495,
+      "message_id": 21218,
       "chat_id": 7582459199,
-      "seq": 10226,
+      "seq": 17388,
       "identity": "https://go.vansh.nyc/1gK?s=y|Carnegie Mellon SEI|Enabling Edge Intelligence (E2I) Intern \ud83d\udec2|Pittsburgh, PA|Nov 04#1"
     },
     "517674d19b04": {
@@ -129412,9 +129412,9 @@
       "term": "Sep 09",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11496,
+      "message_id": 21221,
       "chat_id": 7582459199,
-      "seq": 10227,
+      "seq": 17390,
       "identity": "NOURL|Activision Blizzard|Software Engineering Intern|Sherman Oaks, CA Portland, OR Santa Monica, CA|Sep 09#1"
     },
     "2983717561be": {
@@ -129436,9 +129436,9 @@
       "term": "Oct 30",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11498,
+      "message_id": 21220,
       "chat_id": 7582459199,
-      "seq": 10229,
+      "seq": 17389,
       "identity": "NOURL|VSP Vision|Agentic & Machine Learning Development Intern, AI|Remote United States|Oct 30#1"
     },
     "3120a8af4770": {
@@ -197492,6 +197492,18 @@
       "chat_id": 7582459199,
       "seq": 17386,
       "identity": "https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application?embed=true&utm_source=Simplify&ref=Simplify|Handshake|Software Engineer Intern|SF|Summer 2026#1"
+    },
+    "615575fdd026": {
+      "company": "Smartsheet Job Ads",
+      "role": "Software Engineer Intern, Create, Onboarding & Learning Team",
+      "location": "Bellevue, WA",
+      "term": "Dec 16",
+      "apply_url": "https://go.vansh.nyc/23s?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21217,
+      "chat_id": 7582459199,
+      "seq": 17387,
+      "identity": "https://go.vansh.nyc/23s?s=y|Smartsheet Job Ads|Software Engineer Intern, Create, Onboarding & Learning Team|Bellevue, WA|Dec 16#1"
     }
   },
   "applied": {
@@ -197859,10 +197871,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17386,
+  "seq": 17390,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-17T03:10:19Z",
+    "last_ok_run": "2026-12-17T03:15:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -197870,8 +197882,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T02:15:28Z",
-      "duplicate-hash": "2026-12-17T02:15:21Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T03:15:25Z",
+      "duplicate-hash": "2026-12-17T03:15:21Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-17T02:55:15Z"
     }
   }
