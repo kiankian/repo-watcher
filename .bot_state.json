@@ -132016,9 +132016,9 @@
       "term": "Oct 14",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11713,
+      "message_id": 21483,
       "chat_id": 7582459199,
-      "seq": 10444,
+      "seq": 17581,
       "identity": "NOURL|ICF International|Software Engineer Intern \ud83c\uddfa\ud83c\uddf8|Reston, VA|Oct 14#1"
     },
     "8fae41d2f98c": {
@@ -198776,6 +198776,30 @@
       "chat_id": 7582459199,
       "seq": 17575,
       "identity": "https://go.vansh.nyc/23Z?s=y|Honeywell|Cybersecurity Data Engineering & AI/Analytics Intern \ud83c\uddfa\ud83c\uddf8|Charlotte, NC|Dec 16#1"
+    },
+    "743a4632a181": {
+      "company": "Takeda",
+      "role": "Quality Systems & Data Analytics Intern",
+      "location": "Hayden, MA",
+      "term": "Dec 16",
+      "apply_url": "https://go.vansh.nyc/241?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21481,
+      "chat_id": 7582459199,
+      "seq": 17579,
+      "identity": "https://go.vansh.nyc/241?s=y|Takeda|Quality Systems & Data Analytics Intern|Hayden, MA|Dec 16#1"
+    },
+    "47a925af9310": {
+      "company": "Koch",
+      "role": "Data Engineering Intern",
+      "location": "United States",
+      "term": "Dec 16",
+      "apply_url": "https://go.vansh.nyc/242?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21482,
+      "chat_id": 7582459199,
+      "seq": 17580,
+      "identity": "https://go.vansh.nyc/242?s=y|Koch|Data Engineering Intern|United States|Dec 16#1"
     }
   },
   "applied": {
@@ -199143,10 +199167,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17578,
+  "seq": 17581,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-17T22:45:27Z",
+    "last_ok_run": "2026-12-17T22:50:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -199154,9 +199178,9 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T22:20:23Z",
-      "duplicate-hash": "2026-12-17T22:20:20Z",
-      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-17T22:20:25Z"
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T22:50:27Z",
+      "duplicate-hash": "2026-12-17T22:50:27Z",
+      "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-17T22:50:28Z"
     }
   }
 }
