@@ -130732,9 +130732,9 @@
       "term": "Nov 05",
       "apply_url": "https://go.vansh.nyc/1hO?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11606,
+      "message_id": 21324,
       "chat_id": 7582459199,
-      "seq": 10337,
+      "seq": 17467,
       "identity": "https://go.vansh.nyc/1hO?s=y|Tencent|Game Research & Development Intern, Engine Research|Bellevue, WA|Nov 05#1"
     },
     "dc05dd0c2f01": {
@@ -130744,9 +130744,9 @@
       "term": "Nov 05",
       "apply_url": "https://go.vansh.nyc/1hP?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11607,
+      "message_id": 21326,
       "chat_id": 7582459199,
-      "seq": 10338,
+      "seq": 17468,
       "identity": "https://go.vansh.nyc/1hP?s=y|Tencent|Hunyuan Multimodal Algorithm Researcher Intern, Omni-Modal|Palo Alto, CA|Nov 05#1"
     },
     "7881248ee362": {
@@ -130756,9 +130756,9 @@
       "term": "Nov 05",
       "apply_url": "https://go.vansh.nyc/1hQ?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11608,
+      "message_id": 21327,
       "chat_id": 7582459199,
-      "seq": 10339,
+      "seq": 17469,
       "identity": "https://go.vansh.nyc/1hQ?s=y|Tencent|Site Reliability Engineer (SRE) Intern, AI Infrastructure|Palo Alto, CA|Nov 05#1"
     },
     "e8c4b2dbec6e": {
@@ -130768,9 +130768,9 @@
       "term": "Nov 05",
       "apply_url": "https://go.vansh.nyc/1hL?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11609,
+      "message_id": 21328,
       "chat_id": 7582459199,
-      "seq": 10340,
+      "seq": 17470,
       "identity": "https://go.vansh.nyc/1hL?s=y|NCR Atleos|Technology Intern|Atlanta, GA Frisco, TX|Nov 05#1"
     },
     "cb0c9c2c023c": {
@@ -130780,9 +130780,9 @@
       "term": "Nov 05",
       "apply_url": "https://go.vansh.nyc/1hM?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11610,
+      "message_id": 21329,
       "chat_id": 7582459199,
-      "seq": 10341,
+      "seq": 17471,
       "identity": "https://go.vansh.nyc/1hM?s=y|NCR Atleos|Data Science Intern|Atlanta, GA Frisco, TX|Nov 05#1"
     },
     "3ff4a6547dc1": {
@@ -130828,9 +130828,9 @@
       "term": "Nov 05",
       "apply_url": "https://go.vansh.nyc/1hS?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11614,
+      "message_id": 21330,
       "chat_id": 7582459199,
-      "seq": 10345,
+      "seq": 17472,
       "identity": "https://go.vansh.nyc/1hS?s=y|General Dynamics Information Technology|AI/ML Data Science and Engineering Intern \ud83c\uddfa\ud83c\uddf8|Bossier City, LA|Nov 05#1"
     },
     "2149b69d2ad1": {
@@ -197936,6 +197936,18 @@
       "chat_id": 7582459199,
       "seq": 17466,
       "identity": "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc?utm_source=Simplify&ref=Simplify|GreenLancer|Software Engineer Intern - Summer 2027 Internship|Detroit, MI|Summer 2026#1"
+    },
+    "a7df67789b8c": {
+      "company": "TikTok",
+      "role": "Backend Software Engineer Intern, Social Friending",
+      "location": "San Jose, CA",
+      "term": "Aug 04",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21331,
+      "chat_id": 7582459199,
+      "seq": 17473,
+      "identity": "NOURL|TikTok|Backend Software Engineer Intern, Social Friending|San Jose, CA|Aug 04#1"
     }
   },
   "applied": {
@@ -198303,10 +198315,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17466,
+  "seq": 17473,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-17T11:10:20Z",
+    "last_ok_run": "2026-12-17T11:15:35Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -198314,8 +198326,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T08:15:34Z",
-      "duplicate-hash": "2026-12-17T08:15:23Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T11:15:33Z",
+      "duplicate-hash": "2026-12-17T11:15:19Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-17T11:10:20Z"
     }
   }
