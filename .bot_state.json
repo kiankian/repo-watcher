@@ -197420,6 +197420,54 @@
       "chat_id": 7582459199,
       "seq": 17375,
       "identity": "https://go.vansh.nyc/23r?s=y|Handshake|Software Engineer Intern|San Francisco, CA|Dec 16#1"
+    },
+    "fd31f60dae75": {
+      "company": "\ud83d\udd25 Tesla",
+      "role": "Software Engineer Intern - Service Engineering Toolbox Team",
+      "location": "Palo Alto, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://www.tesla.com/careers/search/job/293239?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 21210,
+      "chat_id": 7582459199,
+      "seq": 17381,
+      "identity": "https://www.tesla.com/careers/search/job/293239?utm_source=Simplify&ref=Simplify|\ud83d\udd25 Tesla|Software Engineer Intern - Service Engineering Toolbox Team|Palo Alto, CA|Summer 2026#1"
+    },
+    "0a30689f2487": {
+      "company": "Smartsheet",
+      "role": "Software Engineer Intern - Create, Onboarding & Learning Team",
+      "location": "Bellevue, WA",
+      "term": "Summer 2026",
+      "apply_url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 21211,
+      "chat_id": 7582459199,
+      "seq": 17382,
+      "identity": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149?utm_source=Simplify&ref=Simplify|Smartsheet|Software Engineer Intern - Create, Onboarding & Learning Team|Bellevue, WA|Summer 2026#1"
+    },
+    "bdd5dff06ced": {
+      "company": "Royal Bank of Canada",
+      "role": "Capital Markets Intern - Quantitative Technology Services, Software Developer",
+      "location": "Bedford, NS, Canada",
+      "term": "Summer 2026",
+      "apply_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 21212,
+      "chat_id": 7582459199,
+      "seq": 17383,
+      "identity": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037?utm_source=Simplify&ref=Simplify|Royal Bank of Canada|Capital Markets Intern - Quantitative Technology Services, Software Developer|Bedford, NS, Canada|Summer 2026#1"
+    },
+    "fe712ef8cea8": {
+      "company": "Royal Bank of Canada",
+      "role": "Capital Markets Co-op - QTS, Software Developer",
+      "location": "Bedford, NS, Canada",
+      "term": "Summer 2026",
+      "apply_url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037-1?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 21213,
+      "chat_id": 7582459199,
+      "seq": 17384,
+      "identity": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037-1?utm_source=Simplify&ref=Simplify|Royal Bank of Canada|Capital Markets Co-op - QTS, Software Developer|Bedford, NS, Canada|Summer 2026#1"
     }
   },
   "applied": {
@@ -197787,10 +197835,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17380,
+  "seq": 17384,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-17T02:30:24Z",
+    "last_ok_run": "2026-12-17T02:35:24Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
