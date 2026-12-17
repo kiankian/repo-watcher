@@ -131788,9 +131788,9 @@
       "term": "Oct 14",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11694,
+      "message_id": 21457,
       "chat_id": 7582459199,
-      "seq": 10425,
+      "seq": 17564,
       "identity": "NOURL|Leidos|Performance Enablement AI/ML Intern|Remote United States|Oct 14#1"
     },
     "93c055257815": {
@@ -131836,9 +131836,9 @@
       "term": "Sep 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11698,
+      "message_id": 21460,
       "chat_id": 7582459199,
-      "seq": 10429,
+      "seq": 17566,
       "identity": "NOURL|Arconic|Cybersecurity Intern \ud83c\uddfa\ud83c\uddf8|Pittsburgh, PA|Sep 02#1"
     },
     "b9ba0eca39e5": {
@@ -131848,9 +131848,9 @@
       "term": "Sep 16",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11699,
+      "message_id": 21459,
       "chat_id": 7582459199,
-      "seq": 10430,
+      "seq": 17565,
       "identity": "NOURL|OCC|Data Intern|Chicago, IL|Sep 16#1"
     },
     "023eb9fecb83": {
@@ -198668,6 +198668,30 @@
       "chat_id": 7582459199,
       "seq": 17561,
       "identity": "https://jobs.paccar.com/job/McKinney-Software-Development-Summer-2027-TX-75069/1467454833/?ats=successfactors&utm_source=Simplify&ref=Simplify|Paccar|Software Development Intern|McKinney, TX|Summer 2026#1"
+    },
+    "631ef566953d": {
+      "company": "Paccar",
+      "role": "Software Development Intern",
+      "location": "McKinney, TX",
+      "term": "Dec 17",
+      "apply_url": "https://go.vansh.nyc/23U?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21455,
+      "chat_id": 7582459199,
+      "seq": 17562,
+      "identity": "https://go.vansh.nyc/23U?s=y|Paccar|Software Development Intern|McKinney, TX|Dec 17#1"
+    },
+    "a1b905ef4e47": {
+      "company": "Intel",
+      "role": "High Speed SerDes Logic Design Intern",
+      "location": "Toronto, Canada",
+      "term": "Dec 16",
+      "apply_url": "https://go.vansh.nyc/23S?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21456,
+      "chat_id": 7582459199,
+      "seq": 17563,
+      "identity": "https://go.vansh.nyc/23S?s=y|Intel|High Speed SerDes Logic Design Intern|Toronto, Canada|Dec 16#1"
     }
   },
   "applied": {
@@ -199035,10 +199059,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17561,
+  "seq": 17566,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-17T20:45:18Z",
+    "last_ok_run": "2026-12-17T20:50:28Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -199046,8 +199070,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T20:20:23Z",
-      "duplicate-hash": "2026-12-17T19:50:29Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T20:50:26Z",
+      "duplicate-hash": "2026-12-17T20:50:22Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-17T20:40:27Z"
     }
   }
