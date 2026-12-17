@@ -132280,9 +132280,9 @@
       "term": "Oct 07",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11735,
+      "message_id": 21496,
       "chat_id": 7582459199,
-      "seq": 10466,
+      "seq": 17590,
       "identity": "NOURL|State Affairs|Software Engineer Intern|Washington, DC|Oct 07#1"
     },
     "ff2906f86a12": {
@@ -198800,6 +198800,114 @@
       "chat_id": 7582459199,
       "seq": 17580,
       "identity": "https://go.vansh.nyc/242?s=y|Koch|Data Engineering Intern|United States|Dec 16#1"
+    },
+    "5d51db5c2ab2": {
+      "company": "Rocket Companies",
+      "role": "Marketing Application Developer Intern",
+      "location": "Detroit, MI",
+      "term": "Dec 16",
+      "apply_url": "https://go.vansh.nyc/243?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21488,
+      "chat_id": 7582459199,
+      "seq": 17582,
+      "identity": "https://go.vansh.nyc/243?s=y|Rocket Companies|Marketing Application Developer Intern|Detroit, MI|Dec 16#1"
+    },
+    "32de9340fa5f": {
+      "company": "Garmin International",
+      "role": "Software Engineer Intern",
+      "location": "Olathe, KS",
+      "term": "Dec 02",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21489,
+      "chat_id": 7582459199,
+      "seq": 17583,
+      "identity": "NOURL|Garmin International|Software Engineer Intern|Olathe, KS|Dec 02#1"
+    },
+    "732f9b6081ae": {
+      "company": "Garmin",
+      "role": "Embedded Software Engineer Intern, Audio Products",
+      "location": "Portland, OR",
+      "term": "Nov 30",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21490,
+      "chat_id": 7582459199,
+      "seq": 17584,
+      "identity": "NOURL|Garmin|Embedded Software Engineer Intern, Audio Products|Portland, OR|Nov 30#1"
+    },
+    "58a6f4e0ffa7": {
+      "company": "Garmin",
+      "role": "Software Engineering Intern",
+      "location": "Louisville, CO",
+      "term": "Nov 22",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21491,
+      "chat_id": 7582459199,
+      "seq": 17585,
+      "identity": "NOURL|Garmin|Software Engineering Intern|Louisville, CO|Nov 22#1"
+    },
+    "6303d17deef1": {
+      "company": "Garmin",
+      "role": "Software Engineer Intern, Aviation Web Development",
+      "location": "Middlebury, CT",
+      "term": "Nov 22",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21492,
+      "chat_id": 7582459199,
+      "seq": 17586,
+      "identity": "NOURL|Garmin|Software Engineer Intern, Aviation Web Development|Middlebury, CT|Nov 22#1"
+    },
+    "e7df58c56b03": {
+      "company": "Garmin",
+      "role": "Software Engineer Intern, Web/Mobile",
+      "location": "Yarmouth, ME",
+      "term": "Nov 20",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21493,
+      "chat_id": 7582459199,
+      "seq": 17587,
+      "identity": "NOURL|Garmin|Software Engineer Intern, Web/Mobile|Yarmouth, ME|Nov 20#1"
+    },
+    "970f86b44497": {
+      "company": "Garmin",
+      "role": "IT DevOps Administrator Intern",
+      "location": "Olathe, KS",
+      "term": "Nov 05",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21494,
+      "chat_id": 7582459199,
+      "seq": 17588,
+      "identity": "NOURL|Garmin|IT DevOps Administrator Intern|Olathe, KS|Nov 05#1"
+    },
+    "7f9a81abbcca": {
+      "company": "Garmin",
+      "role": "Software Engineer Intern",
+      "location": "Brea, CA",
+      "term": "Oct 15",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21495,
+      "chat_id": 7582459199,
+      "seq": 17589,
+      "identity": "NOURL|Garmin|Software Engineer Intern|Brea, CA|Oct 15#1"
+    },
+    "6f95fe914a50": {
+      "company": "ASML",
+      "role": "Internship - EXE Factory Quality Engineer",
+      "location": "Wilton, CT, USA",
+      "term": "Summer 2027",
+      "apply_url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360923?s=gh-internships-2027",
+      "source": "Zapply Summer Repo",
+      "message_id": 21499,
+      "chat_id": 7582459199,
+      "seq": 17591,
+      "identity": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360923?s=gh-internships-2027|ASML|Internship - EXE Factory Quality Engineer|Wilton, CT, USA|Summer 2027#1"
     }
   },
   "applied": {
@@ -199167,10 +199275,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17581,
+  "seq": 17591,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-17T23:45:19Z",
+    "last_ok_run": "2026-12-17T23:50:32Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -199178,8 +199286,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T22:50:27Z",
-      "duplicate-hash": "2026-12-17T22:50:27Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T23:50:30Z",
+      "duplicate-hash": "2026-12-17T23:50:30Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-17T23:25:24Z"
     }
   }
