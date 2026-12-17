@@ -131416,9 +131416,9 @@
       "term": "Sep 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11663,
+      "message_id": 21419,
       "chat_id": 7582459199,
-      "seq": 10394,
+      "seq": 17535,
       "identity": "NOURL|Winsupply|Software Developer Intern|Moraine, OH|Sep 02#1"
     },
     "c91ec596ec05": {
@@ -131440,9 +131440,9 @@
       "term": "Nov 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11665,
+      "message_id": 21417,
       "chat_id": 7582459199,
-      "seq": 10396,
+      "seq": 17533,
       "identity": "NOURL|CAI|Cybersecurity Analyst Intern|United States|Nov 02#1"
     },
     "62884e7411a2": {
@@ -131452,9 +131452,9 @@
       "term": "Oct 18",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11666,
+      "message_id": 21418,
       "chat_id": 7582459199,
-      "seq": 10397,
+      "seq": 17534,
       "identity": "NOURL|Celestica|AI Engineer Intern|Remote United States|Oct 18#1"
     },
     "4a6fc90bb26e": {
@@ -131464,9 +131464,9 @@
       "term": "Nov 05",
       "apply_url": "https://go.vansh.nyc/1ix?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11667,
+      "message_id": 21415,
       "chat_id": 7582459199,
-      "seq": 10398,
+      "seq": 17532,
       "identity": "https://go.vansh.nyc/1ix?s=y|Tyler Technologies|Software Development Intern|United States|Nov 05#1"
     },
     "5ab98ab44e03": {
@@ -198464,6 +198464,30 @@
       "chat_id": 7582459199,
       "seq": 17529,
       "identity": "https://zapply.jobs/l/d/greenhouse-planetlabs-8496900?s=gh-internships-2027|Planet|Intern, Radiometry Software Engineering - Calibration & Validation|San Francisco, CA|Summer 2027#1"
+    },
+    "cc37d0e19f6b": {
+      "company": "Planet",
+      "role": "Radiometry Software Engineering Intern, Calibration & Validation",
+      "location": "San Francisco, CA",
+      "term": "Dec 17",
+      "apply_url": "https://go.vansh.nyc/23M?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21413,
+      "chat_id": 7582459199,
+      "seq": 17530,
+      "identity": "https://go.vansh.nyc/23M?s=y|Planet|Radiometry Software Engineering Intern, Calibration & Validation|San Francisco, CA|Dec 17#1"
+    },
+    "49383fd39372": {
+      "company": "Monolithic Power Systems, Inc.",
+      "role": "iOS / iPadOS Engineering Intern",
+      "location": "San Jose, CA",
+      "term": "Dec 17",
+      "apply_url": "https://go.vansh.nyc/23N?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21414,
+      "chat_id": 7582459199,
+      "seq": 17531,
+      "identity": "https://go.vansh.nyc/23N?s=y|Monolithic Power Systems, Inc.|iOS / iPadOS Engineering Intern|San Jose, CA|Dec 17#1"
     }
   },
   "applied": {
@@ -198831,10 +198855,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17529,
+  "seq": 17535,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-17T18:45:21Z",
+    "last_ok_run": "2026-12-17T18:50:28Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -198842,8 +198866,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T17:50:31Z",
-      "duplicate-hash": "2026-12-17T17:50:31Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-17T18:50:26Z",
+      "duplicate-hash": "2026-12-17T18:50:21Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-17T18:35:24Z"
     }
   }
