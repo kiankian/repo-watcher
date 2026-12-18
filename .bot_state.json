@@ -133024,9 +133024,9 @@
       "term": "Nov 03",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11797,
+      "message_id": 21683,
       "chat_id": 7582459199,
-      "seq": 10528,
+      "seq": 17748,
       "identity": "NOURL|Northrop Grumman|Engineering Software Tool Development Intern, Field Engineering \ud83c\uddfa\ud83c\uddf8|Baltimore, MD|Nov 03#1"
     },
     "cfe53247466f": {
@@ -133036,9 +133036,9 @@
       "term": "Nov 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11798,
+      "message_id": 21685,
       "chat_id": 7582459199,
-      "seq": 10529,
+      "seq": 17750,
       "identity": "NOURL|Zebra Technologies|Software/AI Engineer Intern, Handheld Mobile Computers|Holtsville, NY|Nov 02#1"
     },
     "74f02060da17": {
@@ -133048,9 +133048,9 @@
       "term": "Nov 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11799,
+      "message_id": 21686,
       "chat_id": 7582459199,
-      "seq": 10530,
+      "seq": 17751,
       "identity": "NOURL|Northrop Grumman|Software Engineer Intern \ud83c\uddfa\ud83c\uddf8|Linthicum, MD|Nov 02#1"
     },
     "a00af089b653": {
@@ -133060,9 +133060,9 @@
       "term": "Aug 21",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11800,
+      "message_id": 21687,
       "chat_id": 7582459199,
-      "seq": 10531,
+      "seq": 17752,
       "identity": "NOURL|JPMorgan Chase|Quantitative Research, Markets, Summer Internship - Analyst|New York, NY|Aug 21#1"
     },
     "c9602908c1dc": {
@@ -133072,9 +133072,9 @@
       "term": "Aug 21",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11801,
+      "message_id": 21688,
       "chat_id": 7582459199,
-      "seq": 10532,
+      "seq": 17753,
       "identity": "NOURL|JPMorgan Chase|Quantitative Research, Asset Management Summer Analyst \ud83d\udec2|New York, NY|Aug 21#1"
     },
     "64ee9538f019": {
@@ -133084,9 +133084,9 @@
       "term": "Nov 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11802,
+      "message_id": 21684,
       "chat_id": 7582459199,
-      "seq": 10533,
+      "seq": 17749,
       "identity": "NOURL|Zebra Technologies|AI Intern|Lincolnshire, IL|Nov 02#1"
     },
     "823d01b4405c": {
@@ -133096,9 +133096,9 @@
       "term": "Nov 03",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11803,
+      "message_id": 21680,
       "chat_id": 7582459199,
-      "seq": 10534,
+      "seq": 17746,
       "identity": "NOURL|RTX|Software Engineering Intern \ud83c\uddfa\ud83c\uddf8|West Valley City, UT|Nov 03#1"
     },
     "3b88b923bd1a": {
@@ -133108,9 +133108,9 @@
       "term": "Nov 03",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11804,
+      "message_id": 21682,
       "chat_id": 7582459199,
-      "seq": 10535,
+      "seq": 17747,
       "identity": "NOURL|Northrop Grumman|Cyber Systems Engineer Intern \ud83c\uddfa\ud83c\uddf8|Roy, UT|Nov 03#1"
     },
     "bb15ffd6ce0b": {
@@ -200799,10 +200799,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17745,
+  "seq": 17753,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-18T08:15:43Z",
+    "last_ok_run": "2026-12-18T08:20:37Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -200810,8 +200810,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-18T07:20:28Z",
-      "duplicate-hash": "2026-12-18T07:20:19Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-18T08:20:35Z",
+      "duplicate-hash": "2026-12-18T08:20:24Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T08:15:43Z"
     }
   }
