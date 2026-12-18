@@ -136192,9 +136192,9 @@
       "term": "Oct 25",
       "apply_url": "https://go.vansh.nyc/1mV?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12062,
+      "message_id": 21985,
       "chat_id": 7582459199,
-      "seq": 10792,
+      "seq": 17994,
       "identity": "https://go.vansh.nyc/1mV?s=y|Booz Allen Hamilton|Systems Engineer Intern|Dayton, OH|Oct 25#1"
     },
     "89e908af1fe8": {
@@ -136204,9 +136204,9 @@
       "term": "Oct 23",
       "apply_url": "https://go.vansh.nyc/1mU?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12063,
+      "message_id": 21987,
       "chat_id": 7582459199,
-      "seq": 10793,
+      "seq": 17995,
       "identity": "https://go.vansh.nyc/1mU?s=y|John Deere|Software Engineer Intern, Product Engineering|Waterloo, IA Cary, NC|Oct 23#1"
     },
     "9e99bfd34b8d": {
@@ -136216,9 +136216,9 @@
       "term": "Oct 23",
       "apply_url": "https://go.vansh.nyc/1mT?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12064,
+      "message_id": 21988,
       "chat_id": 7582459199,
-      "seq": 10794,
+      "seq": 17996,
       "identity": "https://go.vansh.nyc/1mT?s=y|Intercontinental Exchange|Integration Intern|Jacksonville, FL|Oct 23#1"
     },
     "4b600882b0ec": {
@@ -201764,6 +201764,102 @@
       "chat_id": 7582459199,
       "seq": 17984,
       "identity": "NOURL|CarGurus|Data Platform Engineer Intern|Boston, MA|Nov 11#1"
+    },
+    "fb32ba2501eb": {
+      "company": "Tokio Marine North America Services",
+      "role": "Software Engineer Intern, Application Development",
+      "location": "Bala Cynwyd, PA",
+      "term": "Dec 17",
+      "apply_url": "https://go.vansh.nyc/25i?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21977,
+      "chat_id": 7582459199,
+      "seq": 17986,
+      "identity": "https://go.vansh.nyc/25i?s=y|Tokio Marine North America Services|Software Engineer Intern, Application Development|Bala Cynwyd, PA|Dec 17#1"
+    },
+    "7be6c5722b64": {
+      "company": "Moog",
+      "role": "Design Engineer Intern, Embedded Systems",
+      "location": "Blacksburg, VA",
+      "term": "Dec 17",
+      "apply_url": "https://go.vansh.nyc/25h?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21978,
+      "chat_id": 7582459199,
+      "seq": 17987,
+      "identity": "https://go.vansh.nyc/25h?s=y|Moog|Design Engineer Intern, Embedded Systems|Blacksburg, VA|Dec 17#1"
+    },
+    "bec1ef2cc3a4": {
+      "company": "Lockheed Martin",
+      "role": "Software Engineer Intern, Cyber \ud83c\uddfa\ud83c\uddf8",
+      "location": "Hanover, MD",
+      "term": "Dec 17",
+      "apply_url": "https://go.vansh.nyc/25k?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21979,
+      "chat_id": 7582459199,
+      "seq": 17988,
+      "identity": "https://go.vansh.nyc/25k?s=y|Lockheed Martin|Software Engineer Intern, Cyber \ud83c\uddfa\ud83c\uddf8|Hanover, MD|Dec 17#1"
+    },
+    "2f9665e9c853": {
+      "company": "Learfield",
+      "role": "Partner Intelligence Intern",
+      "location": "Dallas, TX",
+      "term": "Dec 17",
+      "apply_url": "https://go.vansh.nyc/25f?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21980,
+      "chat_id": 7582459199,
+      "seq": 17989,
+      "identity": "https://go.vansh.nyc/25f?s=y|Learfield|Partner Intelligence Intern|Dallas, TX|Dec 17#1"
+    },
+    "46697f10a17a": {
+      "company": "Kontoor Brands",
+      "role": "Data & Analytics Intern, Analytics & Data Governance",
+      "location": "Greensboro, NC",
+      "term": "Dec 17",
+      "apply_url": "https://go.vansh.nyc/25g?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21981,
+      "chat_id": 7582459199,
+      "seq": 17990,
+      "identity": "https://go.vansh.nyc/25g?s=y|Kontoor Brands|Data & Analytics Intern, Analytics & Data Governance|Greensboro, NC|Dec 17#1"
+    },
+    "9d54f08fb0a2": {
+      "company": "Evolv Technologies",
+      "role": "Front-End Software Engineering Intern",
+      "location": "Waltham, MA",
+      "term": "Dec 17",
+      "apply_url": "https://go.vansh.nyc/25n?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21982,
+      "chat_id": 7582459199,
+      "seq": 17991,
+      "identity": "https://go.vansh.nyc/25n?s=y|Evolv Technologies|Front-End Software Engineering Intern|Waltham, MA|Dec 17#1"
+    },
+    "ecea7b60782a": {
+      "company": "Element Biosciences",
+      "role": "Software Automation Test Intern",
+      "location": "San Diego, CA",
+      "term": "Dec 17",
+      "apply_url": "https://go.vansh.nyc/25l?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21983,
+      "chat_id": 7582459199,
+      "seq": 17992,
+      "identity": "https://go.vansh.nyc/25l?s=y|Element Biosciences|Software Automation Test Intern|San Diego, CA|Dec 17#1"
+    },
+    "8db95c1e6ae3": {
+      "company": "Idaho National Laboratory",
+      "role": "Automated Spectrum Test System Development (ASPECT 2.0) Intern",
+      "location": "Idaho Falls, ID",
+      "term": "Dec 16",
+      "apply_url": "https://go.vansh.nyc/25j?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21984,
+      "chat_id": 7582459199,
+      "seq": 17993,
+      "identity": "https://go.vansh.nyc/25j?s=y|Idaho National Laboratory|Automated Spectrum Test System Development (ASPECT 2.0) Intern|Idaho Falls, ID|Dec 16#1"
     }
   },
   "applied": {
@@ -202131,10 +202227,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17985,
+  "seq": 17996,
   "health": {
     "last_heartbeat": "2026-12-18T22:30:27Z",
-    "last_ok_run": "2026-12-18T22:40:23Z",
+    "last_ok_run": "2026-12-18T22:50:39Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -202142,8 +202238,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-18T22:20:33Z",
-      "duplicate-hash": "2026-12-18T22:20:25Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-18T22:50:37Z",
+      "duplicate-hash": "2026-12-18T22:50:34Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
