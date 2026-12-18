@@ -200924,6 +200924,18 @@
       "chat_id": 7582459199,
       "seq": 17856,
       "identity": "https://job-boards.greenhouse.io/braze/jobs/8494675?utm_source=zapply|Braze|Application Security Intern|New York City|Summer 2027#1"
+    },
+    "470d517c5a0f": {
+      "company": "Boston Dynamics",
+      "role": "Software Intern, AI/ML \u2014 Logistics Robotics, Atlas Team",
+      "location": "Waltham",
+      "term": "Summer 2027",
+      "apply_url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 21822,
+      "chat_id": 7582459199,
+      "seq": 17857,
+      "identity": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1?utm_source=zapply|Boston Dynamics|Software Intern, AI/ML \u2014 Logistics Robotics, Atlas Team|Waltham|Summer 2027#1"
     }
   },
   "applied": {
@@ -201291,10 +201303,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17856,
+  "seq": 17857,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-18T16:25:25Z",
+    "last_ok_run": "2026-12-18T16:30:28Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
