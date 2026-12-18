@@ -135496,9 +135496,9 @@
       "term": "Nov 06",
       "apply_url": "https://go.vansh.nyc/1lY?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12004,
+      "message_id": 21894,
       "chat_id": 7582459199,
-      "seq": 10734,
+      "seq": 17919,
       "identity": "https://go.vansh.nyc/1lY?s=y|Corning|HPC DevOps Engineer Intern, Science & Technology|Corning, NY|Nov 06#1"
     },
     "e9d0ed6533ec": {
@@ -135508,9 +135508,9 @@
       "term": "Nov 04",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12005,
+      "message_id": 21896,
       "chat_id": 7582459199,
-      "seq": 10735,
+      "seq": 17920,
       "identity": "NOURL|Zebra Technologies|Systems Engineer Intern|Germantown, MD|Nov 04#1"
     },
     "c29180a1e4ce": {
@@ -135520,9 +135520,9 @@
       "term": "Nov 04",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12006,
+      "message_id": 21897,
       "chat_id": 7582459199,
-      "seq": 10736,
+      "seq": 17921,
       "identity": "NOURL|Zebra Technologies|Software Engineer Intern, AI Features & Product Convergence|Kennesaw, GA|Nov 04#1"
     },
     "56a88528d9cb": {
@@ -135532,9 +135532,9 @@
       "term": "Nov 03",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12007,
+      "message_id": 21900,
       "chat_id": 7582459199,
-      "seq": 10737,
+      "seq": 17924,
       "identity": "NOURL|RTX|Secure System Engineering Intern \ud83c\uddfa\ud83c\uddf8|Windsor Locks, CT|Nov 03#1"
     },
     "269622b35825": {
@@ -135544,9 +135544,9 @@
       "term": "Nov 03",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12008,
+      "message_id": 21901,
       "chat_id": 7582459199,
-      "seq": 10738,
+      "seq": 17925,
       "identity": "NOURL|Northrop Grumman|S/W Embedded Engineering Intern \ud83c\uddfa\ud83c\uddf8|Sykesville, MD|Nov 03#1"
     },
     "96ca0c6fc48b": {
@@ -135556,9 +135556,9 @@
       "term": "Oct 29",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12009,
+      "message_id": 21902,
       "chat_id": 7582459199,
-      "seq": 10739,
+      "seq": 17926,
       "identity": "NOURL|JM Family Enterprises|Software Engineer Intern|Deerfield Beach, FL Jacksonville, FL|Oct 29#1"
     },
     "3ffacc66e521": {
@@ -135568,9 +135568,9 @@
       "term": "Oct 27",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12010,
+      "message_id": 21903,
       "chat_id": 7582459199,
-      "seq": 10740,
+      "seq": 17927,
       "identity": "NOURL|JM Family Enterprises|Data Engineer Intern|Deerfield Beach, FL|Oct 27#1"
     },
     "2efbe0af0aa8": {
@@ -135592,9 +135592,9 @@
       "term": "Nov 04",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12012,
+      "message_id": 21898,
       "chat_id": 7582459199,
-      "seq": 10742,
+      "seq": 17922,
       "identity": "NOURL|Northrop Grumman|Software Test Engineering Intern \ud83c\uddfa\ud83c\uddf8|Roy, UT|Nov 04#1"
     },
     "292dcb7bbb61": {
@@ -135604,9 +135604,9 @@
       "term": "Nov 04",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12013,
+      "message_id": 21899,
       "chat_id": 7582459199,
-      "seq": 10743,
+      "seq": 17923,
       "identity": "NOURL|Northrop Grumman|DevOps Software Engineering Intern \ud83c\uddfa\ud83c\uddf8|Roy, UT|Nov 04#1"
     },
     "e20c84f9530a": {
@@ -201332,6 +201332,30 @@
       "chat_id": 7582459199,
       "seq": 17909,
       "identity": "https://go.vansh.nyc/24Z?s=y|Corning|Software Engineering Intern|Fairport, NY|Dec 18#1"
+    },
+    "596ca6ff0e33": {
+      "company": "IGM Financial",
+      "role": "AI Intern",
+      "location": "Canada",
+      "term": "Dec 17",
+      "apply_url": "https://go.vansh.nyc/253?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21892,
+      "chat_id": 7582459199,
+      "seq": 17917,
+      "identity": "https://go.vansh.nyc/253?s=y|IGM Financial|AI Intern|Canada|Dec 17#1"
+    },
+    "7d14954e7efa": {
+      "company": "Boston Dynamics",
+      "role": "Software Intern, Multiple Teams",
+      "location": "Waltham, MA",
+      "term": "Dec 17",
+      "apply_url": "https://go.vansh.nyc/252?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21893,
+      "chat_id": 7582459199,
+      "seq": 17918,
+      "identity": "https://go.vansh.nyc/252?s=y|Boston Dynamics|Software Intern, Multiple Teams|Waltham, MA|Dec 17#1"
     }
   },
   "applied": {
@@ -201699,10 +201723,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17916,
+  "seq": 17927,
   "health": {
     "last_heartbeat": "2026-12-18T18:45:37Z",
-    "last_ok_run": "2026-12-18T19:15:23Z",
+    "last_ok_run": "2026-12-18T19:20:58Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -201710,8 +201734,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-18T18:50:39Z",
-      "duplicate-hash": "2026-12-18T18:50:32Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-18T19:20:56Z",
+      "duplicate-hash": "2026-12-18T19:20:41Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
