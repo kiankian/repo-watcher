@@ -134908,9 +134908,9 @@
       "term": "Nov 06",
       "apply_url": "https://go.vansh.nyc/1lx?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11955,
+      "message_id": 21838,
       "chat_id": 7582459199,
-      "seq": 10685,
+      "seq": 17870,
       "identity": "https://go.vansh.nyc/1lx?s=y|Shure|Cloud Software Engineering Intern \ud83d\udec2|Niles, IL|Nov 06#1"
     },
     "d58617f7fbe9": {
@@ -134932,9 +134932,9 @@
       "term": "Sep 11",
       "apply_url": "https://go.vansh.nyc/1lt?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11957,
+      "message_id": 21839,
       "chat_id": 7582459199,
-      "seq": 10687,
+      "seq": 17871,
       "identity": "https://go.vansh.nyc/1lt?s=y|AfterQuery|AI/ML Research Intern|San Francisco, CA|Sep 11#1"
     },
     "7d548183e42a": {
@@ -134944,9 +134944,9 @@
       "term": "Sep 05",
       "apply_url": "https://go.vansh.nyc/1lo?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11958,
+      "message_id": 21840,
       "chat_id": 7582459199,
-      "seq": 10688,
+      "seq": 17872,
       "identity": "https://go.vansh.nyc/1lo?s=y|fab2|Rust Software Engineering Intern, Chip Design Tools|Austin, TX San Francisco, CA|Sep 05#1"
     },
     "2a7e73461880": {
@@ -134956,9 +134956,9 @@
       "term": "Sep 05",
       "apply_url": "https://go.vansh.nyc/1lp?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11959,
+      "message_id": 21841,
       "chat_id": 7582459199,
-      "seq": 10689,
+      "seq": 17873,
       "identity": "https://go.vansh.nyc/1lp?s=y|fab2|Infrastructure Software Engineering Intern|Austin, TX San Francisco, CA|Sep 05#1"
     },
     "d44245893816": {
@@ -201032,6 +201032,30 @@
       "chat_id": 7582459199,
       "seq": 17865,
       "identity": "https://go.vansh.nyc/24O?s=y|GM Financial|Software Engineer Intern|Irving, TX|Dec 18#1"
+    },
+    "44116bc3679e": {
+      "company": "Clear Lakes Dental Franchise",
+      "role": "Software Engineer Intern",
+      "location": "Little Canada, MN",
+      "term": "Dec 16",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21842,
+      "chat_id": 7582459199,
+      "seq": 17874,
+      "identity": "NOURL|Clear Lakes Dental Franchise|Software Engineer Intern|Little Canada, MN|Dec 16#1"
+    },
+    "599cbc9e85f4": {
+      "company": "Quantiq",
+      "role": "Software Developer Intern",
+      "location": "Austin, TX",
+      "term": "Jul 15",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21843,
+      "chat_id": 7582459199,
+      "seq": 17875,
+      "identity": "NOURL|Quantiq|Software Developer Intern|Austin, TX|Jul 15#1"
     }
   },
   "applied": {
@@ -201399,10 +201423,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17869,
+  "seq": 17875,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-18T17:15:27Z",
+    "last_ok_run": "2026-12-18T17:20:32Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
