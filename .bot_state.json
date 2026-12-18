@@ -199088,6 +199088,18 @@
       "chat_id": 7582459199,
       "seq": 17621,
       "identity": "https://go.vansh.nyc/24a?s=y|Corsair|Data Scientist Intern|Milpitas, CA|Dec 17#1"
+    },
+    "9199993a2ea4": {
+      "company": "Lux Aeterna",
+      "role": "Software Engineer Intern - Ground & Operations",
+      "location": "Denver, CO",
+      "term": "Summer 2026",
+      "apply_url": "https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 21546,
+      "chat_id": 7582459199,
+      "seq": 17625,
+      "identity": "https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations?utm_source=Simplify&ref=Simplify|Lux Aeterna|Software Engineer Intern - Ground & Operations|Denver, CO|Summer 2026#1"
     }
   },
   "applied": {
@@ -199455,10 +199467,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17624,
+  "seq": 17625,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-18T03:30:28Z",
+    "last_ok_run": "2026-12-18T03:35:17Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
