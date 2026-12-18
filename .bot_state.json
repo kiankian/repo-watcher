@@ -199040,6 +199040,42 @@
       "chat_id": 7582459199,
       "seq": 17608,
       "identity": "https://go.vansh.nyc/248?s=y|Extant Aerospace|Cybersecurity Intern|Melbourne, FL|Dec 17#1"
+    },
+    "ff964ed670b0": {
+      "company": "\ud83d\udd25 Tesla",
+      "role": "Mobile Applications Intern - Automated Diagnostics",
+      "location": "Palo Alto, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://www.tesla.com/careers/search/job/292512?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 21536,
+      "chat_id": 7582459199,
+      "seq": 17618,
+      "identity": "https://www.tesla.com/careers/search/job/292512?utm_source=Simplify&ref=Simplify|\ud83d\udd25 Tesla|Mobile Applications Intern - Automated Diagnostics|Palo Alto, CA|Summer 2026#1"
+    },
+    "e33003986802": {
+      "company": "\ud83d\udd25 Tesla",
+      "role": "Software Engineer Intern - Cell Data Engineering",
+      "location": "Palo Alto, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://www.tesla.com/careers/search/job/293227?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 21537,
+      "chat_id": 7582459199,
+      "seq": 17619,
+      "identity": "https://www.tesla.com/careers/search/job/293227?utm_source=Simplify&ref=Simplify|\ud83d\udd25 Tesla|Software Engineer Intern - Cell Data Engineering|Palo Alto, CA|Summer 2026#1"
+    },
+    "74140ab3839e": {
+      "company": "\ud83d\udd25 Tesla",
+      "role": "Software Engineer Intern - Module Infrastructure, Terafab",
+      "location": "Austin, TX",
+      "term": "Summer 2026",
+      "apply_url": "https://www.tesla.com/careers/search/job/293401?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 21538,
+      "chat_id": 7582459199,
+      "seq": 17620,
+      "identity": "https://www.tesla.com/careers/search/job/293401?utm_source=Simplify&ref=Simplify|\ud83d\udd25 Tesla|Software Engineer Intern - Module Infrastructure, Terafab|Austin, TX|Summer 2026#1"
     }
   },
   "applied": {
@@ -199407,10 +199443,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17617,
+  "seq": 17620,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-18T03:00:24Z",
+    "last_ok_run": "2026-12-18T03:05:22Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
