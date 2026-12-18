@@ -135616,9 +135616,9 @@
       "term": "Nov 04",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12014,
+      "message_id": 21911,
       "chat_id": 7582459199,
-      "seq": 10744,
+      "seq": 17934,
       "identity": "NOURL|Northrop Grumman|Cybersecurity Software Engineering Intern \ud83c\uddfa\ud83c\uddf8|Clearfield, UT|Nov 04#1"
     },
     "5af3fedbaa71": {
@@ -135628,9 +135628,9 @@
       "term": "Nov 04",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12015,
+      "message_id": 21912,
       "chat_id": 7582459199,
-      "seq": 10745,
+      "seq": 17935,
       "identity": "NOURL|Northrop Grumman|Software Engineering Intern \ud83c\uddfa\ud83c\uddf8|Roy, UT|Nov 04#1"
     },
     "42efad8125dd": {
@@ -135664,9 +135664,9 @@
       "term": "Nov 06",
       "apply_url": "https://go.vansh.nyc/1lZ?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12018,
+      "message_id": 21909,
       "chat_id": 7582459199,
-      "seq": 10748,
+      "seq": 17932,
       "identity": "https://go.vansh.nyc/1lZ?s=y|Barrios|Data and Computer Eng/Sci Intern \ud83c\uddfa\ud83c\uddf8|Houston, TX|Nov 06#1"
     },
     "1ace750b2043": {
@@ -135676,9 +135676,9 @@
       "term": "Oct 07",
       "apply_url": "https://go.vansh.nyc/1m4?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12019,
+      "message_id": 21910,
       "chat_id": 7582459199,
-      "seq": 10749,
+      "seq": 17933,
       "identity": "https://go.vansh.nyc/1m4?s=y|Upstart|Applied Scientist Intern|Remote United States|Oct 07#1"
     },
     "3bb97d28f78e": {
@@ -135712,9 +135712,9 @@
       "term": "Oct 16",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12022,
+      "message_id": 21917,
       "chat_id": 7582459199,
-      "seq": 10752,
+      "seq": 17940,
       "identity": "NOURL|CenturyLink|Data Intern, Analytics & Decision Science|Remote in USA|Oct 16#1"
     },
     "589b83e87a95": {
@@ -201404,6 +201404,78 @@
       "chat_id": 7582459199,
       "seq": 17931,
       "identity": "https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322-1?utm_source=zapply|CIBC|2027 Summer Intern - Software Engineering|Chicago, IL|Summer 2027#1"
+    },
+    "7b7a16975d4b": {
+      "company": "Constellation Energy",
+      "role": "Renewable Energy Intern",
+      "location": "Houston, TX",
+      "term": "Nov 04",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21913,
+      "chat_id": 7582459199,
+      "seq": 17936,
+      "identity": "NOURL|Constellation Energy|Renewable Energy Intern|Houston, TX|Nov 04#1"
+    },
+    "6efc182495f0": {
+      "company": "Constellation Energy",
+      "role": "Load Forecasting & Analytics Intern",
+      "location": "Baltimore, MD",
+      "term": "Nov 03",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21914,
+      "chat_id": 7582459199,
+      "seq": 17937,
+      "identity": "NOURL|Constellation Energy|Load Forecasting & Analytics Intern|Baltimore, MD|Nov 03#1"
+    },
+    "ee69e28a7a8b": {
+      "company": "Constellation Energy",
+      "role": "Data & Digital Transformation Intern",
+      "location": "Middletown, CA",
+      "term": "Oct 22",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21915,
+      "chat_id": 7582459199,
+      "seq": 17938,
+      "identity": "NOURL|Constellation Energy|Data & Digital Transformation Intern|Middletown, CA|Oct 22#1"
+    },
+    "4e164320625f": {
+      "company": "Constellation Energy",
+      "role": "IT Development Intern",
+      "location": "San Diego, CA",
+      "term": "Oct 21",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21916,
+      "chat_id": 7582459199,
+      "seq": 17939,
+      "identity": "NOURL|Constellation Energy|IT Development Intern|San Diego, CA|Oct 21#1"
+    },
+    "56a4fdcdf71d": {
+      "company": "Constellation Energy",
+      "role": "Information Technology Software Development Intern",
+      "location": "Baltimore, MD",
+      "term": "Sep 11",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21918,
+      "chat_id": 7582459199,
+      "seq": 17941,
+      "identity": "NOURL|Constellation Energy|Information Technology Software Development Intern|Baltimore, MD|Sep 11#1"
+    },
+    "7b413b3422b6": {
+      "company": "Constellation Energy",
+      "role": "IT Data Engineering Intern",
+      "location": "Baltimore, MD",
+      "term": "Sep 11",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21919,
+      "chat_id": 7582459199,
+      "seq": 17942,
+      "identity": "NOURL|Constellation Energy|IT Data Engineering Intern|Baltimore, MD|Sep 11#1"
     }
   },
   "applied": {
@@ -201771,10 +201843,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17931,
+  "seq": 17942,
   "health": {
     "last_heartbeat": "2026-12-18T18:45:37Z",
-    "last_ok_run": "2026-12-18T19:45:25Z",
+    "last_ok_run": "2026-12-18T19:50:35Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
