@@ -134068,9 +134068,9 @@
       "term": "Nov 06",
       "apply_url": "https://go.vansh.nyc/1kH?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11884,
+      "message_id": 21780,
       "chat_id": 7582459199,
-      "seq": 10615,
+      "seq": 17825,
       "identity": "https://go.vansh.nyc/1kH?s=y|National Interstate Insurance|Claims Technical Intern|Cincinnati, OH|Nov 06#1"
     },
     "6c3310fd56a9": {
@@ -134092,9 +134092,9 @@
       "term": "Oct 30",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11886,
+      "message_id": 21784,
       "chat_id": 7582459199,
-      "seq": 10617,
+      "seq": 17829,
       "identity": "NOURL|Altera|Hardware Design Engineer Intern|Toronto, Canada|Oct 30#1"
     },
     "e2202e7b75ea": {
@@ -134104,9 +134104,9 @@
       "term": "Aug 04",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11887,
+      "message_id": 21787,
       "chat_id": 7582459199,
-      "seq": 10618,
+      "seq": 17832,
       "identity": "NOURL|Samsara|Software Engineering Intern|San Francisco, CA|Aug 04#1"
     },
     "496bb1d9f553": {
@@ -134128,9 +134128,9 @@
       "term": "Nov 05",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11889,
+      "message_id": 21781,
       "chat_id": 7582459199,
-      "seq": 10620,
+      "seq": 17826,
       "identity": "NOURL|Genesys|Software Engineering Intern|Indianapolis, IN|Nov 05#1"
     },
     "80bdc89bc03c": {
@@ -134140,9 +134140,9 @@
       "term": "Nov 03",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11890,
+      "message_id": 21782,
       "chat_id": 7582459199,
-      "seq": 10621,
+      "seq": 17827,
       "identity": "NOURL|RGA Reinsurance Company|Data Analyst Intern|Chesterfield, MO|Nov 03#1"
     },
     "ad4cc6134e94": {
@@ -134152,9 +134152,9 @@
       "term": "Oct 31",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11891,
+      "message_id": 21783,
       "chat_id": 7582459199,
-      "seq": 10622,
+      "seq": 17828,
       "identity": "NOURL|DivcoWest|AI Intern|San Francisco, CA|Oct 31#1"
     },
     "3b80be928600": {
@@ -134176,9 +134176,9 @@
       "term": "Oct 27",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11893,
+      "message_id": 21785,
       "chat_id": 7582459199,
-      "seq": 10624,
+      "seq": 17830,
       "identity": "NOURL|Sierra Nevada Corporation|Cybersecurity Analyst Intern \ud83c\uddfa\ud83c\uddf8|Sparks, NV|Oct 27#1"
     },
     "b11a4c2412ac": {
@@ -134188,9 +134188,9 @@
       "term": "Oct 26",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11894,
+      "message_id": 21786,
       "chat_id": 7582459199,
-      "seq": 10625,
+      "seq": 17831,
       "identity": "NOURL|Zillow|Data Science Intern|Seattle, WA|Oct 26#1"
     },
     "7634ada906fd": {
@@ -200816,6 +200816,30 @@
       "chat_id": 7582459199,
       "seq": 17816,
       "identity": "https://go.vansh.nyc/24B?s=y|Kontoor Brands|Data Science Intern, Demand Planning|Greensboro, NC|Dec 16#1"
+    },
+    "8a6130c83869": {
+      "company": "GM Financial",
+      "role": "Data Engineer Intern",
+      "location": "Fort Worth, TX",
+      "term": "Dec 17",
+      "apply_url": "https://go.vansh.nyc/24H?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21778,
+      "chat_id": 7582459199,
+      "seq": 17823,
+      "identity": "https://go.vansh.nyc/24H?s=y|GM Financial|Data Engineer Intern|Fort Worth, TX|Dec 17#1"
+    },
+    "571e24572dc9": {
+      "company": "Lanteris Space",
+      "role": "V&V Infrastructure Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "San Jose, CA",
+      "term": "Dec 16",
+      "apply_url": "https://go.vansh.nyc/24G?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21779,
+      "chat_id": 7582459199,
+      "seq": 17824,
+      "identity": "https://go.vansh.nyc/24G?s=y|Lanteris Space|V&V Infrastructure Intern \ud83c\uddfa\ud83c\uddf8|San Jose, CA|Dec 16#1"
     }
   },
   "applied": {
@@ -201183,10 +201207,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17822,
+  "seq": 17832,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-18T13:45:23Z",
+    "last_ok_run": "2026-12-18T13:50:59Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
