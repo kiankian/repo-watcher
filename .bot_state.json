@@ -133120,9 +133120,9 @@
       "term": "Nov 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11805,
+      "message_id": 21694,
       "chat_id": 7582459199,
-      "seq": 10536,
+      "seq": 17758,
       "identity": "NOURL|Northrop Grumman|Engineering Intern, Software, Mission Assurance, Quality \ud83c\uddfa\ud83c\uddf8|Chandler, AZ|Nov 02#1"
     },
     "ae579c9f21d5": {
@@ -133132,9 +133132,9 @@
       "term": "Nov 03",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11806,
+      "message_id": 21692,
       "chat_id": 7582459199,
-      "seq": 10537,
+      "seq": 17756,
       "identity": "NOURL|Northrop Grumman|Flight Software Engineer Intern \ud83c\uddfa\ud83c\uddf8|Manhattan Beach, CA|Nov 03#1"
     },
     "3fdd7a4bee62": {
@@ -133144,9 +133144,9 @@
       "term": "Nov 03",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11807,
+      "message_id": 21693,
       "chat_id": 7582459199,
-      "seq": 10538,
+      "seq": 17757,
       "identity": "NOURL|Northrop Grumman|Ground Software Engineer Intern \ud83c\uddfa\ud83c\uddf8|Redondo Beach, CA|Nov 03#1"
     },
     "cdbeb8227f50": {
@@ -133156,9 +133156,9 @@
       "term": "Oct 31",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11808,
+      "message_id": 21695,
       "chat_id": 7582459199,
-      "seq": 10539,
+      "seq": 17759,
       "identity": "NOURL|Cencora|Data Analytics Intern \ud83d\udec2|Corona, CA|Oct 31#1"
     },
     "84cb86ce7a72": {
@@ -133168,9 +133168,9 @@
       "term": "Oct 27",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11809,
+      "message_id": 21696,
       "chat_id": 7582459199,
-      "seq": 10540,
+      "seq": 17760,
       "identity": "NOURL|Visa|Data Science Intern, Data and AI Team|Foster City, CA|Oct 27#1"
     },
     "60214fbffa04": {
@@ -133180,9 +133180,9 @@
       "term": "Oct 01",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11810,
+      "message_id": 21697,
       "chat_id": 7582459199,
-      "seq": 10541,
+      "seq": 17761,
       "identity": "NOURL|General Motors|Software Engineer Intern, AV/AI Platform|Sunnyvale, CA Warren, MI|Oct 01#1"
     },
     "6901b11267a1": {
@@ -133216,9 +133216,9 @@
       "term": "Nov 06",
       "apply_url": "https://go.vansh.nyc/1k2?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11813,
+      "message_id": 21690,
       "chat_id": 7582459199,
-      "seq": 10544,
+      "seq": 17754,
       "identity": "https://go.vansh.nyc/1k2?s=y|TikTok|POI Content Product Manager Intern|San Jose, CA|Nov 06#1"
     },
     "0c1f9d3a092d": {
@@ -133240,9 +133240,9 @@
       "term": "Sep 01",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11815,
+      "message_id": 21698,
       "chat_id": 7582459199,
-      "seq": 10546,
+      "seq": 17762,
       "identity": "NOURL|McKesson|Software Engineer Intern|Longmont, CO|Sep 01#1"
     },
     "a625a10d59ac": {
@@ -200432,6 +200432,18 @@
       "chat_id": 7582459199,
       "seq": 17738,
       "identity": "https://go.vansh.nyc/24i?s=y|Marmon Holdings|Data Scientist Intern|Hartselle, AL|Dec 16#1"
+    },
+    "326fa57f1b25": {
+      "company": "Tools for Humanity",
+      "role": "Software Engineering Fellow",
+      "location": "San Francisco, CA",
+      "term": "Dec 09",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 21691,
+      "chat_id": 7582459199,
+      "seq": 17755,
+      "identity": "NOURL|Tools for Humanity|Software Engineering Fellow|San Francisco, CA|Dec 09#1"
     }
   },
   "applied": {
@@ -200799,10 +200811,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17753,
+  "seq": 17762,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-18T08:20:37Z",
+    "last_ok_run": "2026-12-18T08:25:34Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
