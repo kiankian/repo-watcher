@@ -201896,6 +201896,66 @@
       "chat_id": 7582459199,
       "seq": 18002,
       "identity": "NOURL|Sonatype|Software Engineer Intern \ud83d\udec2|Atlanta, GA|Dec 02#1"
+    },
+    "42cd382952f2": {
+      "company": "Cisco",
+      "role": "Software Engineer Full Stack / Backend 1 Intern",
+      "location": "4 locationsResearch Triangle Park, Durham, NC Milpitas, CA SF San Jose, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 21997,
+      "chat_id": 7582459199,
+      "seq": 18004,
+      "identity": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924?utm_source=Simplify&ref=Simplify|Cisco|Software Engineer Full Stack / Backend 1 Intern|4 locationsResearch Triangle Park, Durham, NC Milpitas, CA SF San Jose, CA|Summer 2026#1"
+    },
+    "fbbcba9e00c3": {
+      "company": "\ud83d\udd25 Tesla",
+      "role": "Software Engineer Intern - Vehicle UI Development",
+      "location": "Palo Alto, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://www.tesla.com/careers/search/job/283995?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 21998,
+      "chat_id": 7582459199,
+      "seq": 18005,
+      "identity": "https://www.tesla.com/careers/search/job/283995?utm_source=Simplify&ref=Simplify|\ud83d\udd25 Tesla|Software Engineer Intern - Vehicle UI Development|Palo Alto, CA|Summer 2026#1"
+    },
+    "d7ca24549a02": {
+      "company": "\ud83d\udd25 Tesla",
+      "role": "Software Engineer Intern - Robotaxi Experience",
+      "location": "Palo Alto, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://www.tesla.com/careers/search/job/293427?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 21999,
+      "chat_id": 7582459199,
+      "seq": 18006,
+      "identity": "https://www.tesla.com/careers/search/job/293427?utm_source=Simplify&ref=Simplify|\ud83d\udd25 Tesla|Software Engineer Intern - Robotaxi Experience|Palo Alto, CA|Summer 2026#1"
+    },
+    "3325be6f183c": {
+      "company": "\ud83d\udd25 Tesla",
+      "role": "Software Engineer Intern - Linux Update Systems",
+      "location": "Palo Alto, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://www.tesla.com/careers/search/job/293388?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 22000,
+      "chat_id": 7582459199,
+      "seq": 18007,
+      "identity": "https://www.tesla.com/careers/search/job/293388?utm_source=Simplify&ref=Simplify|\ud83d\udd25 Tesla|Software Engineer Intern - Linux Update Systems|Palo Alto, CA|Summer 2026#1"
+    },
+    "121343afd224": {
+      "company": "Mirego",
+      "role": "Software Developer Intern",
+      "location": "Montreal, QC, Canada Qu\u00e9bec City, QC, Canada",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 22001,
+      "chat_id": 7582459199,
+      "seq": 18008,
+      "identity": "https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply?utm_source=Simplify&ref=Simplify|Mirego|Software Developer Intern|Montreal, QC, Canada Qu\u00e9bec City, QC, Canada|Summer 2026#1"
     }
   },
   "applied": {
@@ -202263,10 +202323,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18003,
+  "seq": 18008,
   "health": {
     "last_heartbeat": "2026-12-18T23:30:52Z",
-    "last_ok_run": "2026-12-18T23:30:52Z",
+    "last_ok_run": "2026-12-18T23:35:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
