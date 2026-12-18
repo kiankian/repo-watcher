@@ -200372,6 +200372,18 @@
       "chat_id": 7582459199,
       "seq": 17733,
       "identity": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-Systems-Engineering-Intern---Buffalo-NY_R10264797?utm_source=zapply|Northrop Grumman|2027 Systems Engineering Intern \u2013 Buffalo NY|United States-New York-Buffalo|Summer 2027#1"
+    },
+    "dc16d242cd8b": {
+      "company": "The Toro Company",
+      "role": "Test Engineering Intern - Ditch Witch",
+      "location": "Perry, OK",
+      "term": "Summer 2027",
+      "apply_url": "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Perry-OK/Test-Engineering-Intern---Ditch-Witch_JR17320?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 21661,
+      "chat_id": 7582459199,
+      "seq": 17734,
+      "identity": "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Perry-OK/Test-Engineering-Intern---Ditch-Witch_JR17320?utm_source=zapply|The Toro Company|Test Engineering Intern - Ditch Witch|Perry, OK|Summer 2027#1"
     }
   },
   "applied": {
@@ -200739,10 +200751,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17733,
+  "seq": 17734,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-18T05:35:22Z",
+    "last_ok_run": "2026-12-18T05:40:22Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
