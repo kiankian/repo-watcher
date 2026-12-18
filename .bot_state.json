@@ -201380,6 +201380,30 @@
       "chat_id": 7582459199,
       "seq": 17929,
       "identity": "https://jobs.dayforcehcm.com/en-US/odc/CANDIDATEPORTAL/jobs/12876?utm_source=Simplify&ref=Simplify|Oil-Dri Corporation of America|Application Delivery Intern|Chicago, IL|Summer 2026#1"
+    },
+    "4c0d78c1afc2": {
+      "company": "Leidos",
+      "role": "Systems Engineering Intern",
+      "location": "Odenton, MD",
+      "term": "Summer 2027",
+      "apply_url": "https://leidos.wd5.myworkdayjobs.com/External/job/Odenton-MD/Systems-Engineering-Intern_R-00199531?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 21907,
+      "chat_id": 7582459199,
+      "seq": 17930,
+      "identity": "https://leidos.wd5.myworkdayjobs.com/External/job/Odenton-MD/Systems-Engineering-Intern_R-00199531?utm_source=zapply|Leidos|Systems Engineering Intern|Odenton, MD|Summer 2027#1"
+    },
+    "e93527749f62": {
+      "company": "CIBC",
+      "role": "2027 Summer Intern - Software Engineering",
+      "location": "Chicago, IL",
+      "term": "Summer 2027",
+      "apply_url": "https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322-1?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 21908,
+      "chat_id": 7582459199,
+      "seq": 17931,
+      "identity": "https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322-1?utm_source=zapply|CIBC|2027 Summer Intern - Software Engineering|Chicago, IL|Summer 2027#1"
     }
   },
   "applied": {
@@ -201747,10 +201771,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17929,
+  "seq": 17931,
   "health": {
     "last_heartbeat": "2026-12-18T18:45:37Z",
-    "last_ok_run": "2026-12-18T19:40:23Z",
+    "last_ok_run": "2026-12-18T19:45:25Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
