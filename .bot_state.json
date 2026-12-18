@@ -200960,6 +200960,66 @@
       "chat_id": 7582459199,
       "seq": 17859,
       "identity": "https://jobs.jobvite.com/mahealthcare/job/oxadBfwf?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify|Medical Associates Clinic & Health Plans|IT AI Development Intern|Dubuque, IA|Summer 2026#1"
+    },
+    "b31ea9630942": {
+      "company": "Boston Dynamics",
+      "role": "Software Intern, Controls \u2014 Logistics Robotics, Stretch Team",
+      "location": "Waltham",
+      "term": "Summer 2027",
+      "apply_url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 21825,
+      "chat_id": 7582459199,
+      "seq": 17860,
+      "identity": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549?utm_source=zapply|Boston Dynamics|Software Intern, Controls \u2014 Logistics Robotics, Stretch Team|Waltham|Summer 2027#1"
+    },
+    "7122c33eb0b6": {
+      "company": "Boston Dynamics",
+      "role": "Software Intern, General Software - Logistics Robotics, Stretch Team",
+      "location": "Waltham",
+      "term": "Summer 2027",
+      "apply_url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--General-Software---Logistics-Robotics--Stretch-Team_R3548?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 21826,
+      "chat_id": 7582459199,
+      "seq": 17861,
+      "identity": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--General-Software---Logistics-Robotics--Stretch-Team_R3548?utm_source=zapply|Boston Dynamics|Software Intern, General Software - Logistics Robotics, Stretch Team|Waltham|Summer 2027#1"
+    },
+    "558e49225371": {
+      "company": "Boston Dynamics",
+      "role": "Software Intern, AI/ML \u2014 Logistics Robotics, Stretch Team",
+      "location": "Waltham",
+      "term": "Summer 2027",
+      "apply_url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Stretch-Team_R3547?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 21827,
+      "chat_id": 7582459199,
+      "seq": 17862,
+      "identity": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Stretch-Team_R3547?utm_source=zapply|Boston Dynamics|Software Intern, AI/ML \u2014 Logistics Robotics, Stretch Team|Waltham|Summer 2027#1"
+    },
+    "54c939d0d8cf": {
+      "company": "Crane Co.",
+      "role": "Software Engineer Intern",
+      "location": "Saddle Brook, New Jersey",
+      "term": "Summer 2027",
+      "apply_url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Saddle-Brook-New-Jersey/Software-Engineer-Intern_JR103045?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 21828,
+      "chat_id": 7582459199,
+      "seq": 17863,
+      "identity": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Saddle-Brook-New-Jersey/Software-Engineer-Intern_JR103045?utm_source=zapply|Crane Co.|Software Engineer Intern|Saddle Brook, New Jersey|Summer 2027#1"
+    },
+    "022b8b7bff15": {
+      "company": "GM Financial",
+      "role": "Intern - Software Development Engineer",
+      "location": "Irving, TX, United States",
+      "term": "Summer 2027",
+      "apply_url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 21829,
+      "chat_id": 7582459199,
+      "seq": 17864,
+      "identity": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496?utm_source=zapply|GM Financial|Intern - Software Development Engineer|Irving, TX, United States|Summer 2027#1"
     }
   },
   "applied": {
@@ -201327,10 +201387,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17859,
+  "seq": 17864,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-18T16:35:26Z",
+    "last_ok_run": "2026-12-18T16:40:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
