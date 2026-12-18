@@ -735,7 +735,7 @@
     "outbox": []
   },
   "SimplifyJobs/Summer2026-Internships#summer": {
-    "last_sha": "559d6b3a1ffde43cd2f70c9f2b22a368a070df33",
+    "last_sha": "b5bd07d518d5bdcda0d19eef93fe4930e5287ec3",
     "seen": [
       "https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-TX-MCKINNEY-513WD--2501-W-University-Dr--WING-D-BLDG/Software-Engineering-Intern--Summer-2027-_01863072?utm_source=Simplify&ref=Simplify|RTX|Software Engineer Intern|McKinney, TX|Summer 2026#1",
       "https://job-boards.greenhouse.io/virtu/jobs/8657500002?utm_source=Simplify&ref=Simplify|Virtu Financial|Frontend Developer Internship|NYC|Summer 2026#1",
@@ -12058,7 +12058,7 @@
     "outbox": []
   },
   "speedyapply/2027-SWE-College-Jobs#faang": {
-    "last_sha": "5e2fe3f7204ea11411a81758756a8ce89c2a9f4d",
+    "last_sha": "93f076fc271791df9458e85d548e915f3c33c917",
     "seen": [
       "https://boards.greenhouse.io/apptronik/jobs/6128057004?gh_jid=6128057004|Apptronik|Software Engineer Intern - ML Systems|Austin, TX|Other#1",
       "https://careers-sri.icims.com/jobs/6432/drexel-university-co-op%3a-software-engineering-full-stack-development/job|SRI International|Drexel University Co-op: Software Engineering/Full stack development|Princeton, NJ|Other#1",
@@ -12338,7 +12338,7 @@
     "outbox": []
   },
   "speedyapply/2027-SWE-College-Jobs#quant": {
-    "last_sha": "893bfde4bc509730fcc378614635ca768445c316",
+    "last_sha": "93f076fc271791df9458e85d548e915f3c33c917",
     "seen": [
       "https://boards.greenhouse.io/apptronik/jobs/6128057004?gh_jid=6128057004|Apptronik|Software Engineer Intern - ML Systems|Austin, TX|Other#1",
       "https://careers-sri.icims.com/jobs/6432/drexel-university-co-op%3a-software-engineering-full-stack-development/job|SRI International|Drexel University Co-op: Software Engineering/Full stack development|Princeton, NJ|Other#1",
@@ -12355,7 +12355,8 @@
       "https://jobs.lever.co/belvederetrading/10746b3d-1760-4573-9b63-b93f5a5e4fc0|Belvedere Trading|Software Engineer Intern - Summer 2027|Chicago, IL|Quant#1",
       "https://job-boards.greenhouse.io/schonfeld/jobs/8180089|Schonfeld|2027 Software Engineering Intern|New York City, NY|Quant#1",
       "https://job-boards.greenhouse.io/optiverprivate/jobs/8784302002|Optiver|Software Engineer Co-Op - January - April 2027|Chicago, IL|Quant#1",
-      "https://job-boards.greenhouse.io/schonfeld/jobs/8267092|Schonfeld|2027 Quantitative Developer Intern|Austin, TX|Quant#1"
+      "https://job-boards.greenhouse.io/schonfeld/jobs/8267092|Schonfeld|2027 Quantitative Developer Intern|Austin, TX|Quant#1",
+      "https://job-boards.greenhouse.io/schonfeld/jobs/8498389|Schonfeld|2027 Software Engineering Intern|Greenwich, CT|Quant#1"
     ],
     "seen_legacy_urls": [
       "https://job-boards.greenhouse.io/fiveringsllc/jobs/5349707008",
@@ -12376,11 +12377,11 @@
       "https://www.optiver.com/join-us/jobs/8401052002/?gh_jid=8401052002",
       "https://www.optiver.com/join-us/jobs/8604760002/?gh_jid=8604760002"
     ],
-    "last_row_count": 2,
+    "last_row_count": 1,
     "outbox": []
   },
   "speedyapply/2027-SWE-College-Jobs#other": {
-    "last_sha": "5e2fe3f7204ea11411a81758756a8ce89c2a9f4d",
+    "last_sha": "93f076fc271791df9458e85d548e915f3c33c917",
     "seen": [
       "https://boards.greenhouse.io/apptronik/jobs/6128057004?gh_jid=6128057004|Apptronik|Software Engineer Intern - ML Systems|Austin, TX|Other#1",
       "https://careers-sri.icims.com/jobs/6432/drexel-university-co-op%3a-software-engineering-full-stack-development/job|SRI International|Drexel University Co-op: Software Engineering/Full stack development|Princeton, NJ|Other#1",
@@ -14920,7 +14921,18 @@
       "https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5|Collaborative Robotics|SWE Intern - Agentic Robotics - Graduate Level|Santa Clara, CA|Other#1",
       "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686|Collaborative Robotics|SWE Intern - Agentic Robotics - Rising Senior|Santa Clara, CA|Other#1",
       "https://job-boards.greenhouse.io/vardaspace/jobs/8198267003?gh_jid=8198267003|Varda|Site Reliability Internship - Summer 2027|El Segundo, CA|Other#1",
-      "https://job-boards.greenhouse.io/vardaspace/jobs/8010159003?gh_jid=8010159003|Varda|Flight Software Internship - Summer 2027|El Segundo, CA|Other#1"
+      "https://job-boards.greenhouse.io/vardaspace/jobs/8010159003?gh_jid=8010159003|Varda|Flight Software Internship - Summer 2027|El Segundo, CA|Other#1",
+      "https://copart.wd12.myworkdayjobs.com/en-US/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397|Copart|Software Engineer Intern|Dallas, TX|Other#1",
+      "https://jobs.smartrecruiters.com/Intuitive/744000167742699-software-engineering-intern?oga=true|Intuitive|Software Engineering Intern|Sunnyvale, CA|Other#1",
+      "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765|Northrop Grumman|2027 S/W Embedded Engineering Intern - Buffalo NY|Buffalo, NY|Other#1",
+      "https://job-boards.greenhouse.io/planetlabs/jobs/8496900|Planet|Intern - Radiometry Software Engineering - Calibration & Validation|San Francisco, CA|Other#1",
+      "https://job-boards.greenhouse.io/planetlabs/jobs/8458485|Planet|Intern - Geometric Software Engineer|San Francisco, CA|Other#1",
+      "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159306|Honeywell|Full Stack Software Engineer Co-op - Masters - Atlanta - GA|Atlanta, GA|Other#1",
+      "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Los-Angeles-CA/Intern---Applications-Engineer-I---Software--Spring-2027-_R71752|Motorola Solutions|Intern - Applications Engineer I - Software - Spring 2027|Los Angeles, CA|Other#1",
+      "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365|Motorola Solutions|Android Platform Software Engineering Intern - Summer 2027|Plantation, FL +1|Other#1",
+      "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Software-Engineering-Intern--Summer-2027-_01888146-1|Raytheon|Software Engineering Intern - Summer 2027|Cedar Rapids, IA|Other#1",
+      "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413|Notion|Software Engineering Intern - Full Stack - Summer 2027|San Francisco, CA|Other#1",
+      "https://job-boards.greenhouse.io/formlabsinternships/jobs/8223362|Formlabs|Print Pipeline Software Intern - Summer 2027|Somerville, MA|Other#1"
     ],
     "seen_legacy_urls": [
       "http://blackcape.applytojob.com/apply/7o6mmAYryt/US-Military-Skillbridge-Internship-Software-EngineerArlington-VA",
@@ -15064,7 +15076,7 @@
       "https://www.zipline.com/open-roles?gh_jid=7767667003",
       "https://www.zipline.com/open-roles?gh_jid=7787509003"
     ],
-    "last_row_count": 627,
+    "last_row_count": 610,
     "outbox": []
   }
 }
