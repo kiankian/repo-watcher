@@ -133660,9 +133660,9 @@
       "term": "Oct 27",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11850,
+      "message_id": 21752,
       "chat_id": 7582459199,
-      "seq": 10581,
+      "seq": 17804,
       "identity": "NOURL|Visa|Sophomore Program Software Engineer Intern \ud83d\udec2|Bellevue, WA|Oct 27#1"
     },
     "63d3e53677a7": {
@@ -133672,9 +133672,9 @@
       "term": "Oct 27",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11851,
+      "message_id": 21754,
       "chat_id": 7582459199,
-      "seq": 10582,
+      "seq": 17805,
       "identity": "NOURL|Visa|Sophomore Program Software Engineer Intern \ud83d\udec2|Foster City, CA|Oct 27#1"
     },
     "31ea35a37206": {
@@ -133684,9 +133684,9 @@
       "term": "Oct 27",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11852,
+      "message_id": 21755,
       "chat_id": 7582459199,
-      "seq": 10583,
+      "seq": 17806,
       "identity": "NOURL|Visa|Software Engineer Intern \ud83d\udec2|Ashburn, VA|Oct 27#1"
     },
     "c5f88b8c4b7f": {
@@ -133696,9 +133696,9 @@
       "term": "Oct 27",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11853,
+      "message_id": 21756,
       "chat_id": 7582459199,
-      "seq": 10584,
+      "seq": 17807,
       "identity": "NOURL|Visa|Sophomore Program Software Engineer Intern \ud83d\udec2|Austin, TX|Oct 27#1"
     },
     "08203acdf3ea": {
@@ -133708,9 +133708,9 @@
       "term": "Oct 26",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11854,
+      "message_id": 21757,
       "chat_id": 7582459199,
-      "seq": 10585,
+      "seq": 17808,
       "identity": "NOURL|Visa|Sophomore Program Software Engineer Intern|Ashburn, VA|Oct 26#1"
     },
     "23f08d05fde8": {
@@ -133720,9 +133720,9 @@
       "term": "Oct 26",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11855,
+      "message_id": 21758,
       "chat_id": 7582459199,
-      "seq": 10586,
+      "seq": 17809,
       "identity": "NOURL|Visa|Software Engineer Intern \ud83d\udec2|Foster City, CA|Oct 26#1"
     },
     "ff0462e8b337": {
@@ -133732,9 +133732,9 @@
       "term": "Oct 26",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11856,
+      "message_id": 21759,
       "chat_id": 7582459199,
-      "seq": 10587,
+      "seq": 17810,
       "identity": "NOURL|Visa|Software Engineer Intern \ud83d\udec2|Austin, TX|Oct 26#1"
     },
     "aae34c8b680d": {
@@ -133744,9 +133744,9 @@
       "term": "Oct 26",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11857,
+      "message_id": 21760,
       "chat_id": 7582459199,
-      "seq": 10588,
+      "seq": 17811,
       "identity": "NOURL|Visa|Network and Security Engineering Intern \ud83d\udec2|Ashburn, VA|Oct 26#1"
     },
     "a9e0eca293c8": {
@@ -133756,9 +133756,9 @@
       "term": "Oct 05",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11858,
+      "message_id": 21761,
       "chat_id": 7582459199,
-      "seq": 10589,
+      "seq": 17812,
       "identity": "NOURL|Quantum Signal AI|Software Engineer Intern, Tools and Prototypes|Saline, MI|Oct 05#1"
     },
     "1037bd10d2e3": {
@@ -200756,6 +200756,18 @@
       "chat_id": 7582459199,
       "seq": 17793,
       "identity": "https://go.vansh.nyc/24z?s=y|Arup|Geospatial Digital Consulting Intern|New York, NY|Dec 18#1"
+    },
+    "51bfc772d146": {
+      "company": "Global Partners",
+      "role": "Data Engineer Intern",
+      "location": "Newton, MA",
+      "term": "Dec 16",
+      "apply_url": "https://go.vansh.nyc/24A?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21751,
+      "chat_id": 7582459199,
+      "seq": 17803,
+      "identity": "https://go.vansh.nyc/24A?s=y|Global Partners|Data Engineer Intern|Newton, MA|Dec 16#1"
     }
   },
   "applied": {
@@ -201123,10 +201135,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17802,
+  "seq": 17812,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-18T12:15:23Z",
+    "last_ok_run": "2026-12-18T12:20:43Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -201134,8 +201146,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-18T11:20:43Z",
-      "duplicate-hash": "2026-12-18T11:20:31Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-18T12:20:41Z",
+      "duplicate-hash": "2026-12-18T12:20:27Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T12:05:20Z"
     }
   }
