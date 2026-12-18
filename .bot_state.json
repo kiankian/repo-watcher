@@ -134968,9 +134968,9 @@
       "term": "Sep 05",
       "apply_url": "https://go.vansh.nyc/1lq?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11960,
+      "message_id": 21864,
       "chat_id": 7582459199,
-      "seq": 10690,
+      "seq": 17894,
       "identity": "https://go.vansh.nyc/1lq?s=y|fab2|Fab Software Engineering Intern|Austin, TX San Francisco, CA|Sep 05#1"
     },
     "4dbd9360035f": {
@@ -134980,9 +134980,9 @@
       "term": "Sep 05",
       "apply_url": "https://go.vansh.nyc/1lr?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11961,
+      "message_id": 21866,
       "chat_id": 7582459199,
-      "seq": 10691,
+      "seq": 17895,
       "identity": "https://go.vansh.nyc/1lr?s=y|fab2|Embedded Software Engineering Intern|Austin, TX San Francisco, CA|Sep 05#1"
     },
     "4c0c2ea2bdc0": {
@@ -134992,9 +134992,9 @@
       "term": "Sep 05",
       "apply_url": "https://go.vansh.nyc/1ls?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11962,
+      "message_id": 21867,
       "chat_id": 7582459199,
-      "seq": 10692,
+      "seq": 17896,
       "identity": "https://go.vansh.nyc/1ls?s=y|fab2|Automation Software Engineering Intern|Austin, TX San Francisco, CA|Sep 05#1"
     },
     "23ff5c28369d": {
@@ -135004,9 +135004,9 @@
       "term": "Aug 31",
       "apply_url": "https://go.vansh.nyc/1ln?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11963,
+      "message_id": 21868,
       "chat_id": 7582459199,
-      "seq": 10693,
+      "seq": 17897,
       "identity": "https://go.vansh.nyc/1ln?s=y|Sierra|Software Engineer Intern, Agent|San Francisco, CA New York, NY|Aug 31#1"
     },
     "7fa8dbe19428": {
@@ -135016,9 +135016,9 @@
       "term": "Nov 17",
       "apply_url": "https://go.vansh.nyc/1li?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11964,
+      "message_id": 21869,
       "chat_id": 7582459199,
-      "seq": 10694,
+      "seq": 17898,
       "identity": "https://go.vansh.nyc/1li?s=y|AfterQuery|Software Engineering Intern|San Francisco, CA|Nov 17#1"
     },
     "10862adbbdbe": {
@@ -201212,6 +201212,66 @@
       "chat_id": 7582459199,
       "seq": 17888,
       "identity": "https://job-boards.greenhouse.io/formlabsinternships/jobs/8223362|Formlabs|Print Pipeline Software Intern - Summer 2027|Somerville, MA|Other#1"
+    },
+    "acc003ed5448": {
+      "company": "GoFundMe",
+      "role": "Infrastructure Security Intern",
+      "location": "San Francisco, CA",
+      "term": "Dec 18",
+      "apply_url": "https://go.vansh.nyc/24W?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21859,
+      "chat_id": 7582459199,
+      "seq": 17889,
+      "identity": "https://go.vansh.nyc/24W?s=y|GoFundMe|Infrastructure Security Intern|San Francisco, CA|Dec 18#1"
+    },
+    "a5623ac3817e": {
+      "company": "the South Dakota State Government",
+      "role": "Informatics Intern",
+      "location": "Pierre, SD",
+      "term": "Dec 17",
+      "apply_url": "https://go.vansh.nyc/24U?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21860,
+      "chat_id": 7582459199,
+      "seq": 17890,
+      "identity": "https://go.vansh.nyc/24U?s=y|the South Dakota State Government|Informatics Intern|Pierre, SD|Dec 17#1"
+    },
+    "af3f9fb4f335": {
+      "company": "Investure",
+      "role": "Software Engineer Intern",
+      "location": "Charlottesville, VA",
+      "term": "Dec 17",
+      "apply_url": "https://go.vansh.nyc/24V?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21861,
+      "chat_id": 7582459199,
+      "seq": 17891,
+      "identity": "https://go.vansh.nyc/24V?s=y|Investure|Software Engineer Intern|Charlottesville, VA|Dec 17#1"
+    },
+    "9ce5bc75aa48": {
+      "company": "Lanteris Space",
+      "role": "Electrical Hardware Engineering Intern, Digital \ud83c\uddfa\ud83c\uddf8",
+      "location": "San Jose, CA",
+      "term": "Dec 16",
+      "apply_url": "https://go.vansh.nyc/24T?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21862,
+      "chat_id": 7582459199,
+      "seq": 17892,
+      "identity": "https://go.vansh.nyc/24T?s=y|Lanteris Space|Electrical Hardware Engineering Intern, Digital \ud83c\uddfa\ud83c\uddf8|San Jose, CA|Dec 16#1"
+    },
+    "99a3a806b8d9": {
+      "company": "Formlabs",
+      "role": "Print Pipeline Software Intern",
+      "location": "Somerville, MA",
+      "term": "Sep 28",
+      "apply_url": "https://go.vansh.nyc/24S?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21863,
+      "chat_id": 7582459199,
+      "seq": 17893,
+      "identity": "https://go.vansh.nyc/24S?s=y|Formlabs|Print Pipeline Software Intern|Somerville, MA|Sep 28#1"
     }
   },
   "applied": {
@@ -201579,10 +201639,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17888,
+  "seq": 17898,
   "health": {
     "last_heartbeat": "2026-12-18T17:45:23Z",
-    "last_ok_run": "2026-12-18T17:45:23Z",
+    "last_ok_run": "2026-12-18T17:50:39Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -201590,8 +201650,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-18T16:50:33Z",
-      "duplicate-hash": "2026-12-18T16:50:28Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-18T17:50:38Z",
+      "duplicate-hash": "2026-12-18T17:50:31Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
