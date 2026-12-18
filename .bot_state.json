@@ -200408,6 +200408,18 @@
       "chat_id": 7582459199,
       "seq": 17736,
       "identity": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Power-Systems-Engineering-Graduate-Intern_R016527?utm_source=zapply|Aerospace Corporation|2027 Power Systems Engineering Graduate Intern|El Segundo, CA|Summer 2027#1"
+    },
+    "0574d47c63c3": {
+      "company": "GE Vernova",
+      "role": "GE Vernova GridOS  Software Test Engineer - Intern - Summer 2027",
+      "location": "Atlanta",
+      "term": "Summer 2027",
+      "apply_url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Atlanta/GE-Vernova-GridOS--Software-Test-Engineer---Intern---Summer-2027_R5049907-2?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 21666,
+      "chat_id": 7582459199,
+      "seq": 17737,
+      "identity": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Atlanta/GE-Vernova-GridOS--Software-Test-Engineer---Intern---Summer-2027_R5049907-2?utm_source=zapply|GE Vernova|GE Vernova GridOS  Software Test Engineer - Intern - Summer 2027|Atlanta|Summer 2027#1"
     }
   },
   "applied": {
@@ -200775,10 +200787,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17736,
+  "seq": 17737,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-18T06:50:30Z",
+    "last_ok_run": "2026-12-18T06:55:22Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
