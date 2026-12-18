@@ -200384,6 +200384,18 @@
       "chat_id": 7582459199,
       "seq": 17734,
       "identity": "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Perry-OK/Test-Engineering-Intern---Ditch-Witch_JR17320?utm_source=zapply|The Toro Company|Test Engineering Intern - Ditch Witch|Perry, OK|Summer 2027#1"
+    },
+    "f789f4992bcb": {
+      "company": "Trimble",
+      "role": "Hardware/Software Test Engineer Intern",
+      "location": "OH, Dayton",
+      "term": "Summer 2027",
+      "apply_url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Hardware-Software-Test-Engineer-Intern_R58763?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 21662,
+      "chat_id": 7582459199,
+      "seq": 17735,
+      "identity": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Hardware-Software-Test-Engineer-Intern_R58763?utm_source=zapply|Trimble|Hardware/Software Test Engineer Intern|OH, Dayton|Summer 2027#1"
     }
   },
   "applied": {
@@ -200751,10 +200763,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17734,
+  "seq": 17735,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-18T05:45:21Z",
+    "last_ok_run": "2026-12-18T05:50:25Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
