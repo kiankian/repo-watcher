@@ -133864,9 +133864,9 @@
       "term": "Nov 06",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11867,
+      "message_id": 21769,
       "chat_id": 7582459199,
-      "seq": 10598,
+      "seq": 17817,
       "identity": "NOURL|Hitachi|Full Stack Developer Intern|Dallas, TX|Nov 06#1"
     },
     "0d4c5548d5ec": {
@@ -133876,9 +133876,9 @@
       "term": "Nov 03",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11868,
+      "message_id": 21771,
       "chat_id": 7582459199,
-      "seq": 10599,
+      "seq": 17818,
       "identity": "NOURL|Republic Airways|Data Analytics Intern \ud83d\udec2|Carmel, IN|Nov 03#1"
     },
     "468302d22375": {
@@ -133888,9 +133888,9 @@
       "term": "Oct 30",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11869,
+      "message_id": 21772,
       "chat_id": 7582459199,
-      "seq": 10600,
+      "seq": 17819,
       "identity": "NOURL|Cadillac Formula 1 Team|Aerodynamics AI Industrial Placement Intern|Indianapolis, IN|Oct 30#1"
     },
     "37d02771a960": {
@@ -133900,9 +133900,9 @@
       "term": "Oct 28",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11870,
+      "message_id": 21773,
       "chat_id": 7582459199,
-      "seq": 10601,
+      "seq": 17820,
       "identity": "NOURL|Sonos|Software Engineering Intern \ud83d\udec2|Boston, MA|Oct 28#1"
     },
     "ffecdbb11116": {
@@ -133912,9 +133912,9 @@
       "term": "Sep 10",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11871,
+      "message_id": 21775,
       "chat_id": 7582459199,
-      "seq": 10602,
+      "seq": 17822,
       "identity": "NOURL|Avis Budget Group|Transformation Engineer Intern, Accelerate|Parsippany-Troy Hills, NJ|Sep 10#1"
     },
     "c2817b1c5fd9": {
@@ -133984,9 +133984,9 @@
       "term": "Oct 26",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11877,
+      "message_id": 21774,
       "chat_id": 7582459199,
-      "seq": 10608,
+      "seq": 17821,
       "identity": "NOURL|L3Harris Technologies|Software Engineer Intern|Rockwall, TX|Oct 26#1"
     },
     "0768c2aa174f": {
@@ -200768,6 +200768,54 @@
       "chat_id": 7582459199,
       "seq": 17803,
       "identity": "https://go.vansh.nyc/24A?s=y|Global Partners|Data Engineer Intern|Newton, MA|Dec 16#1"
+    },
+    "b63ec71ed57d": {
+      "company": "Northrop Grumman",
+      "role": "Embedded Software Engineer Intern",
+      "location": "Buffalo, NY",
+      "term": "Dec 17",
+      "apply_url": "https://go.vansh.nyc/24E?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21765,
+      "chat_id": 7582459199,
+      "seq": 17813,
+      "identity": "https://go.vansh.nyc/24E?s=y|Northrop Grumman|Embedded Software Engineer Intern|Buffalo, NY|Dec 17#1"
+    },
+    "91520df30adc": {
+      "company": "Northrop Grumman",
+      "role": "Software Digital Engineering Intern",
+      "location": "Buffalo, NY",
+      "term": "Dec 17",
+      "apply_url": "https://go.vansh.nyc/24F?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21766,
+      "chat_id": 7582459199,
+      "seq": 17814,
+      "identity": "https://go.vansh.nyc/24F?s=y|Northrop Grumman|Software Digital Engineering Intern|Buffalo, NY|Dec 17#1"
+    },
+    "c292499f2b0d": {
+      "company": "Trimble",
+      "role": "Product Management Intern",
+      "location": "Westminster, CO",
+      "term": "Dec 16",
+      "apply_url": "https://go.vansh.nyc/24C?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21767,
+      "chat_id": 7582459199,
+      "seq": 17815,
+      "identity": "https://go.vansh.nyc/24C?s=y|Trimble|Product Management Intern|Westminster, CO|Dec 16#1"
+    },
+    "cab52396fbe5": {
+      "company": "Kontoor Brands",
+      "role": "Data Science Intern, Demand Planning",
+      "location": "Greensboro, NC",
+      "term": "Dec 16",
+      "apply_url": "https://go.vansh.nyc/24B?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21768,
+      "chat_id": 7582459199,
+      "seq": 17816,
+      "identity": "https://go.vansh.nyc/24B?s=y|Kontoor Brands|Data Science Intern, Demand Planning|Greensboro, NC|Dec 16#1"
     }
   },
   "applied": {
@@ -201135,10 +201183,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17812,
+  "seq": 17822,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-18T13:15:43Z",
+    "last_ok_run": "2026-12-18T13:21:11Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -201146,8 +201194,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-18T12:20:41Z",
-      "duplicate-hash": "2026-12-18T12:20:27Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-18T13:21:09Z",
+      "duplicate-hash": "2026-12-18T13:20:59Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T13:10:22Z"
     }
   }
