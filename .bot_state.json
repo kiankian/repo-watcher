@@ -136768,9 +136768,9 @@
       "term": "Oct 19",
       "apply_url": "https://go.vansh.nyc/1ng?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12110,
+      "message_id": 22006,
       "chat_id": 7582459199,
-      "seq": 10840,
+      "seq": 18013,
       "identity": "https://go.vansh.nyc/1ng?s=y|Integrate|Software Engineer Intern|Seattle, WA|Oct 19#1"
     },
     "d78f7fc7c4fc": {
@@ -136792,9 +136792,9 @@
       "term": "Oct 16",
       "apply_url": "https://go.vansh.nyc/1nf?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12112,
+      "message_id": 22008,
       "chat_id": 7582459199,
-      "seq": 10842,
+      "seq": 18014,
       "identity": "https://go.vansh.nyc/1nf?s=y|John Deere|Process Automation Intern, Data and Analytics|Greeneville, TN|Oct 16#1"
     },
     "f3c30ba82fda": {
@@ -136804,9 +136804,9 @@
       "term": "Oct 15",
       "apply_url": "https://go.vansh.nyc/1nc?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12113,
+      "message_id": 22009,
       "chat_id": 7582459199,
-      "seq": 10843,
+      "seq": 18015,
       "identity": "https://go.vansh.nyc/1nc?s=y|SiTime|ASIC Digital Verification Engineer Intern|Ottawa, Canada|Oct 15#1"
     },
     "5c821d2fd31a": {
@@ -136828,9 +136828,9 @@
       "term": "Oct 14",
       "apply_url": "https://go.vansh.nyc/1np?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12115,
+      "message_id": 22010,
       "chat_id": 7582459199,
-      "seq": 10845,
+      "seq": 18016,
       "identity": "https://go.vansh.nyc/1np?s=y|Tenstorrent|Systems Intern, Multiple Teams|Toronto, Canada Vancouver, Canada|Oct 14#1"
     },
     "10c49b97b99c": {
@@ -201956,6 +201956,66 @@
       "chat_id": 7582459199,
       "seq": 18008,
       "identity": "https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply?utm_source=Simplify&ref=Simplify|Mirego|Software Developer Intern|Montreal, QC, Canada Qu\u00e9bec City, QC, Canada|Summer 2026#1"
+    },
+    "364f1011d05e": {
+      "company": "Apex Clean Energy",
+      "role": "Performance Engineering Associate Intern",
+      "location": "Charlottesville, VA",
+      "term": "Dec 18",
+      "apply_url": "https://go.vansh.nyc/25s?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22002,
+      "chat_id": 7582459199,
+      "seq": 18009,
+      "identity": "https://go.vansh.nyc/25s?s=y|Apex Clean Energy|Performance Engineering Associate Intern|Charlottesville, VA|Dec 18#1"
+    },
+    "54a5c124ab0f": {
+      "company": "Virtu Financial",
+      "role": "Site Reliability Engineer Intern",
+      "location": "New York, NY",
+      "term": "Dec 17",
+      "apply_url": "https://go.vansh.nyc/25r?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22003,
+      "chat_id": 7582459199,
+      "seq": 18010,
+      "identity": "https://go.vansh.nyc/25r?s=y|Virtu Financial|Site Reliability Engineer Intern|New York, NY|Dec 17#1"
+    },
+    "ccfde3eac31a": {
+      "company": "Braze",
+      "role": "Application Security Intern",
+      "location": "New York, NY",
+      "term": "Dec 17",
+      "apply_url": "https://go.vansh.nyc/25p?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22004,
+      "chat_id": 7582459199,
+      "seq": 18011,
+      "identity": "https://go.vansh.nyc/25p?s=y|Braze|Application Security Intern|New York, NY|Dec 17#1"
+    },
+    "48846c646d4c": {
+      "company": "Lockheed Martin",
+      "role": "Technical College Student Intern",
+      "location": "Jupiter, FL",
+      "term": "Dec 16",
+      "apply_url": "https://go.vansh.nyc/25t?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22005,
+      "chat_id": 7582459199,
+      "seq": 18012,
+      "identity": "https://go.vansh.nyc/25t?s=y|Lockheed Martin|Technical College Student Intern|Jupiter, FL|Dec 16#1"
+    },
+    "ec99943a535d": {
+      "company": "Waymo",
+      "role": "Infrastructure Software Engineer Intern, Simulation",
+      "location": "Mountain View, CA",
+      "term": "Dec 09",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22011,
+      "chat_id": 7582459199,
+      "seq": 18017,
+      "identity": "NOURL|Waymo|Infrastructure Software Engineer Intern, Simulation|Mountain View, CA|Dec 09#1"
     }
   },
   "applied": {
@@ -202323,10 +202383,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18008,
+  "seq": 18017,
   "health": {
     "last_heartbeat": "2026-12-18T23:30:52Z",
-    "last_ok_run": "2026-12-18T23:45:24Z",
+    "last_ok_run": "2026-12-18T23:50:34Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -202334,8 +202394,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-18T22:50:37Z",
-      "duplicate-hash": "2026-12-18T22:50:34Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-18T23:50:33Z",
+      "duplicate-hash": "2026-12-18T23:50:26Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
