@@ -134836,9 +134836,9 @@
       "term": "Nov 06",
       "apply_url": "https://go.vansh.nyc/1lb?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11949,
+      "message_id": 21833,
       "chat_id": 7582459199,
-      "seq": 10679,
+      "seq": 17867,
       "identity": "https://go.vansh.nyc/1lb?s=y|Baird|IT Data & Analytics Intern|Milwaukee, WI Madison, WI|Nov 06#1"
     },
     "d8afda8b2ee0": {
@@ -134848,9 +134848,9 @@
       "term": "Oct 30",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11950,
+      "message_id": 21835,
       "chat_id": 7582459199,
-      "seq": 10680,
+      "seq": 17869,
       "identity": "NOURL|WebFX|Web Developer Intern|Harrisburg, PA|Oct 30#1"
     },
     "b77fe873137f": {
@@ -134884,9 +134884,9 @@
       "term": "Nov 04",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 11953,
+      "message_id": 21834,
       "chat_id": 7582459199,
-      "seq": 10683,
+      "seq": 17868,
       "identity": "NOURL|Peraton|Cyber Research Intern|**4 locations**West Lafayette, IN Basking Ridge, NJ Silver Spring, MD Bedford, NH|Nov 04#1"
     },
     "8dadb4047de0": {
@@ -134896,9 +134896,9 @@
       "term": "Nov 06",
       "apply_url": "https://go.vansh.nyc/1lh?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11954,
+      "message_id": 21831,
       "chat_id": 7582459199,
-      "seq": 10684,
+      "seq": 17866,
       "identity": "https://go.vansh.nyc/1lh?s=y|Trimble|AI Automation Intern|Dayton, OH Westminster, CO|Nov 06#1"
     },
     "217deec375eb": {
@@ -201020,6 +201020,18 @@
       "chat_id": 7582459199,
       "seq": 17864,
       "identity": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496?utm_source=zapply|GM Financial|Intern - Software Development Engineer|Irving, TX, United States|Summer 2027#1"
+    },
+    "6836204a24b4": {
+      "company": "GM Financial",
+      "role": "Software Engineer Intern",
+      "location": "Irving, TX",
+      "term": "Dec 18",
+      "apply_url": "https://go.vansh.nyc/24O?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21830,
+      "chat_id": 7582459199,
+      "seq": 17865,
+      "identity": "https://go.vansh.nyc/24O?s=y|GM Financial|Software Engineer Intern|Irving, TX|Dec 18#1"
     }
   },
   "applied": {
@@ -201387,10 +201399,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17864,
+  "seq": 17869,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-18T16:45:34Z",
+    "last_ok_run": "2026-12-18T16:50:35Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -201398,8 +201410,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-18T15:20:31Z",
-      "duplicate-hash": "2026-12-18T15:50:24Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-18T16:50:33Z",
+      "duplicate-hash": "2026-12-18T16:50:28Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T16:25:24Z"
     }
   }
