@@ -132916,9 +132916,9 @@
       "term": "Nov 05",
       "apply_url": "https://go.vansh.nyc/1jS?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11788,
+      "message_id": 21672,
       "chat_id": 7582459199,
-      "seq": 10519,
+      "seq": 17741,
       "identity": "https://go.vansh.nyc/1jS?s=y|Raft Company Website|Full Stack Engineering Intern \ud83c\uddfa\ud83c\uddf8|McLean, VA|Nov 05#1"
     },
     "0f35d4826b68": {
@@ -132928,9 +132928,9 @@
       "term": "Nov 05",
       "apply_url": "https://go.vansh.nyc/1jT?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11789,
+      "message_id": 21673,
       "chat_id": 7582459199,
-      "seq": 10520,
+      "seq": 17742,
       "identity": "https://go.vansh.nyc/1jT?s=y|Raft Company Website|DevOps Engineering Intern \ud83c\uddfa\ud83c\uddf8|McLean, VA|Nov 05#1"
     },
     "0db45614b9e1": {
@@ -132964,9 +132964,9 @@
       "term": "Nov 05",
       "apply_url": "https://go.vansh.nyc/1jV?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11792,
+      "message_id": 21669,
       "chat_id": 7582459199,
-      "seq": 10523,
+      "seq": 17739,
       "identity": "https://go.vansh.nyc/1jV?s=y|Zoox|Software Engineer Intern, Software Platforms & Product|Foster City, CA|Nov 05#1"
     },
     "0dcd7eedb287": {
@@ -132976,9 +132976,9 @@
       "term": "Nov 05",
       "apply_url": "https://go.vansh.nyc/1jW?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11793,
+      "message_id": 21671,
       "chat_id": 7582459199,
-      "seq": 10524,
+      "seq": 17740,
       "identity": "https://go.vansh.nyc/1jW?s=y|Zoox|Software Engineer Intern, Software Systems|Foster City, CA|Nov 05#1"
     },
     "b86ae0f35c78": {
@@ -132988,9 +132988,9 @@
       "term": "Sep 21",
       "apply_url": "https://go.vansh.nyc/1jX?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11794,
+      "message_id": 21675,
       "chat_id": 7582459199,
-      "seq": 10525,
+      "seq": 17744,
       "identity": "https://go.vansh.nyc/1jX?s=y|Idaho National Laboratory|Computer Security Research Intern|Idaho Falls, ID|Sep 21#1"
     },
     "f571bc52770f": {
@@ -133000,9 +133000,9 @@
       "term": "Sep 21",
       "apply_url": "https://go.vansh.nyc/1jY?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11795,
+      "message_id": 21676,
       "chat_id": 7582459199,
-      "seq": 10526,
+      "seq": 17745,
       "identity": "https://go.vansh.nyc/1jY?s=y|Idaho National Laboratory|Cyber Security Research Intern|Idaho Falls, ID|Sep 21#1"
     },
     "69ed5b7686d5": {
@@ -133012,9 +133012,9 @@
       "term": "Nov 05",
       "apply_url": "https://go.vansh.nyc/1jZ?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 11796,
+      "message_id": 21674,
       "chat_id": 7582459199,
-      "seq": 10527,
+      "seq": 17743,
       "identity": "https://go.vansh.nyc/1jZ?s=y|ASM|Product Intelligence Engineering Intern, AI/ML|Phoenix, AZ|Nov 05#1"
     },
     "011bc19d4673": {
@@ -200420,6 +200420,18 @@
       "chat_id": 7582459199,
       "seq": 17737,
       "identity": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Atlanta/GE-Vernova-GridOS--Software-Test-Engineer---Intern---Summer-2027_R5049907-2?utm_source=zapply|GE Vernova|GE Vernova GridOS  Software Test Engineer - Intern - Summer 2027|Atlanta|Summer 2027#1"
+    },
+    "cbd90601877b": {
+      "company": "Marmon Holdings",
+      "role": "Data Scientist Intern",
+      "location": "Hartselle, AL",
+      "term": "Dec 16",
+      "apply_url": "https://go.vansh.nyc/24i?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 21668,
+      "chat_id": 7582459199,
+      "seq": 17738,
+      "identity": "https://go.vansh.nyc/24i?s=y|Marmon Holdings|Data Scientist Intern|Hartselle, AL|Dec 16#1"
     }
   },
   "applied": {
@@ -200787,10 +200799,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 17737,
+  "seq": 17745,
   "health": {
     "last_heartbeat": "2026-11-12T19:25:16Z",
-    "last_ok_run": "2026-12-18T07:15:26Z",
+    "last_ok_run": "2026-12-18T07:20:30Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -200798,8 +200810,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-11-11T19:30:50Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-18T05:20:34Z",
-      "duplicate-hash": "2026-12-18T05:20:32Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-18T07:20:28Z",
+      "duplicate-hash": "2026-12-18T07:20:19Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T07:15:25Z"
     }
   }
