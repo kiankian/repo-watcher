@@ -137764,9 +137764,9 @@
       "term": "Nov 05",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12193,
+      "message_id": 22122,
       "chat_id": 7582459199,
-      "seq": 10923,
+      "seq": 18119,
       "identity": "NOURL|Concord Advice|Data Scientist Intern|Florham Park, NJ|Nov 05#1"
     },
     "a858459c2b9a": {
@@ -137776,9 +137776,9 @@
       "term": "Nov 04",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12194,
+      "message_id": 22123,
       "chat_id": 7582459199,
-      "seq": 10924,
+      "seq": 18120,
       "identity": "NOURL|Kudu Dynamics|Software Engineering & AI Intern \ud83c\uddfa\ud83c\uddf8|**4 locations**Remote United States Odenton, MD Shiloh, IL|Nov 04#1"
     },
     "55ea56bba075": {
@@ -137884,9 +137884,9 @@
       "term": "Nov 08",
       "apply_url": "https://go.vansh.nyc/1ot?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12203,
+      "message_id": 22120,
       "chat_id": 7582459199,
-      "seq": 10933,
+      "seq": 18118,
       "identity": "https://go.vansh.nyc/1ot?s=y|Sharp Electronics|IT AI Intern \ud83d\udec2|Montvale, NJ|Nov 08#1"
     },
     "392b426f9808": {
@@ -202580,6 +202580,18 @@
       "chat_id": 7582459199,
       "seq": 18116,
       "identity": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801238?utm_source=zapply|State Street|Software Engineering Intern - Full-time Internship (Jan - June 2027)|Quincy, Massachusetts|Summer 2027#1"
+    },
+    "b552d62fe17c": {
+      "company": "Disney",
+      "role": "Site Reliability Engineering Intern",
+      "location": "Orlando, FL",
+      "term": "Dec 18",
+      "apply_url": "https://go.vansh.nyc/25T?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22119,
+      "chat_id": 7582459199,
+      "seq": 18117,
+      "identity": "https://go.vansh.nyc/25T?s=y|Disney|Site Reliability Engineering Intern|Orlando, FL|Dec 18#1"
     }
   },
   "applied": {
@@ -202947,10 +202959,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18116,
+  "seq": 18120,
   "health": {
     "last_heartbeat": "2026-12-19T03:50:38Z",
-    "last_ok_run": "2026-12-19T04:15:20Z",
+    "last_ok_run": "2026-12-19T04:20:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -202958,8 +202970,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-19T03:20:35Z",
-      "duplicate-hash": "2026-12-19T03:20:25Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-19T04:20:28Z",
+      "duplicate-hash": "2026-12-19T04:20:24Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
