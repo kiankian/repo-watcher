@@ -137584,9 +137584,9 @@
       "term": "Oct 22",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12178,
+      "message_id": 22114,
       "chat_id": 7582459199,
-      "seq": 10908,
+      "seq": 18113,
       "identity": "NOURL|GE Vernova|Product Management Intern|Markham, Canada|Oct 22#1"
     },
     "ca276992250c": {
@@ -137596,9 +137596,9 @@
       "term": "Oct 18",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12179,
+      "message_id": 22115,
       "chat_id": 7582459199,
-      "seq": 10909,
+      "seq": 18114,
       "identity": "NOURL|Disney|Product & Technology Software Engineering Intern|Glendale, CA San Francisco, CA New York, NY|Oct 18#1"
     },
     "880a99e708bf": {
@@ -137608,9 +137608,9 @@
       "term": "Sep 13",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12180,
+      "message_id": 22116,
       "chat_id": 7582459199,
-      "seq": 10910,
+      "seq": 18115,
       "identity": "NOURL|Booz Allen|Applied AI Intern|Washington, DC|Sep 13#1"
     },
     "ae15daa797e0": {
@@ -137632,9 +137632,9 @@
       "term": "Nov 03",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12182,
+      "message_id": 22112,
       "chat_id": 7582459199,
-      "seq": 10912,
+      "seq": 18111,
       "identity": "NOURL|Simon Property Group|Front End Developer Intern|Indianapolis, IN|Nov 03#1"
     },
     "e31d8d72b82d": {
@@ -137644,9 +137644,9 @@
       "term": "Oct 22",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12183,
+      "message_id": 22113,
       "chat_id": 7582459199,
-      "seq": 10913,
+      "seq": 18112,
       "identity": "NOURL|RSM|Business Intelligence Consulting Intern|Toronto, Canada Calgary, Canada Edmonton, Canada|Oct 22#1"
     },
     "bffae7e48444": {
@@ -137740,9 +137740,9 @@
       "term": "Nov 08",
       "apply_url": "https://go.vansh.nyc/1om?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12191,
+      "message_id": 22109,
       "chat_id": 7582459199,
-      "seq": 10921,
+      "seq": 18109,
       "identity": "https://go.vansh.nyc/1om?s=y|General Dynamics Mission Systems|Full-Stack Software Engineer Intern|Chantilly, VA Pittsfield, MA Scottsdale, AZ|Nov 08#1"
     },
     "06d1d4d83736": {
@@ -137752,9 +137752,9 @@
       "term": "Nov 08",
       "apply_url": "https://go.vansh.nyc/1on?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12192,
+      "message_id": 22111,
       "chat_id": 7582459199,
-      "seq": 10922,
+      "seq": 18110,
       "identity": "https://go.vansh.nyc/1on?s=y|General Dynamics Mission Systems|Full-Stack Application Development Intern|Chantilly, VA Pittsfield, MA Scottsdale, AZ|Nov 08#1"
     },
     "0a269eb1fd97": {
@@ -202532,6 +202532,42 @@
       "chat_id": 7582459199,
       "seq": 18097,
       "identity": "https://go.vansh.nyc/25O?s=y|Jewelers Mutual Group|Behavioral Analytics Intern|Raleigh, NC|Nov 20#1"
+    },
+    "0331039f2343": {
+      "company": "Revolution Medicines",
+      "role": "R&D Information Operations Intern, Research Informatics",
+      "location": "Redwood City, CA",
+      "term": "Dec 18",
+      "apply_url": "https://go.vansh.nyc/25R?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22106,
+      "chat_id": 7582459199,
+      "seq": 18106,
+      "identity": "https://go.vansh.nyc/25R?s=y|Revolution Medicines|R&D Information Operations Intern, Research Informatics|Redwood City, CA|Dec 18#1"
+    },
+    "6a83f9f30c10": {
+      "company": "Redwood Research",
+      "role": "Empirical Research Intern",
+      "location": "Berkeley, CA",
+      "term": "Dec 18",
+      "apply_url": "https://go.vansh.nyc/25Q?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22107,
+      "chat_id": 7582459199,
+      "seq": 18107,
+      "identity": "https://go.vansh.nyc/25Q?s=y|Redwood Research|Empirical Research Intern|Berkeley, CA|Dec 18#1"
+    },
+    "419e29b4a105": {
+      "company": "Hewlett Packard Enterprise",
+      "role": "Product Line Manager Intern, Photonics & Optical Networking",
+      "location": "Westford, MA",
+      "term": "Nov 18",
+      "apply_url": "https://go.vansh.nyc/25S?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22108,
+      "chat_id": 7582459199,
+      "seq": 18108,
+      "identity": "https://go.vansh.nyc/25S?s=y|Hewlett Packard Enterprise|Product Line Manager Intern, Photonics & Optical Networking|Westford, MA|Nov 18#1"
     }
   },
   "applied": {
@@ -202899,10 +202935,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18105,
+  "seq": 18115,
   "health": {
     "last_heartbeat": "2026-12-19T02:50:22Z",
-    "last_ok_run": "2026-12-19T03:15:35Z",
+    "last_ok_run": "2026-12-19T03:20:37Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -202910,8 +202946,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-19T02:20:43Z",
-      "duplicate-hash": "2026-12-19T02:20:24Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-19T03:20:35Z",
+      "duplicate-hash": "2026-12-19T03:20:25Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
