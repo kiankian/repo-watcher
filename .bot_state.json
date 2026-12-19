@@ -202856,6 +202856,66 @@
       "chat_id": 7582459199,
       "seq": 18145,
       "identity": "https://www.comeet.com/jobs/penlink/E5.002/software-support-intern/97.675?jr_id=6b1a112d75b6738bbb62d3b9|Penlink|Software Support Intern|Lincoln, NE|Other#1"
+    },
+    "373b0d1db5b0": {
+      "company": "Teleflex",
+      "role": "Software Engineering Intern",
+      "location": "Morrisville, NC",
+      "term": "Dec 18",
+      "apply_url": "https://go.vansh.nyc/25V?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22152,
+      "chat_id": 7582459199,
+      "seq": 18146,
+      "identity": "https://go.vansh.nyc/25V?s=y|Teleflex|Software Engineering Intern|Morrisville, NC|Dec 18#1"
+    },
+    "5fc61d704497": {
+      "company": "PKFOD",
+      "role": "Cybersecurity Intern \ud83d\udec2",
+      "location": "New York, NY",
+      "term": "Dec 18",
+      "apply_url": "https://go.vansh.nyc/25W?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22153,
+      "chat_id": 7582459199,
+      "seq": 18147,
+      "identity": "https://go.vansh.nyc/25W?s=y|PKFOD|Cybersecurity Intern \ud83d\udec2|New York, NY|Dec 18#1"
+    },
+    "76db3f83ab1d": {
+      "company": "Corbion",
+      "role": "Data Lab Intern",
+      "location": "Lenexa, KS",
+      "term": "Dec 18",
+      "apply_url": "https://go.vansh.nyc/25Y?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22154,
+      "chat_id": 7582459199,
+      "seq": 18148,
+      "identity": "https://go.vansh.nyc/25Y?s=y|Corbion|Data Lab Intern|Lenexa, KS|Dec 18#1"
+    },
+    "ad79553434e3": {
+      "company": "Atlas Oil",
+      "role": "AI Projects Intern",
+      "location": "Houston, TX",
+      "term": "Dec 18",
+      "apply_url": "https://go.vansh.nyc/25X?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22155,
+      "chat_id": 7582459199,
+      "seq": 18149,
+      "identity": "https://go.vansh.nyc/25X?s=y|Atlas Oil|AI Projects Intern|Houston, TX|Dec 18#1"
+    },
+    "721ca4b1ccc4": {
+      "company": "Applied Visions & Software Design Solutions",
+      "role": "Embedded Systems Engineering Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "Pittsburgh, PA",
+      "term": "Dec 17",
+      "apply_url": "https://go.vansh.nyc/25U?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22156,
+      "chat_id": 7582459199,
+      "seq": 18150,
+      "identity": "https://go.vansh.nyc/25U?s=y|Applied Visions & Software Design Solutions|Embedded Systems Engineering Intern \ud83c\uddfa\ud83c\uddf8|Pittsburgh, PA|Dec 17#1"
     }
   },
   "applied": {
@@ -203223,10 +203283,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18145,
+  "seq": 18150,
   "health": {
     "last_heartbeat": "2026-12-19T17:10:22Z",
-    "last_ok_run": "2026-12-19T17:15:23Z",
+    "last_ok_run": "2026-12-19T17:20:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -203234,7 +203294,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-19T09:20:27Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-19T17:20:27Z",
       "duplicate-hash": "2026-12-19T09:20:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
