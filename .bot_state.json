@@ -137440,9 +137440,9 @@
       "term": "Sep 29",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12166,
+      "message_id": 22104,
       "chat_id": 7582459199,
-      "seq": 10896,
+      "seq": 18104,
       "identity": "NOURL|DraftKings|Analytics Intern|Boston, MA|Sep 29#1"
     },
     "934b39618291": {
@@ -137452,9 +137452,9 @@
       "term": "Sep 08",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12167,
+      "message_id": 22105,
       "chat_id": 7582459199,
-      "seq": 10897,
+      "seq": 18105,
       "identity": "NOURL|Covestro|Digital R&D Intern|Pittsburgh, PA|Sep 08#1"
     },
     "8ce42bd0232a": {
@@ -137464,9 +137464,9 @@
       "term": "Oct 27",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12168,
+      "message_id": 22103,
       "chat_id": 7582459199,
-      "seq": 10898,
+      "seq": 18103,
       "identity": "NOURL|CACI|Software Engineering Intern|Sarasota, FL|Oct 27#1"
     },
     "3400031a80e2": {
@@ -137476,9 +137476,9 @@
       "term": "Nov 04",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12169,
+      "message_id": 22099,
       "chat_id": 7582459199,
-      "seq": 10899,
+      "seq": 18099,
       "identity": "NOURL|Parsons|Software Engineering Intern \ud83c\uddfa\ud83c\uddf8|Huntsville, AL|Nov 04#1"
     },
     "6ade05df178c": {
@@ -137488,9 +137488,9 @@
       "term": "Nov 03",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12170,
+      "message_id": 22100,
       "chat_id": 7582459199,
-      "seq": 10900,
+      "seq": 18100,
       "identity": "NOURL|Parsons|AI/ML Engineer Intern|Centreville, VA|Nov 03#1"
     },
     "e007dc057368": {
@@ -137500,9 +137500,9 @@
       "term": "Nov 03",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12171,
+      "message_id": 22101,
       "chat_id": 7582459199,
-      "seq": 10901,
+      "seq": 18101,
       "identity": "NOURL|CareSource|Data Science Intern|Remote United States|Nov 03#1"
     },
     "1ecd42307b71": {
@@ -137512,9 +137512,9 @@
       "term": "Oct 28",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12172,
+      "message_id": 22102,
       "chat_id": 7582459199,
-      "seq": 10902,
+      "seq": 18102,
       "identity": "NOURL|CareSource|Full Stack AI Development Intern|Remote United States|Oct 28#1"
     },
     "db580f38ea97": {
@@ -137572,9 +137572,9 @@
       "term": "Nov 04",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12177,
+      "message_id": 22098,
       "chat_id": 7582459199,
-      "seq": 10907,
+      "seq": 18098,
       "identity": "NOURL|Riverside Research|Software Applications Intern|Fairborn, OH|Nov 04#1"
     },
     "457aa5a8ef4f": {
@@ -202496,6 +202496,42 @@
       "chat_id": 7582459199,
       "seq": 18082,
       "identity": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243?utm_source=zapply|Uber|Software Engineering Intern (PhD)|San Francisco, CA, United States|Summer 2027#1"
+    },
+    "b5468e3d31e3": {
+      "company": "Proofpoint",
+      "role": "Software Engineer Intern",
+      "location": "Sunnyvale, CA",
+      "term": "Dec 17",
+      "apply_url": "https://go.vansh.nyc/25N?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22095,
+      "chat_id": 7582459199,
+      "seq": 18095,
+      "identity": "https://go.vansh.nyc/25N?s=y|Proofpoint|Software Engineer Intern|Sunnyvale, CA|Dec 17#1"
+    },
+    "09911ce7c53f": {
+      "company": "Intercept",
+      "role": "Analytics & Intelligence Co-op",
+      "location": "Toronto, Canada",
+      "term": "Nov 27",
+      "apply_url": "https://go.vansh.nyc/25P?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22096,
+      "chat_id": 7582459199,
+      "seq": 18096,
+      "identity": "https://go.vansh.nyc/25P?s=y|Intercept|Analytics & Intelligence Co-op|Toronto, Canada|Nov 27#1"
+    },
+    "9978b2ed3fe4": {
+      "company": "Jewelers Mutual Group",
+      "role": "Behavioral Analytics Intern",
+      "location": "Raleigh, NC",
+      "term": "Nov 20",
+      "apply_url": "https://go.vansh.nyc/25O?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22097,
+      "chat_id": 7582459199,
+      "seq": 18097,
+      "identity": "https://go.vansh.nyc/25O?s=y|Jewelers Mutual Group|Behavioral Analytics Intern|Raleigh, NC|Nov 20#1"
     }
   },
   "applied": {
@@ -202863,10 +202899,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18094,
+  "seq": 18105,
   "health": {
     "last_heartbeat": "2026-12-19T01:45:23Z",
-    "last_ok_run": "2026-12-19T02:20:45Z",
+    "last_ok_run": "2026-12-19T02:25:38Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
