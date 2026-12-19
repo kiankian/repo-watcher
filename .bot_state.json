@@ -202568,6 +202568,18 @@
       "chat_id": 7582459199,
       "seq": 18108,
       "identity": "https://go.vansh.nyc/25S?s=y|Hewlett Packard Enterprise|Product Line Manager Intern, Photonics & Optical Networking|Westford, MA|Nov 18#1"
+    },
+    "50e772e8a5f6": {
+      "company": "State Street",
+      "role": "Software Engineering Intern - Full-time Internship (Jan - June 2027)",
+      "location": "Quincy, Massachusetts",
+      "term": "Summer 2027",
+      "apply_url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801238?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 22118,
+      "chat_id": 7582459199,
+      "seq": 18116,
+      "identity": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801238?utm_source=zapply|State Street|Software Engineering Intern - Full-time Internship (Jan - June 2027)|Quincy, Massachusetts|Summer 2027#1"
     }
   },
   "applied": {
@@ -202935,10 +202947,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18115,
+  "seq": 18116,
   "health": {
     "last_heartbeat": "2026-12-19T02:50:22Z",
-    "last_ok_run": "2026-12-19T03:30:26Z",
+    "last_ok_run": "2026-12-19T03:35:20Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
