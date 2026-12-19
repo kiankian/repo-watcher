@@ -202604,6 +202604,18 @@
       "chat_id": 7582459199,
       "seq": 18121,
       "identity": "https://jobs.baesystems.com/global/en/job/129548BR/Tactical-Solutions-Systems-Engineering-Intern-Summer-2027?utm_source=zapply|BAE Systems|Tactical Solutions Systems Engineering Intern, Summer 2027|Westminster, Colorado|Summer 2027#1"
+    },
+    "e1efe70adeb2": {
+      "company": "Thomson Reuters",
+      "role": "Software Engineer Co-Op",
+      "location": "Rochester New York",
+      "term": "Summer 2027",
+      "apply_url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Rochester-New-York/Software-Engineer-Co-Op_JREQ203587?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 22131,
+      "chat_id": 7582459199,
+      "seq": 18125,
+      "identity": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Rochester-New-York/Software-Engineer-Co-Op_JREQ203587?utm_source=zapply|Thomson Reuters|Software Engineer Co-Op|Rochester New York|Summer 2027#1"
     }
   },
   "applied": {
@@ -202971,10 +202983,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18124,
+  "seq": 18125,
   "health": {
     "last_heartbeat": "2026-12-19T13:30:34Z",
-    "last_ok_run": "2026-12-19T13:30:34Z",
+    "last_ok_run": "2026-12-19T13:35:23Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
