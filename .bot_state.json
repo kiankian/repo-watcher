@@ -138736,9 +138736,9 @@
       "term": "Nov 09",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12274,
+      "message_id": 22217,
       "chat_id": 7582459199,
-      "seq": 11004,
+      "seq": 18199,
       "identity": "NOURL|Kudu Dynamics|Cybersecurity Analyst Intern \ud83c\uddfa\ud83c\uddf8|Odenton, MD|Nov 09#1"
     },
     "0c0ecd082f43": {
@@ -138784,9 +138784,9 @@
       "term": "Nov 09",
       "apply_url": "https://go.vansh.nyc/1pg?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12278,
+      "message_id": 22215,
       "chat_id": 7582459199,
-      "seq": 11008,
+      "seq": 18198,
       "identity": "https://go.vansh.nyc/1pg?s=y|CAI|Programmer Intern|United States|Nov 09#1"
     },
     "dbe16859c50d": {
@@ -203108,6 +203108,78 @@
       "chat_id": 7582459199,
       "seq": 18191,
       "identity": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318|SetPoint Medical|Software/Firmware Engineering Internship/Co-Op|Valencia, CA|Other#1"
+    },
+    "ae0b6008501b": {
+      "company": "Spectrum Brands",
+      "role": "AI & Automation Development Intern",
+      "location": "United States",
+      "term": "Dec 19",
+      "apply_url": "https://go.vansh.nyc/26k?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22209,
+      "chat_id": 7582459199,
+      "seq": 18192,
+      "identity": "https://go.vansh.nyc/26k?s=y|Spectrum Brands|AI & Automation Development Intern|United States|Dec 19#1"
+    },
+    "89e55a464325": {
+      "company": "Saint-Gobain",
+      "role": "Manufacturing Data & Business Intelligence Intern",
+      "location": "New York, NY",
+      "term": "Dec 19",
+      "apply_url": "https://go.vansh.nyc/26p?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22210,
+      "chat_id": 7582459199,
+      "seq": 18193,
+      "identity": "https://go.vansh.nyc/26p?s=y|Saint-Gobain|Manufacturing Data & Business Intelligence Intern|New York, NY|Dec 19#1"
+    },
+    "05c9c34f1e9a": {
+      "company": "Chicago Transit Authority",
+      "role": "Transit Data Analyst Intern",
+      "location": "Chicago, IL",
+      "term": "Dec 19",
+      "apply_url": "https://go.vansh.nyc/26l?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22211,
+      "chat_id": 7582459199,
+      "seq": 18194,
+      "identity": "https://go.vansh.nyc/26l?s=y|Chicago Transit Authority|Transit Data Analyst Intern|Chicago, IL|Dec 19#1"
+    },
+    "bf555f20b75d": {
+      "company": "Chicago Transit Authority",
+      "role": "Safety Computer Asset/Data Analysis Intern",
+      "location": "Chicago, IL",
+      "term": "Dec 19",
+      "apply_url": "https://go.vansh.nyc/26m?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22212,
+      "chat_id": 7582459199,
+      "seq": 18195,
+      "identity": "https://go.vansh.nyc/26m?s=y|Chicago Transit Authority|Safety Computer Asset/Data Analysis Intern|Chicago, IL|Dec 19#1"
+    },
+    "8a7c0921d403": {
+      "company": "Chicago Transit Authority",
+      "role": "Safety Data Analyst Intern",
+      "location": "Chicago, IL",
+      "term": "Dec 19",
+      "apply_url": "https://go.vansh.nyc/26n?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22213,
+      "chat_id": 7582459199,
+      "seq": 18196,
+      "identity": "https://go.vansh.nyc/26n?s=y|Chicago Transit Authority|Safety Data Analyst Intern|Chicago, IL|Dec 19#1"
+    },
+    "007d26b9d4d6": {
+      "company": "Chicago Transit Authority",
+      "role": "Project and Data Analytics Intern",
+      "location": "Chicago, IL",
+      "term": "Dec 19",
+      "apply_url": "https://go.vansh.nyc/26o?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22214,
+      "chat_id": 7582459199,
+      "seq": 18197,
+      "identity": "https://go.vansh.nyc/26o?s=y|Chicago Transit Authority|Project and Data Analytics Intern|Chicago, IL|Dec 19#1"
     }
   },
   "applied": {
@@ -203475,10 +203547,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18191,
+  "seq": 18199,
   "health": {
     "last_heartbeat": "2026-12-20T16:25:22Z",
-    "last_ok_run": "2026-12-20T17:15:22Z",
+    "last_ok_run": "2026-12-20T17:20:49Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -203486,8 +203558,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-20T13:20:32Z",
-      "duplicate-hash": "2026-12-20T13:20:25Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-20T17:20:48Z",
+      "duplicate-hash": "2026-12-20T17:20:45Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
