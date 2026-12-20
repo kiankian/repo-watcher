@@ -138352,9 +138352,9 @@
       "term": "Oct 11",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12242,
+      "message_id": 22190,
       "chat_id": 7582459199,
-      "seq": 10972,
+      "seq": 18177,
       "identity": "NOURL|Hewlett Packard Enterprise|Firmware Engineer Intern|Sunnyvale, CA|Oct 11#1"
     },
     "b1aa03e5347d": {
@@ -138364,9 +138364,9 @@
       "term": "Aug 21",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12243,
+      "message_id": 22191,
       "chat_id": 7582459199,
-      "seq": 10973,
+      "seq": 18178,
       "identity": "NOURL|Epic Games|Gameplay Programmer Intern|Cary, United States|Aug 21#1"
     },
     "c44edfa0a47a": {
@@ -138436,9 +138436,9 @@
       "term": "Nov 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12249,
+      "message_id": 22189,
       "chat_id": 7582459199,
-      "seq": 10979,
+      "seq": 18176,
       "identity": "NOURL|Eurofins|Business Intelligence Intern|Lancaster, PA|Nov 02#1"
     },
     "86b68a61516e": {
@@ -203036,6 +203036,30 @@
       "chat_id": 7582459199,
       "seq": 18160,
       "identity": "https://go.vansh.nyc/25Z?s=y|Hudson River Trading|Software Engineer Intern, C++ or Python|Austin, TX Chicago, IL New York, NY|Jul 12#1"
+    },
+    "4b56612a1034": {
+      "company": "Code Metal",
+      "role": "Research Intern, Formal Methods",
+      "location": "Boston, MA",
+      "term": "Dec 18",
+      "apply_url": "https://go.vansh.nyc/26d?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22187,
+      "chat_id": 7582459199,
+      "seq": 18174,
+      "identity": "https://go.vansh.nyc/26d?s=y|Code Metal|Research Intern, Formal Methods|Boston, MA|Dec 18#1"
+    },
+    "30ea3f308ff1": {
+      "company": "Ernst & Young",
+      "role": "Data and Intelligence Delivery Intern, Assurance",
+      "location": "**12 locations**Salt Lake City, UT Indianapolis, IN Houston, TX Des Moines, IA Detroit, MI Tampa, FL Dallas, TX Greenville, SC St. Louis, MO Alpharetta, GA Phoenix, AZ Grandview Heights, OH",
+      "term": "Sep 06",
+      "apply_url": "https://go.vansh.nyc/26c?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22188,
+      "chat_id": 7582459199,
+      "seq": 18175,
+      "identity": "https://go.vansh.nyc/26c?s=y|Ernst & Young|Data and Intelligence Delivery Intern, Assurance|**12 locations**Salt Lake City, UT Indianapolis, IN Houston, TX Des Moines, IA Detroit, MI Tampa, FL Dallas, TX Greenville, SC St. Louis, MO Alpharetta, GA Phoenix, AZ Grandview Heights, OH|Sep 06#1"
     }
   },
   "applied": {
@@ -203403,10 +203427,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18173,
+  "seq": 18178,
   "health": {
     "last_heartbeat": "2026-12-20T00:55:22Z",
-    "last_ok_run": "2026-12-20T01:20:30Z",
+    "last_ok_run": "2026-12-20T01:25:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
