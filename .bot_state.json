@@ -203216,6 +203216,18 @@
       "chat_id": 7582459199,
       "seq": 18202,
       "identity": "https://go.vansh.nyc/26r?s=y|Chicago Transit Authority|Transportation Planning Analytics Intern|Chicago, IL|Dec 19#1"
+    },
+    "7639c7133265": {
+      "company": "AbbVie",
+      "role": "2027 Business Technology Solutions Intern - Data & Software Engineering (Undergraduate)",
+      "location": "North Chicago, IL",
+      "term": "Summer 2027",
+      "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017553036?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 22231,
+      "chat_id": 7582459199,
+      "seq": 18210,
+      "identity": "https://jobs.smartrecruiters.com/AbbVie/3743990017553036?utm_source=zapply|AbbVie|2027 Business Technology Solutions Intern - Data & Software Engineering (Undergraduate)|North Chicago, IL|Summer 2027#1"
     }
   },
   "applied": {
@@ -203583,10 +203595,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18209,
+  "seq": 18210,
   "health": {
     "last_heartbeat": "2026-12-20T20:55:22Z",
-    "last_ok_run": "2026-12-20T21:55:19Z",
+    "last_ok_run": "2026-12-20T22:00:28Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
