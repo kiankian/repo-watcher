@@ -138796,9 +138796,9 @@
       "term": "Oct 15",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12279,
+      "message_id": 22225,
       "chat_id": 7582459199,
-      "seq": 11009,
+      "seq": 18205,
       "identity": "NOURL|Duolingo|Data Scientist Intern|Pittsburgh, PA New York, NY|Oct 15#1"
     },
     "4a04f55e5b3e": {
@@ -138808,9 +138808,9 @@
       "term": "Oct 15",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12280,
+      "message_id": 22226,
       "chat_id": 7582459199,
-      "seq": 11010,
+      "seq": 18206,
       "identity": "NOURL|Duolingo|Data Scientist Intern|New York, NY Pittsburgh, PA|Oct 15#1"
     },
     "e11ad08b83aa": {
@@ -138820,9 +138820,9 @@
       "term": "Oct 08",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12281,
+      "message_id": 22227,
       "chat_id": 7582459199,
-      "seq": 11011,
+      "seq": 18207,
       "identity": "NOURL|GuidePoint Security|AI & Data Science Intern, GPSU|Remote United States|Oct 08#1"
     },
     "13a1bee3d82f": {
@@ -138832,9 +138832,9 @@
       "term": "Oct 08",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12282,
+      "message_id": 22228,
       "chat_id": 7582459199,
-      "seq": 11012,
+      "seq": 18208,
       "identity": "NOURL|GuidePoint Security|Cloud Infrastructure Intern|Remote United States|Oct 08#1"
     },
     "5c2b76e191d5": {
@@ -138844,9 +138844,9 @@
       "term": "Oct 08",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12283,
+      "message_id": 22229,
       "chat_id": 7582459199,
-      "seq": 11013,
+      "seq": 18209,
       "identity": "NOURL|GuidePoint Security|Application Security Intern|Remote United States|Oct 08#1"
     },
     "f7e789c13814": {
@@ -138868,9 +138868,9 @@
       "term": "Nov 06",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12285,
+      "message_id": 22222,
       "chat_id": 7582459199,
-      "seq": 11015,
+      "seq": 18203,
       "identity": "NOURL|IDEMIA|Service Platform Engineering Intern|Brentwood, TN|Nov 06#1"
     },
     "77ac8e745627": {
@@ -138880,9 +138880,9 @@
       "term": "Nov 05",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12286,
+      "message_id": 22224,
       "chat_id": 7582459199,
-      "seq": 11016,
+      "seq": 18204,
       "identity": "NOURL|Golden Analytics|Software Engineer Intern|Bellevue, WA|Nov 05#1"
     },
     "b2a49e0bac2a": {
@@ -203180,6 +203180,42 @@
       "chat_id": 7582459199,
       "seq": 18197,
       "identity": "https://go.vansh.nyc/26o?s=y|Chicago Transit Authority|Project and Data Analytics Intern|Chicago, IL|Dec 19#1"
+    },
+    "215c392cd924": {
+      "company": "SPX Technologies",
+      "role": "IT Intern",
+      "location": "United States",
+      "term": "Dec 19",
+      "apply_url": "https://go.vansh.nyc/26t?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22219,
+      "chat_id": 7582459199,
+      "seq": 18200,
+      "identity": "https://go.vansh.nyc/26t?s=y|SPX Technologies|IT Intern|United States|Dec 19#1"
+    },
+    "0d09327b6ed9": {
+      "company": "Indiana Department of Correction",
+      "role": "Governor's Intern, Office of Data and Analytics",
+      "location": "United States",
+      "term": "Dec 19",
+      "apply_url": "https://go.vansh.nyc/26s?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22220,
+      "chat_id": 7582459199,
+      "seq": 18201,
+      "identity": "https://go.vansh.nyc/26s?s=y|Indiana Department of Correction|Governor's Intern, Office of Data and Analytics|United States|Dec 19#1"
+    },
+    "ca7825c515b5": {
+      "company": "Chicago Transit Authority",
+      "role": "Transportation Planning Analytics Intern",
+      "location": "Chicago, IL",
+      "term": "Dec 19",
+      "apply_url": "https://go.vansh.nyc/26r?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22221,
+      "chat_id": 7582459199,
+      "seq": 18202,
+      "identity": "https://go.vansh.nyc/26r?s=y|Chicago Transit Authority|Transportation Planning Analytics Intern|Chicago, IL|Dec 19#1"
     }
   },
   "applied": {
@@ -203547,10 +203583,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18199,
+  "seq": 18209,
   "health": {
     "last_heartbeat": "2026-12-20T20:55:22Z",
-    "last_ok_run": "2026-12-20T21:15:34Z",
+    "last_ok_run": "2026-12-20T21:20:39Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -203558,8 +203594,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-20T17:20:48Z",
-      "duplicate-hash": "2026-12-20T17:20:45Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-20T21:20:38Z",
+      "duplicate-hash": "2026-12-20T21:20:27Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
