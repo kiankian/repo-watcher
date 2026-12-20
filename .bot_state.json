@@ -138448,9 +138448,9 @@
       "term": "Oct 28",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12250,
+      "message_id": 22197,
       "chat_id": 7582459199,
-      "seq": 10980,
+      "seq": 18183,
       "identity": "NOURL|Schweitzer Engineering Laboratories|Software Engineer Intern|Charlotte, NC|Oct 28#1"
     },
     "e639184c877b": {
@@ -138460,9 +138460,9 @@
       "term": "Oct 27",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12251,
+      "message_id": 22198,
       "chat_id": 7582459199,
-      "seq": 10981,
+      "seq": 18184,
       "identity": "NOURL|Marvell|Data Science Intern|Boise, ID|Oct 27#1"
     },
     "7c2c339a57b9": {
@@ -138496,9 +138496,9 @@
       "term": "Nov 09",
       "apply_url": "https://go.vansh.nyc/1p3?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12254,
+      "message_id": 22193,
       "chat_id": 7582459199,
-      "seq": 10984,
+      "seq": 18180,
       "identity": "https://go.vansh.nyc/1p3?s=y|Altera|FPGA Design Verification Intern|Toronto, Canada|Nov 09#1"
     },
     "f9c05c96bfa1": {
@@ -138508,9 +138508,9 @@
       "term": "Nov 03",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12255,
+      "message_id": 22196,
       "chat_id": 7582459199,
-      "seq": 10985,
+      "seq": 18182,
       "identity": "NOURL|Blackberry|Software Developer Intern|Ottawa, Canada|Nov 03#1"
     },
     "114b67b9eeb3": {
@@ -203060,6 +203060,30 @@
       "chat_id": 7582459199,
       "seq": 18175,
       "identity": "https://go.vansh.nyc/26c?s=y|Ernst & Young|Data and Intelligence Delivery Intern, Assurance|**12 locations**Salt Lake City, UT Indianapolis, IN Houston, TX Des Moines, IA Detroit, MI Tampa, FL Dallas, TX Greenville, SC St. Louis, MO Alpharetta, GA Phoenix, AZ Grandview Heights, OH|Sep 06#1"
+    },
+    "fd28cfa1aebf": {
+      "company": "Unanet",
+      "role": "AI Builder Intern",
+      "location": "Remote United States",
+      "term": "Dec 18",
+      "apply_url": "https://go.vansh.nyc/26g?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22192,
+      "chat_id": 7582459199,
+      "seq": 18179,
+      "identity": "https://go.vansh.nyc/26g?s=y|Unanet|AI Builder Intern|Remote United States|Dec 18#1"
+    },
+    "bddfa089fbd5": {
+      "company": "Idaho National Laboratory",
+      "role": "Computational Science and AI/SI Intern",
+      "location": "Idaho Falls, ID",
+      "term": "Dec 02",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22195,
+      "chat_id": 7582459199,
+      "seq": 18181,
+      "identity": "NOURL|Idaho National Laboratory|Computational Science and AI/SI Intern|Idaho Falls, ID|Dec 02#1"
     }
   },
   "applied": {
@@ -203427,10 +203451,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18178,
+  "seq": 18184,
   "health": {
     "last_heartbeat": "2026-12-20T08:40:23Z",
-    "last_ok_run": "2026-12-20T09:15:24Z",
+    "last_ok_run": "2026-12-20T09:20:32Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -203438,8 +203462,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-20T01:20:29Z",
-      "duplicate-hash": "2026-12-20T01:20:23Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-20T09:20:30Z",
+      "duplicate-hash": "2026-12-20T09:20:24Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
