@@ -141316,9 +141316,9 @@
       "term": "\ud83d\udd12",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12504,
+      "message_id": 22450,
       "chat_id": 7582459199,
-      "seq": 11219,
+      "seq": 18368,
       "identity": "NOURL|Stealth Startup|Enterprise AI|Software Engineering Intern|\ud83d\udd12#1"
     },
     "016216ea3ea9": {
@@ -141328,9 +141328,9 @@
       "term": "Nov 10",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12505,
+      "message_id": 22452,
       "chat_id": 7582459199,
-      "seq": 11220,
+      "seq": 18369,
       "identity": "NOURL|Nura|Software Engineer Intern|Remote United States Canada|Nov 10#1"
     },
     "b5ffdad18165": {
@@ -141340,9 +141340,9 @@
       "term": "Nov 10",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12506,
+      "message_id": 22453,
       "chat_id": 7582459199,
-      "seq": 11221,
+      "seq": 18370,
       "identity": "NOURL|Metasys|Data Architect Intern|Remote United States Canada|Nov 10#1"
     },
     "db29bae29d37": {
@@ -141352,9 +141352,9 @@
       "term": "Nov 10",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12507,
+      "message_id": 22454,
       "chat_id": 7582459199,
-      "seq": 11222,
+      "seq": 18371,
       "identity": "NOURL|Metasys|Data Scientist Intern|Remote United States Canada|Nov 10#1"
     },
     "e578123d0f13": {
@@ -141364,9 +141364,9 @@
       "term": "Nov 10",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12508,
+      "message_id": 22455,
       "chat_id": 7582459199,
-      "seq": 11223,
+      "seq": 18372,
       "identity": "NOURL|Metasys|Site Reliability Engineer Intern|Remote United States Canada|Nov 10#1"
     },
     "f439c3f33267": {
@@ -204068,6 +204068,18 @@
       "chat_id": 7582459199,
       "seq": 18359,
       "identity": "NOURL|Impulse Space|Enterprise Software Engineer Intern|Redondo Beach, CA|Oct 16#1"
+    },
+    "b28eabf3b287": {
+      "company": "Callaway Golf",
+      "role": "Artificial Intelligence Intern",
+      "location": "Carlsbad, CA",
+      "term": "Dec 20",
+      "apply_url": "https://go.vansh.nyc/273?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22449,
+      "chat_id": 7582459199,
+      "seq": 18367,
+      "identity": "https://go.vansh.nyc/273?s=y|Callaway Golf|Artificial Intelligence Intern|Carlsbad, CA|Dec 20#1"
     }
   },
   "applied": {
@@ -204435,10 +204447,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18366,
+  "seq": 18372,
   "health": {
     "last_heartbeat": "2026-12-21T23:10:21Z",
-    "last_ok_run": "2026-12-21T23:15:42Z",
+    "last_ok_run": "2026-12-21T23:20:34Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -204447,7 +204459,7 @@
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-21T23:15:40Z",
-      "duplicate-hash": "2026-12-21T22:50:24Z",
+      "duplicate-hash": "2026-12-21T23:20:24Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
