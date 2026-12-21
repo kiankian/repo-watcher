@@ -203732,6 +203732,18 @@
       "chat_id": 7582459199,
       "seq": 18312,
       "identity": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2029867EXTERNALENGLOBAL/Site-Reliability-Engineer-I-Intern-United-States?utm_source=zapply|Cisco|Site Reliability Engineer I (Intern) - United States|Research Triangle Park, North...|Summer 2027#1"
+    },
+    "7457713bd5f0": {
+      "company": "ASML",
+      "role": "Internship - Software Engineer",
+      "location": "Wilton, CT, USA",
+      "term": "Summer 2027",
+      "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 22383,
+      "chat_id": 7582459199,
+      "seq": 18313,
+      "identity": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361?utm_source=zapply|ASML|Internship - Software Engineer|Wilton, CT, USA|Summer 2027#1"
     }
   },
   "applied": {
@@ -204099,10 +204111,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18312,
+  "seq": 18313,
   "health": {
     "last_heartbeat": "2026-12-21T18:10:37Z",
-    "last_ok_run": "2026-12-21T18:55:23Z",
+    "last_ok_run": "2026-12-21T19:00:31Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
