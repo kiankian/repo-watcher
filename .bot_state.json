@@ -203492,6 +203492,18 @@
       "chat_id": 7582459199,
       "seq": 18278,
       "identity": "https://raveaerospace.workable.com/jobs/CB75F1E391?utm_source=zapply|RAVE Aerospace|Intern - Software Engineering (Test Automation)|Laramie, Wyoming|Summer 2027#1"
+    },
+    "39052e78f4c4": {
+      "company": "NCR Voyix",
+      "role": "Software Engineer Intern",
+      "location": "Bath, UK",
+      "term": "Summer 2026",
+      "apply_url": "https://ncr.wd1.myworkdayjobs.com/ext_non_us/job/BATH-GBR/Software-Engineer-Intern-_R0159242?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 22343,
+      "chat_id": 7582459199,
+      "seq": 18279,
+      "identity": "https://ncr.wd1.myworkdayjobs.com/ext_non_us/job/BATH-GBR/Software-Engineer-Intern-_R0159242?utm_source=Simplify&ref=Simplify|NCR Voyix|Software Engineer Intern|Bath, UK|Summer 2026#1"
     }
   },
   "applied": {
@@ -203859,10 +203871,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18278,
+  "seq": 18279,
   "health": {
     "last_heartbeat": "2026-12-21T15:55:21Z",
-    "last_ok_run": "2026-12-21T16:00:31Z",
+    "last_ok_run": "2026-12-21T16:05:23Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
