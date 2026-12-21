@@ -140260,9 +140260,9 @@
       "term": "Nov 10",
       "apply_url": "https://go.vansh.nyc/1qt?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12411,
+      "message_id": 22346,
       "chat_id": 7582459199,
-      "seq": 11131,
+      "seq": 18282,
       "identity": "https://go.vansh.nyc/1qt?s=y|Booz Allen Hamilton|Quantum Computing Research Intern|Washington, DC|Nov 10#1"
     },
     "0c3312eda454": {
@@ -203504,6 +203504,66 @@
       "chat_id": 7582459199,
       "seq": 18279,
       "identity": "https://ncr.wd1.myworkdayjobs.com/ext_non_us/job/BATH-GBR/Software-Engineer-Intern-_R0159242?utm_source=Simplify&ref=Simplify|NCR Voyix|Software Engineer Intern|Bath, UK|Summer 2026#1"
+    },
+    "5b7dbf99d110": {
+      "company": "Motional",
+      "role": "Engineer Intern, Infrastructure, Data Foundry",
+      "location": "Pittsburgh, PA",
+      "term": "Dec 21",
+      "apply_url": "https://go.vansh.nyc/26E?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22344,
+      "chat_id": 7582459199,
+      "seq": 18280,
+      "identity": "https://go.vansh.nyc/26E?s=y|Motional|Engineer Intern, Infrastructure, Data Foundry|Pittsburgh, PA|Dec 21#1"
+    },
+    "1be0266c95e4": {
+      "company": "Applied Research Associates",
+      "role": "Computational Science Intern",
+      "location": "Alexandria, VA",
+      "term": "Dec 21",
+      "apply_url": "https://go.vansh.nyc/26F?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22345,
+      "chat_id": 7582459199,
+      "seq": 18281,
+      "identity": "https://go.vansh.nyc/26F?s=y|Applied Research Associates|Computational Science Intern|Alexandria, VA|Dec 21#1"
+    },
+    "a5572a0a3835": {
+      "company": "RAVE Aerospace",
+      "role": "Software Engineering Intern",
+      "location": "Brea, CA",
+      "term": "Dec 07",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22348,
+      "chat_id": 7582459199,
+      "seq": 18283,
+      "identity": "NOURL|RAVE Aerospace|Software Engineering Intern|Brea, CA|Dec 07#1"
+    },
+    "eb3830b3e2ec": {
+      "company": "RAVE Aerospace",
+      "role": "Engineering Analytics Intern",
+      "location": "Brea, CA",
+      "term": "Dec 07",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22349,
+      "chat_id": 7582459199,
+      "seq": 18284,
+      "identity": "NOURL|RAVE Aerospace|Engineering Analytics Intern|Brea, CA|Dec 07#1"
+    },
+    "7f5caa049d94": {
+      "company": "Attain Partners",
+      "role": "Data Analytics Intern",
+      "location": "McLean, VA",
+      "term": "Nov 17",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22350,
+      "chat_id": 7582459199,
+      "seq": 18285,
+      "identity": "NOURL|Attain Partners|Data Analytics Intern|McLean, VA|Nov 17#1"
     }
   },
   "applied": {
@@ -203871,10 +203931,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18279,
+  "seq": 18285,
   "health": {
     "last_heartbeat": "2026-12-21T15:55:21Z",
-    "last_ok_run": "2026-12-21T16:15:25Z",
+    "last_ok_run": "2026-12-21T16:20:35Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -203882,8 +203942,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-21T15:20:30Z",
-      "duplicate-hash": "2026-12-21T15:50:22Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-21T16:20:33Z",
+      "duplicate-hash": "2026-12-21T16:20:28Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
