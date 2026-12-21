@@ -139240,9 +139240,9 @@
       "term": "Nov 09",
       "apply_url": "https://go.vansh.nyc/1pr?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12316,
+      "message_id": 22253,
       "chat_id": 7582459199,
-      "seq": 11046,
+      "seq": 18229,
       "identity": "https://go.vansh.nyc/1pr?s=y|Biodesix|Software Development Intern|Louisville, CO|Nov 09#1"
     },
     "511576d23e84": {
@@ -139252,9 +139252,9 @@
       "term": "Nov 09",
       "apply_url": "https://go.vansh.nyc/1ps?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12317,
+      "message_id": 22254,
       "chat_id": 7582459199,
-      "seq": 11047,
+      "seq": 18230,
       "identity": "https://go.vansh.nyc/1ps?s=y|Biodesix|Data Analytics & Business Intelligence Intern|Louisville, CO|Nov 09#1"
     },
     "a8abaf520856": {
@@ -139444,9 +139444,9 @@
       "term": "Nov 08",
       "apply_url": "https://go.vansh.nyc/1pE?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12333,
+      "message_id": 22255,
       "chat_id": 7582459199,
-      "seq": 11063,
+      "seq": 18231,
       "identity": "https://go.vansh.nyc/1pE?s=y|Ecmtek|Developer Intern, Python Development|Nashville, TN|Nov 08#1"
     },
     "dcc363a80f97": {
@@ -139468,9 +139468,9 @@
       "term": "Nov 09",
       "apply_url": "https://go.vansh.nyc/1pK?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12335,
+      "message_id": 22250,
       "chat_id": 7582459199,
-      "seq": 11065,
+      "seq": 18227,
       "identity": "https://go.vansh.nyc/1pK?s=y|Keysight Technologies|Embedded Software Engineer Intern|Cambridge, MA|Nov 09#1"
     },
     "2eba669b0d2b": {
@@ -139492,9 +139492,9 @@
       "term": "Nov 09",
       "apply_url": "https://go.vansh.nyc/1pL?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12337,
+      "message_id": 22252,
       "chat_id": 7582459199,
-      "seq": 11067,
+      "seq": 18228,
       "identity": "https://go.vansh.nyc/1pL?s=y|Cirrus Logic|Applied AI Engineering Intern|Austin, TX|Nov 09#1"
     },
     "31804ce4fbd3": {
@@ -203264,6 +203264,78 @@
       "chat_id": 7582459199,
       "seq": 18213,
       "identity": "https://go.vansh.nyc/26s?s=y|Indiana Department of Correction|Governor's Intern, Office of Data and Analytics|Indianapolis, IN|Dec 19#1"
+    },
+    "f0da640b295b": {
+      "company": "Siemens Digital Industries Software",
+      "role": "Strategic Student Program Software Development Intern",
+      "location": "Mason, OH",
+      "term": "Dec 20",
+      "apply_url": "https://go.vansh.nyc/26v?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22244,
+      "chat_id": 7582459199,
+      "seq": 18221,
+      "identity": "https://go.vansh.nyc/26v?s=y|Siemens Digital Industries Software|Strategic Student Program Software Development Intern|Mason, OH|Dec 20#1"
+    },
+    "aa3dba5ed60d": {
+      "company": "Siemens Digital Industries Software",
+      "role": "Strategic Student Program Software Engineering Intern",
+      "location": "Costa Mesa, CA",
+      "term": "Dec 20",
+      "apply_url": "https://go.vansh.nyc/26w?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22245,
+      "chat_id": 7582459199,
+      "seq": 18222,
+      "identity": "https://go.vansh.nyc/26w?s=y|Siemens Digital Industries Software|Strategic Student Program Software Engineering Intern|Costa Mesa, CA|Dec 20#1"
+    },
+    "706e4e2b9643": {
+      "company": "Siemens Digital Industries Software",
+      "role": "Strategic Student Program AI Software Development Intern",
+      "location": "Mason, OH",
+      "term": "Dec 20",
+      "apply_url": "https://go.vansh.nyc/26x?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22246,
+      "chat_id": 7582459199,
+      "seq": 18223,
+      "identity": "https://go.vansh.nyc/26x?s=y|Siemens Digital Industries Software|Strategic Student Program AI Software Development Intern|Mason, OH|Dec 20#1"
+    },
+    "29281e911baa": {
+      "company": "Siemens Digital Industries Software",
+      "role": "Strategic Student Program Infrastructure Security Software Engineering Intern",
+      "location": "Huntsville, AL",
+      "term": "Dec 20",
+      "apply_url": "https://go.vansh.nyc/26y?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22247,
+      "chat_id": 7582459199,
+      "seq": 18224,
+      "identity": "https://go.vansh.nyc/26y?s=y|Siemens Digital Industries Software|Strategic Student Program Infrastructure Security Software Engineering Intern|Huntsville, AL|Dec 20#1"
+    },
+    "3a4fde65e950": {
+      "company": "Siemens Digital Industries Software",
+      "role": "Strategic Student Program Software Development Intern",
+      "location": "Maryland Heights, MO",
+      "term": "Dec 20",
+      "apply_url": "https://go.vansh.nyc/26z?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22248,
+      "chat_id": 7582459199,
+      "seq": 18225,
+      "identity": "https://go.vansh.nyc/26z?s=y|Siemens Digital Industries Software|Strategic Student Program Software Development Intern|Maryland Heights, MO|Dec 20#1"
+    },
+    "78ca5242bde3": {
+      "company": "AbbVie",
+      "role": "Undergraduate Business Technology Solutions Intern, Data & Software Engineering",
+      "location": "North Chicago, IL",
+      "term": "Dec 20",
+      "apply_url": "https://go.vansh.nyc/26u?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22249,
+      "chat_id": 7582459199,
+      "seq": 18226,
+      "identity": "https://go.vansh.nyc/26u?s=y|AbbVie|Undergraduate Business Technology Solutions Intern, Data & Software Engineering|North Chicago, IL|Dec 20#1"
     }
   },
   "applied": {
@@ -203631,10 +203703,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18220,
+  "seq": 18231,
   "health": {
     "last_heartbeat": "2026-12-21T00:30:41Z",
-    "last_ok_run": "2026-12-21T01:15:22Z",
+    "last_ok_run": "2026-12-21T01:20:42Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -203642,8 +203714,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-21T00:35:33Z",
-      "duplicate-hash": "2026-12-21T00:35:23Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-21T01:20:40Z",
+      "duplicate-hash": "2026-12-21T01:20:33Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
