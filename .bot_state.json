@@ -140056,9 +140056,9 @@
       "term": "Nov 02",
       "apply_url": "https://go.vansh.nyc/1qg?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12391,
+      "message_id": 22319,
       "chat_id": 7582459199,
-      "seq": 11114,
+      "seq": 18260,
       "identity": "https://go.vansh.nyc/1qg?s=y|Atoms|Robotics Software Engineer Intern|Pittsburgh, PA|Nov 02#1"
     },
     "24823c9e9002": {
@@ -203384,6 +203384,18 @@
       "chat_id": 7582459199,
       "seq": 18254,
       "identity": "https://go.vansh.nyc/26C?s=y|Lockheed Martin|College Student Technical Intern \ud83c\uddfa\ud83c\uddf8|Manassas, VA|Dec 17#1"
+    },
+    "a93e86f415fe": {
+      "company": "Vizo Financial Corporate Credit Union",
+      "role": "Software Development Intern",
+      "location": "Middletown, PA Remote United States",
+      "term": "Dec 12",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22320,
+      "chat_id": 7582459199,
+      "seq": 18261,
+      "identity": "NOURL|Vizo Financial Corporate Credit Union|Software Development Intern|Middletown, PA Remote United States|Dec 12#1"
     }
   },
   "applied": {
@@ -203751,10 +203763,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18259,
+  "seq": 18261,
   "health": {
     "last_heartbeat": "2026-12-21T13:45:24Z",
-    "last_ok_run": "2026-12-21T14:15:26Z",
+    "last_ok_run": "2026-12-21T14:20:28Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
