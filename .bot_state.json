@@ -140152,9 +140152,9 @@
       "term": "Nov 01",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12400,
+      "message_id": 22334,
       "chat_id": 7582459199,
-      "seq": 11122,
+      "seq": 18272,
       "identity": "NOURL|TikTok|Software Engineer Project Intern, Recommendation Infrastructure, Video Social|San Jose, CA|Nov 01#1"
     },
     "1f4ce297831b": {
@@ -140164,9 +140164,9 @@
       "term": "Sep 15",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12401,
+      "message_id": 22335,
       "chat_id": 7582459199,
-      "seq": 11123,
+      "seq": 18273,
       "identity": "NOURL|Farmers Mutual Hail|QA Automation Engineer Intern|West Des Moines, IA|Sep 15#1"
     },
     "aa986a017e57": {
@@ -203456,6 +203456,18 @@
       "chat_id": 7582459199,
       "seq": 18268,
       "identity": "https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335?utm_source=zapply|Copart|Software Engineering Intern|Dallas, TX - Headquarters|Summer 2027#1"
+    },
+    "8469f4efcd5d": {
+      "company": "Applied Research Associates",
+      "role": "Data Science Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "Alexandria, VA",
+      "term": "Dec 21",
+      "apply_url": "https://go.vansh.nyc/26D?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22333,
+      "chat_id": 7582459199,
+      "seq": 18271,
+      "identity": "https://go.vansh.nyc/26D?s=y|Applied Research Associates|Data Science Intern \ud83c\uddfa\ud83c\uddf8|Alexandria, VA|Dec 21#1"
     }
   },
   "applied": {
@@ -203823,10 +203835,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18270,
+  "seq": 18273,
   "health": {
     "last_heartbeat": "2026-12-21T14:50:21Z",
-    "last_ok_run": "2026-12-21T15:15:28Z",
+    "last_ok_run": "2026-12-21T15:20:32Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -203834,7 +203846,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-21T14:45:27Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-21T15:20:30Z",
       "duplicate-hash": "2026-12-21T15:15:24Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
