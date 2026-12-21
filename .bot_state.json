@@ -140860,9 +140860,9 @@
       "term": "Nov 10",
       "apply_url": "https://go.vansh.nyc/1qK?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12464,
+      "message_id": 22407,
       "chat_id": 7582459199,
-      "seq": 11181,
+      "seq": 18333,
       "identity": "https://go.vansh.nyc/1qK?s=y|Elas|Data Science Intern|Pleasanton, CA|Nov 10#1"
     },
     "c3417d9afa52": {
@@ -140872,9 +140872,9 @@
       "term": "Nov 10",
       "apply_url": "https://go.vansh.nyc/1qJ?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12465,
+      "message_id": 22408,
       "chat_id": 7582459199,
-      "seq": 11182,
+      "seq": 18334,
       "identity": "https://go.vansh.nyc/1qJ?s=y|Diffuse Bio|Software Engineering Intern|Redwood City, CA|Nov 10#1"
     },
     "a07a776ec9fa": {
@@ -203888,6 +203888,42 @@
       "chat_id": 7582459199,
       "seq": 18327,
       "identity": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460?utm_source=zapply|State Street|Software Engineer/AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027)|Boston Massachusetts|Summer 2027#1"
+    },
+    "6a840823bdbd": {
+      "company": "SportsMed Physical Therapy",
+      "role": "Data & Reporting Analyst Intern",
+      "location": "Glen Rock, NJ",
+      "term": "Dec 21",
+      "apply_url": "https://go.vansh.nyc/26Q?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22404,
+      "chat_id": 7582459199,
+      "seq": 18330,
+      "identity": "https://go.vansh.nyc/26Q?s=y|SportsMed Physical Therapy|Data & Reporting Analyst Intern|Glen Rock, NJ|Dec 21#1"
+    },
+    "47675ae32418": {
+      "company": "Motional",
+      "role": "Engineer Intern, Infrastructure, Onboard Operating System",
+      "location": "Boston, MA Pittsburgh, PA",
+      "term": "Dec 21",
+      "apply_url": "https://go.vansh.nyc/26O?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22405,
+      "chat_id": 7582459199,
+      "seq": 18331,
+      "identity": "https://go.vansh.nyc/26O?s=y|Motional|Engineer Intern, Infrastructure, Onboard Operating System|Boston, MA Pittsburgh, PA|Dec 21#1"
+    },
+    "0079f9a7f0c2": {
+      "company": "Henry Ford Health",
+      "role": "Data Analytics Intern",
+      "location": "Troy, MI",
+      "term": "Dec 21",
+      "apply_url": "https://go.vansh.nyc/26P?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22406,
+      "chat_id": 7582459199,
+      "seq": 18332,
+      "identity": "https://go.vansh.nyc/26P?s=y|Henry Ford Health|Data Analytics Intern|Troy, MI|Dec 21#1"
     }
   },
   "applied": {
@@ -204255,10 +204291,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18329,
+  "seq": 18334,
   "health": {
     "last_heartbeat": "2026-12-21T19:30:25Z",
-    "last_ok_run": "2026-12-21T20:15:29Z",
+    "last_ok_run": "2026-12-21T20:20:40Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -204266,7 +204302,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-21T19:50:35Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-21T20:20:38Z",
       "duplicate-hash": "2026-12-21T20:15:26Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
