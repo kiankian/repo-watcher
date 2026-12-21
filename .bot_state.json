@@ -203828,6 +203828,54 @@
       "chat_id": 7582459199,
       "seq": 18320,
       "identity": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460?utm_source=Simplify&ref=Simplify|State Street|Software Engineer/AI Engineering Technology Intern|Boston, MA Quincy, MA|Summer 2026#1"
+    },
+    "26bbdbb6bdf9": {
+      "company": "PURIS",
+      "role": "Software Engineer Intern",
+      "location": "Minneapolis, MN",
+      "term": "Dec 21",
+      "apply_url": "https://go.vansh.nyc/26N?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22395,
+      "chat_id": 7582459199,
+      "seq": 18323,
+      "identity": "https://go.vansh.nyc/26N?s=y|PURIS|Software Engineer Intern|Minneapolis, MN|Dec 21#1"
+    },
+    "31e195134660": {
+      "company": "New Western Acquisitions",
+      "role": "Software Development Intern",
+      "location": "Irving, TX",
+      "term": "Dec 21",
+      "apply_url": "https://go.vansh.nyc/26M?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22396,
+      "chat_id": 7582459199,
+      "seq": 18324,
+      "identity": "https://go.vansh.nyc/26M?s=y|New Western Acquisitions|Software Development Intern|Irving, TX|Dec 21#1"
+    },
+    "a6dd0d046651": {
+      "company": "Terranova",
+      "role": "AI Intern",
+      "location": "Berkeley, CA",
+      "term": "Nov 02",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22397,
+      "chat_id": 7582459199,
+      "seq": 18325,
+      "identity": "NOURL|Terranova|AI Intern|Berkeley, CA|Nov 02#1"
+    },
+    "7a3776620634": {
+      "company": "Aerotech",
+      "role": "Electrical/Computer Engineering Co-op",
+      "location": "Pittsburgh, PA",
+      "term": "Aug 31",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22398,
+      "chat_id": 7582459199,
+      "seq": 18326,
+      "identity": "NOURL|Aerotech|Electrical/Computer Engineering Co-op|Pittsburgh, PA|Aug 31#1"
     }
   },
   "applied": {
@@ -204195,10 +204243,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18322,
+  "seq": 18326,
   "health": {
     "last_heartbeat": "2026-12-21T19:30:25Z",
-    "last_ok_run": "2026-12-21T19:45:25Z",
+    "last_ok_run": "2026-12-21T19:50:37Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -204206,7 +204254,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-21T19:20:29Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-21T19:50:35Z",
       "duplicate-hash": "2026-12-21T19:45:22Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
