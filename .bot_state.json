@@ -140884,9 +140884,9 @@
       "term": "Nov 10",
       "apply_url": "https://go.vansh.nyc/1qI?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12466,
+      "message_id": 22412,
       "chat_id": 7582459199,
-      "seq": 11183,
+      "seq": 18337,
       "identity": "https://go.vansh.nyc/1qI?s=y|Decoda Health|Software Engineer Intern, WW|Toronto, Canada|Nov 10#1"
     },
     "5c0bee620872": {
@@ -140920,9 +140920,9 @@
       "term": "Nov 10",
       "apply_url": "https://go.vansh.nyc/1qG?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12469,
+      "message_id": 22414,
       "chat_id": 7582459199,
-      "seq": 11186,
+      "seq": 18338,
       "identity": "https://go.vansh.nyc/1qG?s=y|Avary.ai|Quality Assurance (QA) Intern|United States|Nov 10#1"
     },
     "784e7b41b2e3": {
@@ -203924,6 +203924,42 @@
       "chat_id": 7582459199,
       "seq": 18332,
       "identity": "https://go.vansh.nyc/26P?s=y|Henry Ford Health|Data Analytics Intern|Troy, MI|Dec 21#1"
+    },
+    "4a4ad8a58b8f": {
+      "company": "Port Authority NY NJ",
+      "role": "Business & Data Analytics Intern",
+      "location": "New York, NY",
+      "term": "Dec 21",
+      "apply_url": "https://go.vansh.nyc/26U?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22410,
+      "chat_id": 7582459199,
+      "seq": 18335,
+      "identity": "https://go.vansh.nyc/26U?s=y|Port Authority NY NJ|Business & Data Analytics Intern|New York, NY|Dec 21#1"
+    },
+    "4be3b90c2ce3": {
+      "company": "Insulet Corporation",
+      "role": "Product Analytics Intern",
+      "location": "United States",
+      "term": "Dec 20",
+      "apply_url": "https://go.vansh.nyc/26T?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22411,
+      "chat_id": 7582459199,
+      "seq": 18336,
+      "identity": "https://go.vansh.nyc/26T?s=y|Insulet Corporation|Product Analytics Intern|United States|Dec 20#1"
+    },
+    "bf902bcf8245": {
+      "company": "Coinbase",
+      "role": "Analytics Engineer Intern",
+      "location": "San Francisco, CA",
+      "term": "Sep 08",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22415,
+      "chat_id": 7582459199,
+      "seq": 18339,
+      "identity": "NOURL|Coinbase|Analytics Engineer Intern|San Francisco, CA|Sep 08#1"
     }
   },
   "applied": {
@@ -204291,10 +204327,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18334,
+  "seq": 18339,
   "health": {
     "last_heartbeat": "2026-12-21T20:30:30Z",
-    "last_ok_run": "2026-12-21T20:45:24Z",
+    "last_ok_run": "2026-12-21T20:50:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -204303,7 +204339,7 @@
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-21T20:20:38Z",
-      "duplicate-hash": "2026-12-21T20:15:26Z",
+      "duplicate-hash": "2026-12-21T20:50:25Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
