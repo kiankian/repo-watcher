@@ -203396,6 +203396,18 @@
       "chat_id": 7582459199,
       "seq": 18261,
       "identity": "NOURL|Vizo Financial Corporate Credit Union|Software Development Intern|Middletown, PA Remote United States|Dec 12#1"
+    },
+    "bcc57d5d2fc5": {
+      "company": "Carrier Global",
+      "role": "Quality Engineer Intern - Summer",
+      "location": "CAT02: Carrier -Collierville,...",
+      "term": "Summer 2027",
+      "apply_url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/CAT02-Carrier--Collierville-97-South-Byhalia-Road-Collierville-TN-38017-USA/Quality-Engineer-Intern---Summer_30224385?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 22321,
+      "chat_id": 7582459199,
+      "seq": 18262,
+      "identity": "https://carrier.wd5.myworkdayjobs.com/jobs/job/CAT02-Carrier--Collierville-97-South-Byhalia-Road-Collierville-TN-38017-USA/Quality-Engineer-Intern---Summer_30224385?utm_source=zapply|Carrier Global|Quality Engineer Intern - Summer|CAT02: Carrier -Collierville,...|Summer 2027#1"
     }
   },
   "applied": {
@@ -203763,10 +203775,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18261,
+  "seq": 18262,
   "health": {
     "last_heartbeat": "2026-12-21T13:45:24Z",
-    "last_ok_run": "2026-12-21T14:30:29Z",
+    "last_ok_run": "2026-12-21T14:35:23Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
