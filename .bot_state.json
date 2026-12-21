@@ -203756,6 +203756,66 @@
       "chat_id": 7582459199,
       "seq": 18314,
       "identity": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963?utm_source=zapply|Symbotic|Intern- Software Engineer|USA Wilmington,  MA -|Summer 2027#1"
+    },
+    "a4fe28faf2a4": {
+      "company": "Centerfield",
+      "role": "Software Engineer Intern",
+      "location": "Los Angeles, CA",
+      "term": "Dec 21",
+      "apply_url": "https://go.vansh.nyc/26L?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22385,
+      "chat_id": 7582459199,
+      "seq": 18315,
+      "identity": "https://go.vansh.nyc/26L?s=y|Centerfield|Software Engineer Intern|Los Angeles, CA|Dec 21#1"
+    },
+    "0b37252f6e56": {
+      "company": "General Dynamics Information Technology",
+      "role": "Data Analytics Associate Intern",
+      "location": "Falls Church, VA",
+      "term": "Dec 20",
+      "apply_url": "https://go.vansh.nyc/26K?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22386,
+      "chat_id": 7582459199,
+      "seq": 18316,
+      "identity": "https://go.vansh.nyc/26K?s=y|General Dynamics Information Technology|Data Analytics Associate Intern|Falls Church, VA|Dec 20#1"
+    },
+    "3940a7de3b46": {
+      "company": "Smartsheet",
+      "role": "Software Engineer Intern, Create, Onboarding & Learning Team",
+      "location": "Bellevue, WA",
+      "term": "Dec 16",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22387,
+      "chat_id": 7582459199,
+      "seq": 18317,
+      "identity": "NOURL|Smartsheet|Software Engineer Intern, Create, Onboarding & Learning Team|Bellevue, WA|Dec 16#1"
+    },
+    "e06342f1a906": {
+      "company": "Smartsheet",
+      "role": "Software Engineering Intern, AI Experience Team",
+      "location": "Bellevue, WA",
+      "term": "Dec 11",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22388,
+      "chat_id": 7582459199,
+      "seq": 18318,
+      "identity": "NOURL|Smartsheet|Software Engineering Intern, AI Experience Team|Bellevue, WA|Dec 11#1"
+    },
+    "e50bf65a6db8": {
+      "company": "Parallel Systems",
+      "role": "Product Management Intern",
+      "location": "Los Angeles, CA",
+      "term": "Oct 30",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22389,
+      "chat_id": 7582459199,
+      "seq": 18319,
+      "identity": "NOURL|Parallel Systems|Product Management Intern|Los Angeles, CA|Oct 30#1"
     }
   },
   "applied": {
@@ -204123,10 +204183,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18314,
+  "seq": 18319,
   "health": {
     "last_heartbeat": "2026-12-21T18:10:37Z",
-    "last_ok_run": "2026-12-21T19:15:24Z",
+    "last_ok_run": "2026-12-21T19:20:31Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -204134,7 +204194,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-21T18:20:39Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-21T19:20:29Z",
       "duplicate-hash": "2026-12-21T17:45:21Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
