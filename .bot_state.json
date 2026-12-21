@@ -140524,9 +140524,9 @@
       "term": "Nov 10",
       "apply_url": "https://go.vansh.nyc/1rc?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12435,
+      "message_id": 22366,
       "chat_id": 7582459199,
-      "seq": 11153,
+      "seq": 18299,
       "identity": "https://go.vansh.nyc/1rc?s=y|Northwaysports|Data Science Intern|United States|Nov 10#1"
     },
     "410fc2f58ce3": {
@@ -140536,9 +140536,9 @@
       "term": "Nov 10",
       "apply_url": "https://go.vansh.nyc/1rd?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12436,
+      "message_id": 22368,
       "chat_id": 7582459199,
-      "seq": 11154,
+      "seq": 18300,
       "identity": "https://go.vansh.nyc/1rd?s=y|North Texas Family Health|Software Engineering Intern|United States|Nov 10#1"
     },
     "e5e7940026ea": {
@@ -140548,9 +140548,9 @@
       "term": "Nov 10",
       "apply_url": "https://go.vansh.nyc/1r9?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12437,
+      "message_id": 22369,
       "chat_id": 7582459199,
-      "seq": 11155,
+      "seq": 18301,
       "identity": "https://go.vansh.nyc/1r9?s=y|Mindsmith|Software Engineering Intern|Lehi, UT|Nov 10#1"
     },
     "d8a9aea41931": {
@@ -203600,6 +203600,54 @@
       "chat_id": 7582459199,
       "seq": 18298,
       "identity": "https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Controls-Systems-Engineer-Intern_WD30288488?utm_source=zapply|Johnson Controls|Controls Systems Engineer Intern|New Freedom-Pennsylvania-United...|Summer 2027#1"
+    },
+    "7e462539a2b1": {
+      "company": "The American Housing Corporation",
+      "role": "Software Engineering Intern",
+      "location": "Austin, TX",
+      "term": "Dec 08",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22370,
+      "chat_id": 7582459199,
+      "seq": 18302,
+      "identity": "NOURL|The American Housing Corporation|Software Engineering Intern|Austin, TX|Dec 08#1"
+    },
+    "b11c18dd8a39": {
+      "company": "Pacific Defense",
+      "role": "Software Engineer Intern",
+      "location": "Mukilteo, WA",
+      "term": "Dec 03",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22371,
+      "chat_id": 7582459199,
+      "seq": 18303,
+      "identity": "NOURL|Pacific Defense|Software Engineer Intern|Mukilteo, WA|Dec 03#1"
+    },
+    "d50c0b3a2a2c": {
+      "company": "Pacific Defense",
+      "role": "Software Engineering Intern",
+      "location": "Mukilteo, WA",
+      "term": "Dec 02",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22372,
+      "chat_id": 7582459199,
+      "seq": 18304,
+      "identity": "NOURL|Pacific Defense|Software Engineering Intern|Mukilteo, WA|Dec 02#1"
+    },
+    "37d452fd5d3b": {
+      "company": "Divergent Technologies",
+      "role": "Production Business Intelligence Intern",
+      "location": "Torrance, CA",
+      "term": "Nov 02",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22373,
+      "chat_id": 7582459199,
+      "seq": 18305,
+      "identity": "NOURL|Divergent Technologies|Production Business Intelligence Intern|Torrance, CA|Nov 02#1"
     }
   },
   "applied": {
@@ -203967,10 +204015,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18298,
+  "seq": 18305,
   "health": {
     "last_heartbeat": "2026-12-21T17:00:34Z",
-    "last_ok_run": "2026-12-21T17:40:23Z",
+    "last_ok_run": "2026-12-21T17:45:32Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -203978,8 +204026,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-21T16:20:33Z",
-      "duplicate-hash": "2026-12-21T16:50:28Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-21T17:45:30Z",
+      "duplicate-hash": "2026-12-21T17:45:21Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
