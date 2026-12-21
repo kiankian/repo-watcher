@@ -140452,9 +140452,9 @@
       "term": "Nov 10",
       "apply_url": "https://go.vansh.nyc/1rm?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12429,
+      "message_id": 22358,
       "chat_id": 7582459199,
-      "seq": 11147,
+      "seq": 18292,
       "identity": "https://go.vansh.nyc/1rm?s=y|Uplimit|Software Engineer Intern|United States|Nov 10#1"
     },
     "6c6a873edf75": {
@@ -140476,9 +140476,9 @@
       "term": "Nov 10",
       "apply_url": "https://go.vansh.nyc/1rj?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12431,
+      "message_id": 22359,
       "chat_id": 7582459199,
-      "seq": 11149,
+      "seq": 18293,
       "identity": "https://go.vansh.nyc/1rj?s=y|Peripheral|Robotics Engineering Intern, Capture Systems|Toronto, Canada|Nov 10#1"
     },
     "9f3ccb9a8963": {
@@ -140488,9 +140488,9 @@
       "term": "Nov 10",
       "apply_url": "https://go.vansh.nyc/1rf?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12432,
+      "message_id": 22360,
       "chat_id": 7582459199,
-      "seq": 11150,
+      "seq": 18294,
       "identity": "https://go.vansh.nyc/1rf?s=y|Operio|Software Engineering Intern|United States|Nov 10#1"
     },
     "40002ecea4a2": {
@@ -140500,9 +140500,9 @@
       "term": "Nov 10",
       "apply_url": "https://go.vansh.nyc/1rg?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12433,
+      "message_id": 22361,
       "chat_id": 7582459199,
-      "seq": 11151,
+      "seq": 18295,
       "identity": "https://go.vansh.nyc/1rg?s=y|Operio|Software Engineering Intern|Palo Alto, CA|Nov 10#1"
     },
     "ce54543a11cb": {
@@ -203564,6 +203564,30 @@
       "chat_id": 7582459199,
       "seq": 18285,
       "identity": "NOURL|Attain Partners|Data Analytics Intern|McLean, VA|Nov 17#1"
+    },
+    "5fa08a9abc37": {
+      "company": "Lux Aeterna",
+      "role": "Software Engineering Intern, Ground & Operations",
+      "location": "Denver, CO",
+      "term": "Dec 04",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22363,
+      "chat_id": 7582459199,
+      "seq": 18296,
+      "identity": "NOURL|Lux Aeterna|Software Engineering Intern, Ground & Operations|Denver, CO|Dec 04#1"
+    },
+    "bdebdbe7ff3b": {
+      "company": "Quest Analytics",
+      "role": "Data Engineer Intern \ud83d\udec2",
+      "location": "Overland Park, KS",
+      "term": "Oct 20",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22364,
+      "chat_id": 7582459199,
+      "seq": 18297,
+      "identity": "NOURL|Quest Analytics|Data Engineer Intern \ud83d\udec2|Overland Park, KS|Oct 20#1"
     }
   },
   "applied": {
@@ -203931,10 +203955,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18291,
+  "seq": 18297,
   "health": {
     "last_heartbeat": "2026-12-21T15:55:21Z",
-    "last_ok_run": "2026-12-21T16:45:33Z",
+    "last_ok_run": "2026-12-21T16:50:33Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -203943,7 +203967,7 @@
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-21T16:20:33Z",
-      "duplicate-hash": "2026-12-21T16:20:28Z",
+      "duplicate-hash": "2026-12-21T16:50:28Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
