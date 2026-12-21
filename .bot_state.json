@@ -140812,9 +140812,9 @@
       "term": "Nov 10",
       "apply_url": "https://go.vansh.nyc/1qO?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12460,
+      "message_id": 22401,
       "chat_id": 7582459199,
-      "seq": 11177,
+      "seq": 18328,
       "identity": "https://go.vansh.nyc/1qO?s=y|Headstarter|Software Engineering Intern, Agents & FE|New York, NY|Nov 10#1"
     },
     "4befdfb1f3cb": {
@@ -140824,9 +140824,9 @@
       "term": "Nov 10",
       "apply_url": "https://go.vansh.nyc/1qN?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12461,
+      "message_id": 22403,
       "chat_id": 7582459199,
-      "seq": 11178,
+      "seq": 18329,
       "identity": "https://go.vansh.nyc/1qN?s=y|Grey State Apparel|Data Analyst Intern|New York, NY|Nov 10#1"
     },
     "5bc236a5211f": {
@@ -204255,10 +204255,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18327,
+  "seq": 18329,
   "health": {
     "last_heartbeat": "2026-12-21T19:30:25Z",
-    "last_ok_run": "2026-12-21T20:10:25Z",
+    "last_ok_run": "2026-12-21T20:15:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -204267,7 +204267,7 @@
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-21T19:50:35Z",
-      "duplicate-hash": "2026-12-21T19:45:22Z",
+      "duplicate-hash": "2026-12-21T20:15:26Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
