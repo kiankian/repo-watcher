@@ -140740,9 +140740,9 @@
       "term": "Nov 10",
       "apply_url": "https://go.vansh.nyc/1qR?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12454,
+      "message_id": 22392,
       "chat_id": 7582459199,
-      "seq": 11171,
+      "seq": 18321,
       "identity": "https://go.vansh.nyc/1qR?s=y|Ixana|Embedded Software Engineer Intern, Wearables and IoT|West Lafayette, IN|Nov 10#1"
     },
     "3aa76e7f38b2": {
@@ -140752,9 +140752,9 @@
       "term": "Nov 10",
       "apply_url": "https://go.vansh.nyc/1qS?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12455,
+      "message_id": 22394,
       "chat_id": 7582459199,
-      "seq": 11172,
+      "seq": 18322,
       "identity": "https://go.vansh.nyc/1qS?s=y|Ixana|Embedded Hardware Engineer Intern, FPGA Design|West Lafayette, IN|Nov 10#1"
     },
     "ec5689ede5fc": {
@@ -204195,10 +204195,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18320,
+  "seq": 18322,
   "health": {
     "last_heartbeat": "2026-12-21T19:30:25Z",
-    "last_ok_run": "2026-12-21T19:40:22Z",
+    "last_ok_run": "2026-12-21T19:45:25Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -204207,7 +204207,7 @@
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-21T19:20:29Z",
-      "duplicate-hash": "2026-12-21T17:45:21Z",
+      "duplicate-hash": "2026-12-21T19:45:22Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
