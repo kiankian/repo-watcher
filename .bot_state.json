@@ -205292,6 +205292,42 @@
       "chat_id": 7582459199,
       "seq": 18600,
       "identity": "NOURL|The Toro Company|IT Business Analyst Intern, Ditch Witch \ud83d\udec2|Perry, OK|Oct 13#1"
+    },
+    "4cd8a493de77": {
+      "company": "Tesla",
+      "role": "Internship, Controls & Software Automation Engineer, Cell Manufacturing (Summer 2027)",
+      "location": "AUSTIN, TX, United States",
+      "term": "Summer 2027",
+      "apply_url": "https://www.tesla.com/careers/search/job/293636?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 22715,
+      "chat_id": 7582459199,
+      "seq": 18601,
+      "identity": "https://www.tesla.com/careers/search/job/293636?utm_source=zapply|Tesla|Internship, Controls & Software Automation Engineer, Cell Manufacturing (Summer 2027)|AUSTIN, TX, United States|Summer 2027#1"
+    },
+    "4ecae1a88bf3": {
+      "company": "Tesla",
+      "role": "Internship, Embedded Software Engineer, Optimus (Summer 2027)",
+      "location": "Palo Alto, CA, United States",
+      "term": "Summer 2027",
+      "apply_url": "https://www.tesla.com/careers/search/job/293546?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 22716,
+      "chat_id": 7582459199,
+      "seq": 18602,
+      "identity": "https://www.tesla.com/careers/search/job/293546?utm_source=zapply|Tesla|Internship, Embedded Software Engineer, Optimus (Summer 2027)|Palo Alto, CA, United States|Summer 2027#1"
+    },
+    "8f54fa4f1f35": {
+      "company": "Tesla",
+      "role": "Internship, Software Engineer, Integration Tools (Summer 2027)",
+      "location": "PALO ALTO, CA, United States",
+      "term": "Summer 2027",
+      "apply_url": "https://www.tesla.com/careers/search/job/293543?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 22717,
+      "chat_id": 7582459199,
+      "seq": 18603,
+      "identity": "https://www.tesla.com/careers/search/job/293543?utm_source=zapply|Tesla|Internship, Software Engineer, Integration Tools (Summer 2027)|PALO ALTO, CA, United States|Summer 2027#1"
     }
   },
   "applied": {
@@ -205659,10 +205695,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18600,
+  "seq": 18603,
   "health": {
     "last_heartbeat": "2026-12-22T22:10:24Z",
-    "last_ok_run": "2026-12-22T22:55:21Z",
+    "last_ok_run": "2026-12-22T23:00:35Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
