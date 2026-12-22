@@ -143800,9 +143800,9 @@
       "term": "Oct 14",
       "apply_url": "https://go.vansh.nyc/1td?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12734,
+      "message_id": 22642,
       "chat_id": 7582459199,
-      "seq": 11430,
+      "seq": 18539,
       "identity": "https://go.vansh.nyc/1td?s=y|Indie|Design Verification Engineer Intern|Aliso Viejo, CA|Oct 14#1"
     },
     "50755fdc91c0": {
@@ -204668,6 +204668,30 @@
       "chat_id": 7582459199,
       "seq": 18536,
       "identity": "https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Technology-Summer-Intern_R0093714?utm_source=Simplify&ref=Simplify|Centrica|Technology Intern|Reading, UK|Summer 2026#1"
+    },
+    "8deae6b0d1d0": {
+      "company": "Bosch",
+      "role": "Software Engineer Intern, Agentic AI Platform",
+      "location": "Sunnyvale, CA",
+      "term": "Dec 22",
+      "apply_url": "https://go.vansh.nyc/27t?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22640,
+      "chat_id": 7582459199,
+      "seq": 18537,
+      "identity": "https://go.vansh.nyc/27t?s=y|Bosch|Software Engineer Intern, Agentic AI Platform|Sunnyvale, CA|Dec 22#1"
+    },
+    "10d5ba2df69e": {
+      "company": "NVIDIA",
+      "role": "Treasury Accounting AI Solution Engineer Intern",
+      "location": "Santa Clara, CA",
+      "term": "Dec 20",
+      "apply_url": "https://go.vansh.nyc/27s?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22641,
+      "chat_id": 7582459199,
+      "seq": 18538,
+      "identity": "https://go.vansh.nyc/27s?s=y|NVIDIA|Treasury Accounting AI Solution Engineer Intern|Santa Clara, CA|Dec 20#1"
     }
   },
   "applied": {
@@ -205035,10 +205059,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18536,
+  "seq": 18539,
   "health": {
     "last_heartbeat": "2026-12-22T16:10:21Z",
-    "last_ok_run": "2026-12-22T16:45:26Z",
+    "last_ok_run": "2026-12-22T16:50:28Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -205046,8 +205070,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-22T15:45:39Z",
-      "duplicate-hash": "2026-12-22T15:45:37Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-22T16:50:26Z",
+      "duplicate-hash": "2026-12-22T16:50:25Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
