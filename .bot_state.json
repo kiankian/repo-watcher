@@ -204944,6 +204944,54 @@
       "chat_id": 7582459199,
       "seq": 18560,
       "identity": "https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0|New Western|Software Development Intern|Irving, TX|Other#1"
+    },
+    "2c399b47f63f": {
+      "company": "Idaho National Laboratory",
+      "role": "Embedded Software Engineering Intern",
+      "location": "Idaho Falls, ID",
+      "term": "Dec 21",
+      "apply_url": "https://go.vansh.nyc/27x?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22667,
+      "chat_id": 7582459199,
+      "seq": 18561,
+      "identity": "https://go.vansh.nyc/27x?s=y|Idaho National Laboratory|Embedded Software Engineering Intern|Idaho Falls, ID|Dec 21#1"
+    },
+    "5a5e1cc8bc14": {
+      "company": "Rivian",
+      "role": "Software Engineering Intern \ud83d\udec2",
+      "location": "Palo Alto, CA",
+      "term": "Oct 09",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22668,
+      "chat_id": 7582459199,
+      "seq": 18562,
+      "identity": "NOURL|Rivian|Software Engineering Intern \ud83d\udec2|Palo Alto, CA|Oct 09#1"
+    },
+    "0ac600ebd7a6": {
+      "company": "Rivian",
+      "role": "Artificial Intelligence, Machine Learning, & Data Intern \ud83d\udec2",
+      "location": "Palo Alto, CA",
+      "term": "Oct 09",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22669,
+      "chat_id": 7582459199,
+      "seq": 18563,
+      "identity": "NOURL|Rivian|Artificial Intelligence, Machine Learning, & Data Intern \ud83d\udec2|Palo Alto, CA|Oct 09#1"
+    },
+    "77cb588c4ece": {
+      "company": "Rivian",
+      "role": "Cybersecurity Intern \ud83d\udec2",
+      "location": "Palo Alto, CA",
+      "term": "Oct 09",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22670,
+      "chat_id": 7582459199,
+      "seq": 18564,
+      "identity": "NOURL|Rivian|Cybersecurity Intern \ud83d\udec2|Palo Alto, CA|Oct 09#1"
     }
   },
   "applied": {
@@ -205311,10 +205359,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18560,
+  "seq": 18564,
   "health": {
     "last_heartbeat": "2026-12-22T18:20:25Z",
-    "last_ok_run": "2026-12-22T19:10:22Z",
+    "last_ok_run": "2026-12-22T19:15:51Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
