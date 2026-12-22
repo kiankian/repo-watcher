@@ -144148,9 +144148,9 @@
       "term": "Sep 15",
       "apply_url": "https://go.vansh.nyc/1sW?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12764,
+      "message_id": 22711,
       "chat_id": 7582459199,
-      "seq": 11459,
+      "seq": 18597,
       "identity": "https://go.vansh.nyc/1sW?s=y|Lunar Outpost|Simulation Engineering Intern|Golden, CO|Sep 15#1"
     },
     "42286449cec0": {
@@ -144160,9 +144160,9 @@
       "term": "Sep 15",
       "apply_url": "https://go.vansh.nyc/1sX?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12765,
+      "message_id": 22712,
       "chat_id": 7582459199,
-      "seq": 11460,
+      "seq": 18598,
       "identity": "https://go.vansh.nyc/1sX?s=y|Lunar Outpost|Robotics Engineer Intern|Golden, CO|Sep 15#1"
     },
     "a2d22aa65698": {
@@ -144172,9 +144172,9 @@
       "term": "Sep 15",
       "apply_url": "https://go.vansh.nyc/1tp?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12766,
+      "message_id": 22713,
       "chat_id": 7582459199,
-      "seq": 11461,
+      "seq": 18599,
       "identity": "https://go.vansh.nyc/1tp?s=y|LLNL|Data Science Institute Undergraduate Intern|Livermore, CA|Sep 15#1"
     },
     "a6ab03062dd6": {
@@ -205268,6 +205268,30 @@
       "chat_id": 7582459199,
       "seq": 18593,
       "identity": "https://go.vansh.nyc/27D?s=y|AeroVironment|Software Engineering Intern, Underwater Robotics \ud83c\uddfa\ud83c\uddf8|Pottstown, PA|Dec 21#1"
+    },
+    "7c4771da1ddb": {
+      "company": "T-Mobile",
+      "role": "CyberSecurity Engineer Intern",
+      "location": "Atlanta, GA",
+      "term": "Dec 22",
+      "apply_url": "https://go.vansh.nyc/27G?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22710,
+      "chat_id": 7582459199,
+      "seq": 18596,
+      "identity": "https://go.vansh.nyc/27G?s=y|T-Mobile|CyberSecurity Engineer Intern|Atlanta, GA|Dec 22#1"
+    },
+    "2c8879c0ce7f": {
+      "company": "The Toro Company",
+      "role": "IT Business Analyst Intern, Ditch Witch \ud83d\udec2",
+      "location": "Perry, OK",
+      "term": "Oct 13",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22714,
+      "chat_id": 7582459199,
+      "seq": 18600,
+      "identity": "NOURL|The Toro Company|IT Business Analyst Intern, Ditch Witch \ud83d\udec2|Perry, OK|Oct 13#1"
     }
   },
   "applied": {
@@ -205635,10 +205659,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18595,
+  "seq": 18600,
   "health": {
     "last_heartbeat": "2026-12-22T22:10:24Z",
-    "last_ok_run": "2026-12-22T22:45:24Z",
+    "last_ok_run": "2026-12-22T22:50:30Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
