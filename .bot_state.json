@@ -144100,9 +144100,9 @@
       "term": "Sep 17",
       "apply_url": "https://go.vansh.nyc/1tq?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12760,
+      "message_id": 22706,
       "chat_id": 7582459199,
-      "seq": 11455,
+      "seq": 18594,
       "identity": "https://go.vansh.nyc/1tq?s=y|American Equity Investment Life Insurance Company|IT Intern - Information Security|Des Moines, IA|Sep 17#1"
     },
     "2f85bd388072": {
@@ -144112,9 +144112,9 @@
       "term": "Sep 17",
       "apply_url": "https://go.vansh.nyc/1tr?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12761,
+      "message_id": 22708,
       "chat_id": 7582459199,
-      "seq": 11456,
+      "seq": 18595,
       "identity": "https://go.vansh.nyc/1tr?s=y|American Equity Investment Life Insurance Company|IT Intern - SAP Security|Des Moines, IA|Sep 17#1"
     },
     "f33236e95ee6": {
@@ -205244,6 +205244,30 @@
       "chat_id": 7582459199,
       "seq": 18591,
       "identity": "NOURL|Textron|Software Engineer 1 Intern|Hunt Valley, MD Cockeysville, MD|Dec 07#1"
+    },
+    "24bdd12198ce": {
+      "company": "Amentum",
+      "role": "Software Engineer Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "Huntsville, AL",
+      "term": "Dec 21",
+      "apply_url": "https://go.vansh.nyc/27E?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22704,
+      "chat_id": 7582459199,
+      "seq": 18592,
+      "identity": "https://go.vansh.nyc/27E?s=y|Amentum|Software Engineer Intern \ud83c\uddfa\ud83c\uddf8|Huntsville, AL|Dec 21#1"
+    },
+    "0a6f4330bb87": {
+      "company": "AeroVironment",
+      "role": "Software Engineering Intern, Underwater Robotics \ud83c\uddfa\ud83c\uddf8",
+      "location": "Pottstown, PA",
+      "term": "Dec 21",
+      "apply_url": "https://go.vansh.nyc/27D?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22705,
+      "chat_id": 7582459199,
+      "seq": 18593,
+      "identity": "https://go.vansh.nyc/27D?s=y|AeroVironment|Software Engineering Intern, Underwater Robotics \ud83c\uddfa\ud83c\uddf8|Pottstown, PA|Dec 21#1"
     }
   },
   "applied": {
@@ -205611,10 +205635,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18591,
+  "seq": 18595,
   "health": {
     "last_heartbeat": "2026-12-22T22:10:24Z",
-    "last_ok_run": "2026-12-22T22:15:25Z",
+    "last_ok_run": "2026-12-22T22:20:35Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -205622,8 +205646,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-22T21:20:29Z",
-      "duplicate-hash": "2026-12-22T21:20:28Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-22T22:20:33Z",
+      "duplicate-hash": "2026-12-22T22:20:31Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
