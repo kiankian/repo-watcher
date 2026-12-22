@@ -143776,9 +143776,9 @@
       "term": "Oct 15",
       "apply_url": "https://go.vansh.nyc/1te?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12732,
+      "message_id": 22632,
       "chat_id": 7582459199,
-      "seq": 11428,
+      "seq": 18531,
       "identity": "https://go.vansh.nyc/1te?s=y|Capital de Recherche Tower|Machine Learning Intern|Montreal, Canada|Oct 15#1"
     },
     "e421e31f652d": {
@@ -204975,10 +204975,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18530,
+  "seq": 18531,
   "health": {
     "last_heartbeat": "2026-12-22T15:00:36Z",
-    "last_ok_run": "2026-12-22T15:40:26Z",
+    "last_ok_run": "2026-12-22T15:45:41Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -204986,8 +204986,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-22T13:50:36Z",
-      "duplicate-hash": "2026-12-22T13:50:24Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-22T15:45:39Z",
+      "duplicate-hash": "2026-12-22T15:45:37Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
