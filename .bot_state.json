@@ -144004,9 +144004,9 @@
       "term": "Sep 22",
       "apply_url": "https://go.vansh.nyc/1t8?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12752,
+      "message_id": 22692,
       "chat_id": 7582459199,
-      "seq": 11447,
+      "seq": 18582,
       "identity": "https://go.vansh.nyc/1t8?s=y|William Blair|Agentic AI Development Intern|Chicago, IL|Sep 22#1"
     },
     "8dddd426d5ab": {
@@ -205172,6 +205172,18 @@
       "chat_id": 7582459199,
       "seq": 18580,
       "identity": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineering-Intern_8620?utm_source=Simplify&ref=Simplify|AeroVironment|Software Engineer Intern|Simi Valley, CA|Summer 2026#1"
+    },
+    "032026d7a175": {
+      "company": "Vertiv",
+      "role": "Product Management Intern, MBA \ud83d\udec2",
+      "location": "Delaware, OH",
+      "term": "Aug 21",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22693,
+      "chat_id": 7582459199,
+      "seq": 18583,
+      "identity": "NOURL|Vertiv|Product Management Intern, MBA \ud83d\udec2|Delaware, OH|Aug 21#1"
     }
   },
   "applied": {
@@ -205539,10 +205551,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18581,
+  "seq": 18583,
   "health": {
     "last_heartbeat": "2026-12-22T19:30:29Z",
-    "last_ok_run": "2026-12-22T20:45:26Z",
+    "last_ok_run": "2026-12-22T20:50:25Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
