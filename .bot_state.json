@@ -204248,6 +204248,18 @@
       "chat_id": 7582459199,
       "seq": 18392,
       "identity": "https://go.vansh.nyc/27d?s=y|RaceTrac|Payment Analytics Intern|Atlanta, GA|Nov 29#1"
+    },
+    "4e7c2c21d9f1": {
+      "company": "Cisco",
+      "role": "Site Reliability Engineer I (Intern) - United States",
+      "location": "RTP, North Carolina, US",
+      "term": "Summer 2027",
+      "apply_url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 22489,
+      "chat_id": 7582459199,
+      "seq": 18402,
+      "identity": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867?utm_source=zapply|Cisco|Site Reliability Engineer I (Intern) - United States|RTP, North Carolina, US|Summer 2027#1"
     }
   },
   "applied": {
@@ -204615,10 +204627,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18401,
+  "seq": 18402,
   "health": {
     "last_heartbeat": "2026-12-22T00:10:23Z",
-    "last_ok_run": "2026-12-22T00:25:21Z",
+    "last_ok_run": "2026-12-22T00:30:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
