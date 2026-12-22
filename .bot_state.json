@@ -204512,6 +204512,18 @@
       "chat_id": 7582459199,
       "seq": 18484,
       "identity": "NOURL|Cisco|Software Consulting Engineer I Intern|Research Triangle Park, NC|Sep 30#1"
+    },
+    "dc066a510776": {
+      "company": "Leidos",
+      "role": "Missile Systems Engineer Intern",
+      "location": "Huntsville, AL",
+      "term": "Summer 2027",
+      "apply_url": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00199701?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 22600,
+      "chat_id": 7582459199,
+      "seq": 18505,
+      "identity": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00199701?utm_source=zapply|Leidos|Missile Systems Engineer Intern|Huntsville, AL|Summer 2027#1"
     }
   },
   "applied": {
@@ -204879,10 +204891,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18504,
+  "seq": 18505,
   "health": {
     "last_heartbeat": "2026-12-22T06:50:19Z",
-    "last_ok_run": "2026-12-22T07:30:25Z",
+    "last_ok_run": "2026-12-22T07:35:20Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
