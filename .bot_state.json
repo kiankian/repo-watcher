@@ -144016,9 +144016,9 @@
       "term": "Sep 22",
       "apply_url": "https://go.vansh.nyc/1t7?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12753,
+      "message_id": 22697,
       "chat_id": 7582459199,
-      "seq": 11448,
+      "seq": 18587,
       "identity": "https://go.vansh.nyc/1t7?s=y|Udig|Software Engineer Intern|Nashville, TN Richmond, VA|Sep 22#1"
     },
     "75db3c4ce48e": {
@@ -205184,6 +205184,54 @@
       "chat_id": 7582459199,
       "seq": 18583,
       "identity": "NOURL|Vertiv|Product Management Intern, MBA \ud83d\udec2|Delaware, OH|Aug 21#1"
+    },
+    "2c6d876f0dd2": {
+      "company": "Precision Drilling Corporation",
+      "role": "Data Developer Intern",
+      "location": "Calgary, Canada",
+      "term": "Dec 21",
+      "apply_url": "https://go.vansh.nyc/27A?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22694,
+      "chat_id": 7582459199,
+      "seq": 18584,
+      "identity": "https://go.vansh.nyc/27A?s=y|Precision Drilling Corporation|Data Developer Intern|Calgary, Canada|Dec 21#1"
+    },
+    "d1a36584eae9": {
+      "company": "Precision Drilling Corporation",
+      "role": "Software Engineering Intern",
+      "location": "Nisku, Canada",
+      "term": "Dec 21",
+      "apply_url": "https://go.vansh.nyc/27B?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22695,
+      "chat_id": 7582459199,
+      "seq": 18585,
+      "identity": "https://go.vansh.nyc/27B?s=y|Precision Drilling Corporation|Software Engineering Intern|Nisku, Canada|Dec 21#1"
+    },
+    "33f4b10666bc": {
+      "company": "Lockheed Martin",
+      "role": "AI Factory Apps Intern",
+      "location": "Remote United States",
+      "term": "Dec 21",
+      "apply_url": "https://go.vansh.nyc/27C?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22696,
+      "chat_id": 7582459199,
+      "seq": 18586,
+      "identity": "https://go.vansh.nyc/27C?s=y|Lockheed Martin|AI Factory Apps Intern|Remote United States|Dec 21#1"
+    },
+    "c2a99946a2c3": {
+      "company": "Atlas Copco Group",
+      "role": "Business Intelligence Intern",
+      "location": "Rock Hill, SC",
+      "term": "Dec 11",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22699,
+      "chat_id": 7582459199,
+      "seq": 18588,
+      "identity": "NOURL|Atlas Copco Group|Business Intelligence Intern|Rock Hill, SC|Dec 11#1"
     }
   },
   "applied": {
@@ -205551,10 +205599,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18583,
+  "seq": 18588,
   "health": {
     "last_heartbeat": "2026-12-22T21:10:21Z",
-    "last_ok_run": "2026-12-22T21:15:41Z",
+    "last_ok_run": "2026-12-22T21:20:31Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -205562,8 +205610,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-22T20:45:24Z",
-      "duplicate-hash": "2026-12-22T20:45:24Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-22T21:20:29Z",
+      "duplicate-hash": "2026-12-22T21:20:28Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
