@@ -204572,6 +204572,30 @@
       "chat_id": 7582459199,
       "seq": 18526,
       "identity": "NOURL|ManTech|C/C++ Developer Intern|Lexington Park, MD|Dec 21#1"
+    },
+    "40eb86a61e71": {
+      "company": "Kodiak Robotics",
+      "role": "Software Intern",
+      "location": "Mountain View, CA",
+      "term": "Dec 21",
+      "apply_url": "https://go.vansh.nyc/27p?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22629,
+      "chat_id": 7582459199,
+      "seq": 18528,
+      "identity": "https://go.vansh.nyc/27p?s=y|Kodiak Robotics|Software Intern|Mountain View, CA|Dec 21#1"
+    },
+    "0568590a1a20": {
+      "company": "Bosch Group",
+      "role": "Software Engineering Intern \u2013 Agentic AI Platform",
+      "location": "Sunnyvale, CA",
+      "term": "Summer 2027",
+      "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 22630,
+      "chat_id": 7582459199,
+      "seq": 18529,
+      "identity": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854?utm_source=zapply|Bosch Group|Software Engineering Intern \u2013 Agentic AI Platform|Sunnyvale, CA|Summer 2027#1"
     }
   },
   "applied": {
@@ -204939,10 +204963,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18527,
+  "seq": 18529,
   "health": {
     "last_heartbeat": "2026-12-22T13:45:37Z",
-    "last_ok_run": "2026-12-22T14:15:27Z",
+    "last_ok_run": "2026-12-22T14:20:31Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
