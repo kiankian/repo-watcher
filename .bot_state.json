@@ -143932,9 +143932,9 @@
       "term": "Oct 05",
       "apply_url": "https://go.vansh.nyc/1ta?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12745,
+      "message_id": 22677,
       "chat_id": 7582459199,
-      "seq": 11441,
+      "seq": 18571,
       "identity": "https://go.vansh.nyc/1ta?s=y|West Monroe|Software Engineering Consultant Intern - AI Concentration|Seattle, WA|Oct 05#1"
     },
     "aaaf4554e4f0": {
@@ -205052,6 +205052,42 @@
       "chat_id": 7582459199,
       "seq": 18569,
       "identity": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Sunrise-FL/Software-Engineering-Intern_8797?utm_source=zapply|AeroVironment|Software Engineering Intern|Sunrise, FL|Summer 2027#1"
+    },
+    "353eb4c911c3": {
+      "company": "Phoenix Contact",
+      "role": "Business Intelligence Intern",
+      "location": "Harrisburg, PA",
+      "term": "Dec 22",
+      "apply_url": "https://go.vansh.nyc/27y?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22676,
+      "chat_id": 7582459199,
+      "seq": 18570,
+      "identity": "https://go.vansh.nyc/27y?s=y|Phoenix Contact|Business Intelligence Intern|Harrisburg, PA|Dec 22#1"
+    },
+    "831e419ee502": {
+      "company": "TerraPower",
+      "role": "Digital Twin Developer Intern",
+      "location": "Bellevue, WA",
+      "term": "Dec 04",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22679,
+      "chat_id": 7582459199,
+      "seq": 18572,
+      "identity": "NOURL|TerraPower|Digital Twin Developer Intern|Bellevue, WA|Dec 04#1"
+    },
+    "88a95f1e783d": {
+      "company": "Substrate",
+      "role": "Systems Software Engineer Intern",
+      "location": "San Francisco, CA",
+      "term": "Nov 10",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22680,
+      "chat_id": 7582459199,
+      "seq": 18573,
+      "identity": "NOURL|Substrate|Systems Software Engineer Intern|San Francisco, CA|Nov 10#1"
     }
   },
   "applied": {
@@ -205419,10 +205455,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18569,
+  "seq": 18573,
   "health": {
     "last_heartbeat": "2026-12-22T19:30:29Z",
-    "last_ok_run": "2026-12-22T19:40:26Z",
+    "last_ok_run": "2026-12-22T19:45:34Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -205430,8 +205466,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-22T18:50:25Z",
-      "duplicate-hash": "2026-12-22T16:50:25Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-22T19:45:32Z",
+      "duplicate-hash": "2026-12-22T19:45:28Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
