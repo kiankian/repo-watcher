@@ -144184,9 +144184,9 @@
       "term": "Sep 15",
       "apply_url": "https://go.vansh.nyc/1sU?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12767,
+      "message_id": 22727,
       "chat_id": 7582459199,
-      "seq": 11462,
+      "seq": 18613,
       "identity": "https://go.vansh.nyc/1sU?s=y|F&G|IT Software Engineer Intern|Des Moines, IA|Sep 15#1"
     },
     "d1515ed71835": {
@@ -205376,6 +205376,78 @@
       "chat_id": 7582459199,
       "seq": 18607,
       "identity": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Intern_JR-25945?utm_source=zapply|Bloom Energy|System Test Engineering Intern|Fremont, California|Summer 2027#1"
+    },
+    "330297c894a9": {
+      "company": "Kepler Communications Inc.",
+      "role": "Embedded Software Engineering Intern",
+      "location": "Toronto, Canada",
+      "term": "Dec 22",
+      "apply_url": "https://go.vansh.nyc/27O?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22722,
+      "chat_id": 7582459199,
+      "seq": 18608,
+      "identity": "https://go.vansh.nyc/27O?s=y|Kepler Communications Inc.|Embedded Software Engineering Intern|Toronto, Canada|Dec 22#1"
+    },
+    "b4b10b7a477a": {
+      "company": "Element Biosciences",
+      "role": "Embedded System Intern",
+      "location": "San Diego, CA",
+      "term": "Dec 22",
+      "apply_url": "https://go.vansh.nyc/27N?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22723,
+      "chat_id": 7582459199,
+      "seq": 18609,
+      "identity": "https://go.vansh.nyc/27N?s=y|Element Biosciences|Embedded System Intern|San Diego, CA|Dec 22#1"
+    },
+    "405ae4b652c6": {
+      "company": "CYLNDR Studios",
+      "role": "Junior Developer Intern",
+      "location": "New York, NY",
+      "term": "Dec 22",
+      "apply_url": "https://go.vansh.nyc/27H?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22724,
+      "chat_id": 7582459199,
+      "seq": 18610,
+      "identity": "https://go.vansh.nyc/27H?s=y|CYLNDR Studios|Junior Developer Intern|New York, NY|Dec 22#1"
+    },
+    "8cd7297acdb6": {
+      "company": "WPS",
+      "role": "Applications Integration Intern",
+      "location": "Boise, ID",
+      "term": "Dec 21",
+      "apply_url": "https://go.vansh.nyc/27L?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22725,
+      "chat_id": 7582459199,
+      "seq": 18611,
+      "identity": "https://go.vansh.nyc/27L?s=y|WPS|Applications Integration Intern|Boise, ID|Dec 21#1"
+    },
+    "e93078a759db": {
+      "company": "Coherent Corp.",
+      "role": "Supply Chain Data Management & APS Readiness Intern",
+      "location": "Santa Clara, CA",
+      "term": "Dec 21",
+      "apply_url": "https://go.vansh.nyc/27M?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22726,
+      "chat_id": 7582459199,
+      "seq": 18612,
+      "identity": "https://go.vansh.nyc/27M?s=y|Coherent Corp.|Supply Chain Data Management & APS Readiness Intern|Santa Clara, CA|Dec 21#1"
+    },
+    "01bf5831ffb9": {
+      "company": "Zoox",
+      "role": "Software Engineer Intern, Mobile Developer Experience",
+      "location": "Foster City, CA",
+      "term": "Nov 13",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22729,
+      "chat_id": 7582459199,
+      "seq": 18614,
+      "identity": "NOURL|Zoox|Software Engineer Intern, Mobile Developer Experience|Foster City, CA|Nov 13#1"
     }
   },
   "applied": {
@@ -205743,10 +205815,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18607,
+  "seq": 18614,
   "health": {
     "last_heartbeat": "2026-12-22T23:20:25Z",
-    "last_ok_run": "2026-12-22T23:45:40Z",
+    "last_ok_run": "2026-12-22T23:50:39Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -205754,8 +205826,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-22T22:20:33Z",
-      "duplicate-hash": "2026-12-22T22:20:31Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-22T23:50:37Z",
+      "duplicate-hash": "2026-12-22T23:50:32Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
