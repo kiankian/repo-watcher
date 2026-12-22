@@ -204320,6 +204320,18 @@
       "chat_id": 7582459199,
       "seq": 18434,
       "identity": "https://go.vansh.nyc/27e?s=y|Acuity|Data & Business Analyst Intern|Atlanta, GA|Dec 21#1"
+    },
+    "5258029e9c91": {
+      "company": "SAAZ Micro",
+      "role": "Electronics Test Engineering Intern",
+      "location": "Camarillo, California",
+      "term": "Summer 2027",
+      "apply_url": "https://saaz.bamboohr.com/careers/54?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 22538,
+      "chat_id": 7582459199,
+      "seq": 18449,
+      "identity": "https://saaz.bamboohr.com/careers/54?utm_source=zapply|SAAZ Micro|Electronics Test Engineering Intern|Camarillo, California|Summer 2027#1"
     }
   },
   "applied": {
@@ -204687,10 +204699,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18448,
+  "seq": 18449,
   "health": {
     "last_heartbeat": "2026-12-22T00:10:23Z",
-    "last_ok_run": "2026-12-22T01:05:19Z",
+    "last_ok_run": "2026-12-22T01:10:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
