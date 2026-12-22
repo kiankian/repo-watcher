@@ -205136,6 +205136,18 @@
       "chat_id": 7582459199,
       "seq": 18577,
       "identity": "https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781?utm_source=Simplify&ref=Simplify|Illinois Tool Works|Software Development Intern|17 locationsPennsylvania Delaware Washington, DC Vermont Connecticut Florida New Hampshire South Carolina Georgia Virginia Rhode Island NYC Maryland Massachusetts North Carolina New Jersey Louisiana|Summer 2026#1"
+    },
+    "1b0350887a5e": {
+      "company": "AeroVironment",
+      "role": "Software Engineering Intern - Underwater Robotics",
+      "location": "Pottstown, PA",
+      "term": "Summer 2027",
+      "apply_url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 22686,
+      "chat_id": 7582459199,
+      "seq": 18578,
+      "identity": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626?utm_source=zapply|AeroVironment|Software Engineering Intern - Underwater Robotics|Pottstown, PA|Summer 2027#1"
     }
   },
   "applied": {
@@ -205503,10 +205515,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18577,
+  "seq": 18578,
   "health": {
     "last_heartbeat": "2026-12-22T19:30:29Z",
-    "last_ok_run": "2026-12-22T20:10:23Z",
+    "last_ok_run": "2026-12-22T20:15:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
