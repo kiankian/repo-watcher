@@ -205328,6 +205328,54 @@
       "chat_id": 7582459199,
       "seq": 18603,
       "identity": "https://www.tesla.com/careers/search/job/293543?utm_source=zapply|Tesla|Internship, Software Engineer, Integration Tools (Summer 2027)|PALO ALTO, CA, United States|Summer 2027#1"
+    },
+    "20a6e3935823": {
+      "company": "CYLNDR Studios",
+      "role": "Junior Developer Intern",
+      "location": "Durham, NC NYC",
+      "term": "Summer 2026",
+      "apply_url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 22718,
+      "chat_id": 7582459199,
+      "seq": 18604,
+      "identity": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153?utm_source=Simplify&ref=Simplify|CYLNDR Studios|Junior Developer Intern|Durham, NC NYC|Summer 2026#1"
+    },
+    "36b2f20dc59e": {
+      "company": "Faith Technologies",
+      "role": "AI Engineer Intern",
+      "location": "Menasha, WI",
+      "term": "Summer 2026",
+      "apply_url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 22719,
+      "chat_id": 7582459199,
+      "seq": 18605,
+      "identity": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516?utm_source=Simplify&ref=Simplify|Faith Technologies|AI Engineer Intern|Menasha, WI|Summer 2026#1"
+    },
+    "56031d46d4e8": {
+      "company": "Amentum",
+      "role": "Software Engineer Intern",
+      "location": "Huntsville, AL",
+      "term": "Summer 2026",
+      "apply_url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 22720,
+      "chat_id": 7582459199,
+      "seq": 18606,
+      "identity": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117?utm_source=Simplify&ref=Simplify|Amentum|Software Engineer Intern|Huntsville, AL|Summer 2026#1"
+    },
+    "bbb99ea3ce76": {
+      "company": "Bloom Energy",
+      "role": "System Test Engineering Intern",
+      "location": "Fremont, California",
+      "term": "Summer 2027",
+      "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Intern_JR-25945?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 22721,
+      "chat_id": 7582459199,
+      "seq": 18607,
+      "identity": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Intern_JR-25945?utm_source=zapply|Bloom Energy|System Test Engineering Intern|Fremont, California|Summer 2027#1"
     }
   },
   "applied": {
@@ -205695,10 +205743,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18603,
+  "seq": 18607,
   "health": {
     "last_heartbeat": "2026-12-22T23:20:25Z",
-    "last_ok_run": "2026-12-22T23:30:23Z",
+    "last_ok_run": "2026-12-22T23:35:43Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
