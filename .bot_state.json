@@ -204704,6 +204704,18 @@
       "chat_id": 7582459199,
       "seq": 18540,
       "identity": "https://jobs.smartrecruiters.com/Intuitive/744000168572679?utm_source=zapply|Intuitive|Computer Vision Software Engineering Intern|Sunnyvale, CA|Summer 2027#1"
+    },
+    "bcb8336aa6a0": {
+      "company": "Northrop Grumman",
+      "role": "2027 Quality Engineering Intern - Rolling Meadows IL",
+      "location": "United States-Illinois-Rolling...",
+      "term": "Summer 2027",
+      "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Quality-Engineering-Intern---Rolling-Meadows-IL_R10264939?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 22646,
+      "chat_id": 7582459199,
+      "seq": 18541,
+      "identity": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Quality-Engineering-Intern---Rolling-Meadows-IL_R10264939?utm_source=zapply|Northrop Grumman|2027 Quality Engineering Intern - Rolling Meadows IL|United States-Illinois-Rolling...|Summer 2027#1"
     }
   },
   "applied": {
@@ -205071,10 +205083,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18540,
+  "seq": 18541,
   "health": {
     "last_heartbeat": "2026-12-22T17:15:24Z",
-    "last_ok_run": "2026-12-22T17:20:24Z",
+    "last_ok_run": "2026-12-22T17:25:24Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
