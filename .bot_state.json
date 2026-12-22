@@ -143608,9 +143608,9 @@
       "term": "Nov 10",
       "apply_url": "https://go.vansh.nyc/1sT?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12717,
+      "message_id": 22621,
       "chat_id": 7582459199,
-      "seq": 11414,
+      "seq": 18522,
       "identity": "https://go.vansh.nyc/1sT?s=y|Astranis|Embedded Software Developer Intern, Network/Payload \ud83c\uddfa\ud83c\uddf8|San Francisco, CA|Nov 10#1"
     },
     "c5013eb2d4eb": {
@@ -143620,9 +143620,9 @@
       "term": "Nov 06",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12718,
+      "message_id": 22627,
       "chat_id": 7582459199,
-      "seq": 11415,
+      "seq": 18527,
       "identity": "NOURL|RTX|Digital Technology Intern \ud83c\uddfa\ud83c\uddf8|Andover, MA|Nov 06#1"
     },
     "658ff941b898": {
@@ -143644,9 +143644,9 @@
       "term": "Nov 09",
       "apply_url": "https://go.vansh.nyc/1tj?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12721,
+      "message_id": 22623,
       "chat_id": 7582459199,
-      "seq": 11417,
+      "seq": 18523,
       "identity": "https://go.vansh.nyc/1tj?s=y|Haskell|AI Engineering Design Intern|Jacksonville, FL|Nov 09#1"
     },
     "46ab6a7421cd": {
@@ -143668,9 +143668,9 @@
       "term": "Nov 06",
       "apply_url": "https://go.vansh.nyc/1th?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12723,
+      "message_id": 22624,
       "chat_id": 7582459199,
-      "seq": 11419,
+      "seq": 18524,
       "identity": "https://go.vansh.nyc/1th?s=y|Deeplocal|Creative Technology Intern|Pittsburgh, PA|Nov 06#1"
     },
     "a84b9c589c0f": {
@@ -143692,9 +143692,9 @@
       "term": "Nov 05",
       "apply_url": "https://go.vansh.nyc/1tg?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12725,
+      "message_id": 22625,
       "chat_id": 7582459199,
-      "seq": 11421,
+      "seq": 18525,
       "identity": "https://go.vansh.nyc/1tg?s=y|Machina Cognita Technologies|Engineering Intern|Lafayette, IN|Nov 05#1"
     },
     "9b39478b365d": {
@@ -204560,6 +204560,18 @@
       "chat_id": 7582459199,
       "seq": 18520,
       "identity": "NOURL|Instead|Software Engineering Intern|San Francisco, CA|Oct 30#1"
+    },
+    "8bff1148a235": {
+      "company": "ManTech",
+      "role": "C/C++ Developer Intern",
+      "location": "Lexington Park, MD",
+      "term": "Dec 21",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22626,
+      "chat_id": 7582459199,
+      "seq": 18526,
+      "identity": "NOURL|ManTech|C/C++ Developer Intern|Lexington Park, MD|Dec 21#1"
     }
   },
   "applied": {
@@ -204927,10 +204939,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18521,
+  "seq": 18527,
   "health": {
     "last_heartbeat": "2026-12-22T13:45:37Z",
-    "last_ok_run": "2026-12-22T13:45:37Z",
+    "last_ok_run": "2026-12-22T13:50:38Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -204938,8 +204950,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-22T13:15:46Z",
-      "duplicate-hash": "2026-12-22T13:15:35Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-22T13:50:36Z",
+      "duplicate-hash": "2026-12-22T13:50:24Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
