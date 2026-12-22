@@ -204596,6 +204596,18 @@
       "chat_id": 7582459199,
       "seq": 18529,
       "identity": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854?utm_source=zapply|Bosch Group|Software Engineering Intern \u2013 Agentic AI Platform|Sunnyvale, CA|Summer 2027#1"
+    },
+    "c6786c7b00c1": {
+      "company": "PNC Financial Services",
+      "role": "Technology Undergraduate Intern",
+      "location": "6 locationsCleveland, OH Birmingham, AL Dallas, TX Pittsburgh, PA Phoenix, AZ Denver, CO",
+      "term": "Summer 2026",
+      "apply_url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 22631,
+      "chat_id": 7582459199,
+      "seq": 18530,
+      "identity": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1?utm_source=Simplify&ref=Simplify|PNC Financial Services|Technology Undergraduate Intern|6 locationsCleveland, OH Birmingham, AL Dallas, TX Pittsburgh, PA Phoenix, AZ Denver, CO|Summer 2026#1"
     }
   },
   "applied": {
@@ -204963,10 +204975,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18529,
+  "seq": 18530,
   "health": {
     "last_heartbeat": "2026-12-22T15:00:36Z",
-    "last_ok_run": "2026-12-22T15:30:27Z",
+    "last_ok_run": "2026-12-22T15:35:48Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
