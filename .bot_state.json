@@ -204608,6 +204608,54 @@
       "chat_id": 7582459199,
       "seq": 18530,
       "identity": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1?utm_source=Simplify&ref=Simplify|PNC Financial Services|Technology Undergraduate Intern|6 locationsCleveland, OH Birmingham, AL Dallas, TX Pittsburgh, PA Phoenix, AZ Denver, CO|Summer 2026#1"
+    },
+    "e812e3b7c02d": {
+      "company": "PNC Financial Services",
+      "role": "Technology Undergraduate Intern",
+      "location": "**6 locations**Cleveland, OH Birmingham, AL Dallas, TX Pittsburgh, PA Phoenix, AZ Denver, CO",
+      "term": "Dec 21",
+      "apply_url": "https://go.vansh.nyc/27r?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22635,
+      "chat_id": 7582459199,
+      "seq": 18532,
+      "identity": "https://go.vansh.nyc/27r?s=y|PNC Financial Services|Technology Undergraduate Intern|**6 locations**Cleveland, OH Birmingham, AL Dallas, TX Pittsburgh, PA Phoenix, AZ Denver, CO|Dec 21#1"
+    },
+    "754b5ce0a422": {
+      "company": "Post Holdings",
+      "role": "Applied Analytics Intern",
+      "location": "St. Louis, MO",
+      "term": "Dec 09",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22636,
+      "chat_id": 7582459199,
+      "seq": 18533,
+      "identity": "NOURL|Post Holdings|Applied Analytics Intern|St. Louis, MO|Dec 09#1"
+    },
+    "28633a8367b7": {
+      "company": "Post Holdings",
+      "role": "SAP Programming/ABAP Intern",
+      "location": "Hopkins, MN",
+      "term": "Dec 09",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22637,
+      "chat_id": 7582459199,
+      "seq": 18534,
+      "identity": "NOURL|Post Holdings|SAP Programming/ABAP Intern|Hopkins, MN|Dec 09#1"
+    },
+    "8d94efb01028": {
+      "company": "T-Mobile",
+      "role": "Summer 2027 CyberSecurity Engineer Internship",
+      "location": "Atlanta, Georgia",
+      "term": "Summer 2027",
+      "apply_url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-CyberSecurity-Engineer-Internship_REQ386505?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 22638,
+      "chat_id": 7582459199,
+      "seq": 18535,
+      "identity": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-CyberSecurity-Engineer-Internship_REQ386505?utm_source=zapply|T-Mobile|Summer 2027 CyberSecurity Engineer Internship|Atlanta, Georgia|Summer 2027#1"
     }
   },
   "applied": {
@@ -204975,10 +205023,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18531,
+  "seq": 18535,
   "health": {
     "last_heartbeat": "2026-12-22T15:00:36Z",
-    "last_ok_run": "2026-12-22T15:45:41Z",
+    "last_ok_run": "2026-12-22T15:50:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
