@@ -148408,9 +148408,9 @@
       "term": "Nov 11",
       "apply_url": "https://go.vansh.nyc/1x8?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13174,
+      "message_id": 23025,
       "chat_id": 7582459199,
-      "seq": 11832,
+      "seq": 18873,
       "identity": "https://go.vansh.nyc/1x8?s=y|Lynco Products|Front End Development Intern|West Milan, IL|Nov 11#1"
     },
     "1e8205f307ec": {
@@ -148420,9 +148420,9 @@
       "term": "Nov 11",
       "apply_url": "https://go.vansh.nyc/1x7?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13175,
+      "message_id": 23026,
       "chat_id": 7582459199,
-      "seq": 11833,
+      "seq": 18874,
       "identity": "https://go.vansh.nyc/1x7?s=y|Koniag Cyber Solutions|AI Operations Intern|Minneapolis, MN|Nov 11#1"
     },
     "06601145e115": {
@@ -206468,6 +206468,18 @@
       "chat_id": 7582459199,
       "seq": 18868,
       "identity": "https://go.vansh.nyc/28A?s=y|Vallourec|Data Analyst Intern|Houston, TX|Dec 23#1"
+    },
+    "47120934009b": {
+      "company": "Evolv Technologies",
+      "role": "ML Engineer Intern, Edge AI & Model Optimization",
+      "location": "Waltham, MA",
+      "term": "Dec 22",
+      "apply_url": "https://go.vansh.nyc/28B?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23024,
+      "chat_id": 7582459199,
+      "seq": 18872,
+      "identity": "https://go.vansh.nyc/28B?s=y|Evolv Technologies|ML Engineer Intern, Edge AI & Model Optimization|Waltham, MA|Dec 22#1"
     }
   },
   "applied": {
@@ -206835,10 +206847,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18871,
+  "seq": 18874,
   "health": {
     "last_heartbeat": "2026-12-23T22:10:25Z",
-    "last_ok_run": "2026-12-23T23:10:21Z",
+    "last_ok_run": "2026-12-23T23:15:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
