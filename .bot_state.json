@@ -148372,9 +148372,9 @@
       "term": "Nov 11",
       "apply_url": "https://go.vansh.nyc/1x9?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13171,
+      "message_id": 23019,
       "chat_id": 7582459199,
-      "seq": 11829,
+      "seq": 18869,
       "identity": "https://go.vansh.nyc/1x9?s=y|Paccar|Data Engineering Intern|United States|Nov 11#1"
     },
     "6dbf25841258": {
@@ -148384,9 +148384,9 @@
       "term": "Nov 11",
       "apply_url": "https://go.vansh.nyc/1x5?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13172,
+      "message_id": 23021,
       "chat_id": 7582459199,
-      "seq": 11830,
+      "seq": 18870,
       "identity": "https://go.vansh.nyc/1x5?s=y|Mum Industries|Business Intelligence & Data Analytics Intern|Mentor, OH|Nov 11#1"
     },
     "16ff8df6e964": {
@@ -148396,9 +148396,9 @@
       "term": "Nov 11",
       "apply_url": "https://go.vansh.nyc/1xj?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13173,
+      "message_id": 23022,
       "chat_id": 7582459199,
-      "seq": 11831,
+      "seq": 18871,
       "identity": "https://go.vansh.nyc/1xj?s=y|Medpace|Clinical Informatics Co-op|Cincinnati, OH|Nov 11#1"
     },
     "3aad4cce6840": {
@@ -206432,6 +206432,42 @@
       "chat_id": 7582459199,
       "seq": 18862,
       "identity": "https://go.vansh.nyc/28x?s=y|PCL Construction|Student AI Developer Intern|Edmonton, Canada|Dec 23#1"
+    },
+    "612193ced0b5": {
+      "company": "Weave",
+      "role": "Data Engineer Intern",
+      "location": "Lehi, UT",
+      "term": "Dec 23",
+      "apply_url": "https://go.vansh.nyc/28z?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23016,
+      "chat_id": 7582459199,
+      "seq": 18866,
+      "identity": "https://go.vansh.nyc/28z?s=y|Weave|Data Engineer Intern|Lehi, UT|Dec 23#1"
+    },
+    "21f83efc26f2": {
+      "company": "Wavestone",
+      "role": "Undergraduate Cybersecurity Intern \ud83d\udec2",
+      "location": "Pittsburgh, PA",
+      "term": "Dec 23",
+      "apply_url": "https://go.vansh.nyc/28y?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23017,
+      "chat_id": 7582459199,
+      "seq": 18867,
+      "identity": "https://go.vansh.nyc/28y?s=y|Wavestone|Undergraduate Cybersecurity Intern \ud83d\udec2|Pittsburgh, PA|Dec 23#1"
+    },
+    "f9f8b1314f4f": {
+      "company": "Vallourec",
+      "role": "Data Analyst Intern",
+      "location": "Houston, TX",
+      "term": "Dec 23",
+      "apply_url": "https://go.vansh.nyc/28A?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23018,
+      "chat_id": 7582459199,
+      "seq": 18868,
+      "identity": "https://go.vansh.nyc/28A?s=y|Vallourec|Data Analyst Intern|Houston, TX|Dec 23#1"
     }
   },
   "applied": {
@@ -206799,10 +206835,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18865,
+  "seq": 18871,
   "health": {
     "last_heartbeat": "2026-12-23T22:10:25Z",
-    "last_ok_run": "2026-12-23T22:40:38Z",
+    "last_ok_run": "2026-12-23T22:45:34Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -206810,8 +206846,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-23T21:45:28Z",
-      "duplicate-hash": "2026-12-23T21:45:26Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-23T22:45:33Z",
+      "duplicate-hash": "2026-12-23T22:45:29Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
