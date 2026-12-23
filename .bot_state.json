@@ -146788,9 +146788,9 @@
       "term": "Oct 26",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13010,
+      "message_id": 22895,
       "chat_id": 7582459199,
-      "seq": 11689,
+      "seq": 18760,
       "identity": "NOURL|Disney|Systems Engineer Intern, Data Services|Vancouver, Canada|Oct 26#1"
     },
     "a1a78f153d12": {
@@ -146800,9 +146800,9 @@
       "term": "Oct 26",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13011,
+      "message_id": 22896,
       "chat_id": 7582459199,
-      "seq": 11690,
+      "seq": 18761,
       "identity": "NOURL|Disney|Software Engineer Intern, Pipeline Infrastructure|Vancouver, Canada|Oct 26#1"
     },
     "d00ff630b052": {
@@ -146812,9 +146812,9 @@
       "term": "Sep 14",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13012,
+      "message_id": 22897,
       "chat_id": 7582459199,
-      "seq": 11691,
+      "seq": 18762,
       "identity": "NOURL|Brain Co.|Machine Learning Engineer Intern, Applied AI|San Francisco, CA|Sep 14#1"
     },
     "566c0cda830c": {
@@ -146824,9 +146824,9 @@
       "term": "Sep 12",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13013,
+      "message_id": 22898,
       "chat_id": 7582459199,
-      "seq": 11692,
+      "seq": 18763,
       "identity": "NOURL|Brain Co.|AI Platform Engineer Intern|San Francisco, CA|Sep 12#1"
     },
     "f10ef7f4f99f": {
@@ -146836,9 +146836,9 @@
       "term": "Sep 12",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13014,
+      "message_id": 22899,
       "chat_id": 7582459199,
-      "seq": 11693,
+      "seq": 18764,
       "identity": "NOURL|Brain Co.|AI Product Engineer Intern|San Francisco, CA|Sep 12#1"
     },
     "8db3cab103ad": {
@@ -146848,9 +146848,9 @@
       "term": "Sep 12",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13015,
+      "message_id": 22900,
       "chat_id": 7582459199,
-      "seq": 11694,
+      "seq": 18765,
       "identity": "NOURL|Brain Co.|AI Security Engineer Intern|San Francisco, CA|Sep 12#1"
     },
     "655da0f7fbf2": {
@@ -146920,9 +146920,9 @@
       "term": "Nov 11",
       "apply_url": "https://go.vansh.nyc/1vK?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13022,
+      "message_id": 22893,
       "chat_id": 7582459199,
-      "seq": 11700,
+      "seq": 18758,
       "identity": "https://go.vansh.nyc/1vK?s=y|Bloom Energy|AI Solutions Engineer Intern|San Jose, CA|Nov 11#1"
     },
     "d29837317c95": {
@@ -205988,6 +205988,18 @@
       "chat_id": 7582459199,
       "seq": 18757,
       "identity": "NOURL|Barnes & Thornburg|Information Security Intern|Indianapolis, IN|Sep 09#1"
+    },
+    "4db001036068": {
+      "company": "Fabri",
+      "role": "DevOps, IT & Cybersecurity Intern",
+      "location": "Billerica, MA",
+      "term": "Nov 21",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22894,
+      "chat_id": 7582459199,
+      "seq": 18759,
+      "identity": "NOURL|Fabri|DevOps, IT & Cybersecurity Intern|Billerica, MA|Nov 21#1"
     }
   },
   "applied": {
@@ -206355,10 +206367,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18757,
+  "seq": 18765,
   "health": {
     "last_heartbeat": "2026-12-23T16:15:45Z",
-    "last_ok_run": "2026-12-23T16:40:24Z",
+    "last_ok_run": "2026-12-23T16:45:36Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
