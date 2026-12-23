@@ -146392,9 +146392,9 @@
       "term": "Nov 11",
       "apply_url": "https://go.vansh.nyc/1vm?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12975,
+      "message_id": 22866,
       "chat_id": 7582459199,
-      "seq": 11656,
+      "seq": 18735,
       "identity": "https://go.vansh.nyc/1vm?s=y|Bloom Energy|Data Science Intern|San Jose, CA|Nov 11#1"
     },
     "00fcfaa4af84": {
@@ -146404,9 +146404,9 @@
       "term": "Nov 03",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12976,
+      "message_id": 22870,
       "chat_id": 7582459199,
-      "seq": 11657,
+      "seq": 18739,
       "identity": "NOURL|First Citizens BancShares|Applied AI Intern|Raleigh, NC|Nov 03#1"
     },
     "6752f323f947": {
@@ -146416,9 +146416,9 @@
       "term": "Nov 11",
       "apply_url": "https://go.vansh.nyc/1vr?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12978,
+      "message_id": 22864,
       "chat_id": 7582459199,
-      "seq": 11658,
+      "seq": 18734,
       "identity": "https://go.vansh.nyc/1vr?s=y|HUB International|AI Engineering Intern|Chicago, IL|Nov 11#1"
     },
     "18391c4c9764": {
@@ -146440,9 +146440,9 @@
       "term": "Nov 10",
       "apply_url": "https://go.vansh.nyc/1vo?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12980,
+      "message_id": 22867,
       "chat_id": 7582459199,
-      "seq": 11660,
+      "seq": 18736,
       "identity": "https://go.vansh.nyc/1vo?s=y|Zotec Partners|Software Engineer Intern, RCI|Carmel, IN|Nov 10#1"
     },
     "61ab557358eb": {
@@ -146452,9 +146452,9 @@
       "term": "Nov 10",
       "apply_url": "https://go.vansh.nyc/1vp?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12981,
+      "message_id": 22868,
       "chat_id": 7582459199,
-      "seq": 11661,
+      "seq": 18737,
       "identity": "https://go.vansh.nyc/1vp?s=y|Zotec Partners|Software Engineer Intern|Carmel, IN|Nov 10#1"
     },
     "cbd097e29b6a": {
@@ -146464,9 +146464,9 @@
       "term": "Oct 19",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12982,
+      "message_id": 22871,
       "chat_id": 7582459199,
-      "seq": 11662,
+      "seq": 18740,
       "identity": "NOURL|SK Hynix Memory Solution|ASIC Design Intern|San Jose, CA|Oct 19#1"
     },
     "3b745ab6b2af": {
@@ -146476,9 +146476,9 @@
       "term": "Oct 16",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12983,
+      "message_id": 22872,
       "chat_id": 7582459199,
-      "seq": 11663,
+      "seq": 18741,
       "identity": "NOURL|Rocket Companies|Marketing, Accounting, or IT Intern|Detroit, MI|Oct 16#1"
     },
     "7b4d58482ef1": {
@@ -205856,6 +205856,18 @@
       "chat_id": 7582459199,
       "seq": 18730,
       "identity": "NOURL|Blue Cross Blue Shield of Michigan|Data Science / Biostatistician Intern|Detroit, MI|Nov 11#1"
+    },
+    "870fa8a1adf7": {
+      "company": "Austin Sensing Company",
+      "role": "Software Test Engineer Intern",
+      "location": "Austin, TX",
+      "term": "Dec 07",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22869,
+      "chat_id": 7582459199,
+      "seq": 18738,
+      "identity": "NOURL|Austin Sensing Company|Software Test Engineer Intern|Austin, TX|Dec 07#1"
     }
   },
   "applied": {
@@ -206223,10 +206235,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18733,
+  "seq": 18741,
   "health": {
     "last_heartbeat": "2026-12-23T15:10:25Z",
-    "last_ok_run": "2026-12-23T15:10:25Z",
+    "last_ok_run": "2026-12-23T15:15:38Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -206234,8 +206246,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-23T14:16:00Z",
-      "duplicate-hash": "2026-12-23T14:15:43Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-23T15:15:36Z",
+      "duplicate-hash": "2026-12-23T15:15:25Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
