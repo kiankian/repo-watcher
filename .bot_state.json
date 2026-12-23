@@ -206000,6 +206000,18 @@
       "chat_id": 7582459199,
       "seq": 18759,
       "identity": "NOURL|Fabri|DevOps, IT & Cybersecurity Intern|Billerica, MA|Nov 21#1"
+    },
+    "3b75bb334ac3": {
+      "company": "Booz Allen Hamilton",
+      "role": "Hardware Test Engineer Intern",
+      "location": "Rome, NY",
+      "term": "Summer 2027",
+      "apply_url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 22901,
+      "chat_id": 7582459199,
+      "seq": 18766,
+      "identity": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869?utm_source=zapply|Booz Allen Hamilton|Hardware Test Engineer Intern|Rome, NY|Summer 2027#1"
     }
   },
   "applied": {
@@ -206367,10 +206379,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18765,
+  "seq": 18766,
   "health": {
     "last_heartbeat": "2026-12-23T16:15:45Z",
-    "last_ok_run": "2026-12-23T16:55:20Z",
+    "last_ok_run": "2026-12-23T17:00:32Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
