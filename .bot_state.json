@@ -205592,6 +205592,30 @@
       "chat_id": 7582459199,
       "seq": 18643,
       "identity": "https://www.tesla.com/careers/search/job/292895?utm_source=zapply|Tesla|Internship, Quality Engineer, Manufacturing (Summer 2027)|Fremont, CA, United States|Summer 2027#1"
+    },
+    "f121cd660395": {
+      "company": "Lockheed Martin",
+      "role": "Cyber Software Engineer Intern - Summer 2027",
+      "location": "Herndon, VA",
+      "term": "Summer 2027",
+      "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996477645419?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 22762,
+      "chat_id": 7582459199,
+      "seq": 18644,
+      "identity": "https://lockheedmartin.eightfold.ai/careers/job/996477645419?utm_source=zapply|Lockheed Martin|Cyber Software Engineer Intern - Summer 2027|Herndon, VA|Summer 2027#1"
+    },
+    "5c1774b6319c": {
+      "company": "Lockheed Martin",
+      "role": "Cyber Software Engineer Intern - Summer 2027",
+      "location": "Herndon, VA",
+      "term": "Summer 2027",
+      "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996477642584?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 22763,
+      "chat_id": 7582459199,
+      "seq": 18645,
+      "identity": "https://lockheedmartin.eightfold.ai/careers/job/996477642584?utm_source=zapply|Lockheed Martin|Cyber Software Engineer Intern - Summer 2027|Herndon, VA|Summer 2027#1"
     }
   },
   "applied": {
@@ -205959,10 +205983,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18643,
+  "seq": 18645,
   "health": {
     "last_heartbeat": "2026-12-23T01:30:39Z",
-    "last_ok_run": "2026-12-23T01:30:39Z",
+    "last_ok_run": "2026-12-23T01:35:22Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
