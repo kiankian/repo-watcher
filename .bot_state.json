@@ -146488,9 +146488,9 @@
       "term": "Sep 10",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12984,
+      "message_id": 22877,
       "chat_id": 7582459199,
-      "seq": 11664,
+      "seq": 18745,
       "identity": "NOURL|Wellmark|Software Engineer Intern - User Experience Team|Des Moines, IA|Sep 10#1"
     },
     "8241e663e687": {
@@ -146500,9 +146500,9 @@
       "term": "Sep 09",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12985,
+      "message_id": 22879,
       "chat_id": 7582459199,
-      "seq": 11665,
+      "seq": 18746,
       "identity": "NOURL|Pilot Company|Data Governance Intern|Knoxville, TN|Sep 09#1"
     },
     "1327978dee7a": {
@@ -146716,9 +146716,9 @@
       "term": "Nov 11",
       "apply_url": "https://go.vansh.nyc/1vw?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13004,
+      "message_id": 22875,
       "chat_id": 7582459199,
-      "seq": 11683,
+      "seq": 18743,
       "identity": "https://go.vansh.nyc/1vw?s=y|Bask Health|Software Engineer Intern|Remote United States|Nov 11#1"
     },
     "c7143cda5355": {
@@ -205868,6 +205868,30 @@
       "chat_id": 7582459199,
       "seq": 18738,
       "identity": "NOURL|Austin Sensing Company|Software Test Engineer Intern|Austin, TX|Dec 07#1"
+    },
+    "8632e2372921": {
+      "company": "United Educators",
+      "role": "Data Engineer Intern",
+      "location": "Bethesda, MD",
+      "term": "Dec 23",
+      "apply_url": "https://go.vansh.nyc/287?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22874,
+      "chat_id": 7582459199,
+      "seq": 18742,
+      "identity": "https://go.vansh.nyc/287?s=y|United Educators|Data Engineer Intern|Bethesda, MD|Dec 23#1"
+    },
+    "2891e17db286": {
+      "company": "Arup",
+      "role": "Geospatial Digital Consulting Intern",
+      "location": "New York, NY",
+      "term": "Dec 18",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22876,
+      "chat_id": 7582459199,
+      "seq": 18744,
+      "identity": "NOURL|Arup|Geospatial Digital Consulting Intern|New York, NY|Dec 18#1"
     }
   },
   "applied": {
@@ -206235,10 +206259,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18741,
+  "seq": 18746,
   "health": {
     "last_heartbeat": "2026-12-23T15:10:25Z",
-    "last_ok_run": "2026-12-23T15:40:24Z",
+    "last_ok_run": "2026-12-23T15:45:30Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -206247,7 +206271,7 @@
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-23T15:15:36Z",
-      "duplicate-hash": "2026-12-23T15:15:25Z",
+      "duplicate-hash": "2026-12-23T15:45:27Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
