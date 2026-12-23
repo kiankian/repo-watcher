@@ -16696,9 +16696,9 @@
       "term": "Aug 04",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12780,
+      "message_id": 22752,
       "chat_id": 7582459199,
-      "seq": 11474,
+      "seq": 18634,
       "identity": "NOURL|GoDaddy|Software Development Engineer Intern \ud83d\udec2|Tempe, AZ|Aug 04#1"
     },
     "7cacda639e10": {
@@ -16708,9 +16708,9 @@
       "term": "Aug 03",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12781,
+      "message_id": 22753,
       "chat_id": 7582459199,
-      "seq": 11475,
+      "seq": 18635,
       "identity": "NOURL|Capital One|Software Engineer Intern \ud83d\udec2|McLean, VA Plano, TX Richmond, VA|Aug 03#1"
     },
     "0df1ae985ceb": {
@@ -16720,9 +16720,9 @@
       "term": "Aug 03",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12782,
+      "message_id": 22754,
       "chat_id": 7582459199,
-      "seq": 11476,
+      "seq": 18636,
       "identity": "NOURL|Capital One|Cyber Security Intern \ud83d\udec2|McLean, VA Plano, TX|Aug 03#1"
     },
     "7b9a6fa20610": {
@@ -16732,9 +16732,9 @@
       "term": "Jul 24",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12783,
+      "message_id": 22755,
       "chat_id": 7582459199,
-      "seq": 11477,
+      "seq": 18637,
       "identity": "NOURL|Walleye Capital|Equity Volatility Quant Researcher Intern|Miami, FL|Jul 24#1"
     },
     "8314c132c124": {
@@ -16744,9 +16744,9 @@
       "term": "May 22",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12784,
+      "message_id": 22756,
       "chat_id": 7582459199,
-      "seq": 11478,
+      "seq": 18638,
       "identity": "NOURL|Cubist Systematic Strategies|Quantitative Developer Intern|New York, NY|May 22#1"
     },
     "3ac7f3b0173f": {
@@ -16756,9 +16756,9 @@
       "term": "May 09",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12785,
+      "message_id": 22757,
       "chat_id": 7582459199,
-      "seq": 11479,
+      "seq": 18639,
       "identity": "NOURL|Veeam Software|Software Engineering Intern, Platform, Security & AI|San Jose, CA|May 09#1"
     },
     "fa17278ec6a5": {
@@ -16768,9 +16768,9 @@
       "term": "May 09",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12786,
+      "message_id": 22758,
       "chat_id": 7582459199,
-      "seq": 11480,
+      "seq": 18640,
       "identity": "NOURL|Veeam Software|Software Engineering Intern, Policy Engineering|San Jose, CA|May 09#1"
     },
     "dca0909e00b7": {
@@ -144292,9 +144292,9 @@
       "term": "Nov 10",
       "apply_url": "https://go.vansh.nyc/1uw?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12787,
+      "message_id": 22749,
       "chat_id": 7582459199,
-      "seq": 11481,
+      "seq": 18631,
       "identity": "https://go.vansh.nyc/1uw?s=y|Welltower|Cyber Security Intern|Frisco, TX|Nov 10#1"
     },
     "f53aa82cc9a4": {
@@ -144304,9 +144304,9 @@
       "term": "Nov 10",
       "apply_url": "https://go.vansh.nyc/1uu?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12788,
+      "message_id": 22750,
       "chat_id": 7582459199,
-      "seq": 11482,
+      "seq": 18632,
       "identity": "https://go.vansh.nyc/1uu?s=y|SimVentions|Cybersecurity Intern|Fredericksburg, VA|Nov 10#1"
     },
     "c2e279eb61ad": {
@@ -144316,9 +144316,9 @@
       "term": "Nov 10",
       "apply_url": "https://go.vansh.nyc/1uv?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12789,
+      "message_id": 22751,
       "chat_id": 7582459199,
-      "seq": 11483,
+      "seq": 18633,
       "identity": "https://go.vansh.nyc/1uv?s=y|SimVentions|Software Development Intern|Fredericksburg, VA|Nov 10#1"
     },
     "8b5be2c6f3d4": {
@@ -205544,6 +205544,18 @@
       "chat_id": 7582459199,
       "seq": 18622,
       "identity": "https://go.vansh.nyc/27U?s=y|Amazon|Software Engineer Intern|San Francisco, CA|Dec 08#1"
+    },
+    "d8626d4bea3f": {
+      "company": "Illinois Tool Works",
+      "role": "Software Development Intern",
+      "location": "Remote United States",
+      "term": "Dec 21",
+      "apply_url": "https://go.vansh.nyc/27R?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22748,
+      "chat_id": 7582459199,
+      "seq": 18630,
+      "identity": "https://go.vansh.nyc/27R?s=y|Illinois Tool Works|Software Development Intern|Remote United States|Dec 21#1"
     }
   },
   "applied": {
@@ -205911,10 +205923,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18629,
+  "seq": 18640,
   "health": {
     "last_heartbeat": "2026-12-23T00:25:21Z",
-    "last_ok_run": "2026-12-23T00:30:40Z",
+    "last_ok_run": "2026-12-23T00:35:42Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
