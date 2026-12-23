@@ -147196,9 +147196,9 @@
       "term": "Nov 01",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13059,
+      "message_id": 22952,
       "chat_id": 7582459199,
-      "seq": 11731,
+      "seq": 18810,
       "identity": "NOURL|JM Family Enterprises|Software Engineer Intern|Deerfield Beach, FL|Nov 01#1"
     },
     "a17118ae23ed": {
@@ -147208,9 +147208,9 @@
       "term": "Oct 16",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13060,
+      "message_id": 22954,
       "chat_id": 7582459199,
-      "seq": 11732,
+      "seq": 18812,
       "identity": "NOURL|General Motors|Research and Development Intern, System Safety \ud83c\uddfa\ud83c\uddf8|Warren, MI|Oct 16#1"
     },
     "c7183b710db5": {
@@ -147220,9 +147220,9 @@
       "term": "Oct 12",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13061,
+      "message_id": 22955,
       "chat_id": 7582459199,
-      "seq": 11733,
+      "seq": 18813,
       "identity": "NOURL|General Motors|Research and Development Intern, Defense Lab Modeling and Simulation \ud83c\uddfa\ud83c\uddf8|Warren, MI|Oct 12#1"
     },
     "fba2d8451718": {
@@ -147232,9 +147232,9 @@
       "term": "Oct 12",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13062,
+      "message_id": 22956,
       "chat_id": 7582459199,
-      "seq": 11734,
+      "seq": 18814,
       "identity": "NOURL|General Motors|Research and Development Intern, Machine Learning for Automation|Warren, MI|Oct 12#1"
     },
     "b886b3bb1149": {
@@ -147244,9 +147244,9 @@
       "term": "Nov 06",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13064,
+      "message_id": 22951,
       "chat_id": 7582459199,
-      "seq": 11735,
+      "seq": 18809,
       "identity": "NOURL|T-Mobile|Data Engineering Intern|Frisco, TX Atlanta, GA|Nov 06#1"
     },
     "1127c2e726b0": {
@@ -147364,9 +147364,9 @@
       "term": "Nov 12",
       "apply_url": "https://go.vansh.nyc/1wc?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13075,
+      "message_id": 22947,
       "chat_id": 7582459199,
-      "seq": 11745,
+      "seq": 18806,
       "identity": "https://go.vansh.nyc/1wc?s=y|Bask|Frontend Engineering Intern|United States|Nov 12#1"
     },
     "98b4bd8a9939": {
@@ -147376,9 +147376,9 @@
       "term": "Nov 11",
       "apply_url": "https://go.vansh.nyc/1w8?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13076,
+      "message_id": 22949,
       "chat_id": 7582459199,
-      "seq": 11746,
+      "seq": 18807,
       "identity": "https://go.vansh.nyc/1w8?s=y|Bask Health|Creative Engineering Intern|Remote United States|Nov 11#1"
     },
     "58b761858947": {
@@ -147388,9 +147388,9 @@
       "term": "Nov 11",
       "apply_url": "https://go.vansh.nyc/1w9?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13077,
+      "message_id": 22950,
       "chat_id": 7582459199,
-      "seq": 11747,
+      "seq": 18808,
       "identity": "https://go.vansh.nyc/1w9?s=y|Bask Health|Frontend Engineer Intern, Frontend Engineering|Remote United States|Nov 11#1"
     },
     "acd0705b857c": {
@@ -206276,6 +206276,18 @@
       "chat_id": 7582459199,
       "seq": 18805,
       "identity": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558?utm_source=Simplify&ref=Simplify|BDO Canada|Technical Consulting Co-op Intern - Multiple Teams|6 locationsToronto, ON, Canada Calgary, AB, Canada Oakville, ON, Canada Ottawa, ON, Canada Vancouver, BC, Canada Halifax Regional Municipality, NS, Canada|Summer 2026#1"
+    },
+    "2c55cb1b7b51": {
+      "company": "Heron Power",
+      "role": "Firmware Engineering Intern",
+      "location": "Scotts Valley, CA",
+      "term": "Oct 19",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22953,
+      "chat_id": 7582459199,
+      "seq": 18811,
+      "identity": "NOURL|Heron Power|Firmware Engineering Intern|Scotts Valley, CA|Oct 19#1"
     }
   },
   "applied": {
@@ -206643,10 +206655,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18805,
+  "seq": 18814,
   "health": {
     "last_heartbeat": "2026-12-23T18:25:28Z",
-    "last_ok_run": "2026-12-23T19:40:21Z",
+    "last_ok_run": "2026-12-23T19:45:38Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -206654,8 +206666,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-23T18:50:49Z",
-      "duplicate-hash": "2026-12-23T18:50:41Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-23T19:45:36Z",
+      "duplicate-hash": "2026-12-23T19:45:24Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
