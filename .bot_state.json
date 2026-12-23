@@ -206240,6 +206240,18 @@
       "chat_id": 7582459199,
       "seq": 18802,
       "identity": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Chicago-IL/Software-System-Technologist-Intern--Summer-2027-Internship-_R70840|Motorola Solutions|Software System Technologist Intern - Summer 2027 Internship|Chicago, IL|Other#1"
+    },
+    "19ba5b710960": {
+      "company": "Hologic",
+      "role": "Co-op, Software Engineer",
+      "location": "Marlborough, MA, United States",
+      "term": "Summer 2027",
+      "apply_url": "https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 22944,
+      "chat_id": 7582459199,
+      "seq": 18803,
+      "identity": "https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957?utm_source=zapply|Hologic|Co-op, Software Engineer|Marlborough, MA, United States|Summer 2027#1"
     }
   },
   "applied": {
@@ -206607,10 +206619,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18802,
+  "seq": 18803,
   "health": {
     "last_heartbeat": "2026-12-23T18:25:28Z",
-    "last_ok_run": "2026-12-23T19:00:30Z",
+    "last_ok_run": "2026-12-23T19:05:22Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
