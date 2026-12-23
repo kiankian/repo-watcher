@@ -205892,6 +205892,18 @@
       "chat_id": 7582459199,
       "seq": 18744,
       "identity": "NOURL|Arup|Geospatial Digital Consulting Intern|New York, NY|Dec 18#1"
+    },
+    "44417f765faa": {
+      "company": "Viavi Solutions",
+      "role": "Software Engineering Co-Op",
+      "location": "Bothell, WA USA",
+      "term": "Summer 2027",
+      "apply_url": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 22880,
+      "chat_id": 7582459199,
+      "seq": 18747,
+      "identity": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457?utm_source=zapply|Viavi Solutions|Software Engineering Co-Op|Bothell, WA USA|Summer 2027#1"
     }
   },
   "applied": {
@@ -206259,10 +206271,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18746,
+  "seq": 18747,
   "health": {
     "last_heartbeat": "2026-12-23T15:10:25Z",
-    "last_ok_run": "2026-12-23T15:45:30Z",
+    "last_ok_run": "2026-12-23T15:50:25Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
