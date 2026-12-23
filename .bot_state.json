@@ -206252,6 +206252,30 @@
       "chat_id": 7582459199,
       "seq": 18803,
       "identity": "https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957?utm_source=zapply|Hologic|Co-op, Software Engineer|Marlborough, MA, United States|Summer 2027#1"
+    },
+    "40d290880b86": {
+      "company": "Veolia",
+      "role": "Manufacturing Software Engineer Intern",
+      "location": "Boulder, CO",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.smartrecruiters.com/Veolia/744000168774989?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 22945,
+      "chat_id": 7582459199,
+      "seq": 18804,
+      "identity": "https://jobs.smartrecruiters.com/Veolia/744000168774989?utm_source=Simplify&ref=Simplify|Veolia|Manufacturing Software Engineer Intern|Boulder, CO|Summer 2026#1"
+    },
+    "0c5f2a1e34f7": {
+      "company": "BDO Canada",
+      "role": "Technical Consulting Co-op Intern - Multiple Teams",
+      "location": "6 locationsToronto, ON, Canada Calgary, AB, Canada Oakville, ON, Canada Ottawa, ON, Canada Vancouver, BC, Canada Halifax Regional Municipality, NS, Canada",
+      "term": "Summer 2026",
+      "apply_url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 22946,
+      "chat_id": 7582459199,
+      "seq": 18805,
+      "identity": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558?utm_source=Simplify&ref=Simplify|BDO Canada|Technical Consulting Co-op Intern - Multiple Teams|6 locationsToronto, ON, Canada Calgary, AB, Canada Oakville, ON, Canada Ottawa, ON, Canada Vancouver, BC, Canada Halifax Regional Municipality, NS, Canada|Summer 2026#1"
     }
   },
   "applied": {
@@ -206619,10 +206643,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18803,
+  "seq": 18805,
   "health": {
     "last_heartbeat": "2026-12-23T18:25:28Z",
-    "last_ok_run": "2026-12-23T19:30:31Z",
+    "last_ok_run": "2026-12-23T19:35:23Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
