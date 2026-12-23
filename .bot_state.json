@@ -147124,9 +147124,9 @@
       "term": "Nov 11",
       "apply_url": "https://go.vansh.nyc/1w1?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13051,
+      "message_id": 22929,
       "chat_id": 7582459199,
-      "seq": 11725,
+      "seq": 18790,
       "identity": "https://go.vansh.nyc/1w1?s=y|Hewlett Packard Enterprise|Research Associate Intern, Systems Architecture Lab|Milpitas, CA|Nov 11#1"
     },
     "ca8b5a6049d8": {
@@ -147148,9 +147148,9 @@
       "term": "Nov 06",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13054,
+      "message_id": 22931,
       "chat_id": 7582459199,
-      "seq": 11727,
+      "seq": 18791,
       "identity": "NOURL|Rambus|Digital Design Intern|Johns Creek, GA|Nov 06#1"
     },
     "6b12f5999c16": {
@@ -147160,9 +147160,9 @@
       "term": "Nov 04",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13056,
+      "message_id": 22932,
       "chat_id": 7582459199,
-      "seq": 11728,
+      "seq": 18792,
       "identity": "NOURL|T-Mobile|Software Engineer Intern|Atlanta, GA|Nov 04#1"
     },
     "ec2ec390c866": {
@@ -147172,9 +147172,9 @@
       "term": "Nov 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13057,
+      "message_id": 22933,
       "chat_id": 7582459199,
-      "seq": 11729,
+      "seq": 18793,
       "identity": "NOURL|JM Family Enterprises|AI Intern|Deerfield Beach, FL|Nov 02#1"
     },
     "4fae3248e959": {
@@ -147184,9 +147184,9 @@
       "term": "Nov 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13058,
+      "message_id": 22934,
       "chat_id": 7582459199,
-      "seq": 11730,
+      "seq": 18794,
       "identity": "NOURL|JM Family Enterprises|Offensive Security Intern|Deerfield Beach, FL|Nov 02#1"
     },
     "99f292ff9f3c": {
@@ -206108,6 +206108,42 @@
       "chat_id": 7582459199,
       "seq": 18778,
       "identity": "https://go.vansh.nyc/28c?s=y|NHA|Data Analytics Intern|Grand Rapids, MI|Dec 22#1"
+    },
+    "e57938dc5791": {
+      "company": "Overview Energy",
+      "role": "Embedded Systems Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "Ashburn, VA",
+      "term": "Dec 22",
+      "apply_url": "https://go.vansh.nyc/28h?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22926,
+      "chat_id": 7582459199,
+      "seq": 18787,
+      "identity": "https://go.vansh.nyc/28h?s=y|Overview Energy|Embedded Systems Intern \ud83c\uddfa\ud83c\uddf8|Ashburn, VA|Dec 22#1"
+    },
+    "e62a907f49ac": {
+      "company": "Freeman",
+      "role": "Strategic Analytics Intern, TFC",
+      "location": "Dallas, TX",
+      "term": "Dec 22",
+      "apply_url": "https://go.vansh.nyc/28f?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22927,
+      "chat_id": 7582459199,
+      "seq": 18788,
+      "identity": "https://go.vansh.nyc/28f?s=y|Freeman|Strategic Analytics Intern, TFC|Dallas, TX|Dec 22#1"
+    },
+    "50b99a79858a": {
+      "company": "Entergy",
+      "role": "Data Scientist/Engineering Intern \ud83d\udec2",
+      "location": "United States",
+      "term": "Dec 22",
+      "apply_url": "https://go.vansh.nyc/28g?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22928,
+      "chat_id": 7582459199,
+      "seq": 18789,
+      "identity": "https://go.vansh.nyc/28g?s=y|Entergy|Data Scientist/Engineering Intern \ud83d\udec2|United States|Dec 22#1"
     }
   },
   "applied": {
@@ -206475,10 +206511,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18786,
+  "seq": 18794,
   "health": {
     "last_heartbeat": "2026-12-23T18:25:28Z",
-    "last_ok_run": "2026-12-23T18:45:25Z",
+    "last_ok_run": "2026-12-23T18:50:50Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -206486,8 +206522,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-23T18:16:02Z",
-      "duplicate-hash": "2026-12-23T18:15:43Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-23T18:50:49Z",
+      "duplicate-hash": "2026-12-23T18:50:41Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
