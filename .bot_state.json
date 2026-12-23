@@ -146728,9 +146728,9 @@
       "term": "Nov 11",
       "apply_url": "https://go.vansh.nyc/1vx?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13005,
+      "message_id": 22887,
       "chat_id": 7582459199,
-      "seq": 11684,
+      "seq": 18754,
       "identity": "https://go.vansh.nyc/1vx?s=y|Bask Health|Backend Engineer Intern|Remote United States|Nov 11#1"
     },
     "c6b5ebed262b": {
@@ -146740,9 +146740,9 @@
       "term": "Nov 11",
       "apply_url": "https://go.vansh.nyc/1vy?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13006,
+      "message_id": 22889,
       "chat_id": 7582459199,
-      "seq": 11685,
+      "seq": 18755,
       "identity": "https://go.vansh.nyc/1vy?s=y|Bask Health|Product Engineering Intern|Remote United States|Nov 11#1"
     },
     "d8b8a143e60d": {
@@ -146776,9 +146776,9 @@
       "term": "Oct 28",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13009,
+      "message_id": 22890,
       "chat_id": 7582459199,
-      "seq": 11688,
+      "seq": 18756,
       "identity": "NOURL|Disney|Full Stack Web Development Intern, Walt Disney Animation Studios|Burbank, CA|Oct 28#1"
     },
     "0e1701d09fbf": {
@@ -205928,6 +205928,66 @@
       "chat_id": 7582459199,
       "seq": 18749,
       "identity": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1?utm_source=Simplify&ref=Simplify|SPS Commerce|Software Engineer Intern|Minneapolis, MN|Summer 2026#1"
+    },
+    "743ed8f40bd1": {
+      "company": "QuEra Computing",
+      "role": "Applied AI Engineer Intern",
+      "location": "Boston, MA",
+      "term": "Dec 23",
+      "apply_url": "https://go.vansh.nyc/289?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22883,
+      "chat_id": 7582459199,
+      "seq": 18750,
+      "identity": "https://go.vansh.nyc/289?s=y|QuEra Computing|Applied AI Engineer Intern|Boston, MA|Dec 23#1"
+    },
+    "2d3702dd33b7": {
+      "company": "Kepler Communications Inc.",
+      "role": "Flight Software Engineer Intern",
+      "location": "Toronto, Canada",
+      "term": "Dec 23",
+      "apply_url": "https://go.vansh.nyc/28a?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22884,
+      "chat_id": 7582459199,
+      "seq": 18751,
+      "identity": "https://go.vansh.nyc/28a?s=y|Kepler Communications Inc.|Flight Software Engineer Intern|Toronto, Canada|Dec 23#1"
+    },
+    "6913ebe0ad39": {
+      "company": "Koniag Cyber",
+      "role": "Cybersecurity Intern",
+      "location": "Minneapolis, MN",
+      "term": "Dec 22",
+      "apply_url": "https://go.vansh.nyc/28b?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22885,
+      "chat_id": 7582459199,
+      "seq": 18752,
+      "identity": "https://go.vansh.nyc/28b?s=y|Koniag Cyber|Cybersecurity Intern|Minneapolis, MN|Dec 22#1"
+    },
+    "28ef26f1e643": {
+      "company": "Faith Technologies",
+      "role": "Data Engineering Intern",
+      "location": "Menasha, WI",
+      "term": "Dec 21",
+      "apply_url": "https://go.vansh.nyc/288?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 22886,
+      "chat_id": 7582459199,
+      "seq": 18753,
+      "identity": "https://go.vansh.nyc/288?s=y|Faith Technologies|Data Engineering Intern|Menasha, WI|Dec 21#1"
+    },
+    "ff04838f7bc2": {
+      "company": "Barnes & Thornburg",
+      "role": "Information Security Intern",
+      "location": "Indianapolis, IN",
+      "term": "Sep 09",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22891,
+      "chat_id": 7582459199,
+      "seq": 18757,
+      "identity": "NOURL|Barnes & Thornburg|Information Security Intern|Indianapolis, IN|Sep 09#1"
     }
   },
   "applied": {
@@ -206295,10 +206355,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18749,
+  "seq": 18757,
   "health": {
     "last_heartbeat": "2026-12-23T16:15:45Z",
-    "last_ok_run": "2026-12-23T16:15:45Z",
+    "last_ok_run": "2026-12-23T16:20:38Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -206306,8 +206366,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-23T15:15:36Z",
-      "duplicate-hash": "2026-12-23T15:45:27Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-23T16:20:36Z",
+      "duplicate-hash": "2026-12-23T16:20:31Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
