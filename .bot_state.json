@@ -146080,9 +146080,9 @@
       "term": "Oct 19",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12946,
+      "message_id": 22850,
       "chat_id": 7582459199,
-      "seq": 11630,
+      "seq": 18721,
       "identity": "NOURL|Dominion Energy|Electric Transmission Asset Analyst Intern - Digital Solutions Team|Glen Allen, VA|Oct 19#1"
     },
     "114b01f95327": {
@@ -146116,9 +146116,9 @@
       "term": "Nov 11",
       "apply_url": "https://go.vansh.nyc/1v9?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12950,
+      "message_id": 22844,
       "chat_id": 7582459199,
-      "seq": 11633,
+      "seq": 18716,
       "identity": "https://go.vansh.nyc/1v9?s=y|PTC|Creo Core Geometry Intern|Boston, MA|Nov 11#1"
     },
     "fd792b146df1": {
@@ -146140,9 +146140,9 @@
       "term": "Nov 01",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12952,
+      "message_id": 22848,
       "chat_id": 7582459199,
-      "seq": 11635,
+      "seq": 18719,
       "identity": "NOURL|TikTok|Data Science Intern, TikTok LIVE|San Jose, CA|Nov 01#1"
     },
     "c3828c1b4d24": {
@@ -146176,9 +146176,9 @@
       "term": "Oct 18",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12955,
+      "message_id": 22851,
       "chat_id": 7582459199,
-      "seq": 11638,
+      "seq": 18722,
       "identity": "NOURL|TikTok|Software Development Engineer Intern, Global E-Commerce Quality Platform & AI Test Automation|Seattle, WA|Oct 18#1"
     },
     "b453324e1950": {
@@ -146200,9 +146200,9 @@
       "term": "Nov 11",
       "apply_url": "https://go.vansh.nyc/1vd?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12958,
+      "message_id": 22846,
       "chat_id": 7582459199,
-      "seq": 11640,
+      "seq": 18717,
       "identity": "https://go.vansh.nyc/1vd?s=y|AeroVironment|Software Engineering Intern|Lawrence, KS|Nov 11#1"
     },
     "3da6399266a1": {
@@ -146212,9 +146212,9 @@
       "term": "Nov 10",
       "apply_url": "https://go.vansh.nyc/1va?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12959,
+      "message_id": 22847,
       "chat_id": 7582459199,
-      "seq": 11641,
+      "seq": 18718,
       "identity": "https://go.vansh.nyc/1va?s=y|AIM Defence|Computer Vision Engineering Intern|Vancouver, Canada|Nov 10#1"
     },
     "17ad7a8b7f57": {
@@ -146224,9 +146224,9 @@
       "term": "Oct 22",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12960,
+      "message_id": 22849,
       "chat_id": 7582459199,
-      "seq": 11642,
+      "seq": 18720,
       "identity": "NOURL|Uline|Systems Administrator Intern|**5 locations**Pleasant Prairie, WI Milwaukee, WI Waukegan, IL Glenview, IL Kenosha, WI|Oct 22#1"
     },
     "b70f18de16f6": {
@@ -146236,9 +146236,9 @@
       "term": "Sep 30",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12961,
+      "message_id": 22852,
       "chat_id": 7582459199,
-      "seq": 11643,
+      "seq": 18723,
       "identity": "NOURL|Wellmark|Software Engineer Intern, Metadata Enablement Team|Des Moines, IA|Sep 30#1"
     },
     "d8253ab20789": {
@@ -205820,6 +205820,18 @@
       "chat_id": 7582459199,
       "seq": 18715,
       "identity": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship_RQ228406?utm_source=zapply|GDIT|Summer 2027 Software Development Internship|USA VA Falls Church|Summer 2027#1"
+    },
+    "bb84c8b0f09d": {
+      "company": "Colonist",
+      "role": "Product Developer Intern",
+      "location": "Remote United States Canada",
+      "term": "Jan 22",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22853,
+      "chat_id": 7582459199,
+      "seq": 18724,
+      "identity": "NOURL|Colonist|Product Developer Intern|Remote United States Canada|Jan 22#1"
     }
   },
   "applied": {
@@ -206187,10 +206199,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18715,
+  "seq": 18724,
   "health": {
     "last_heartbeat": "2026-12-23T13:50:38Z",
-    "last_ok_run": "2026-12-23T14:10:25Z",
+    "last_ok_run": "2026-12-23T14:16:02Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -206198,8 +206210,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-23T12:15:56Z",
-      "duplicate-hash": "2026-12-23T12:15:39Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-23T14:16:00Z",
+      "duplicate-hash": "2026-12-23T14:15:43Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
