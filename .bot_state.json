@@ -146248,9 +146248,9 @@
       "term": "Sep 24",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12962,
+      "message_id": 22863,
       "chat_id": 7582459199,
-      "seq": 11644,
+      "seq": 18733,
       "identity": "NOURL|Zurn Elkay Water Solutions|Embedded Firmware Intern|Milwaukee, WI|Sep 24#1"
     },
     "54ee65ba9120": {
@@ -146272,9 +146272,9 @@
       "term": "Nov 11",
       "apply_url": "https://go.vansh.nyc/1ve?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12965,
+      "message_id": 22855,
       "chat_id": 7582459199,
-      "seq": 11646,
+      "seq": 18725,
       "identity": "https://go.vansh.nyc/1ve?s=y|PTC|Creo Graphics Engineering Intern|Boston, MA|Nov 11#1"
     },
     "4fad5aded928": {
@@ -146308,9 +146308,9 @@
       "term": "Nov 11",
       "apply_url": "https://go.vansh.nyc/1vi?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12968,
+      "message_id": 22856,
       "chat_id": 7582459199,
-      "seq": 11649,
+      "seq": 18726,
       "identity": "https://go.vansh.nyc/1vi?s=y|Bask|Backend Engineering Intern|United States|Nov 11#1"
     },
     "b13a94e17bca": {
@@ -146320,9 +146320,9 @@
       "term": "Nov 11",
       "apply_url": "https://go.vansh.nyc/1vj?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12969,
+      "message_id": 22857,
       "chat_id": 7582459199,
-      "seq": 11650,
+      "seq": 18727,
       "identity": "https://go.vansh.nyc/1vj?s=y|Bask|Software Engineering Intern|United States|Nov 11#1"
     },
     "edfd55cf3660": {
@@ -146332,9 +146332,9 @@
       "term": "Nov 10",
       "apply_url": "https://go.vansh.nyc/1vg?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12970,
+      "message_id": 22858,
       "chat_id": 7582459199,
-      "seq": 11651,
+      "seq": 18728,
       "identity": "https://go.vansh.nyc/1vg?s=y|Securitymetrics|Software Engineer Intern|Orem, UT|Nov 10#1"
     },
     "b546801cd5f1": {
@@ -146344,9 +146344,9 @@
       "term": "Nov 10",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12971,
+      "message_id": 22861,
       "chat_id": 7582459199,
-      "seq": 11652,
+      "seq": 18731,
       "identity": "NOURL|General Dynamics Mission Systems, Inc.|ASIC/FPGA Engineer Intern \ud83c\uddfa\ud83c\uddf8|Scottsdale, AZ|Nov 10#1"
     },
     "5e8297c57074": {
@@ -146356,9 +146356,9 @@
       "term": "Oct 13",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12972,
+      "message_id": 22862,
       "chat_id": 7582459199,
-      "seq": 11653,
+      "seq": 18732,
       "identity": "NOURL|Whataburger|Data Scientist Intern|San Antonio, TX|Oct 13#1"
     },
     "519d36412f71": {
@@ -205832,6 +205832,30 @@
       "chat_id": 7582459199,
       "seq": 18724,
       "identity": "NOURL|Colonist|Product Developer Intern|Remote United States Canada|Jan 22#1"
+    },
+    "77c2f49fc6c2": {
+      "company": "New Western Acquisitions",
+      "role": "Software Development Intern",
+      "location": "Irving, TX",
+      "term": "Dec 21",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22859,
+      "chat_id": 7582459199,
+      "seq": 18729,
+      "identity": "NOURL|New Western Acquisitions|Software Development Intern|Irving, TX|Dec 21#1"
+    },
+    "391f25bf1d26": {
+      "company": "Blue Cross Blue Shield of Michigan",
+      "role": "Data Science / Biostatistician Intern",
+      "location": "Detroit, MI",
+      "term": "Nov 11",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22860,
+      "chat_id": 7582459199,
+      "seq": 18730,
+      "identity": "NOURL|Blue Cross Blue Shield of Michigan|Data Science / Biostatistician Intern|Detroit, MI|Nov 11#1"
     }
   },
   "applied": {
@@ -206199,10 +206223,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18724,
+  "seq": 18733,
   "health": {
     "last_heartbeat": "2026-12-23T13:50:38Z",
-    "last_ok_run": "2026-12-23T14:41:15Z",
+    "last_ok_run": "2026-12-23T14:45:40Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
