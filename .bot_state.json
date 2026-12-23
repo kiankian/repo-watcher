@@ -144364,9 +144364,9 @@
       "term": "Sep 08",
       "apply_url": "https://go.vansh.nyc/1ur?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12793,
+      "message_id": 22766,
       "chat_id": 7582459199,
-      "seq": 11487,
+      "seq": 18647,
       "identity": "https://go.vansh.nyc/1ur?s=y|Navy Federal|Associate Product Security Engineer Intern|Vienna, VA|Sep 08#1"
     },
     "a24a358da753": {
@@ -144376,9 +144376,9 @@
       "term": "Sep 08",
       "apply_url": "https://go.vansh.nyc/1us?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12794,
+      "message_id": 22767,
       "chat_id": 7582459199,
-      "seq": 11488,
+      "seq": 18648,
       "identity": "https://go.vansh.nyc/1us?s=y|Navy Federal|Associate Information Security Analyst Intern|Vienna, VA|Sep 08#1"
     },
     "f00c1fd84ebf": {
@@ -144388,9 +144388,9 @@
       "term": "Nov 10",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12795,
+      "message_id": 22768,
       "chat_id": 7582459199,
-      "seq": 11489,
+      "seq": 18649,
       "identity": "NOURL|Echo|Software Engineering Intern|Chicago, IL Remote United States|Nov 10#1"
     },
     "714f4f0c0040": {
@@ -144436,9 +144436,9 @@
       "term": "Nov 11",
       "apply_url": "https://go.vansh.nyc/1uz?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 12800,
+      "message_id": 22764,
       "chat_id": 7582459199,
-      "seq": 11493,
+      "seq": 18646,
       "identity": "https://go.vansh.nyc/1uz?s=y|Synopsys|Engineering Documentation and AI Automation Co-op|Nepean, Canada|Nov 11#1"
     },
     "c21c416ed88b": {
@@ -144460,9 +144460,9 @@
       "term": "Nov 05",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12802,
+      "message_id": 22769,
       "chat_id": 7582459199,
-      "seq": 11495,
+      "seq": 18650,
       "identity": "NOURL|RTX|Software Engineering Intern \ud83c\uddfa\ud83c\uddf8|Aurora, CO|Nov 05#1"
     },
     "266eeac86139": {
@@ -144472,9 +144472,9 @@
       "term": "Oct 21",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12803,
+      "message_id": 22772,
       "chat_id": 7582459199,
-      "seq": 11496,
+      "seq": 18653,
       "identity": "NOURL|RTX|Software Engineer Intern|Aurora, CO|Oct 21#1"
     },
     "ba0e075d6846": {
@@ -144484,9 +144484,9 @@
       "term": "Oct 26",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12805,
+      "message_id": 22770,
       "chat_id": 7582459199,
-      "seq": 11497,
+      "seq": 18651,
       "identity": "NOURL|AbbVie|Cybersecurity Intern, Business Technology Solutions|North Chicago, IL|Oct 26#1"
     },
     "13e52845e0c4": {
@@ -144496,9 +144496,9 @@
       "term": "Sep 25",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 12806,
+      "message_id": 22773,
       "chat_id": 7582459199,
-      "seq": 11498,
+      "seq": 18654,
       "identity": "NOURL|AbbVie|Business Technology Solutions Intern - Cloud Engineering|North Chicago, IL|Sep 25#1"
     },
     "d963f560fc94": {
@@ -205616,6 +205616,18 @@
       "chat_id": 7582459199,
       "seq": 18645,
       "identity": "https://lockheedmartin.eightfold.ai/careers/job/996477642584?utm_source=zapply|Lockheed Martin|Cyber Software Engineer Intern - Summer 2027|Herndon, VA|Summer 2027#1"
+    },
+    "c730495879b2": {
+      "company": "Skydio",
+      "role": "Flight Test Intern",
+      "location": "San Mateo, CA",
+      "term": "Oct 25",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 22771,
+      "chat_id": 7582459199,
+      "seq": 18652,
+      "identity": "NOURL|Skydio|Flight Test Intern|San Mateo, CA|Oct 25#1"
     }
   },
   "applied": {
@@ -205983,10 +205995,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18645,
+  "seq": 18654,
   "health": {
     "last_heartbeat": "2026-12-23T01:30:39Z",
-    "last_ok_run": "2026-12-23T02:20:41Z",
+    "last_ok_run": "2026-12-23T02:25:55Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -205994,8 +206006,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-23T00:20:39Z",
-      "duplicate-hash": "2026-12-23T00:20:33Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-23T02:25:54Z",
+      "duplicate-hash": "2026-12-23T02:25:39Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
