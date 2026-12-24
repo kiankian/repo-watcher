@@ -206960,6 +206960,18 @@
       "chat_id": 7582459199,
       "seq": 18936,
       "identity": "https://go.vansh.nyc/28Q?s=y|Evolve Technology|Applied Scientist Intern, CV and Sensor Fusion|Waltham, MA|Dec 24#1"
+    },
+    "a35f20b23c7c": {
+      "company": "Cummins",
+      "role": "Information Technology Intern",
+      "location": "Columbus, IN",
+      "term": "Dec 23",
+      "apply_url": "https://go.vansh.nyc/28R?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23103,
+      "chat_id": 7582459199,
+      "seq": 18937,
+      "identity": "https://go.vansh.nyc/28R?s=y|Cummins|Information Technology Intern|Columbus, IN|Dec 23#1"
     }
   },
   "applied": {
@@ -207327,10 +207339,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18936,
+  "seq": 18937,
   "health": {
     "last_heartbeat": "2026-12-24T16:30:25Z",
-    "last_ok_run": "2026-12-24T16:40:23Z",
+    "last_ok_run": "2026-12-24T16:45:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
