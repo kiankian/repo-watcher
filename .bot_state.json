@@ -149488,9 +149488,9 @@
       "term": "Nov 12",
       "apply_url": "https://go.vansh.nyc/1yh?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13282,
+      "message_id": 23157,
       "chat_id": 7582459199,
-      "seq": 11926,
+      "seq": 18982,
       "identity": "https://go.vansh.nyc/1yh?s=y|Bask Health|Machine Learning Engineer Intern|Remote United States|Nov 12#1"
     },
     "0d89b7d66d7c": {
@@ -149500,9 +149500,9 @@
       "term": "Nov 12",
       "apply_url": "https://go.vansh.nyc/1yi?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13283,
+      "message_id": 23159,
       "chat_id": 7582459199,
-      "seq": 11927,
+      "seq": 18983,
       "identity": "https://go.vansh.nyc/1yi?s=y|Bask Health|AI Engineering Intern|Remote United States|Nov 12#1"
     },
     "b5038820c095": {
@@ -149512,9 +149512,9 @@
       "term": "Nov 12",
       "apply_url": "https://go.vansh.nyc/1yl?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13284,
+      "message_id": 23160,
       "chat_id": 7582459199,
-      "seq": 11928,
+      "seq": 18984,
       "identity": "https://go.vansh.nyc/1yl?s=y|ASML|Data Scientist Intern|Wilton, CT|Nov 12#1"
     },
     "7a7166b37315": {
@@ -149524,9 +149524,9 @@
       "term": "Nov 11",
       "apply_url": "https://go.vansh.nyc/1ye?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13285,
+      "message_id": 23161,
       "chat_id": 7582459199,
-      "seq": 11929,
+      "seq": 18985,
       "identity": "https://go.vansh.nyc/1ye?s=y|Atalanta|Software Engineer Intern|Washington, DC|Nov 11#1"
     },
     "a46676f4ca56": {
@@ -149572,9 +149572,9 @@
       "term": "Oct 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13291,
+      "message_id": 23162,
       "chat_id": 7582459199,
-      "seq": 11933,
+      "seq": 18986,
       "identity": "NOURL|Affirm|Software Engineer Intern, Machine Learning|San Francisco, CA|Oct 02#1"
     },
     "6d521170d008": {
@@ -207248,6 +207248,18 @@
       "chat_id": 7582459199,
       "seq": 18964,
       "identity": "https://go.vansh.nyc/297?s=y|Fannie Mae|Cybersecurity Program Intern, Enterprise \ud83d\udec2|Reston, VA|Dec 23#1"
+    },
+    "71a524d6b159": {
+      "company": "Evolv Technologies",
+      "role": "Applied Scientist Intern, CV & Sensor Fusion",
+      "location": "Waltham, MA",
+      "term": "Dec 24",
+      "apply_url": "https://go.vansh.nyc/298?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23156,
+      "chat_id": 7582459199,
+      "seq": 18981,
+      "identity": "https://go.vansh.nyc/298?s=y|Evolv Technologies|Applied Scientist Intern, CV & Sensor Fusion|Waltham, MA|Dec 24#1"
     }
   },
   "applied": {
@@ -207615,10 +207627,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18980,
+  "seq": 18986,
   "health": {
     "last_heartbeat": "2026-12-24T22:45:24Z",
-    "last_ok_run": "2026-12-24T23:45:25Z",
+    "last_ok_run": "2026-12-24T23:50:34Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -207626,8 +207638,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-24T23:15:32Z",
-      "duplicate-hash": "2026-12-24T23:15:21Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-24T23:50:32Z",
+      "duplicate-hash": "2026-12-24T23:50:25Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
