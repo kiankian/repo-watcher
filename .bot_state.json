@@ -206864,6 +206864,30 @@
       "chat_id": 7582459199,
       "seq": 18926,
       "identity": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1?utm_source=Simplify&ref=Simplify|Guardant Health|Software Engineer Intern|Palo Alto, CA|Summer 2026#1"
+    },
+    "742857fb63b0": {
+      "company": "Guardant Health",
+      "role": "Software AI Intern",
+      "location": "Palo Alto, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 23093,
+      "chat_id": 7582459199,
+      "seq": 18929,
+      "identity": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1?utm_source=Simplify&ref=Simplify|Guardant Health|Software AI Intern|Palo Alto, CA|Summer 2026#1"
+    },
+    "59e61c8b1e83": {
+      "company": "Guardant Health",
+      "role": "AI/Data Science Intern",
+      "location": "Palo Alto, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 23094,
+      "chat_id": 7582459199,
+      "seq": 18930,
+      "identity": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1?utm_source=Simplify&ref=Simplify|Guardant Health|AI/Data Science Intern|Palo Alto, CA|Summer 2026#1"
     }
   },
   "applied": {
@@ -207231,10 +207255,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18928,
+  "seq": 18930,
   "health": {
     "last_heartbeat": "2026-12-24T13:10:23Z",
-    "last_ok_run": "2026-12-24T14:00:31Z",
+    "last_ok_run": "2026-12-24T14:05:25Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
