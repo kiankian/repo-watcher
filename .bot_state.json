@@ -206900,6 +206900,18 @@
       "chat_id": 7582459199,
       "seq": 18931,
       "identity": "NOURL|QuEra Computing|Applied AI Engineer Intern|Boston, MA|Dec 23#1"
+    },
+    "0a73669cc09e": {
+      "company": "Zions Bancorporation",
+      "role": "Software Engineer Intern",
+      "location": "Midvale, UT",
+      "term": "Dec 23",
+      "apply_url": "https://go.vansh.nyc/28N?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23096,
+      "chat_id": 7582459199,
+      "seq": 18932,
+      "identity": "https://go.vansh.nyc/28N?s=y|Zions Bancorporation|Software Engineer Intern|Midvale, UT|Dec 23#1"
     }
   },
   "applied": {
@@ -207267,10 +207279,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18931,
+  "seq": 18932,
   "health": {
     "last_heartbeat": "2026-12-24T14:25:22Z",
-    "last_ok_run": "2026-12-24T15:10:21Z",
+    "last_ok_run": "2026-12-24T15:15:38Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -207278,7 +207290,7 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-24T13:50:32Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-24T15:15:36Z",
       "duplicate-hash": "2026-12-24T13:50:30Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
