@@ -148804,9 +148804,9 @@
       "term": "Nov 12",
       "apply_url": "https://go.vansh.nyc/1xT?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13216,
+      "message_id": 23058,
       "chat_id": 7582459199,
-      "seq": 11866,
+      "seq": 18900,
       "identity": "https://go.vansh.nyc/1xT?s=y|Keysight Technologies|R&D Software Engineering Intern|Atlanta, GA|Nov 12#1"
     },
     "1b09e050a29b": {
@@ -148828,9 +148828,9 @@
       "term": "Nov 12",
       "apply_url": "https://go.vansh.nyc/1xV?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13218,
+      "message_id": 23059,
       "chat_id": 7582459199,
-      "seq": 11868,
+      "seq": 18901,
       "identity": "https://go.vansh.nyc/1xV?s=y|Keysight Technologies|Software Development Intern|Pleasant Grove, UT|Nov 12#1"
     },
     "947aac88a1d6": {
@@ -206600,6 +206600,18 @@
       "chat_id": 7582459199,
       "seq": 18893,
       "identity": "https://go.vansh.nyc/28J?s=y|Silna Health|AI Deployment Analyst Intern|New York, NY|Dec 22#1"
+    },
+    "b25edb3d8d39": {
+      "company": "ByteDance",
+      "role": "Software Engineer Project Intern, AI Agent Security",
+      "location": "San Jose, CA",
+      "term": "Dec 23",
+      "apply_url": "https://go.vansh.nyc/28L?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23057,
+      "chat_id": 7582459199,
+      "seq": 18899,
+      "identity": "https://go.vansh.nyc/28L?s=y|ByteDance|Software Engineer Project Intern, AI Agent Security|San Jose, CA|Dec 23#1"
     }
   },
   "applied": {
@@ -206967,10 +206979,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18898,
+  "seq": 18901,
   "health": {
     "last_heartbeat": "2026-12-24T00:30:25Z",
-    "last_ok_run": "2026-12-24T01:15:28Z",
+    "last_ok_run": "2026-12-24T01:20:42Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
