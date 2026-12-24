@@ -207104,6 +207104,30 @@
       "chat_id": 7582459199,
       "seq": 18948,
       "identity": "https://go.vansh.nyc/28V?s=y|West Monroe|Cybersecurity & Cloud and Infrastructure Consulting Intern|Chicago, IL|Dec 23#1"
+    },
+    "36f5fb4c299f": {
+      "company": "Public Service Enterprise Group",
+      "role": "IT Intern - EAPS Integration",
+      "location": "Newark, NJ",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/?ats=successfactors&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 23116,
+      "chat_id": 7582459199,
+      "seq": 18949,
+      "identity": "https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/?ats=successfactors&utm_source=Simplify&ref=Simplify|Public Service Enterprise Group|IT Intern - EAPS Integration|Newark, NJ|Summer 2026#1"
+    },
+    "4a445ed6239f": {
+      "company": "Brooklyn Public Library",
+      "role": "Web Applications Intern - Web Applications",
+      "location": "Brooklyn, NY",
+      "term": "Summer 2026",
+      "apply_url": "https://brooklynpubliclibrary.wd12.myworkdayjobs.com/BPL/job/Central-Library/SUNY-Summer-Intern--WebApps-_JR2026-438?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 23117,
+      "chat_id": 7582459199,
+      "seq": 18950,
+      "identity": "https://brooklynpubliclibrary.wd12.myworkdayjobs.com/BPL/job/Central-Library/SUNY-Summer-Intern--WebApps-_JR2026-438?utm_source=Simplify&ref=Simplify|Brooklyn Public Library|Web Applications Intern - Web Applications|Brooklyn, NY|Summer 2026#1"
     }
   },
   "applied": {
@@ -207471,10 +207495,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18948,
+  "seq": 18950,
   "health": {
     "last_heartbeat": "2026-12-24T19:10:28Z",
-    "last_ok_run": "2026-12-24T20:00:28Z",
+    "last_ok_run": "2026-12-24T20:05:22Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
