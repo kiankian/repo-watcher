@@ -206972,6 +206972,90 @@
       "chat_id": 7582459199,
       "seq": 18937,
       "identity": "https://go.vansh.nyc/28R?s=y|Cummins|Information Technology Intern|Columbus, IN|Dec 23#1"
+    },
+    "be62968f129d": {
+      "company": "DoorDash",
+      "role": "Software Engineer - Intern - Labs - Summer 2027",
+      "location": "San Francisco, CA",
+      "term": "FAANG+",
+      "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8263774",
+      "source": "Speedyapply Summer Repo",
+      "message_id": 23104,
+      "chat_id": 7582459199,
+      "seq": 18938,
+      "identity": "https://job-boards.greenhouse.io/doordashusa/jobs/8263774|DoorDash|Software Engineer - Intern - Labs - Summer 2027|San Francisco, CA|FAANG+#1"
+    },
+    "abbeed3f9334": {
+      "company": "Anyware Robotics",
+      "role": "Robotics Infrastructure Software Intern",
+      "location": "Fremont, CA",
+      "term": "Other",
+      "apply_url": "https://jobs.gusto.com/postings/anyware-robotics-robotics-infrastructure-software-intern-ddb8e3fc-ed64-45c5-8a48-41c1a5125177",
+      "source": "Speedyapply Summer Repo",
+      "message_id": 23105,
+      "chat_id": 7582459199,
+      "seq": 18939,
+      "identity": "https://jobs.gusto.com/postings/anyware-robotics-robotics-infrastructure-software-intern-ddb8e3fc-ed64-45c5-8a48-41c1a5125177|Anyware Robotics|Robotics Infrastructure Software Intern|Fremont, CA|Other#1"
+    },
+    "3c235f13faa4": {
+      "company": "Guardant Health",
+      "role": "Software AI Intern",
+      "location": "Palo Alto, CA",
+      "term": "Other",
+      "apply_url": "https://gh.wd1.myworkdayjobs.com/en-US/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1",
+      "source": "Speedyapply Summer Repo",
+      "message_id": 23106,
+      "chat_id": 7582459199,
+      "seq": 18940,
+      "identity": "https://gh.wd1.myworkdayjobs.com/en-US/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1|Guardant Health|Software AI Intern|Palo Alto, CA|Other#1"
+    },
+    "f79aaf200b90": {
+      "company": "Guardant Health",
+      "role": "Software Engineer Intern",
+      "location": "Palo Alto, CA",
+      "term": "Other",
+      "apply_url": "https://gh.wd1.myworkdayjobs.com/en-US/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1",
+      "source": "Speedyapply Summer Repo",
+      "message_id": 23107,
+      "chat_id": 7582459199,
+      "seq": 18941,
+      "identity": "https://gh.wd1.myworkdayjobs.com/en-US/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1|Guardant Health|Software Engineer Intern|Palo Alto, CA|Other#1"
+    },
+    "4636ec6e77b8": {
+      "company": "Guardant Health",
+      "role": "Software AI Intern",
+      "location": "Palo Alto, CA",
+      "term": "Other",
+      "apply_url": "https://gh.wd1.myworkdayjobs.com/en-US/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1",
+      "source": "Speedyapply Summer Repo",
+      "message_id": 23108,
+      "chat_id": 7582459199,
+      "seq": 18942,
+      "identity": "https://gh.wd1.myworkdayjobs.com/en-US/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1|Guardant Health|Software AI Intern|Palo Alto, CA|Other#1"
+    },
+    "fc67d09701a7": {
+      "company": "Overview Energy",
+      "role": "Embedded Systems Intern",
+      "location": "Ashburn, VA",
+      "term": "Other",
+      "apply_url": "https://jobs.ashbyhq.com/overviewenergy/c6f13e87-c70c-411d-9bd3-7d3484c56849",
+      "source": "Speedyapply Summer Repo",
+      "message_id": 23109,
+      "chat_id": 7582459199,
+      "seq": 18943,
+      "identity": "https://jobs.ashbyhq.com/overviewenergy/c6f13e87-c70c-411d-9bd3-7d3484c56849|Overview Energy|Embedded Systems Intern|Ashburn, VA|Other#1"
+    },
+    "f53f346f7bab": {
+      "company": "VIAVI",
+      "role": "Software Engineering Co-Op",
+      "location": "Bothell, WA",
+      "term": "Other",
+      "apply_url": "https://viavisolutions.wd1.myworkdayjobs.com/en-US/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457",
+      "source": "Speedyapply Summer Repo",
+      "message_id": 23110,
+      "chat_id": 7582459199,
+      "seq": 18944,
+      "identity": "https://viavisolutions.wd1.myworkdayjobs.com/en-US/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457|VIAVI|Software Engineering Co-Op|Bothell, WA|Other#1"
     }
   },
   "applied": {
@@ -207339,10 +207423,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18937,
+  "seq": 18944,
   "health": {
     "last_heartbeat": "2026-12-24T17:40:23Z",
-    "last_ok_run": "2026-12-24T18:30:27Z",
+    "last_ok_run": "2026-12-24T18:35:31Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
