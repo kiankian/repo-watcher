@@ -206612,6 +206612,42 @@
       "chat_id": 7582459199,
       "seq": 18899,
       "identity": "https://go.vansh.nyc/28L?s=y|ByteDance|Software Engineer Project Intern, AI Agent Security|San Jose, CA|Dec 23#1"
+    },
+    "d5c122c03935": {
+      "company": "ByteDance",
+      "role": "Software Engineer Project Intern (AI Agent Security)  - 2027 Start",
+      "location": "San Jose, California",
+      "term": "Summer 2027",
+      "apply_url": "https://joinbytedance.com/search/7721601232116353333?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 23060,
+      "chat_id": 7582459199,
+      "seq": 18902,
+      "identity": "https://joinbytedance.com/search/7721601232116353333?utm_source=zapply|ByteDance|Software Engineer Project Intern (AI Agent Security)  - 2027 Start|San Jose, California|Summer 2027#1"
+    },
+    "f49549b742e0": {
+      "company": "Lockheed Martin",
+      "role": "Software Engineering Intern - Summer 2027",
+      "location": "Littleton, CO",
+      "term": "Summer 2027",
+      "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996477854794?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 23061,
+      "chat_id": 7582459199,
+      "seq": 18903,
+      "identity": "https://lockheedmartin.eightfold.ai/careers/job/996477854794?utm_source=zapply|Lockheed Martin|Software Engineering Intern - Summer 2027|Littleton, CO|Summer 2027#1"
+    },
+    "e821ec905d28": {
+      "company": "Lockheed Martin",
+      "role": "Systems Engineer Intern",
+      "location": "Sunnyvale, CA",
+      "term": "Summer 2027",
+      "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996478604924?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 23062,
+      "chat_id": 7582459199,
+      "seq": 18904,
+      "identity": "https://lockheedmartin.eightfold.ai/careers/job/996478604924?utm_source=zapply|Lockheed Martin|Systems Engineer Intern|Sunnyvale, CA|Summer 2027#1"
     }
   },
   "applied": {
@@ -206979,10 +207015,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18901,
+  "seq": 18904,
   "health": {
     "last_heartbeat": "2026-12-24T01:30:25Z",
-    "last_ok_run": "2026-12-24T01:40:23Z",
+    "last_ok_run": "2026-12-24T01:45:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
