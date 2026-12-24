@@ -149092,9 +149092,9 @@
       "term": "Nov 12",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13241,
+      "message_id": 23130,
       "chat_id": 7582459199,
-      "seq": 11890,
+      "seq": 18961,
       "identity": "NOURL|Autodesk|Software Developer Intern|Montreal, Canada|Nov 12#1"
     },
     "3831f065c4b1": {
@@ -149104,9 +149104,9 @@
       "term": "Nov 10",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13242,
+      "message_id": 23132,
       "chat_id": 7582459199,
-      "seq": 11891,
+      "seq": 18962,
       "identity": "NOURL|General Motors|Machine Learning Engineer Intern, Embodied AI|Sunnyvale, CA|Nov 10#1"
     },
     "f5d691f4a1a7": {
@@ -149116,9 +149116,9 @@
       "term": "Nov 09",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13243,
+      "message_id": 23133,
       "chat_id": 7582459199,
-      "seq": 11892,
+      "seq": 18963,
       "identity": "NOURL|National Interstate Insurance|Telematics / Predictive Analytics Intern \ud83d\udec2|Cincinnati, OH|Nov 09#1"
     },
     "9ed90e761438": {
@@ -207152,6 +207152,90 @@
       "chat_id": 7582459199,
       "seq": 18952,
       "identity": "https://go.vansh.nyc/28Y?s=y|Sunoco|Data Analytics Intern|Dallas, TX|Dec 17#1"
+    },
+    "50ead307b910": {
+      "company": "Kaiser Permanente",
+      "role": "Data Analytics Intern",
+      "location": "Tustin, CA",
+      "term": "Dec 24",
+      "apply_url": "https://go.vansh.nyc/290?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23123,
+      "chat_id": 7582459199,
+      "seq": 18954,
+      "identity": "https://go.vansh.nyc/290?s=y|Kaiser Permanente|Data Analytics Intern|Tustin, CA|Dec 24#1"
+    },
+    "5e3d0048afb7": {
+      "company": "Pegasystems",
+      "role": "Software Engineer Intern",
+      "location": "Waltham, MA Manchester, NH United States",
+      "term": "Dec 23",
+      "apply_url": "https://go.vansh.nyc/295?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23124,
+      "chat_id": 7582459199,
+      "seq": 18955,
+      "identity": "https://go.vansh.nyc/295?s=y|Pegasystems|Software Engineer Intern|Waltham, MA Manchester, NH United States|Dec 23#1"
+    },
+    "38c9b9f04d0b": {
+      "company": "Pegasystems",
+      "role": "UX Engineering Intern",
+      "location": "Waltham, MA",
+      "term": "Dec 23",
+      "apply_url": "https://go.vansh.nyc/296?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23125,
+      "chat_id": 7582459199,
+      "seq": 18956,
+      "identity": "https://go.vansh.nyc/296?s=y|Pegasystems|UX Engineering Intern|Waltham, MA|Dec 23#1"
+    },
+    "7cab310a5d10": {
+      "company": "Pegasystems",
+      "role": "UI Engineering Intern",
+      "location": "United States",
+      "term": "Dec 22",
+      "apply_url": "https://go.vansh.nyc/291?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23126,
+      "chat_id": 7582459199,
+      "seq": 18957,
+      "identity": "https://go.vansh.nyc/291?s=y|Pegasystems|UI Engineering Intern|United States|Dec 22#1"
+    },
+    "f81fda3efb29": {
+      "company": "Pegasystems",
+      "role": "Software Engineering Intern, Customer Service and GenAI",
+      "location": "Waltham, MA",
+      "term": "Dec 22",
+      "apply_url": "https://go.vansh.nyc/292?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23127,
+      "chat_id": 7582459199,
+      "seq": 18958,
+      "identity": "https://go.vansh.nyc/292?s=y|Pegasystems|Software Engineering Intern, Customer Service and GenAI|Waltham, MA|Dec 22#1"
+    },
+    "8b508891689b": {
+      "company": "Pegasystems",
+      "role": "Product Management Intern",
+      "location": "Waltham, MA",
+      "term": "Dec 22",
+      "apply_url": "https://go.vansh.nyc/293?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23128,
+      "chat_id": 7582459199,
+      "seq": 18959,
+      "identity": "https://go.vansh.nyc/293?s=y|Pegasystems|Product Management Intern|Waltham, MA|Dec 22#1"
+    },
+    "613a02cf503d": {
+      "company": "Pegasystems",
+      "role": "Cloud Engineering Intern",
+      "location": "Waltham, MA",
+      "term": "Dec 22",
+      "apply_url": "https://go.vansh.nyc/294?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23129,
+      "chat_id": 7582459199,
+      "seq": 18960,
+      "identity": "https://go.vansh.nyc/294?s=y|Pegasystems|Cloud Engineering Intern|Waltham, MA|Dec 22#1"
     }
   },
   "applied": {
@@ -207519,10 +207603,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18953,
+  "seq": 18963,
   "health": {
     "last_heartbeat": "2026-12-24T20:30:27Z",
-    "last_ok_run": "2026-12-24T20:50:25Z",
+    "last_ok_run": "2026-12-24T20:55:35Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -207530,8 +207614,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-24T20:20:28Z",
-      "duplicate-hash": "2026-12-24T20:20:27Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-24T20:55:34Z",
+      "duplicate-hash": "2026-12-24T20:55:30Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
