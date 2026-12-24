@@ -206576,6 +206576,18 @@
       "chat_id": 7582459199,
       "seq": 18885,
       "identity": "https://go.vansh.nyc/28H?s=y|Cincinnati Financial|Data Science Intern|Fairfield, OH|Dec 23#1"
+    },
+    "982c0eb9d883": {
+      "company": "Silna Health",
+      "role": "AI Deployment Analyst Intern",
+      "location": "NYC",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 23043,
+      "chat_id": 7582459199,
+      "seq": 18889,
+      "identity": "https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true&utm_source=Simplify&ref=Simplify|Silna Health|AI Deployment Analyst Intern|NYC|Summer 2026#1"
     }
   },
   "applied": {
@@ -206943,10 +206955,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18888,
+  "seq": 18889,
   "health": {
     "last_heartbeat": "2026-12-24T00:30:25Z",
-    "last_ok_run": "2026-12-24T00:30:25Z",
+    "last_ok_run": "2026-12-24T00:35:22Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
