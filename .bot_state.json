@@ -206780,6 +206780,18 @@
       "chat_id": 7582459199,
       "seq": 18917,
       "identity": "https://go.vansh.nyc/28M?s=y|Faith Technologies|AI Engineer Intern|Menasha, WI|Dec 21#1"
+    },
+    "e7d6e0d969f2": {
+      "company": "Shield AI",
+      "role": "Summer Intern - Human Machine Teaming",
+      "location": "Arlington County, Arlington, VA",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.ashbyhq.com/shield/52dfdcb9-e279-49de-97d0-08b7cc33179e/application?embed=true&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 23082,
+      "chat_id": 7582459199,
+      "seq": 18920,
+      "identity": "https://jobs.ashbyhq.com/shield/52dfdcb9-e279-49de-97d0-08b7cc33179e/application?embed=true&utm_source=Simplify&ref=Simplify|Shield AI|Summer Intern - Human Machine Teaming|Arlington County, Arlington, VA|Summer 2026#1"
     }
   },
   "applied": {
@@ -207147,10 +207159,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18919,
+  "seq": 18920,
   "health": {
     "last_heartbeat": "2026-12-24T09:45:21Z",
-    "last_ok_run": "2026-12-24T10:30:27Z",
+    "last_ok_run": "2026-12-24T10:35:22Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
