@@ -149080,9 +149080,9 @@
       "term": "Nov 12",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13240,
+      "message_id": 23120,
       "chat_id": 7582459199,
-      "seq": 11889,
+      "seq": 18953,
       "identity": "NOURL|Cigna|Software Engineering Intern|**4 locations**St. Louis, MO Austin, TX Morris Plains, NJ Bloomfield, CT|Nov 12#1"
     },
     "5ee4d28fec79": {
@@ -207128,6 +207128,30 @@
       "chat_id": 7582459199,
       "seq": 18950,
       "identity": "https://brooklynpubliclibrary.wd12.myworkdayjobs.com/BPL/job/Central-Library/SUNY-Summer-Intern--WebApps-_JR2026-438?utm_source=Simplify&ref=Simplify|Brooklyn Public Library|Web Applications Intern - Web Applications|Brooklyn, NY|Summer 2026#1"
+    },
+    "b291d808e1bb": {
+      "company": "Public Service Enterprise Group",
+      "role": "IT Intern, EAPS Integration",
+      "location": "Newark, NJ",
+      "term": "Dec 24",
+      "apply_url": "https://go.vansh.nyc/28X?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23118,
+      "chat_id": 7582459199,
+      "seq": 18951,
+      "identity": "https://go.vansh.nyc/28X?s=y|Public Service Enterprise Group|IT Intern, EAPS Integration|Newark, NJ|Dec 24#1"
+    },
+    "30c07dc87196": {
+      "company": "Sunoco",
+      "role": "Data Analytics Intern",
+      "location": "Dallas, TX",
+      "term": "Dec 17",
+      "apply_url": "https://go.vansh.nyc/28Y?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23119,
+      "chat_id": 7582459199,
+      "seq": 18952,
+      "identity": "https://go.vansh.nyc/28Y?s=y|Sunoco|Data Analytics Intern|Dallas, TX|Dec 17#1"
     }
   },
   "applied": {
@@ -207495,10 +207519,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18950,
+  "seq": 18953,
   "health": {
     "last_heartbeat": "2026-12-24T19:10:28Z",
-    "last_ok_run": "2026-12-24T20:15:22Z",
+    "last_ok_run": "2026-12-24T20:20:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -207506,8 +207530,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-24T18:50:32Z",
-      "duplicate-hash": "2026-12-24T13:50:30Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-24T20:20:28Z",
+      "duplicate-hash": "2026-12-24T20:20:27Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
