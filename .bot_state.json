@@ -148840,9 +148840,9 @@
       "term": "Nov 12",
       "apply_url": "https://go.vansh.nyc/1xR?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13219,
+      "message_id": 23063,
       "chat_id": 7582459199,
-      "seq": 11869,
+      "seq": 18905,
       "identity": "https://go.vansh.nyc/1xR?s=y|General Dynamics Mission Systems, Inc.|Software/Systems Engineering Intern \ud83c\uddfa\ud83c\uddf8|Middletown, RI|Nov 12#1"
     },
     "e92f1b32821c": {
@@ -148864,9 +148864,9 @@
       "term": "Nov 12",
       "apply_url": "https://go.vansh.nyc/1xN?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13221,
+      "message_id": 23065,
       "chat_id": 7582459199,
-      "seq": 11871,
+      "seq": 18906,
       "identity": "https://go.vansh.nyc/1xN?s=y|Encore Global|IT Data Analyst Intern|Schiller Park, IL|Nov 12#1"
     },
     "b696a5553ba6": {
@@ -206648,6 +206648,18 @@
       "chat_id": 7582459199,
       "seq": 18904,
       "identity": "https://lockheedmartin.eightfold.ai/careers/job/996478604924?utm_source=zapply|Lockheed Martin|Systems Engineer Intern|Sunnyvale, CA|Summer 2027#1"
+    },
+    "0cca2fb27ca7": {
+      "company": "Stoke Space",
+      "role": "Software Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "Kent, WA",
+      "term": "Nov 04",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 23066,
+      "chat_id": 7582459199,
+      "seq": 18907,
+      "identity": "NOURL|Stoke Space|Software Intern \ud83c\uddfa\ud83c\uddf8|Kent, WA|Nov 04#1"
     }
   },
   "applied": {
@@ -207015,10 +207027,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18904,
+  "seq": 18907,
   "health": {
     "last_heartbeat": "2026-12-24T01:30:25Z",
-    "last_ok_run": "2026-12-24T02:15:26Z",
+    "last_ok_run": "2026-12-24T02:20:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -207026,8 +207038,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-24T01:15:27Z",
-      "duplicate-hash": "2026-12-24T01:15:23Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-24T02:20:26Z",
+      "duplicate-hash": "2026-12-24T02:20:22Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
