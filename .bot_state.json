@@ -206828,6 +206828,18 @@
       "chat_id": 7582459199,
       "seq": 18923,
       "identity": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1?utm_source=Simplify&ref=Simplify|Guardant Health|Software AI Intern|Palo Alto, CA|Summer 2026#1"
+    },
+    "6cd0d75b8fbe": {
+      "company": "Parsons",
+      "role": "Software Engineer Co-Op - TS/SCI",
+      "location": "VA, Centreville, R187147",
+      "term": "Summer 2027",
+      "apply_url": "https://parsons.wd5.myworkdayjobs.com/search/job/US---VA-Centreville/Software-Engineer-Co-Op---TS-SCI_R187147?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 23086,
+      "chat_id": 7582459199,
+      "seq": 18924,
+      "identity": "https://parsons.wd5.myworkdayjobs.com/search/job/US---VA-Centreville/Software-Engineer-Co-Op---TS-SCI_R187147?utm_source=zapply|Parsons|Software Engineer Co-Op - TS/SCI|VA, Centreville, R187147|Summer 2027#1"
     }
   },
   "applied": {
@@ -207195,10 +207207,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18923,
+  "seq": 18924,
   "health": {
     "last_heartbeat": "2026-12-24T11:50:24Z",
-    "last_ok_run": "2026-12-24T12:10:25Z",
+    "last_ok_run": "2026-12-24T12:15:23Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
