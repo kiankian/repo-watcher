@@ -148660,9 +148660,9 @@
       "term": "Sep 11",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13196,
+      "message_id": 23051,
       "chat_id": 7582459199,
-      "seq": 11853,
+      "seq": 18895,
       "identity": "NOURL|Axon|Software Engineer Intern, R&D Program|Seattle, WA|Sep 11#1"
     },
     "f67ed9a60b5b": {
@@ -148708,9 +148708,9 @@
       "term": "Nov 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13200,
+      "message_id": 23050,
       "chat_id": 7582459199,
-      "seq": 11857,
+      "seq": 18894,
       "identity": "NOURL|Micron Technology|AI Engineering Intern, SMAI TD|Boise, ID|Nov 02#1"
     },
     "07b30d603cd4": {
@@ -206588,6 +206588,18 @@
       "chat_id": 7582459199,
       "seq": 18889,
       "identity": "https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true&utm_source=Simplify&ref=Simplify|Silna Health|AI Deployment Analyst Intern|NYC|Summer 2026#1"
+    },
+    "c6fa0866b13a": {
+      "company": "Silna Health",
+      "role": "AI Deployment Analyst Intern",
+      "location": "New York, NY",
+      "term": "Dec 22",
+      "apply_url": "https://go.vansh.nyc/28J?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23049,
+      "chat_id": 7582459199,
+      "seq": 18893,
+      "identity": "https://go.vansh.nyc/28J?s=y|Silna Health|AI Deployment Analyst Intern|New York, NY|Dec 22#1"
     }
   },
   "applied": {
@@ -206955,10 +206967,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18892,
+  "seq": 18895,
   "health": {
     "last_heartbeat": "2026-12-24T00:30:25Z",
-    "last_ok_run": "2026-12-24T00:45:26Z",
+    "last_ok_run": "2026-12-24T00:50:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
