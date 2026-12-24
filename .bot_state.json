@@ -206840,6 +206840,30 @@
       "chat_id": 7582459199,
       "seq": 18924,
       "identity": "https://parsons.wd5.myworkdayjobs.com/search/job/US---VA-Centreville/Software-Engineer-Co-Op---TS-SCI_R187147?utm_source=zapply|Parsons|Software Engineer Co-Op - TS/SCI|VA, Centreville, R187147|Summer 2027#1"
+    },
+    "c4eba82dc286": {
+      "company": "Guardant Health",
+      "role": "Web Applications Intern",
+      "location": "Palo Alto, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 23087,
+      "chat_id": 7582459199,
+      "seq": 18925,
+      "identity": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1?utm_source=Simplify&ref=Simplify|Guardant Health|Web Applications Intern|Palo Alto, CA|Summer 2026#1"
+    },
+    "785ab663dfc7": {
+      "company": "Guardant Health",
+      "role": "Software Engineer Intern",
+      "location": "Palo Alto, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 23088,
+      "chat_id": 7582459199,
+      "seq": 18926,
+      "identity": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1?utm_source=Simplify&ref=Simplify|Guardant Health|Software Engineer Intern|Palo Alto, CA|Summer 2026#1"
     }
   },
   "applied": {
@@ -207207,10 +207231,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18924,
+  "seq": 18926,
   "health": {
     "last_heartbeat": "2026-12-24T11:50:24Z",
-    "last_ok_run": "2026-12-24T13:00:30Z",
+    "last_ok_run": "2026-12-24T13:05:23Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
