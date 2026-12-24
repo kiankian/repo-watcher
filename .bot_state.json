@@ -206816,6 +206816,18 @@
       "chat_id": 7582459199,
       "seq": 18922,
       "identity": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Boise/Software-Engineer-Intern_2026-22958?utm_source=zapply|Schweitzer Engineering Laboratories|Software Engineer Intern|Idaho - Boise|Summer 2027#1"
+    },
+    "9ab8ce1c075f": {
+      "company": "Guardant Health",
+      "role": "Software AI Intern",
+      "location": "Palo Alto, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 23085,
+      "chat_id": 7582459199,
+      "seq": 18923,
+      "identity": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1?utm_source=Simplify&ref=Simplify|Guardant Health|Software AI Intern|Palo Alto, CA|Summer 2026#1"
     }
   },
   "applied": {
@@ -207183,10 +207195,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18922,
+  "seq": 18923,
   "health": {
     "last_heartbeat": "2026-12-24T11:50:24Z",
-    "last_ok_run": "2026-12-24T12:00:59Z",
+    "last_ok_run": "2026-12-24T12:05:34Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
