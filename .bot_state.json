@@ -148516,9 +148516,9 @@
       "term": "Nov 11",
       "apply_url": "https://go.vansh.nyc/1xf?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13183,
+      "message_id": 23040,
       "chat_id": 7582459199,
-      "seq": 11841,
+      "seq": 18886,
       "identity": "https://go.vansh.nyc/1xf?s=y|Garmin International|IT DevOps Administrator Intern|Olathe, KS|Nov 11#1"
     },
     "049deceedb6c": {
@@ -148528,9 +148528,9 @@
       "term": "Nov 11",
       "apply_url": "https://go.vansh.nyc/1xr?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13184,
+      "message_id": 23041,
       "chat_id": 7582459199,
-      "seq": 11842,
+      "seq": 18887,
       "identity": "https://go.vansh.nyc/1xr?s=y|Encore Global|IT Security Intern|Coppell, TX|Nov 11#1"
     },
     "83ef1b7052f1": {
@@ -148540,9 +148540,9 @@
       "term": "Nov 11",
       "apply_url": "https://go.vansh.nyc/1xe?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13185,
+      "message_id": 23042,
       "chat_id": 7582459199,
-      "seq": 11843,
+      "seq": 18888,
       "identity": "https://go.vansh.nyc/1xe?s=y|Diversified Gas & Oil Corporation|Information Technology Intern|Birmingham, AL|Nov 11#1"
     },
     "075f9a817449": {
@@ -206540,6 +206540,42 @@
       "chat_id": 7582459199,
       "seq": 18882,
       "identity": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern----Pharma-Technical-Development-Program---Purification--Microbiology--and-Virology--PMV-_202612-133079?utm_source=Simplify&ref=Simplify|Genentech|Intern - Multiple Teams|South SF|Summer 2026#1"
+    },
+    "326e220a2fcf": {
+      "company": "Vallourec",
+      "role": "Business Development Data & Analytics Intern",
+      "location": "Houston, TX",
+      "term": "Dec 23",
+      "apply_url": "https://go.vansh.nyc/28I?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23037,
+      "chat_id": 7582459199,
+      "seq": 18883,
+      "identity": "https://go.vansh.nyc/28I?s=y|Vallourec|Business Development Data & Analytics Intern|Houston, TX|Dec 23#1"
+    },
+    "b8b40b8ac1f1": {
+      "company": "OceanX",
+      "role": "Data & AI Intern",
+      "location": "New York, NY",
+      "term": "Dec 23",
+      "apply_url": "https://go.vansh.nyc/28G?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23038,
+      "chat_id": 7582459199,
+      "seq": 18884,
+      "identity": "https://go.vansh.nyc/28G?s=y|OceanX|Data & AI Intern|New York, NY|Dec 23#1"
+    },
+    "32e93c03f521": {
+      "company": "Cincinnati Financial",
+      "role": "Data Science Intern",
+      "location": "Fairfield, OH",
+      "term": "Dec 23",
+      "apply_url": "https://go.vansh.nyc/28H?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23039,
+      "chat_id": 7582459199,
+      "seq": 18885,
+      "identity": "https://go.vansh.nyc/28H?s=y|Cincinnati Financial|Data Science Intern|Fairfield, OH|Dec 23#1"
     }
   },
   "applied": {
@@ -206907,10 +206943,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18882,
+  "seq": 18888,
   "health": {
     "last_heartbeat": "2026-12-23T23:20:22Z",
-    "last_ok_run": "2026-12-24T00:10:25Z",
+    "last_ok_run": "2026-12-24T00:15:44Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
