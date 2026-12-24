@@ -207068,6 +207068,42 @@
       "chat_id": 7582459199,
       "seq": 18945,
       "identity": "https://go.vansh.nyc/28S?s=y|Koniag Cyber Solutions|Cybersecurity Intern|Grand Rapids, MI|Dec 23#1"
+    },
+    "8395f25f8ce5": {
+      "company": "West Monroe",
+      "role": "Cybersecurity & Cloud and Infrastructure Consulting Intern",
+      "location": "New York, NY",
+      "term": "Dec 23",
+      "apply_url": "https://go.vansh.nyc/28T?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23113,
+      "chat_id": 7582459199,
+      "seq": 18946,
+      "identity": "https://go.vansh.nyc/28T?s=y|West Monroe|Cybersecurity & Cloud and Infrastructure Consulting Intern|New York, NY|Dec 23#1"
+    },
+    "53924a5aede5": {
+      "company": "West Monroe",
+      "role": "Cybersecurity & Cloud and Infrastructure Consulting Intern",
+      "location": "Los Angeles, CA",
+      "term": "Dec 23",
+      "apply_url": "https://go.vansh.nyc/28U?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23114,
+      "chat_id": 7582459199,
+      "seq": 18947,
+      "identity": "https://go.vansh.nyc/28U?s=y|West Monroe|Cybersecurity & Cloud and Infrastructure Consulting Intern|Los Angeles, CA|Dec 23#1"
+    },
+    "925064864bc0": {
+      "company": "West Monroe",
+      "role": "Cybersecurity & Cloud and Infrastructure Consulting Intern",
+      "location": "Chicago, IL",
+      "term": "Dec 23",
+      "apply_url": "https://go.vansh.nyc/28V?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23115,
+      "chat_id": 7582459199,
+      "seq": 18948,
+      "identity": "https://go.vansh.nyc/28V?s=y|West Monroe|Cybersecurity & Cloud and Infrastructure Consulting Intern|Chicago, IL|Dec 23#1"
     }
   },
   "applied": {
@@ -207435,10 +207471,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18945,
+  "seq": 18948,
   "health": {
     "last_heartbeat": "2026-12-24T19:10:28Z",
-    "last_ok_run": "2026-12-24T19:10:28Z",
+    "last_ok_run": "2026-12-24T19:15:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
