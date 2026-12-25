@@ -149848,9 +149848,9 @@
       "term": "Nov 06",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13329,
+      "message_id": 23193,
       "chat_id": 7582459199,
-      "seq": 11956,
+      "seq": 19011,
       "identity": "NOURL|Invitation-charter|Data Science Intern|Greenwood Village, CO|Nov 06#1"
     },
     "e12baaaef075": {
@@ -149860,9 +149860,9 @@
       "term": "Nov 06",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13330,
+      "message_id": 23194,
       "chat_id": 7582459199,
-      "seq": 11957,
+      "seq": 19012,
       "identity": "NOURL|Invitation-charter|Data Developer Intern|Greenwood Village, CO|Nov 06#1"
     },
     "113e091aea59": {
@@ -149872,9 +149872,9 @@
       "term": "Oct 26",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13331,
+      "message_id": 23195,
       "chat_id": 7582459199,
-      "seq": 11958,
+      "seq": 19013,
       "identity": "NOURL|Northrop Grumman|Software Engineer Intern|Colorado Springs, CO|Oct 26#1"
     },
     "dbf4b8ba6f74": {
@@ -149908,9 +149908,9 @@
       "term": "Nov 09",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13337,
+      "message_id": 23190,
       "chat_id": 7582459199,
-      "seq": 11961,
+      "seq": 19009,
       "identity": "NOURL|Cisco|Software Engineer Intern, Full-Stack / Backend I|San Jose, CA Austin, TX Research Triangle Park, NC|Nov 09#1"
     },
     "831a7c7f9ae4": {
@@ -149920,9 +149920,9 @@
       "term": "Nov 06",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13338,
+      "message_id": 23192,
       "chat_id": 7582459199,
-      "seq": 11962,
+      "seq": 19010,
       "identity": "NOURL|T-Mobile|AI Strategist Intern|Bellevue, WA|Nov 06#1"
     },
     "9a4280a3d746": {
@@ -207296,6 +207296,18 @@
       "chat_id": 7582459199,
       "seq": 19003,
       "identity": "https://go.vansh.nyc/29a?s=y|General Dynamics Information Technology|Cloud Developer Intern|Falls Church, VA|Dec 09#1"
+    },
+    "7a1bb9ae1c36": {
+      "company": "Airborne Maintenance and Engineering Services",
+      "role": "Software Engineer Intern",
+      "location": "Wilmington, OH",
+      "term": "Dec 24",
+      "apply_url": "https://go.vansh.nyc/29c?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23189,
+      "chat_id": 7582459199,
+      "seq": 19008,
+      "identity": "https://go.vansh.nyc/29c?s=y|Airborne Maintenance and Engineering Services|Software Engineer Intern|Wilmington, OH|Dec 24#1"
     }
   },
   "applied": {
@@ -207663,10 +207675,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19007,
+  "seq": 19013,
   "health": {
     "last_heartbeat": "2026-12-25T02:30:27Z",
-    "last_ok_run": "2026-12-25T03:10:22Z",
+    "last_ok_run": "2026-12-25T03:15:30Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -207674,8 +207686,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-25T01:20:29Z",
-      "duplicate-hash": "2026-12-25T01:15:25Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-25T03:15:28Z",
+      "duplicate-hash": "2026-12-25T03:15:22Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
