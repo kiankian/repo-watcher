@@ -74080,9 +74080,9 @@
       "term": "Oct 15",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13394,
+      "message_id": 23232,
       "chat_id": 7582459199,
-      "seq": 11992,
+      "seq": 19039,
       "identity": "NOURL|RTX|Quality Assurance Intern \ud83c\uddfa\ud83c\uddf8|Cheshire, CT|Oct 15#1"
     },
     "c260f63d71a9": {
@@ -74092,9 +74092,9 @@
       "term": "Oct 14",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13395,
+      "message_id": 23233,
       "chat_id": 7582459199,
-      "seq": 11993,
+      "seq": 19040,
       "identity": "NOURL|Northrop Grumman|Tech Publications & Training Intern, Product Support \ud83c\uddfa\ud83c\uddf8|Saint Augustine, FL|Oct 14#1"
     },
     "e87817e1df81": {
@@ -74104,9 +74104,9 @@
       "term": "Oct 14",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13396,
+      "message_id": 23234,
       "chat_id": 7582459199,
-      "seq": 11994,
+      "seq": 19041,
       "identity": "NOURL|CACI|Software Engineering Intern|Florham Park, NJ|Oct 14#1"
     },
     "500a71610014": {
@@ -74116,9 +74116,9 @@
       "term": "Oct 13",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13397,
+      "message_id": 23235,
       "chat_id": 7582459199,
-      "seq": 11995,
+      "seq": 19042,
       "identity": "NOURL|Northrop Grumman|Computer Engineer Intern \ud83c\uddfa\ud83c\uddf8|Manhattan Beach, CA|Oct 13#1"
     },
     "30a8e2404497": {
@@ -207356,6 +207356,18 @@
       "chat_id": 7582459199,
       "seq": 19029,
       "identity": "https://lockheedmartin.eightfold.ai/careers/job/996478758564?utm_source=zapply|Lockheed Martin|Software Engineering Intern|Orlando, FL|Summer 2027#1"
+    },
+    "5f769d95ea7a": {
+      "company": "Takeda",
+      "role": "Manufacturing Science AI/ML Intern",
+      "location": "Round Lake, IL",
+      "term": "Dec 22",
+      "apply_url": "https://go.vansh.nyc/29g?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23231,
+      "chat_id": 7582459199,
+      "seq": 19038,
+      "identity": "https://go.vansh.nyc/29g?s=y|Takeda|Manufacturing Science AI/ML Intern|Round Lake, IL|Dec 22#1"
     }
   },
   "applied": {
@@ -207723,10 +207735,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19037,
+  "seq": 19042,
   "health": {
     "last_heartbeat": "2026-12-25T14:15:28Z",
-    "last_ok_run": "2026-12-25T15:15:27Z",
+    "last_ok_run": "2026-12-25T15:20:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
