@@ -149668,9 +149668,9 @@
       "term": "Nov 10",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13309,
+      "message_id": 23172,
       "chat_id": 7582459199,
-      "seq": 11941,
+      "seq": 18993,
       "identity": "NOURL|Renesas Electronics|Applications Engineer Intern|Morrisville, NC|Nov 10#1"
     },
     "bce0e4f82237": {
@@ -149680,9 +149680,9 @@
       "term": "Nov 09",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13310,
+      "message_id": 23173,
       "chat_id": 7582459199,
-      "seq": 11942,
+      "seq": 18994,
       "identity": "NOURL|RTX|Software Engineering Intern \ud83c\uddfa\ud83c\uddf8|Largo, FL|Nov 09#1"
     },
     "33dff0ec6de1": {
@@ -149692,9 +149692,9 @@
       "term": "Nov 03",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13311,
+      "message_id": 23174,
       "chat_id": 7582459199,
-      "seq": 11943,
+      "seq": 18995,
       "identity": "NOURL|JM Family Enterprises|AI & Decision Science Intern|Deerfield Beach, FL|Nov 03#1"
     },
     "c1de1cf2d6ce": {
@@ -149704,9 +149704,9 @@
       "term": "Nov 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13312,
+      "message_id": 23175,
       "chat_id": 7582459199,
-      "seq": 11944,
+      "seq": 18996,
       "identity": "NOURL|JM Family Enterprises|AI Center of Excellence Delivery Team Intern|Deerfield Beach, FL|Nov 02#1"
     },
     "b3ba6646ffec": {
@@ -149716,9 +149716,9 @@
       "term": "Oct 28",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13313,
+      "message_id": 23176,
       "chat_id": 7582459199,
-      "seq": 11945,
+      "seq": 18997,
       "identity": "NOURL|Sherwin-Williams|R&D Data Science Co-op|Brecksville, OH|Oct 28#1"
     },
     "8cff04e73f89": {
@@ -207260,6 +207260,18 @@
       "chat_id": 7582459199,
       "seq": 18981,
       "identity": "https://go.vansh.nyc/298?s=y|Evolv Technologies|Applied Scientist Intern, CV & Sensor Fusion|Waltham, MA|Dec 24#1"
+    },
+    "0be15f821894": {
+      "company": "Primordiant",
+      "role": "Robot Software Intern",
+      "location": "Menlo Park, CA",
+      "term": "Dec 22",
+      "apply_url": "https://go.vansh.nyc/299?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23171,
+      "chat_id": 7582459199,
+      "seq": 18992,
+      "identity": "https://go.vansh.nyc/299?s=y|Primordiant|Robot Software Intern|Menlo Park, CA|Dec 22#1"
     }
   },
   "applied": {
@@ -207627,10 +207639,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18991,
+  "seq": 18997,
   "health": {
     "last_heartbeat": "2026-12-25T00:10:24Z",
-    "last_ok_run": "2026-12-25T00:45:34Z",
+    "last_ok_run": "2026-12-25T00:50:30Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
