@@ -207800,6 +207800,54 @@
       "chat_id": 7582459199,
       "seq": 19078,
       "identity": "https://go.vansh.nyc/29p?s=y|Siemens|Physical Design & Product Engineering Intern, EDA|Santa Clara, CA|Dec 25#1"
+    },
+    "c69bc69fa24a": {
+      "company": "Investment Company Institute",
+      "role": "Software Development & CRM Engineer Intern",
+      "location": "Washington, DC",
+      "term": "Summer 2026",
+      "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 23279,
+      "chat_id": 7582459199,
+      "seq": 19084,
+      "identity": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2&utm_source=Simplify&ref=Simplify|Investment Company Institute|Software Development & CRM Engineer Intern|Washington, DC|Summer 2026#1"
+    },
+    "6534ee1c0ef4": {
+      "company": "Siemens",
+      "role": "Software Developer Intern",
+      "location": "Burlington, MA",
+      "term": "Summer 2026",
+      "apply_url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531804?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 23280,
+      "chat_id": 7582459199,
+      "seq": 19085,
+      "identity": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531804?utm_source=Simplify&ref=Simplify|Siemens|Software Developer Intern|Burlington, MA|Summer 2026#1"
+    },
+    "b9418c6905f4": {
+      "company": "Siemens",
+      "role": "Software Developer Intern",
+      "location": "Burlington, MA",
+      "term": "Summer 2026",
+      "apply_url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531925?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 23281,
+      "chat_id": 7582459199,
+      "seq": 19086,
+      "identity": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531925?utm_source=Simplify&ref=Simplify|Siemens|Software Developer Intern|Burlington, MA|Summer 2026#1"
+    },
+    "3766aa0e50c1": {
+      "company": "Siemens",
+      "role": "Software Development Intern - Lifecycle Collaboration Software",
+      "location": "Troy, MI Livonia, MI",
+      "term": "Summer 2026",
+      "apply_url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532096?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 23282,
+      "chat_id": 7582459199,
+      "seq": 19087,
+      "identity": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532096?utm_source=Simplify&ref=Simplify|Siemens|Software Development Intern - Lifecycle Collaboration Software|Troy, MI Livonia, MI|Summer 2026#1"
     }
   },
   "applied": {
@@ -208167,10 +208215,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19083,
+  "seq": 19087,
   "health": {
     "last_heartbeat": "2026-12-25T15:40:22Z",
-    "last_ok_run": "2026-12-25T16:30:26Z",
+    "last_ok_run": "2026-12-25T16:35:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
