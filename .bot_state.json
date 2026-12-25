@@ -207368,6 +207368,30 @@
       "chat_id": 7582459199,
       "seq": 19038,
       "identity": "https://go.vansh.nyc/29g?s=y|Takeda|Manufacturing Science AI/ML Intern|Round Lake, IL|Dec 22#1"
+    },
+    "1c8811c5a0a9": {
+      "company": "Ruan",
+      "role": "Application Development Intern",
+      "location": "Des Moines, IA",
+      "term": "Summer 2026",
+      "apply_url": "https://myjobs.adp.com/ruan/cx/job-details?reqId=5001217853306&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 23236,
+      "chat_id": 7582459199,
+      "seq": 19043,
+      "identity": "https://myjobs.adp.com/ruan/cx/job-details?reqId=5001217853306&utm_source=Simplify&ref=Simplify|Ruan|Application Development Intern|Des Moines, IA|Summer 2026#1"
+    },
+    "5108f3286082": {
+      "company": "Brady",
+      "role": "Software Development Intern",
+      "location": "Milwaukee, WI",
+      "term": "Summer 2026",
+      "apply_url": "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242071800&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 23237,
+      "chat_id": 7582459199,
+      "seq": 19044,
+      "identity": "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242071800&utm_source=Simplify&ref=Simplify|Brady|Software Development Intern|Milwaukee, WI|Summer 2026#1"
     }
   },
   "applied": {
@@ -207735,10 +207759,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19042,
+  "seq": 19044,
   "health": {
     "last_heartbeat": "2026-12-25T14:15:28Z",
-    "last_ok_run": "2026-12-25T15:30:24Z",
+    "last_ok_run": "2026-12-25T15:35:41Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
