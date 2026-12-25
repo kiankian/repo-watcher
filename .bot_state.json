@@ -208784,6 +208784,18 @@
       "chat_id": 7582459199,
       "seq": 19226,
       "identity": "https://go.vansh.nyc/29X?s=y|Chartway Federal Credit Union|Core Developer Intern|Virginia Beach, VA|Dec 23#1"
+    },
+    "127d4d920ab0": {
+      "company": "ByteDance",
+      "role": "Site Reliability Engineer - Intern (Data-Video and Edge-Global Engineering) - 2027 Start",
+      "location": "San Jose, California",
+      "term": "Summer 2027",
+      "apply_url": "https://joinbytedance.com/search/7673617571165620533?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 23449,
+      "chat_id": 7582459199,
+      "seq": 19246,
+      "identity": "https://joinbytedance.com/search/7673617571165620533?utm_source=zapply|ByteDance|Site Reliability Engineer - Intern (Data-Video and Edge-Global Engineering) - 2027 Start|San Jose, California|Summer 2027#1"
     }
   },
   "applied": {
@@ -209151,10 +209163,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19245,
+  "seq": 19246,
   "health": {
     "last_heartbeat": "2026-12-25T20:25:22Z",
-    "last_ok_run": "2026-12-25T20:45:56Z",
+    "last_ok_run": "2026-12-25T20:50:24Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
