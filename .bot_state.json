@@ -208316,6 +208316,42 @@
       "chat_id": 7582459199,
       "seq": 19165,
       "identity": "https://go.vansh.nyc/29C?s=y|Booz Allen Hamilton|Hardware Test Engineer Intern|Rome, NY|Dec 22#1"
+    },
+    "44d7b6a8f98a": {
+      "company": "Lam Research",
+      "role": "Computational Software Engineer Intern \ud83c\udf93",
+      "location": "Waltham, MA",
+      "term": "Summer 2026",
+      "apply_url": "https://lamresearch.eightfold.ai/careers/job/1099557272232?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 23379,
+      "chat_id": 7582459199,
+      "seq": 19178,
+      "identity": "https://lamresearch.eightfold.ai/careers/job/1099557272232?utm_source=Simplify&ref=Simplify|Lam Research|Computational Software Engineer Intern \ud83c\udf93|Waltham, MA|Summer 2026#1"
+    },
+    "ee3d7e5ebd39": {
+      "company": "SetPoint Medical",
+      "role": "Software/Firmware Engineer Intern/Co-op",
+      "location": "Valencia, Santa Clarita, CA",
+      "term": "Summer 2026",
+      "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 23380,
+      "chat_id": 7582459199,
+      "seq": 19179,
+      "identity": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318?utm_source=Simplify&ref=Simplify|SetPoint Medical|Software/Firmware Engineer Intern/Co-op|Valencia, Santa Clarita, CA|Summer 2026#1"
+    },
+    "a5fa062c8b43": {
+      "company": "WoodmenLife",
+      "role": "Software Engineer Intern",
+      "location": "Omaha, NE",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3007?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 23381,
+      "chat_id": 7582459199,
+      "seq": 19180,
+      "identity": "https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3007?utm_source=Simplify&ref=Simplify|WoodmenLife|Software Engineer Intern|Omaha, NE|Summer 2026#1"
     }
   },
   "applied": {
@@ -208683,10 +208719,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19177,
+  "seq": 19180,
   "health": {
     "last_heartbeat": "2026-12-25T19:10:24Z",
-    "last_ok_run": "2026-12-25T19:30:25Z",
+    "last_ok_run": "2026-12-25T19:35:28Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
