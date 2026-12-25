@@ -149968,9 +149968,9 @@
       "term": "Nov 12",
       "apply_url": "https://go.vansh.nyc/1yC?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13355,
+      "message_id": 23199,
       "chat_id": 7582459199,
-      "seq": 11966,
+      "seq": 19015,
       "identity": "https://go.vansh.nyc/1yC?s=y|Valeo|Software Engineer Intern|Troy, MI|Nov 12#1"
     },
     "36339cec77f6": {
@@ -149980,9 +149980,9 @@
       "term": "Nov 13",
       "apply_url": "https://go.vansh.nyc/1yE?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13358,
+      "message_id": 23197,
       "chat_id": 7582459199,
-      "seq": 11967,
+      "seq": 19014,
       "identity": "https://go.vansh.nyc/1yE?s=y|IPConfigure|Software Development Intern, Video Surveillance Software|Norfolk, VA|Nov 13#1"
     },
     "93eb876bc05c": {
@@ -149992,9 +149992,9 @@
       "term": "Nov 12",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13359,
+      "message_id": 23201,
       "chat_id": 7582459199,
-      "seq": 11968,
+      "seq": 19017,
       "identity": "NOURL|CareSource|Software Engineer Intern|Remote United States|Nov 12#1"
     },
     "d324d9bc5455": {
@@ -150004,9 +150004,9 @@
       "term": "Nov 04",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13360,
+      "message_id": 23202,
       "chat_id": 7582459199,
-      "seq": 11969,
+      "seq": 19018,
       "identity": "NOURL|CareSource|Configuration and Automation Intern|Remote United States|Nov 04#1"
     },
     "30bd70f1de73": {
@@ -150016,9 +150016,9 @@
       "term": "Oct 30",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13361,
+      "message_id": 23203,
       "chat_id": 7582459199,
-      "seq": 11970,
+      "seq": 19019,
       "identity": "NOURL|Barclays|Chief Client Office Intern, Client Data & Engineering Group \ud83d\udec2|New York, NY|Oct 30#1"
     },
     "3cf79d67c79c": {
@@ -207308,6 +207308,18 @@
       "chat_id": 7582459199,
       "seq": 19008,
       "identity": "https://go.vansh.nyc/29c?s=y|Airborne Maintenance and Engineering Services|Software Engineer Intern|Wilmington, OH|Dec 24#1"
+    },
+    "57b98a32a50a": {
+      "company": "Idaho National Laboratory",
+      "role": "Large Language Models (LLM) Testing and Analysis Intern",
+      "location": "Idaho Falls, ID",
+      "term": "Dec 09",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 23200,
+      "chat_id": 7582459199,
+      "seq": 19016,
+      "identity": "NOURL|Idaho National Laboratory|Large Language Models (LLM) Testing and Analysis Intern|Idaho Falls, ID|Dec 09#1"
     }
   },
   "applied": {
@@ -207675,10 +207687,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19013,
+  "seq": 19019,
   "health": {
     "last_heartbeat": "2026-12-25T06:40:23Z",
-    "last_ok_run": "2026-12-25T07:10:23Z",
+    "last_ok_run": "2026-12-25T07:15:49Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -207686,8 +207698,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-25T03:15:28Z",
-      "duplicate-hash": "2026-12-25T03:15:22Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-25T07:15:48Z",
+      "duplicate-hash": "2026-12-25T07:15:39Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
