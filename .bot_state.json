@@ -150916,9 +150916,9 @@
       "term": "Nov 06",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13463,
+      "message_id": 23304,
       "chat_id": 7582459199,
-      "seq": 12056,
+      "seq": 19108,
       "identity": "NOURL|CrowdStrike|Professional Services Pathfinder Intern, Red Team|Arlington, VA|Nov 06#1"
     },
     "6280abbd69d8": {
@@ -150928,9 +150928,9 @@
       "term": "Aug 24",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13464,
+      "message_id": 23308,
       "chat_id": 7582459199,
-      "seq": 12057,
+      "seq": 19112,
       "identity": "NOURL|MSA Safety|Software Engineer Intern, Product Development|Cranberry Township, PA|Aug 24#1"
     },
     "9827f5a4b26f": {
@@ -150940,9 +150940,9 @@
       "term": "Nov 13",
       "apply_url": "https://go.vansh.nyc/1z7?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13467,
+      "message_id": 23299,
       "chat_id": 7582459199,
-      "seq": 12058,
+      "seq": 19104,
       "identity": "https://go.vansh.nyc/1z7?s=y|Envita Solutions|Software Engineering Intern, Applied AI|Indianapolis, IN|Nov 13#1"
     },
     "ee81ac0ccb71": {
@@ -150952,9 +150952,9 @@
       "term": "Nov 13",
       "apply_url": "https://go.vansh.nyc/1z8?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13468,
+      "message_id": 23301,
       "chat_id": 7582459199,
-      "seq": 12059,
+      "seq": 19105,
       "identity": "https://go.vansh.nyc/1z8?s=y|Envita Solutions|Data Scientist Intern, Applied AI|Indianapolis, IN|Nov 13#1"
     },
     "12f58d3c3446": {
@@ -150976,9 +150976,9 @@
       "term": "Nov 12",
       "apply_url": "https://go.vansh.nyc/1z5?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 13470,
+      "message_id": 23302,
       "chat_id": 7582459199,
-      "seq": 12061,
+      "seq": 19106,
       "identity": "https://go.vansh.nyc/1z5?s=y|Micron Technology|AI Engineer Platform Intern|Boise, ID|Nov 12#1"
     },
     "c7e4949b9616": {
@@ -151000,9 +151000,9 @@
       "term": "Nov 01",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13472,
+      "message_id": 23306,
       "chat_id": 7582459199,
-      "seq": 12063,
+      "seq": 19110,
       "identity": "NOURL|TikTok|Software Engineer Intern, Recommendation Architecture, Feeds Infrastructure|Seattle, WA|Nov 01#1"
     },
     "6e5952d1dfdb": {
@@ -151012,9 +151012,9 @@
       "term": "Oct 27",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13473,
+      "message_id": 23307,
       "chat_id": 7582459199,
-      "seq": 12064,
+      "seq": 19111,
       "identity": "NOURL|Applied Materials|Data Science Intern|Santa Clara, CA|Oct 27#1"
     },
     "b0f5d28ac360": {
@@ -151084,9 +151084,9 @@
       "term": "Nov 09",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13481,
+      "message_id": 23303,
       "chat_id": 7582459199,
-      "seq": 12070,
+      "seq": 19107,
       "identity": "NOURL|CACI|Cyber Security Intern|Sterling, VA|Nov 09#1"
     },
     "02402f15fc2e": {
@@ -151096,9 +151096,9 @@
       "term": "Nov 03",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13482,
+      "message_id": 23305,
       "chat_id": 7582459199,
-      "seq": 12071,
+      "seq": 19109,
       "identity": "NOURL|BlueCross BlueShield of Nebraska|Data Intern, Healthcare|Omaha, NE|Nov 03#1"
     },
     "fa3c77a46b3f": {
@@ -207872,6 +207872,18 @@
       "chat_id": 7582459199,
       "seq": 19089,
       "identity": "https://go.vansh.nyc/29q?s=y|Siemens|AI Software Developer Intern, T&I|Mason, OH|Dec 25#1"
+    },
+    "c46e97faa79f": {
+      "company": "Bloom Energy",
+      "role": "System Test Engineering Software Intern",
+      "location": "Fremont, CA",
+      "term": "Dec 24",
+      "apply_url": "https://go.vansh.nyc/29t?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23298,
+      "chat_id": 7582459199,
+      "seq": 19103,
+      "identity": "https://go.vansh.nyc/29t?s=y|Bloom Energy|System Test Engineering Software Intern|Fremont, CA|Dec 24#1"
     }
   },
   "applied": {
@@ -208239,10 +208251,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19102,
+  "seq": 19112,
   "health": {
     "last_heartbeat": "2026-12-25T17:50:24Z",
-    "last_ok_run": "2026-12-25T18:10:23Z",
+    "last_ok_run": "2026-12-25T18:15:48Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -208250,8 +208262,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-25T16:20:45Z",
-      "duplicate-hash": "2026-12-25T16:20:39Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-25T18:15:46Z",
+      "duplicate-hash": "2026-12-25T18:15:30Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
