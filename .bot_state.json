@@ -149728,9 +149728,9 @@
       "term": "Oct 23",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13314,
+      "message_id": 23178,
       "chat_id": 7582459199,
-      "seq": 11946,
+      "seq": 18999,
       "identity": "NOURL|Navy Federal|Data Analytics Intern|Pensacola, FL Vienna, VA|Oct 23#1"
     },
     "4bad2277d117": {
@@ -149740,9 +149740,9 @@
       "term": "Oct 20",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13315,
+      "message_id": 23179,
       "chat_id": 7582459199,
-      "seq": 11947,
+      "seq": 19000,
       "identity": "NOURL|American Electric Power|Data Scientist Intern|Columbus, OH|Oct 20#1"
     },
     "ffa724179d09": {
@@ -149752,9 +149752,9 @@
       "term": "Oct 06",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13316,
+      "message_id": 23180,
       "chat_id": 7582459199,
-      "seq": 11948,
+      "seq": 19001,
       "identity": "NOURL|GE Vernova|AI Data Mining Agent Intern, SCS Commercial|Atlanta, GA|Oct 06#1"
     },
     "d00877fc0888": {
@@ -149788,9 +149788,9 @@
       "term": "Nov 10",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 13321,
+      "message_id": 23177,
       "chat_id": 7582459199,
-      "seq": 11951,
+      "seq": 18998,
       "identity": "NOURL|Zebra Technologies|Security Intern|Lincolnshire, IL|Nov 10#1"
     },
     "cce744988a68": {
@@ -207272,6 +207272,18 @@
       "chat_id": 7582459199,
       "seq": 18992,
       "identity": "https://go.vansh.nyc/299?s=y|Primordiant|Robot Software Intern|Menlo Park, CA|Dec 22#1"
+    },
+    "394c609e312d": {
+      "company": "Tesla",
+      "role": "Internship, Drive Systems Engineering, Fault Response (Summer 2027)",
+      "location": "Palo Alto, CA, United States",
+      "term": "Summer 2027",
+      "apply_url": "https://www.tesla.com/careers/search/job/292191?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 23182,
+      "chat_id": 7582459199,
+      "seq": 19002,
+      "identity": "https://www.tesla.com/careers/search/job/292191?utm_source=zapply|Tesla|Internship, Drive Systems Engineering, Fault Response (Summer 2027)|Palo Alto, CA, United States|Summer 2027#1"
     }
   },
   "applied": {
@@ -207639,10 +207651,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 18997,
+  "seq": 19002,
   "health": {
     "last_heartbeat": "2026-12-25T00:10:24Z",
-    "last_ok_run": "2026-12-25T01:10:22Z",
+    "last_ok_run": "2026-12-25T01:15:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -207651,7 +207663,7 @@
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-25T00:45:32Z",
-      "duplicate-hash": "2026-12-25T00:45:25Z",
+      "duplicate-hash": "2026-12-25T01:15:25Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
