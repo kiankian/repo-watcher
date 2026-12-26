@@ -153988,9 +153988,9 @@
       "term": "Oct 19",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14073,
+      "message_id": 23725,
       "chat_id": 7582459199,
-      "seq": 12381,
+      "seq": 19508,
       "identity": "NOURL|Zipline|System Test Automation Intern|South San Francisco, CA|Oct 19#1"
     },
     "f4a37e53206c": {
@@ -154000,9 +154000,9 @@
       "term": "Oct 05",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14074,
+      "message_id": 23727,
       "chat_id": 7582459199,
-      "seq": 12382,
+      "seq": 19510,
       "identity": "NOURL|Cadence Solutions|Software Engineer Intern|Remote United States|Oct 05#1"
     },
     "fe2d3dbd7198": {
@@ -154120,9 +154120,9 @@
       "term": "Oct 19",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14093,
+      "message_id": 23726,
       "chat_id": 7582459199,
-      "seq": 12392,
+      "seq": 19509,
       "identity": "NOURL|Graviton|Quantitative Researcher Intern|**4 locations**London, UK Amsterdam, Netherlands NYC Singapore|Oct 19#1"
     },
     "c3a719084fdd": {
@@ -154204,9 +154204,9 @@
       "term": "Nov 01",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14107,
+      "message_id": 23722,
       "chat_id": 7582459199,
-      "seq": 12399,
+      "seq": 19505,
       "identity": "NOURL|American Express|Undergraduate Program AI Engineer Intern, Enterprise Technology Services|Toronto, Canada|Nov 01#1"
     },
     "d63fea64f968": {
@@ -154264,9 +154264,9 @@
       "term": "Oct 22",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14120,
+      "message_id": 23723,
       "chat_id": 7582459199,
-      "seq": 12404,
+      "seq": 19506,
       "identity": "NOURL|Texas Instruments|Digital Design Verification Engineering Intern \ud83d\udec2|Santa Clara, CA|Oct 22#1"
     },
     "780a22aef299": {
@@ -154420,9 +154420,9 @@
       "term": "Nov 04",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14148,
+      "message_id": 23721,
       "chat_id": 7582459199,
-      "seq": 12417,
+      "seq": 19504,
       "identity": "NOURL|General Dynamics Mission Systems|Software Engineering Intern|Lakewood, OH|Nov 04#1"
     },
     "d433e86b9f60": {
@@ -154432,9 +154432,9 @@
       "term": "Sep 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14149,
+      "message_id": 23731,
       "chat_id": 7582459199,
-      "seq": 12418,
+      "seq": 19514,
       "identity": "NOURL|Awetomaton|Platform Engineering Intern \ud83c\uddfa\ud83c\uddf8|Beavercreek, OH|Sep 02#1"
     },
     "f0eeb66bf10c": {
@@ -154456,9 +154456,9 @@
       "term": "Sep 16",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14153,
+      "message_id": 23728,
       "chat_id": 7582459199,
-      "seq": 12420,
+      "seq": 19511,
       "identity": "NOURL|V2X|Artificial Intelligence Intern|Indianapolis, IN|Sep 16#1"
     },
     "ecba4fdb6d6a": {
@@ -154468,9 +154468,9 @@
       "term": "Sep 10",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14154,
+      "message_id": 23729,
       "chat_id": 7582459199,
-      "seq": 12421,
+      "seq": 19512,
       "identity": "NOURL|National Information Solutions Cooperative|Information Security (Cybersecurity) Intern|Lake St. Louis, MO|Sep 10#1"
     },
     "33ad435025ca": {
@@ -154480,9 +154480,9 @@
       "term": "Sep 10",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14155,
+      "message_id": 23730,
       "chat_id": 7582459199,
-      "seq": 12422,
+      "seq": 19513,
       "identity": "NOURL|National Information Solutions Cooperative|Information Security (Cybersecurity) Intern|Mandan, ND|Sep 10#1"
     },
     "7aaa6a754bc6": {
@@ -154552,9 +154552,9 @@
       "term": "Nov 04",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14163,
+      "message_id": 23720,
       "chat_id": 7582459199,
-      "seq": 12428,
+      "seq": 19503,
       "identity": "NOURL|Plusgrade|Data Science Intern|Toronto, Canada|Nov 04#1"
     },
     "af89e9ebfdeb": {
@@ -154588,9 +154588,9 @@
       "term": "Oct 20",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14168,
+      "message_id": 23724,
       "chat_id": 7582459199,
-      "seq": 12431,
+      "seq": 19507,
       "identity": "NOURL|Humble Robotics|Embedded Software Engineer Intern|San Francisco, CA|Oct 20#1"
     },
     "16749cd6890f": {
@@ -210171,10 +210171,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19502,
+  "seq": 19514,
   "health": {
     "last_heartbeat": "2026-12-26T16:20:21Z",
-    "last_ok_run": "2026-12-26T17:21:06Z",
+    "last_ok_run": "2026-12-26T17:25:46Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",

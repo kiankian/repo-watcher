@@ -3770,18 +3770,6 @@
   "vanshb03/Summer2027-Internships#summer": {
     "last_sha": "ef24726b2d88c46d2d75d7fca0cfc6836f74530b",
     "seen": [
-      "https://go.vansh.nyc/1Bz?s=y|Bread Financial|Software Engineering Intern|**5 locations**Columbus, OH Chadds Ford, PA Frisco, TX Draper, UT Wilmington, DE|Nov 16#1",
-      "https://go.vansh.nyc/1BE?s=y|Unum|IT Intern|Chattanooga, TN Portland, ME Columbia, SC|Nov 17#1",
-      "https://go.vansh.nyc/1BC?s=y|Pathlabs|Software and AI Engineering Intern|Missoula, MT|Nov 17#1",
-      "https://go.vansh.nyc/1BD?s=y|Draper|Software Engineering & DevOps Intern|Cambridge, MA|Nov 17#1",
-      "https://go.vansh.nyc/1BB?s=y|CrowdStrike|AI Research Launch Intern|Sunnyvale, CA|Nov 17#1",
-      "NOURL|KLA|Software Engineering Intern|Milpitas, CA|Oct 23#1",
-      "NOURL|CVS Health|Medicaid Data Analytics Intern|Hartford, CT|Oct 21#1",
-      "NOURL|Revel|Full Stack Software Engineer Intern|Los Angeles, CA San Francisco, CA|Oct 06#1",
-      "https://go.vansh.nyc/1BK?s=y|Starwood Capital Group|Data Intern|New York, NY|Nov 17#1",
-      "https://go.vansh.nyc/1BL?s=y|Starwood Capital Group|Agentic Engineering Intern|New York, NY|Nov 17#1",
-      "https://go.vansh.nyc/1BQ?s=y|Paccar|Data Scientist Intern|Denton, TX|Nov 17#1",
-      "https://go.vansh.nyc/1BR?s=y|Microsoft|Research Intern, Firmware Security|Redmond, WA|Nov 17#1",
       "https://go.vansh.nyc/1BP?s=y|GEI Consultants|Web Developer Intern|Rancho Cordova, CA|Nov 17#1",
       "https://go.vansh.nyc/1BJ?s=y|Bissell|AI & Automation Intern|Grand Rapids, MI|Nov 17#1",
       "https://go.vansh.nyc/1BI?s=y|Lean TECHniques|Software Engineer Intern|Johnston, IA|Nov 16#1",
@@ -8769,144 +8757,23 @@
       "NOURL|CarGurus|Site Reliability Engineer Intern|Boston, MA|Nov 11#1",
       "NOURL|Invitation-charter|Software Engineer Intern|Greenwood Village, CO|Nov 10#1",
       "NOURL|Carnegie Mellon University|Advanced Computing Lab Intern \ud83d\udec2|Pittsburgh, PA|Nov 09#1",
-      "NOURL|Nordson|Software Intern|Minneapolis, MN|Nov 05#1"
+      "NOURL|Nordson|Software Intern|Minneapolis, MN|Nov 05#1",
+      "NOURL|Plusgrade|Data Science Intern|Toronto, Canada|Nov 04#1",
+      "NOURL|General Dynamics Mission Systems|Software Engineering Intern|Lakewood, OH|Nov 04#1",
+      "NOURL|American Express|Undergraduate Program AI Engineer Intern, Enterprise Technology Services|Toronto, Canada|Nov 01#1",
+      "NOURL|Texas Instruments|Digital Design Verification Engineering Intern \ud83d\udec2|Santa Clara, CA|Oct 22#1",
+      "NOURL|Humble Robotics|Embedded Software Engineer Intern|San Francisco, CA|Oct 20#1",
+      "NOURL|Zipline|System Test Automation Intern|South San Francisco, CA|Oct 19#1",
+      "NOURL|Graviton|Quantitative Researcher Intern|**4 locations**London, UK Amsterdam, Netherlands NYC Singapore|Oct 19#1",
+      "NOURL|Cadence Solutions|Software Engineer Intern|Remote United States|Oct 05#1",
+      "NOURL|V2X|Artificial Intelligence Intern|Indianapolis, IN|Sep 16#1",
+      "NOURL|National Information Solutions Cooperative|Information Security (Cybersecurity) Intern|Lake St. Louis, MO|Sep 10#1",
+      "NOURL|National Information Solutions Cooperative|Information Security (Cybersecurity) Intern|Mandan, ND|Sep 10#1",
+      "NOURL|Awetomaton|Platform Engineering Intern \ud83c\uddfa\ud83c\uddf8|Beavercreek, OH|Sep 02#1"
     ],
     "seen_legacy_urls": [],
     "last_row_count": 4594,
-    "outbox": [
-      [
-        [
-          "Plusgrade",
-          "Data Science Intern",
-          "Toronto, Canada",
-          "Nov 04",
-          ""
-        ],
-        "NOURL|Plusgrade|Data Science Intern|Toronto, Canada|Nov 04#1",
-        1
-      ],
-      [
-        [
-          "General Dynamics Mission Systems",
-          "Software Engineering Intern",
-          "Lakewood, OH",
-          "Nov 04",
-          ""
-        ],
-        "NOURL|General Dynamics Mission Systems|Software Engineering Intern|Lakewood, OH|Nov 04#1",
-        1
-      ],
-      [
-        [
-          "American Express",
-          "Undergraduate Program AI Engineer Intern, Enterprise Technology Services",
-          "Toronto, Canada",
-          "Nov 01",
-          ""
-        ],
-        "NOURL|American Express|Undergraduate Program AI Engineer Intern, Enterprise Technology Services|Toronto, Canada|Nov 01#1",
-        1
-      ],
-      [
-        [
-          "Texas Instruments",
-          "Digital Design Verification Engineering Intern \ud83d\udec2",
-          "Santa Clara, CA",
-          "Oct 22",
-          ""
-        ],
-        "NOURL|Texas Instruments|Digital Design Verification Engineering Intern \ud83d\udec2|Santa Clara, CA|Oct 22#1",
-        1
-      ],
-      [
-        [
-          "Humble Robotics",
-          "Embedded Software Engineer Intern",
-          "San Francisco, CA",
-          "Oct 20",
-          ""
-        ],
-        "NOURL|Humble Robotics|Embedded Software Engineer Intern|San Francisco, CA|Oct 20#1",
-        1
-      ],
-      [
-        [
-          "Zipline",
-          "System Test Automation Intern",
-          "South San Francisco, CA",
-          "Oct 19",
-          ""
-        ],
-        "NOURL|Zipline|System Test Automation Intern|South San Francisco, CA|Oct 19#1",
-        1
-      ],
-      [
-        [
-          "Graviton",
-          "Quantitative Researcher Intern",
-          "**4 locations**London, UK Amsterdam, Netherlands NYC Singapore",
-          "Oct 19",
-          ""
-        ],
-        "NOURL|Graviton|Quantitative Researcher Intern|**4 locations**London, UK Amsterdam, Netherlands NYC Singapore|Oct 19#1",
-        1
-      ],
-      [
-        [
-          "Cadence Solutions",
-          "Software Engineer Intern",
-          "Remote United States",
-          "Oct 05",
-          ""
-        ],
-        "NOURL|Cadence Solutions|Software Engineer Intern|Remote United States|Oct 05#1",
-        1
-      ],
-      [
-        [
-          "V2X",
-          "Artificial Intelligence Intern",
-          "Indianapolis, IN",
-          "Sep 16",
-          ""
-        ],
-        "NOURL|V2X|Artificial Intelligence Intern|Indianapolis, IN|Sep 16#1",
-        1
-      ],
-      [
-        [
-          "National Information Solutions Cooperative",
-          "Information Security (Cybersecurity) Intern",
-          "Lake St. Louis, MO",
-          "Sep 10",
-          ""
-        ],
-        "NOURL|National Information Solutions Cooperative|Information Security (Cybersecurity) Intern|Lake St. Louis, MO|Sep 10#1",
-        1
-      ],
-      [
-        [
-          "National Information Solutions Cooperative",
-          "Information Security (Cybersecurity) Intern",
-          "Mandan, ND",
-          "Sep 10",
-          ""
-        ],
-        "NOURL|National Information Solutions Cooperative|Information Security (Cybersecurity) Intern|Mandan, ND|Sep 10#1",
-        1
-      ],
-      [
-        [
-          "Awetomaton",
-          "Platform Engineering Intern \ud83c\uddfa\ud83c\uddf8",
-          "Beavercreek, OH",
-          "Sep 02",
-          ""
-        ],
-        "NOURL|Awetomaton|Platform Engineering Intern \ud83c\uddfa\ud83c\uddf8|Beavercreek, OH|Sep 02#1",
-        1
-      ]
-    ]
+    "outbox": []
   },
   "zapplyjobs/Internships-2027#swe": {
     "last_sha": "5be73b4369d91cbf49240b199aac614ddae1d8e8",
