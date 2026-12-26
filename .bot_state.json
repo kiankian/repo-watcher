@@ -208796,6 +208796,42 @@
       "chat_id": 7582459199,
       "seq": 19246,
       "identity": "https://joinbytedance.com/search/7673617571165620533?utm_source=zapply|ByteDance|Site Reliability Engineer - Intern (Data-Video and Edge-Global Engineering) - 2027 Start|San Jose, California|Summer 2027#1"
+    },
+    "d3d6d370d37b": {
+      "company": "Tesla",
+      "role": "Internship, Software Engineer, Robotaxi (Summer 2027)",
+      "location": "AUSTIN, TX, United States",
+      "term": "Summer 2027",
+      "apply_url": "https://www.tesla.com/careers/search/job/291830?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 23474,
+      "chat_id": 7582459199,
+      "seq": 19269,
+      "identity": "https://www.tesla.com/careers/search/job/291830?utm_source=zapply|Tesla|Internship, Software Engineer, Robotaxi (Summer 2027)|AUSTIN, TX, United States|Summer 2027#1"
+    },
+    "962f6ea1149a": {
+      "company": "Tesla",
+      "role": "Internship, Manufacturing Test Engineering, Software (Summer 2027)",
+      "location": "Palo Alto, CA, United States",
+      "term": "Summer 2027",
+      "apply_url": "https://www.tesla.com/careers/search/job/291706?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 23475,
+      "chat_id": 7582459199,
+      "seq": 19270,
+      "identity": "https://www.tesla.com/careers/search/job/291706?utm_source=zapply|Tesla|Internship, Manufacturing Test Engineering, Software (Summer 2027)|Palo Alto, CA, United States|Summer 2027#1"
+    },
+    "5ccab3b73d3f": {
+      "company": "Tesla",
+      "role": "Internship, Engineering Automation Software Engineer, Vehicle Engineering (Summer 2027)",
+      "location": "PALO ALTO, CA, United States",
+      "term": "Summer 2027",
+      "apply_url": "https://www.tesla.com/careers/search/job/291577?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 23476,
+      "chat_id": 7582459199,
+      "seq": 19271,
+      "identity": "https://www.tesla.com/careers/search/job/291577?utm_source=zapply|Tesla|Internship, Engineering Automation Software Engineer, Vehicle Engineering (Summer 2027)|PALO ALTO, CA, United States|Summer 2027#1"
     }
   },
   "applied": {
@@ -209163,10 +209199,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19268,
+  "seq": 19271,
   "health": {
     "last_heartbeat": "2026-12-26T00:25:22Z",
-    "last_ok_run": "2026-12-26T00:55:19Z",
+    "last_ok_run": "2026-12-26T01:00:34Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
