@@ -3770,33 +3770,8 @@
     "outbox": []
   },
   "vanshb03/Summer2027-Internships#summer": {
-    "last_sha": "ef24726b2d88c46d2d75d7fca0cfc6836f74530b",
+    "last_sha": "e36f590739ba4367f390a55b86ef2479441602c8",
     "seen": [
-      "https://go.vansh.nyc/1BP?s=y|GEI Consultants|Web Developer Intern|Rancho Cordova, CA|Nov 17#1",
-      "https://go.vansh.nyc/1BJ?s=y|Bissell|AI & Automation Intern|Grand Rapids, MI|Nov 17#1",
-      "https://go.vansh.nyc/1BI?s=y|Lean TECHniques|Software Engineer Intern|Johnston, IA|Nov 16#1",
-      "https://go.vansh.nyc/1C1?s=y|State Street|Data Scientist Intern|Boston, MA|Nov 17#1",
-      "https://go.vansh.nyc/1BZ?s=y|GM Financial|Software Development Engineer Intern|Arlington, TX|Nov 16#1",
-      "https://go.vansh.nyc/1C4?s=y|Sallie Mae|Software Engineer Intern|Indianapolis, IN|Nov 16#1",
-      "https://go.vansh.nyc/1C7?s=y|S&P Global|Machine Learning Engineer Intern|Cambridge, MA New York, NY|Nov 17#1",
-      "https://go.vansh.nyc/1C6?s=y|Airbnb|Software Engineering Intern|San Francisco, CA|Nov 17#1",
-      "NOURL|Ixian Robotics|Software Intern|San Francisco, CA|Oct 30#1",
-      "https://go.vansh.nyc/1C8?s=y|Nightwing|Vulnerability Researcher Intern \ud83c\uddfa\ud83c\uddf8|Palm Bay, FL|Nov 17#1",
-      "https://go.vansh.nyc/1C9?s=y|State of Wisconsin Investment Board|Information Security Intern|Madison, WI|Nov 16#1",
-      "NOURL|Microchip Technology|Data Analyst Intern|Gresham, OR|Nov 04#1",
-      "NOURL|The New York Times|Android Engineering Intern|New York, NY|Nov 06#1",
-      "NOURL|The New York Times|iOS Engineering Intern|New York, NY|Nov 06#1",
-      "NOURL|Medpace|Python Developer Intern|Cincinnati, OH|Oct 13#1",
-      "https://go.vansh.nyc/1Cd?s=y|CACI|Cybersecurity Intern|Remote United States Stafford, VA|Nov 17#1",
-      "NOURL|SRC, Inc|Machine Learning Engineer Intern|United States|Nov 10#1",
-      "NOURL|Kensington|Analytics Intern|Toronto, ON|Oct 14#1",
-      "NOURL|The New York Times|Interactive News Engineering Intern|New York, NY|Nov 06#1",
-      "NOURL|Illumio|Engineering Intern, Product Security|Sunnyvale, CA|Oct 20#1",
-      "NOURL|Antares|Reactor Software Engineering Intern|Los Angeles, CA|Sep 15#1",
-      "https://go.vansh.nyc/1Ch?s=y|Scotiabank|Global Analytic Financial Engineering (GAFE) Co-op, Global Banking and Markets|Toronto, Canada|Nov 18#1",
-      "NOURL|Kensington|BI/Data Analyst Intern|Toronto, Canada|Nov 08#1",
-      "NOURL|Revel|Embedded Software Engineer Intern|Los Angeles, CA San Francisco, CA|Oct 06#1",
-      "https://go.vansh.nyc/1Ci?s=y|Viavi Solutions|Robotics Intern|Bothell, WA|Nov 18#1",
       "NOURL|Texas Instruments|Software Engineer Intern, Compiler|Sugar Land, TX|Oct 20#1",
       "https://go.vansh.nyc/1Ck?s=y|Bristol Myers Squibb|Undergrad Data Science Intern|Remote United States|Nov 18#1",
       "https://go.vansh.nyc/1Cl?s=y|Motorola Solutions|RFIC Design Engineer Intern \ud83c\uddfa\ud83c\uddf8|Plantation, FL Schaumburg, IL|Nov 17#1",
@@ -8771,14 +8746,161 @@
       "NOURL|V2X|Artificial Intelligence Intern|Indianapolis, IN|Sep 16#1",
       "NOURL|National Information Solutions Cooperative|Information Security (Cybersecurity) Intern|Lake St. Louis, MO|Sep 10#1",
       "NOURL|National Information Solutions Cooperative|Information Security (Cybersecurity) Intern|Mandan, ND|Sep 10#1",
-      "NOURL|Awetomaton|Platform Engineering Intern \ud83c\uddfa\ud83c\uddf8|Beavercreek, OH|Sep 02#1"
+      "NOURL|Awetomaton|Platform Engineering Intern \ud83c\uddfa\ud83c\uddf8|Beavercreek, OH|Sep 02#1",
+      "https://go.vansh.nyc/2aP?s=y|MonoSol|Application Development Intern|Chicago, IL|Dec 26#1",
+      "https://go.vansh.nyc/2aY?s=y|PSEG|IT Intern, EAPS Integration|United States|Dec 25#1",
+      "https://go.vansh.nyc/2aV?s=y|Sargent & Lundy|Software Engineer Intern|Chicago, IL|Dec 20#1",
+      "https://go.vansh.nyc/2aW?s=y|Sargent & Lundy|AI & Automation Intern|Chicago, IL|Dec 20#1",
+      "https://go.vansh.nyc/2aX?s=y|Sargent & Lundy|AI & Automation Intern|Wilmington, DE|Dec 20#1",
+      "https://go.vansh.nyc/2aS?s=y|Take Two|Data Intelligence Analyst Intern|New York, NY|Dec 17#1",
+      "https://go.vansh.nyc/2aU?s=y|Publishers Circulation Fulfillment|Software Development Intern, IT|Remote United States|Dec 17#1",
+      "https://go.vansh.nyc/2aR?s=y|Selective Insurance|IT Data Engineering Intern|Charlotte, NC|Dec 16#1",
+      "https://go.vansh.nyc/1Br?s=y|Warp Sciences|Member of Technical Staff Intern, Robotics Learning|South San Francisco, CA|Nov 17#1",
+      "https://go.vansh.nyc/1BE?s=y|Unum|IT Intern|Chattanooga, TN Portland, ME Columbia, SC|Nov 17#1",
+      "https://go.vansh.nyc/1Bk?s=y|Toyota Research Institute|Robotics Intern, Agentic Robotics|Cambridge, MA|Nov 17#1",
+      "https://go.vansh.nyc/1Bt?s=y|Qualcomm|AI/Machine Learning Intern|Markham, Canada|Nov 17#1",
+      "https://go.vansh.nyc/1BQ?s=y|Paccar|Data Scientist Intern|Denton, TX|Nov 17#1",
+      "https://go.vansh.nyc/1BR?s=y|Microsoft|Research Intern, Firmware Security|Redmond, WA|Nov 17#1",
+      "https://go.vansh.nyc/1BA?s=y|Lumentum|SW Developer Support Intern, Program Management Office|San Jose, CA|Nov 17#1",
+      "https://go.vansh.nyc/1Bo?s=y|Anduril|Machine Learning Engineer Intern|Santa Ana, CA|Nov 17#1",
+      "https://go.vansh.nyc/1Bl?s=y|PTC|Onshape Performance Engineering Intern|Boston, MA|Nov 16#1",
+      "https://go.vansh.nyc/1Bp?s=y|Constellation Brands|Data and AI Enablement Intern|Rochester, NY Chicago, IL|Nov 16#1",
+      "NOURL|Soros Fund Management|Quantitative Strategist Intern|New York, NY|Nov 17#1",
+      "NOURL|Soros Fund Management|Trading Intern, Middle and Back Office Dev|New York, NY|Nov 13#1",
+      "NOURL|Gordon Food Service|Digital Product Management Intern|Wyoming, MI|Nov 10#1",
+      "NOURL|Cintas|IT Engineer Intern, Customer Channels|Mason, OH|Nov 05#1",
+      "NOURL|L3Harris Technologies|Software Engineer Intern|Nashville, TN|Nov 04#1",
+      "NOURL|Intercontinental Exchange|Agentic AI Data Science Intern|Jacksonville, FL|Oct 30#1",
+      "NOURL|Axiom Space|Enterprise Data Analyst Intern, Power BI & Data Quality|Houston, TX|Oct 28#1"
     ],
     "seen_legacy_urls": [],
-    "last_row_count": 4594,
-    "outbox": []
+    "last_row_count": 4602,
+    "outbox": [
+      [
+        [
+          "Greystone",
+          "Full Stack Engineer Intern",
+          "Warrenton, VA",
+          "Oct 26",
+          ""
+        ],
+        "NOURL|Greystone|Full Stack Engineer Intern|Warrenton, VA|Oct 26#1",
+        1
+      ],
+      [
+        [
+          "Amazon Development Center U.S., Inc. - B02",
+          "Database Engineer Intern",
+          "Seattle, WA",
+          "Oct 26",
+          ""
+        ],
+        "NOURL|Amazon Development Center U.S., Inc. - B02|Database Engineer Intern|Seattle, WA|Oct 26#1",
+        1
+      ],
+      [
+        [
+          "KLA",
+          "Software Engineering Intern",
+          "Milpitas, CA",
+          "Oct 23",
+          ""
+        ],
+        "NOURL|KLA|Software Engineering Intern|Milpitas, CA|Oct 23#1",
+        1
+      ],
+      [
+        [
+          "CVS Health",
+          "Medicaid Data Analytics Intern",
+          "Hartford, CT",
+          "Oct 21",
+          ""
+        ],
+        "NOURL|CVS Health|Medicaid Data Analytics Intern|Hartford, CT|Oct 21#1",
+        1
+      ],
+      [
+        [
+          "Together AI",
+          "Research Intern, Frontier Speculative Decoding",
+          "San Francisco, CA",
+          "Oct 17",
+          ""
+        ],
+        "NOURL|Together AI|Research Intern, Frontier Speculative Decoding|San Francisco, CA|Oct 17#1",
+        1
+      ],
+      [
+        [
+          "Revel",
+          "Full Stack Software Engineer Intern",
+          "Los Angeles, CA San Francisco, CA",
+          "Oct 06",
+          ""
+        ],
+        "NOURL|Revel|Full Stack Software Engineer Intern|Los Angeles, CA San Francisco, CA|Oct 06#1",
+        1
+      ],
+      [
+        [
+          "American Bankers Association",
+          "Quantitative Research Intern",
+          "Washington, DC",
+          "Oct 01",
+          ""
+        ],
+        "NOURL|American Bankers Association|Quantitative Research Intern|Washington, DC|Oct 01#1",
+        1
+      ],
+      [
+        [
+          "Elire",
+          "AI Data Science Consulting Intern - Knowledge Graphs & Enterprise Data",
+          "Remote United States Minneapolis, MN",
+          "Sep 15",
+          ""
+        ],
+        "NOURL|Elire|AI Data Science Consulting Intern - Knowledge Graphs & Enterprise Data|Remote United States Minneapolis, MN|Sep 15#1",
+        1
+      ],
+      [
+        [
+          "Valon",
+          "Software Engineer Intern",
+          "New York, NY San Francisco, CA",
+          "Sep 01",
+          ""
+        ],
+        "NOURL|Valon|Software Engineer Intern|New York, NY San Francisco, CA|Sep 01#1",
+        1
+      ],
+      [
+        [
+          "Akuna Capital",
+          "Quantitative Development & Strategy Intern \ud83c\uddfa\ud83c\uddf8",
+          "Chicago",
+          "Jul 24",
+          ""
+        ],
+        "NOURL|Akuna Capital|Quantitative Development & Strategy Intern \ud83c\uddfa\ud83c\uddf8|Chicago|Jul 24#1",
+        1
+      ],
+      [
+        [
+          "Akuna Capital",
+          "Platform Engineer Intern \ud83c\uddfa\ud83c\uddf8",
+          "Chicago, IL",
+          "Jul 24",
+          ""
+        ],
+        "NOURL|Akuna Capital|Platform Engineer Intern \ud83c\uddfa\ud83c\uddf8|Chicago, IL|Jul 24#1",
+        1
+      ]
+    ]
   },
   "zapplyjobs/Internships-2027#swe": {
-    "last_sha": "a628eef7d533f3b4d638f6d2eac13c6fd5b7d91b",
+    "last_sha": "80e48c8fb7b1b622cc372efc56e505314bc2f789",
     "seen": [
       "https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007|Anduril|2027 Software Engineer Intern|Atlanta, Georgia,...|Summer 2027#1",
       "https://boards.greenhouse.io/apptronik/jobs/5985132004?gh_jid=5985132004|Apptronik|Robotics Software Intern \u2013 Real-Time ...|Austin, TX|Summer 2027#1",
