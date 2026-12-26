@@ -209876,6 +209876,18 @@
       "chat_id": 7582459199,
       "seq": 19520,
       "identity": "https://www.paycomonline.net/v4/ats/web.php/portal/377a7509b27beb339c9f247923b149f0/jobs/141319?utm_source=Simplify&ref=Simplify|Roto|Creative Developer Intern|Dublin, OH|Summer 2026#1"
+    },
+    "a5660a7066d5": {
+      "company": "BAE Systems",
+      "role": "Software Engineering Intern III, Summer 2027 (Onsite)",
+      "location": "San Diego, California",
+      "term": "Summer 2027",
+      "apply_url": "https://jobs.baesystems.com/global/en/job/129576BR/Software-Engineering-Intern-III-Summer-2027-Onsite?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 23738,
+      "chat_id": 7582459199,
+      "seq": 19521,
+      "identity": "https://jobs.baesystems.com/global/en/job/129576BR/Software-Engineering-Intern-III-Summer-2027-Onsite?utm_source=zapply|BAE Systems|Software Engineering Intern III, Summer 2027 (Onsite)|San Diego, California|Summer 2027#1"
     }
   },
   "applied": {
@@ -210243,10 +210255,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19520,
+  "seq": 19521,
   "health": {
     "last_heartbeat": "2026-12-26T19:30:27Z",
-    "last_ok_run": "2026-12-26T19:55:20Z",
+    "last_ok_run": "2026-12-26T20:00:30Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
