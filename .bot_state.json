@@ -209672,6 +209672,66 @@
       "chat_id": 7582459199,
       "seq": 19471,
       "identity": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768640844_66&requisitionId=9205768640844_66&utm_source=Simplify&ref=Simplify|Edible Brands|Software Engineer Intern|Sandy Springs, GA|Summer 2026#1"
+    },
+    "26b8796cc344": {
+      "company": "Linde",
+      "role": "AI/Digital Intern",
+      "location": "Tonawanda, NY",
+      "term": "Summer 2026",
+      "apply_url": "https://linde.csod.com/ux/ats/careersite/23/requisition/33618/application?c=linde&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 23687,
+      "chat_id": 7582459199,
+      "seq": 19472,
+      "identity": "https://linde.csod.com/ux/ats/careersite/23/requisition/33618/application?c=linde&utm_source=Simplify&ref=Simplify|Linde|AI/Digital Intern|Tonawanda, NY|Summer 2026#1"
+    },
+    "08e64cbf21b9": {
+      "company": "Chartway Credit Union",
+      "role": "Core Developer Intern - Core Developer",
+      "location": "Virginia Beach, VA",
+      "term": "Summer 2026",
+      "apply_url": "https://chartway.csod.com/ux/ats/careersite/8/requisition/2372/application?c=chartway&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 23688,
+      "chat_id": 7582459199,
+      "seq": 19473,
+      "identity": "https://chartway.csod.com/ux/ats/careersite/8/requisition/2372/application?c=chartway&utm_source=Simplify&ref=Simplify|Chartway Credit Union|Core Developer Intern - Core Developer|Virginia Beach, VA|Summer 2026#1"
+    },
+    "bff7db6641a2": {
+      "company": "StataCorp",
+      "role": "Statistics Intern \ud83c\udf93",
+      "location": "College Station, TX",
+      "term": "Summer 2026",
+      "apply_url": "https://stata.clearcompany.com/careers/jobs/9cf06e6c-aac1-5416-38fc-fce92ae5cee0/apply?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 23689,
+      "chat_id": 7582459199,
+      "seq": 19474,
+      "identity": "https://stata.clearcompany.com/careers/jobs/9cf06e6c-aac1-5416-38fc-fce92ae5cee0/apply?utm_source=Simplify&ref=Simplify|StataCorp|Statistics Intern \ud83c\udf93|College Station, TX|Summer 2026#1"
+    },
+    "829a29594495": {
+      "company": "StataCorp",
+      "role": "Econometrics Intern",
+      "location": "College Station, TX",
+      "term": "Summer 2026",
+      "apply_url": "https://stata.clearcompany.com/careers/jobs/040407fb-c883-8d94-17c3-ecc32adccad8/apply?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 23690,
+      "chat_id": 7582459199,
+      "seq": 19475,
+      "identity": "https://stata.clearcompany.com/careers/jobs/040407fb-c883-8d94-17c3-ecc32adccad8/apply?utm_source=Simplify&ref=Simplify|StataCorp|Econometrics Intern|College Station, TX|Summer 2026#1"
+    },
+    "fb1349467088": {
+      "company": "MedPro Group",
+      "role": "Application Developer Intern",
+      "location": "Fort Wayne, IN",
+      "term": "Summer 2026",
+      "apply_url": "https://medprou.csod.com/ux/ats/careersite/5/requisition/2184/application?c=medprou&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 23691,
+      "chat_id": 7582459199,
+      "seq": 19476,
+      "identity": "https://medprou.csod.com/ux/ats/careersite/5/requisition/2184/application?c=medprou&utm_source=Simplify&ref=Simplify|MedPro Group|Application Developer Intern|Fort Wayne, IN|Summer 2026#1"
     }
   },
   "applied": {
@@ -210039,10 +210099,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19471,
+  "seq": 19476,
   "health": {
     "last_heartbeat": "2026-12-26T15:15:22Z",
-    "last_ok_run": "2026-12-26T16:00:27Z",
+    "last_ok_run": "2026-12-26T16:05:32Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
