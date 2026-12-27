@@ -210080,6 +210080,18 @@
       "chat_id": 7582459199,
       "seq": 19589,
       "identity": "https://jobs.baesystems.com/global/en/job/128055BR/Software-Engineering-Intern-IV-Summer-2027-Onsite?utm_source=zapply|BAE Systems|Software Engineering Intern IV, (Summer 2027) Onsite|Nashua, New Hampshire|Summer 2027#1"
+    },
+    "356030d3b8cd": {
+      "company": "Spotlight",
+      "role": "Software Development Intern",
+      "location": "Kansas City, MO",
+      "term": "Summer 2026",
+      "apply_url": "https://careers.spotlightar.com/jobs/751591-software-development-intern?ats=teamtailor&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 23811,
+      "chat_id": 7582459199,
+      "seq": 19590,
+      "identity": "https://careers.spotlightar.com/jobs/751591-software-development-intern?ats=teamtailor&utm_source=Simplify&ref=Simplify|Spotlight|Software Development Intern|Kansas City, MO|Summer 2026#1"
     }
   },
   "applied": {
@@ -210447,10 +210459,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19589,
+  "seq": 19590,
   "health": {
     "last_heartbeat": "2026-12-27T02:15:21Z",
-    "last_ok_run": "2026-12-27T03:00:28Z",
+    "last_ok_run": "2026-12-27T03:05:21Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
