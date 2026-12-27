@@ -210056,6 +210056,30 @@
       "chat_id": 7582459199,
       "seq": 19563,
       "identity": "https://go.vansh.nyc/2b2?s=y|Ventrilo.ai|Software Engineer Intern|Palo Alto, CA|Dec 25#1"
+    },
+    "11877a8d5d92": {
+      "company": "BAE Systems",
+      "role": "C4ISR - Software Engineering Intern, Summer 2027 (Onsite)",
+      "location": "Wayne, New Jersey",
+      "term": "Summer 2027",
+      "apply_url": "https://jobs.baesystems.com/global/en/job/131375BR/C4ISR-Software-Engineering-Intern-Summer-2027-Onsite?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 23809,
+      "chat_id": 7582459199,
+      "seq": 19588,
+      "identity": "https://jobs.baesystems.com/global/en/job/131375BR/C4ISR-Software-Engineering-Intern-Summer-2027-Onsite?utm_source=zapply|BAE Systems|C4ISR - Software Engineering Intern, Summer 2027 (Onsite)|Wayne, New Jersey|Summer 2027#1"
+    },
+    "7bf3d3ab893d": {
+      "company": "BAE Systems",
+      "role": "Software Engineering Intern IV, (Summer 2027) Onsite",
+      "location": "Nashua, New Hampshire",
+      "term": "Summer 2027",
+      "apply_url": "https://jobs.baesystems.com/global/en/job/128055BR/Software-Engineering-Intern-IV-Summer-2027-Onsite?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 23810,
+      "chat_id": 7582459199,
+      "seq": 19589,
+      "identity": "https://jobs.baesystems.com/global/en/job/128055BR/Software-Engineering-Intern-IV-Summer-2027-Onsite?utm_source=zapply|BAE Systems|Software Engineering Intern IV, (Summer 2027) Onsite|Nashua, New Hampshire|Summer 2027#1"
     }
   },
   "applied": {
@@ -210423,10 +210447,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19587,
+  "seq": 19589,
   "health": {
     "last_heartbeat": "2026-12-27T02:15:21Z",
-    "last_ok_run": "2026-12-27T02:50:20Z",
+    "last_ok_run": "2026-12-27T02:55:36Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
