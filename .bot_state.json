@@ -158776,9 +158776,9 @@
       "term": "Nov 19",
       "apply_url": "https://go.vansh.nyc/1DP?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 14673,
+      "message_id": 23935,
       "chat_id": 7582459199,
-      "seq": 12780,
+      "seq": 19705,
       "identity": "https://go.vansh.nyc/1DP?s=y|Lawrence Livermore National Laboratory (LLNL)|Cybersecurity Undergraduate Intern, Cyber and Critical Infrastructure|Livermore, CA|Nov 19#1"
     },
     "fdd16d690719": {
@@ -158788,9 +158788,9 @@
       "term": "Nov 19",
       "apply_url": "https://go.vansh.nyc/1DQ?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 14674,
+      "message_id": 23936,
       "chat_id": 7582459199,
-      "seq": 12781,
+      "seq": 19706,
       "identity": "https://go.vansh.nyc/1DQ?s=y|enGen|Data Engineer & Analyst Undergraduate Intern|Pittsburgh, PA|Nov 19#1"
     },
     "5eba8966d4cd": {
@@ -158824,9 +158824,9 @@
       "term": "Nov 19",
       "apply_url": "https://go.vansh.nyc/1DV?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 14680,
+      "message_id": 23932,
       "chat_id": 7582459199,
-      "seq": 12784,
+      "seq": 19703,
       "identity": "https://go.vansh.nyc/1DV?s=y|Southern Mississippi Trading|AI and Business Analytics Intern|Waynesboro, MS|Nov 19#1"
     },
     "27851dbfca80": {
@@ -158860,9 +158860,9 @@
       "term": "Nov 19",
       "apply_url": "https://go.vansh.nyc/1DU?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 14683,
+      "message_id": 23934,
       "chat_id": 7582459199,
-      "seq": 12787,
+      "seq": 19704,
       "identity": "https://go.vansh.nyc/1DU?s=y|Lucid Motors|Infotainment Software Intern|Newark, CA|Nov 19#1"
     },
     "1c5c835d85a1": {
@@ -158884,9 +158884,9 @@
       "term": "Nov 03",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14685,
+      "message_id": 23937,
       "chat_id": 7582459199,
-      "seq": 12789,
+      "seq": 19707,
       "identity": "NOURL|Highmark Health|Vulnerability Management Analyst Undergraduate Intern|Remote United States|Nov 03#1"
     },
     "7f1cd657c9a1": {
@@ -210488,6 +210488,42 @@
       "chat_id": 7582459199,
       "seq": 19699,
       "identity": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4507357|KEB America|Software Design Engineer Intern - Onsite: Shakopee - MN|Shakopee, MN|Other#1"
+    },
+    "58bd3a616790": {
+      "company": "MiTek",
+      "role": "Data Scientist Intern",
+      "location": "Earth City, MO",
+      "term": "Dec 26",
+      "apply_url": "https://go.vansh.nyc/2bg?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23929,
+      "chat_id": 7582459199,
+      "seq": 19700,
+      "identity": "https://go.vansh.nyc/2bg?s=y|MiTek|Data Scientist Intern|Earth City, MO|Dec 26#1"
+    },
+    "63bcfa9eb839": {
+      "company": "MiTek",
+      "role": "AI Intern",
+      "location": "Greenwood Village, CO",
+      "term": "Dec 26",
+      "apply_url": "https://go.vansh.nyc/2bh?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23930,
+      "chat_id": 7582459199,
+      "seq": 19701,
+      "identity": "https://go.vansh.nyc/2bh?s=y|MiTek|AI Intern|Greenwood Village, CO|Dec 26#1"
+    },
+    "3bf872932e22": {
+      "company": "MiTek",
+      "role": "Software Engineering Intern, Structure",
+      "location": "Greenwood Village, CO",
+      "term": "Dec 26",
+      "apply_url": "https://go.vansh.nyc/2bi?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23931,
+      "chat_id": 7582459199,
+      "seq": 19702,
+      "identity": "https://go.vansh.nyc/2bi?s=y|MiTek|Software Engineering Intern, Structure|Greenwood Village, CO|Dec 26#1"
     }
   },
   "applied": {
@@ -210855,10 +210891,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19699,
+  "seq": 19707,
   "health": {
     "last_heartbeat": "2026-12-27T20:50:23Z",
-    "last_ok_run": "2026-12-27T21:15:24Z",
+    "last_ok_run": "2026-12-27T21:20:36Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -210866,8 +210902,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-27T17:15:43Z",
-      "duplicate-hash": "2026-12-27T17:15:23Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-27T21:20:34Z",
+      "duplicate-hash": "2026-12-27T21:20:27Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
