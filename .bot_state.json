@@ -163384,9 +163384,9 @@
       "term": "Nov 23",
       "apply_url": "https://go.vansh.nyc/1Hk?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 15277,
+      "message_id": 24258,
       "chat_id": 7582459199,
-      "seq": 13164,
+      "seq": 19996,
       "identity": "https://go.vansh.nyc/1Hk?s=y|Saab|Software Engineer Co-op \ud83c\uddfa\ud83c\uddf8|East Syracuse, NY|Nov 23#1"
     },
     "cf7bffcdcbd4": {
@@ -163396,9 +163396,9 @@
       "term": "Nov 05",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 15278,
+      "message_id": 24262,
       "chat_id": 7582459199,
-      "seq": 13165,
+      "seq": 19999,
       "identity": "NOURL|Intercontinental Exchange|Trading System Development Intern|New York, NY|Nov 05#1"
     },
     "b1236ac57e06": {
@@ -163408,9 +163408,9 @@
       "term": "Nov 23",
       "apply_url": "https://go.vansh.nyc/1Hn?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 15281,
+      "message_id": 24260,
       "chat_id": 7582459199,
-      "seq": 13166,
+      "seq": 19997,
       "identity": "https://go.vansh.nyc/1Hn?s=y|Motorola Solutions|Mission Critical Networks Software Engineer Intern \ud83c\uddfa\ud83c\uddf8|Schaumburg, IL Chicago, IL|Nov 23#1"
     },
     "eb9cc8608d65": {
@@ -163432,9 +163432,9 @@
       "term": "Nov 06",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 15283,
+      "message_id": 24261,
       "chat_id": 7582459199,
-      "seq": 13168,
+      "seq": 19998,
       "identity": "NOURL|Kudu Dynamics|AI/Automation Development Intern, Assessment & Authorization \ud83c\uddfa\ud83c\uddf8|Remote United States|Nov 06#1"
     },
     "376c907f2bcf": {
@@ -163444,9 +163444,9 @@
       "term": "Nov 05",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 15284,
+      "message_id": 24263,
       "chat_id": 7582459199,
-      "seq": 13169,
+      "seq": 20000,
       "identity": "NOURL|CrowdStrike|Intelligence Intern|Arlington, VA|Nov 05#1"
     },
     "e4a0ef0cca1a": {
@@ -163456,9 +163456,9 @@
       "term": "Oct 28",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 15285,
+      "message_id": 24264,
       "chat_id": 7582459199,
-      "seq": 13170,
+      "seq": 20001,
       "identity": "NOURL|Schonfeld|DMFI Intern|New York, NY|Oct 28#1"
     },
     "39bc4c76856e": {
@@ -163468,9 +163468,9 @@
       "term": "Oct 28",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 15286,
+      "message_id": 24265,
       "chat_id": 7582459199,
-      "seq": 13171,
+      "seq": 20002,
       "identity": "NOURL|Intuitive|Robotics Engineering Intern|Sunnyvale, CA|Oct 28#1"
     },
     "aaf35a2ab3d5": {
@@ -211664,6 +211664,18 @@
       "chat_id": 7582459199,
       "seq": 19994,
       "identity": "http://codal.jobs/?gh_jid=5520773008&utm_source=Simplify&ref=Simplify|Codal|Full Stack Software Engineer Intern|Chicago, IL|Summer 2026#1"
+    },
+    "45d18977785b": {
+      "company": "Mobius Logic",
+      "role": "Computational Research & Autonomous Systems Intern",
+      "location": "Remote United States",
+      "term": "Dec 28",
+      "apply_url": "https://go.vansh.nyc/2c8?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 24257,
+      "chat_id": 7582459199,
+      "seq": 19995,
+      "identity": "https://go.vansh.nyc/2c8?s=y|Mobius Logic|Computational Research & Autonomous Systems Intern|Remote United States|Dec 28#1"
     }
   },
   "applied": {
@@ -212031,10 +212043,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19994,
+  "seq": 20002,
   "health": {
     "last_heartbeat": "2026-12-28T22:40:21Z",
-    "last_ok_run": "2026-12-28T23:40:27Z",
+    "last_ok_run": "2026-12-28T23:45:54Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -212042,8 +212054,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-28T22:45:39Z",
-      "duplicate-hash": "2026-12-28T23:15:29Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-28T23:45:52Z",
+      "duplicate-hash": "2026-12-28T23:45:41Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
