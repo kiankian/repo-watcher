@@ -211160,6 +211160,30 @@
       "chat_id": 7582459199,
       "seq": 19853,
       "identity": "NOURL|Barracuda Networks|Data Engineer Intern|Campbell, CA|Dec 16#1"
+    },
+    "a6e7cfad1463": {
+      "company": "Miller Industries, LLC",
+      "role": "Software Development Intern",
+      "location": "Fenton, MI",
+      "term": "Summer 2026",
+      "apply_url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a299e8673c5d3f&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 24110,
+      "chat_id": 7582459199,
+      "seq": 19857,
+      "identity": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a299e8673c5d3f&utm_source=Simplify&ref=Simplify|Miller Industries, LLC|Software Development Intern|Fenton, MI|Summer 2026#1"
+    },
+    "b131e1bf07b9": {
+      "company": "Maximus",
+      "role": "Software Engineer Intern - Digital Solutions",
+      "location": "Princeton, NJ",
+      "term": "Summer 2026",
+      "apply_url": "https://maximus.avature.net/careers/Job-Description/45786?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 24111,
+      "chat_id": 7582459199,
+      "seq": 19858,
+      "identity": "https://maximus.avature.net/careers/Job-Description/45786?utm_source=Simplify&ref=Simplify|Maximus|Software Engineer Intern - Digital Solutions|Princeton, NJ|Summer 2026#1"
     }
   },
   "applied": {
@@ -211527,10 +211551,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19856,
+  "seq": 19858,
   "health": {
     "last_heartbeat": "2026-12-28T19:25:24Z",
-    "last_ok_run": "2026-12-28T20:00:26Z",
+    "last_ok_run": "2026-12-28T20:05:25Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
