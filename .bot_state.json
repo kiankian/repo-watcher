@@ -210980,6 +210980,54 @@
       "chat_id": 7582459199,
       "seq": 19831,
       "identity": "NOURL|Unanet|AI Data Strategy Intern|Remote United States|Dec 18#1"
+    },
+    "77ad1f602482": {
+      "company": "MTSI",
+      "role": "Software Development Intern",
+      "location": "St. Louis, MO",
+      "term": "Summer 2026",
+      "apply_url": "https://mtsi-va.eightfold.ai/careers/job/1133916568075?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 24083,
+      "chat_id": 7582459199,
+      "seq": 19832,
+      "identity": "https://mtsi-va.eightfold.ai/careers/job/1133916568075?utm_source=Simplify&ref=Simplify|MTSI|Software Development Intern|St. Louis, MO|Summer 2026#1"
+    },
+    "7303b7d2573b": {
+      "company": "Ingersoll Rand",
+      "role": "AI SAP Center of Excellence Intern",
+      "location": "Davidson, NC",
+      "term": "Summer 2026",
+      "apply_url": "https://careers.irco.com/job/Davidson-AI-SAP,-COE-Intern-NC-28036/1461119800/?ats=successfactors&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 24084,
+      "chat_id": 7582459199,
+      "seq": 19833,
+      "identity": "https://careers.irco.com/job/Davidson-AI-SAP,-COE-Intern-NC-28036/1461119800/?ats=successfactors&utm_source=Simplify&ref=Simplify|Ingersoll Rand|AI SAP Center of Excellence Intern|Davidson, NC|Summer 2026#1"
+    },
+    "bab0609fbe0e": {
+      "company": "RWE",
+      "role": "AI Engineer Intern",
+      "location": "Austin, TX Chicago, IL",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.rwe.com/RWE/job/Austin-AI-Engineer-Intern,-Summer-2027-TX-78702/1462720233/?ats=successfactors&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 24085,
+      "chat_id": 7582459199,
+      "seq": 19834,
+      "identity": "https://jobs.rwe.com/RWE/job/Austin-AI-Engineer-Intern,-Summer-2027-TX-78702/1462720233/?ats=successfactors&utm_source=Simplify&ref=Simplify|RWE|AI Engineer Intern|Austin, TX Chicago, IL|Summer 2026#1"
+    },
+    "938e5d9318cc": {
+      "company": "Genentech",
+      "role": "Applied AI for In Vivo Scientific Workflows Intern",
+      "location": "South SF",
+      "term": "Summer 2026",
+      "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Applied-AI-for-In-Vivo-Scientific-Workflows_202612-133248?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 24086,
+      "chat_id": 7582459199,
+      "seq": 19835,
+      "identity": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Applied-AI-for-In-Vivo-Scientific-Workflows_202612-133248?utm_source=Simplify&ref=Simplify|Genentech|Applied AI for In Vivo Scientific Workflows Intern|South SF|Summer 2026#1"
     }
   },
   "applied": {
@@ -211347,10 +211395,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19831,
+  "seq": 19835,
   "health": {
     "last_heartbeat": "2026-12-28T19:25:24Z",
-    "last_ok_run": "2026-12-28T19:30:46Z",
+    "last_ok_run": "2026-12-28T19:35:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
