@@ -160048,9 +160048,9 @@
       "term": "Nov 20",
       "apply_url": "https://go.vansh.nyc/1EP?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 14826,
+      "message_id": 24020,
       "chat_id": 7582459199,
-      "seq": 12886,
+      "seq": 19779,
       "identity": "https://go.vansh.nyc/1EP?s=y|Cadence|Software Engineering Intern, Circuit Simulation Infrastructure|San Jose, CA|Nov 20#1"
     },
     "963f94692bb2": {
@@ -160060,9 +160060,9 @@
       "term": "Oct 06",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14827,
+      "message_id": 24027,
       "chat_id": 7582459199,
-      "seq": 12887,
+      "seq": 19785,
       "identity": "NOURL|Revel|Software Engineer Intern, Test|Los Angeles, CA San Francisco, CA|Oct 06#1"
     },
     "071a025e6a44": {
@@ -160084,9 +160084,9 @@
       "term": "Nov 19",
       "apply_url": "https://go.vansh.nyc/1ER?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 14831,
+      "message_id": 24023,
       "chat_id": 7582459199,
-      "seq": 12889,
+      "seq": 19781,
       "identity": "https://go.vansh.nyc/1ER?s=y|Hewlett Packard Enterprise|AI Engineering Technical Intern|Sunnyvale, CA|Nov 19#1"
     },
     "4d2d57991120": {
@@ -160096,9 +160096,9 @@
       "term": "Nov 19",
       "apply_url": "https://go.vansh.nyc/1ES?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 14832,
+      "message_id": 24024,
       "chat_id": 7582459199,
-      "seq": 12890,
+      "seq": 19782,
       "identity": "https://go.vansh.nyc/1ES?s=y|Caesars Entertainment|IAM Cybersecurity Intern|Las Vegas, NV|Nov 19#1"
     },
     "3a8d34cb1501": {
@@ -160120,9 +160120,9 @@
       "term": "Nov 19",
       "apply_url": "https://go.vansh.nyc/1EU?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 14836,
+      "message_id": 24022,
       "chat_id": 7582459199,
-      "seq": 12892,
+      "seq": 19780,
       "identity": "https://go.vansh.nyc/1EU?s=y|Ralliant|Software Engineering Intern, AI Building|Beaverton, OR|Nov 19#1"
     },
     "7483adea633a": {
@@ -160504,9 +160504,9 @@
       "term": "Nov 19",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14869,
+      "message_id": 24025,
       "chat_id": 7582459199,
-      "seq": 12924,
+      "seq": 19783,
       "identity": "NOURL|Formlabs|API & Automation Intern|Somerville, MA|Nov 19#1"
     },
     "871bbf9d53cf": {
@@ -210824,6 +210824,18 @@
       "chat_id": 7582459199,
       "seq": 19772,
       "identity": "https://go.vansh.nyc/2bo?s=y|Applied Technical Services|Agentic AI Developer Intern|Marietta, GA|Dec 27#1"
+    },
+    "75b848ec9f52": {
+      "company": "Two Six Technologies",
+      "role": "Systems Software Engineer Intern",
+      "location": "Arlington, VA",
+      "term": "Oct 29",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 24026,
+      "chat_id": 7582459199,
+      "seq": 19784,
+      "identity": "NOURL|Two Six Technologies|Systems Software Engineer Intern|Arlington, VA|Oct 29#1"
     }
   },
   "applied": {
@@ -211191,10 +211203,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19778,
+  "seq": 19785,
   "health": {
     "last_heartbeat": "2026-12-28T13:45:24Z",
-    "last_ok_run": "2026-12-28T14:40:27Z",
+    "last_ok_run": "2026-12-28T14:45:42Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -211202,8 +211214,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-28T13:15:32Z",
-      "duplicate-hash": "2026-12-28T13:15:24Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-28T14:45:39Z",
+      "duplicate-hash": "2026-12-28T14:45:27Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
