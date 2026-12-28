@@ -160756,9 +160756,9 @@
       "term": "Nov 11",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14896,
+      "message_id": 24061,
       "chat_id": 7582459199,
-      "seq": 12945,
+      "seq": 19813,
       "identity": "NOURL|Motorola Solutions|Embedded SW Engineering Intern \ud83c\uddfa\ud83c\uddf8|Schaumburg, IL|Nov 11#1"
     },
     "38fc8a81e693": {
@@ -160768,9 +160768,9 @@
       "term": "Nov 11",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14897,
+      "message_id": 24062,
       "chat_id": 7582459199,
-      "seq": 12946,
+      "seq": 19814,
       "identity": "NOURL|Motorola|Software Engineering Intern|Schaumburg, IL|Nov 11#1"
     },
     "fe38fed25858": {
@@ -160780,9 +160780,9 @@
       "term": "Nov 06",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14898,
+      "message_id": 24064,
       "chat_id": 7582459199,
-      "seq": 12947,
+      "seq": 19816,
       "identity": "NOURL|DocuSign|Software Engineering Intern, Self-Service Directory Diagnostics \ud83d\udec2|Seattle, WA|Nov 06#1"
     },
     "109ff43f3753": {
@@ -160792,9 +160792,9 @@
       "term": "Oct 03",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14899,
+      "message_id": 24068,
       "chat_id": 7582459199,
-      "seq": 12948,
+      "seq": 19819,
       "identity": "NOURL|DocuSign|Software Engineer Intern, Self-Service Directory Diagnostics|Seattle, WA|Oct 03#1"
     },
     "aec01416610c": {
@@ -160816,9 +160816,9 @@
       "term": "Sep 17",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14903,
+      "message_id": 24069,
       "chat_id": 7582459199,
-      "seq": 12950,
+      "seq": 19820,
       "identity": "NOURL|Waymo|Scenes Intern|Mountain View, CA|Sep 17#1"
     },
     "16a835d4b599": {
@@ -160840,9 +160840,9 @@
       "term": "Nov 13",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14906,
+      "message_id": 24060,
       "chat_id": 7582459199,
-      "seq": 12952,
+      "seq": 19812,
       "identity": "NOURL|IDEMIA North America|Full Stack Software Engineering Intern|Eden Prairie, MN|Nov 13#1"
     },
     "96d5ad241486": {
@@ -160852,9 +160852,9 @@
       "term": "Oct 21",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14907,
+      "message_id": 24066,
       "chat_id": 7582459199,
-      "seq": 12953,
+      "seq": 19817,
       "identity": "NOURL|SDSU Research Foundation|Computer Science Intern|San Diego, CA|Oct 21#1"
     },
     "899f00903d56": {
@@ -160864,9 +160864,9 @@
       "term": "Oct 20",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14908,
+      "message_id": 24067,
       "chat_id": 7582459199,
-      "seq": 12954,
+      "seq": 19818,
       "identity": "NOURL|IDEMIA North America|Cloud Software Engineering Intern|Reston, VA|Oct 20#1"
     },
     "d609b95f6efe": {
@@ -210920,6 +210920,30 @@
       "chat_id": 7582459199,
       "seq": 19807,
       "identity": "NOURL|Atlas Copco Group|Applications Engineer Intern, AI|Houston, TX|Dec 11#1"
+    },
+    "89c72f7b0254": {
+      "company": "CareSource",
+      "role": "IT Encounter Modernization and Automation Intern",
+      "location": "Remote United States",
+      "term": "Dec 27",
+      "apply_url": "https://go.vansh.nyc/2bs?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 24059,
+      "chat_id": 7582459199,
+      "seq": 19811,
+      "identity": "https://go.vansh.nyc/2bs?s=y|CareSource|IT Encounter Modernization and Automation Intern|Remote United States|Dec 27#1"
+    },
+    "b651523686fe": {
+      "company": "Waymo",
+      "role": "Software Engineer Intern, Multiverse",
+      "location": "San Francisco, CA",
+      "term": "Nov 09",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 24063,
+      "chat_id": 7582459199,
+      "seq": 19815,
+      "identity": "NOURL|Waymo|Software Engineer Intern, Multiverse|San Francisco, CA|Nov 09#1"
     }
   },
   "applied": {
@@ -211287,10 +211311,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19810,
+  "seq": 19820,
   "health": {
     "last_heartbeat": "2026-12-28T17:20:24Z",
-    "last_ok_run": "2026-12-28T18:10:25Z",
+    "last_ok_run": "2026-12-28T18:15:40Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -211299,7 +211323,7 @@
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-28T17:45:41Z",
-      "duplicate-hash": "2026-12-28T17:45:29Z",
+      "duplicate-hash": "2026-12-28T18:15:30Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
