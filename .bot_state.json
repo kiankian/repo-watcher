@@ -211268,6 +211268,30 @@
       "chat_id": 7582459199,
       "seq": 19880,
       "identity": "NOURL|Vertiv|AI Intern|Westerville, OH Fort Lauderdale, FL Huntsville, AL|Nov 19#1"
+    },
+    "ce06eb8b3b9a": {
+      "company": "Beli",
+      "role": "Software Engineer Intern",
+      "location": "NYC",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.ashbyhq.com/beli/6650a9e5-30e8-4742-979c-7bc3efe0845b/application?embed=true&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 24136,
+      "chat_id": 7582459199,
+      "seq": 19882,
+      "identity": "https://jobs.ashbyhq.com/beli/6650a9e5-30e8-4742-979c-7bc3efe0845b/application?embed=true&utm_source=Simplify&ref=Simplify|Beli|Software Engineer Intern|NYC|Summer 2026#1"
+    },
+    "a432b78f7611": {
+      "company": "Cypherpunk",
+      "role": "Software Engineer Intern",
+      "location": "NYC",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5/application?embed=true&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 24137,
+      "chat_id": 7582459199,
+      "seq": 19883,
+      "identity": "https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5/application?embed=true&utm_source=Simplify&ref=Simplify|Cypherpunk|Software Engineer Intern|NYC|Summer 2026#1"
     }
   },
   "applied": {
@@ -211635,10 +211659,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19881,
+  "seq": 19883,
   "health": {
     "last_heartbeat": "2026-12-28T20:25:37Z",
-    "last_ok_run": "2026-12-28T20:30:42Z",
+    "last_ok_run": "2026-12-28T20:35:39Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
