@@ -159904,9 +159904,9 @@
       "term": "Oct 14",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14809,
+      "message_id": 24017,
       "chat_id": 7582459199,
-      "seq": 12874,
+      "seq": 19777,
       "identity": "NOURL|National Bank of Canada|Artificial Intelligence Developer Intern|Canada|Oct 14#1"
     },
     "35c92e8a38df": {
@@ -159916,9 +159916,9 @@
       "term": "Oct 14",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14810,
+      "message_id": 24018,
       "chat_id": 7582459199,
-      "seq": 12875,
+      "seq": 19778,
       "identity": "NOURL|National Bank of Canada|Artificial Intelligence Scientist Intern|Canada|Oct 14#1"
     },
     "09dbd867b89f": {
@@ -159940,9 +159940,9 @@
       "term": "Nov 20",
       "apply_url": "https://go.vansh.nyc/1EM?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 14814,
+      "message_id": 24012,
       "chat_id": 7582459199,
-      "seq": 12877,
+      "seq": 19773,
       "identity": "https://go.vansh.nyc/1EM?s=y|Lucid Motors|AI/ML Intern, Vehicle Infotainment|Newark, CA|Nov 20#1"
     },
     "36e355b1bea3": {
@@ -159952,9 +159952,9 @@
       "term": "Oct 30",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14815,
+      "message_id": 24014,
       "chat_id": 7582459199,
-      "seq": 12878,
+      "seq": 19774,
       "identity": "NOURL|Intercontinental Exchange|Data Science Intern|New York, NY|Oct 30#1"
     },
     "9d4573a361a0": {
@@ -159964,9 +159964,9 @@
       "term": "Oct 30",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14816,
+      "message_id": 24015,
       "chat_id": 7582459199,
-      "seq": 12879,
+      "seq": 19775,
       "identity": "NOURL|Intercontinental Exchange|Software Engineering Intern|New York, NY|Oct 30#1"
     },
     "e143991de98a": {
@@ -159976,9 +159976,9 @@
       "term": "Oct 23",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14817,
+      "message_id": 24016,
       "chat_id": 7582459199,
-      "seq": 12880,
+      "seq": 19776,
       "identity": "NOURL|Intercontinental Exchange|Software Engineer Intern|New York, NY|Oct 23#1"
     },
     "72362729cedd": {
@@ -210812,6 +210812,18 @@
       "chat_id": 7582459199,
       "seq": 19771,
       "identity": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597-1?utm_source=Simplify&ref=Simplify|Bank of Montreal|Software Developer Co-op Intern|Toronto, ON, Canada|Summer 2026#1"
+    },
+    "eb5f879ac8b3": {
+      "company": "Applied Technical Services",
+      "role": "Agentic AI Developer Intern",
+      "location": "Marietta, GA",
+      "term": "Dec 27",
+      "apply_url": "https://go.vansh.nyc/2bo?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 24011,
+      "chat_id": 7582459199,
+      "seq": 19772,
+      "identity": "https://go.vansh.nyc/2bo?s=y|Applied Technical Services|Agentic AI Developer Intern|Marietta, GA|Dec 27#1"
     }
   },
   "applied": {
@@ -211179,10 +211191,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19771,
+  "seq": 19778,
   "health": {
     "last_heartbeat": "2026-12-28T12:40:26Z",
-    "last_ok_run": "2026-12-28T13:10:34Z",
+    "last_ok_run": "2026-12-28T13:15:33Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -211190,8 +211202,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-28T10:15:33Z",
-      "duplicate-hash": "2026-12-28T10:15:25Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-28T13:15:32Z",
+      "duplicate-hash": "2026-12-28T13:15:24Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
