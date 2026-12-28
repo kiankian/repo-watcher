@@ -210524,6 +210524,30 @@
       "chat_id": 7582459199,
       "seq": 19702,
       "identity": "https://go.vansh.nyc/2bi?s=y|MiTek|Software Engineering Intern, Structure|Greenwood Village, CO|Dec 26#1"
+    },
+    "d0f080310dd6": {
+      "company": "RouteOne",
+      "role": "Software Engineer Intern",
+      "location": "Farmington Hills, MI",
+      "term": "Summer 2026",
+      "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 23939,
+      "chat_id": 7582459199,
+      "seq": 19708,
+      "identity": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1&utm_source=Simplify&ref=Simplify|RouteOne|Software Engineer Intern|Farmington Hills, MI|Summer 2026#1"
+    },
+    "dc9c41305445": {
+      "company": "RouteOne",
+      "role": "Software Engineer Intern - Java",
+      "location": "Farmington Hills, MI",
+      "term": "Summer 2026",
+      "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171129228_1&requisitionId=9203171129228_1&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 23940,
+      "chat_id": 7582459199,
+      "seq": 19709,
+      "identity": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171129228_1&requisitionId=9203171129228_1&utm_source=Simplify&ref=Simplify|RouteOne|Software Engineer Intern - Java|Farmington Hills, MI|Summer 2026#1"
     }
   },
   "applied": {
@@ -210891,10 +210915,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19707,
+  "seq": 19709,
   "health": {
     "last_heartbeat": "2026-12-27T23:15:30Z",
-    "last_ok_run": "2026-12-28T00:00:42Z",
+    "last_ok_run": "2026-12-28T00:05:36Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
