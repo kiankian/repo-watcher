@@ -159616,9 +159616,9 @@
       "term": "Nov 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14776,
+      "message_id": 23980,
       "chat_id": 7582459199,
-      "seq": 12850,
+      "seq": 19744,
       "identity": "NOURL|Johnson & Johnson|Software Engineering Co-op|Cincinnati, OH|Nov 02#1"
     },
     "e2bf0345c195": {
@@ -159628,9 +159628,9 @@
       "term": "Nov 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14777,
+      "message_id": 23981,
       "chat_id": 7582459199,
-      "seq": 12851,
+      "seq": 19745,
       "identity": "NOURL|Johnson & Johnson|Data Science Co-op|Cincinnati, OH|Nov 02#1"
     },
     "318ff1d9f7e3": {
@@ -159640,9 +159640,9 @@
       "term": "Nov 20",
       "apply_url": "https://go.vansh.nyc/1Ew?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 14780,
+      "message_id": 23975,
       "chat_id": 7582459199,
-      "seq": 12852,
+      "seq": 19740,
       "identity": "https://go.vansh.nyc/1Ew?s=y|White Cap Supply Holdings|Information Security Intern, Corporate|United States|Nov 20#1"
     },
     "b06c1d8db303": {
@@ -159652,9 +159652,9 @@
       "term": "Nov 20",
       "apply_url": "https://go.vansh.nyc/1Ey?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 14781,
+      "message_id": 23977,
       "chat_id": 7582459199,
-      "seq": 12853,
+      "seq": 19741,
       "identity": "https://go.vansh.nyc/1Ey?s=y|Rockwell Automation|Firmware Engineering Intern \ud83d\udec2|Milwaukee, WI|Nov 20#1"
     },
     "22f10ae5f335": {
@@ -159676,9 +159676,9 @@
       "term": "Nov 19",
       "apply_url": "https://go.vansh.nyc/1Ev?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 14783,
+      "message_id": 23978,
       "chat_id": 7582459199,
-      "seq": 12855,
+      "seq": 19742,
       "identity": "https://go.vansh.nyc/1Ev?s=y|Nelnet|Data Analytics Intern|Lincoln, NE|Nov 19#1"
     },
     "9385324b016c": {
@@ -159688,9 +159688,9 @@
       "term": "Nov 19",
       "apply_url": "https://go.vansh.nyc/1Eu?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 14784,
+      "message_id": 23979,
       "chat_id": 7582459199,
-      "seq": 12856,
+      "seq": 19743,
       "identity": "https://go.vansh.nyc/1Eu?s=y|Kudu Dynamics|Software Developer Intern \ud83c\uddfa\ud83c\uddf8|Fort Belvoir, VA|Nov 19#1"
     },
     "3d47cd2ce44d": {
@@ -210632,6 +210632,18 @@
       "chat_id": 7582459199,
       "seq": 19738,
       "identity": "NOURL|DensityAI|Technical Intern|Mountain View, CA|Dec 18#1"
+    },
+    "2aecf454753a": {
+      "company": "Sargent & Lundy",
+      "role": "Cyber Security Intern \ud83d\udec2",
+      "location": "Chicago, IL",
+      "term": "Dec 27",
+      "apply_url": "https://go.vansh.nyc/2bn?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 23974,
+      "chat_id": 7582459199,
+      "seq": 19739,
+      "identity": "https://go.vansh.nyc/2bn?s=y|Sargent & Lundy|Cyber Security Intern \ud83d\udec2|Chicago, IL|Dec 27#1"
     }
   },
   "applied": {
@@ -210999,10 +211011,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19738,
+  "seq": 19745,
   "health": {
     "last_heartbeat": "2026-12-28T06:30:36Z",
-    "last_ok_run": "2026-12-28T07:10:21Z",
+    "last_ok_run": "2026-12-28T07:15:35Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -211010,8 +211022,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-28T05:15:36Z",
-      "duplicate-hash": "2026-12-28T05:15:24Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-28T07:15:33Z",
+      "duplicate-hash": "2026-12-28T07:15:24Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
