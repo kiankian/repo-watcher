@@ -211628,6 +211628,42 @@
       "chat_id": 7582459199,
       "seq": 19986,
       "identity": "https://go.vansh.nyc/2c6?s=y|Lennar|Security Engineer Intern \ud83d\udec2|Irving, TX|Dec 26#1"
+    },
+    "5db9be52b427": {
+      "company": "Boston Children's Hospital",
+      "role": "Software Engineer Intern",
+      "location": "Boston, MA",
+      "term": "Summer 2026",
+      "apply_url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 24254,
+      "chat_id": 7582459199,
+      "seq": 19992,
+      "identity": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762&utm_source=Simplify&ref=Simplify|Boston Children's Hospital|Software Engineer Intern|Boston, MA|Summer 2026#1"
+    },
+    "3187f01c4580": {
+      "company": "Boston Children's Hospital",
+      "role": "Innovation Intern - COACH College Program",
+      "location": "Boston, MA",
+      "term": "Summer 2026",
+      "apply_url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3778055&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 24255,
+      "chat_id": 7582459199,
+      "seq": 19993,
+      "identity": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3778055&utm_source=Simplify&ref=Simplify|Boston Children's Hospital|Innovation Intern - COACH College Program|Boston, MA|Summer 2026#1"
+    },
+    "7e6225e4b267": {
+      "company": "Codal",
+      "role": "Full Stack Software Engineer Intern",
+      "location": "Chicago, IL",
+      "term": "Summer 2026",
+      "apply_url": "http://codal.jobs/?gh_jid=5520773008&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 24256,
+      "chat_id": 7582459199,
+      "seq": 19994,
+      "identity": "http://codal.jobs/?gh_jid=5520773008&utm_source=Simplify&ref=Simplify|Codal|Full Stack Software Engineer Intern|Chicago, IL|Summer 2026#1"
     }
   },
   "applied": {
@@ -211995,10 +212031,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19991,
+  "seq": 19994,
   "health": {
     "last_heartbeat": "2026-12-28T22:40:21Z",
-    "last_ok_run": "2026-12-28T23:30:25Z",
+    "last_ok_run": "2026-12-28T23:35:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
