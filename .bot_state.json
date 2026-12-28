@@ -160672,9 +160672,9 @@
       "term": "Oct 14",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14887,
+      "message_id": 24057,
       "chat_id": 7582459199,
-      "seq": 12938,
+      "seq": 19810,
       "identity": "NOURL|Auto-Owners Insurance|Software Engineer Intern|Bedford, NH|Oct 14#1"
     },
     "e1a4fa39993b": {
@@ -160684,9 +160684,9 @@
       "term": "Nov 20",
       "apply_url": "https://go.vansh.nyc/1F3?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 14889,
+      "message_id": 24050,
       "chat_id": 7582459199,
-      "seq": 12939,
+      "seq": 19804,
       "identity": "https://go.vansh.nyc/1F3?s=y|Rivian|Software Engineering Intern, AI Platform, Autonomy|Palo Alto, CA|Nov 20#1"
     },
     "a258999cbf51": {
@@ -160708,9 +160708,9 @@
       "term": "Nov 09",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14891,
+      "message_id": 24055,
       "chat_id": 7582459199,
-      "seq": 12941,
+      "seq": 19808,
       "identity": "NOURL|Ryan|Application Development Intern|United States|Nov 09#1"
     },
     "fe85cc328a29": {
@@ -160720,9 +160720,9 @@
       "term": "Oct 22",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14892,
+      "message_id": 24056,
       "chat_id": 7582459199,
-      "seq": 12942,
+      "seq": 19809,
       "identity": "NOURL|KLA|Software Engineer Intern, C++, Linux|Milpitas, CA|Oct 22#1"
     },
     "22977e0ca1d8": {
@@ -160732,9 +160732,9 @@
       "term": "Nov 11",
       "apply_url": "https://go.vansh.nyc/1F4?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 14894,
+      "message_id": 24052,
       "chat_id": 7582459199,
-      "seq": 12943,
+      "seq": 19805,
       "identity": "https://go.vansh.nyc/1F4?s=y|EP Wealth Advisors|Data AI Engineering Intern|Torrance, CA Austin, TX|Nov 11#1"
     },
     "7c6ee6131366": {
@@ -160744,9 +160744,9 @@
       "term": "Nov 11",
       "apply_url": "https://go.vansh.nyc/1F5?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 14895,
+      "message_id": 24053,
       "chat_id": 7582459199,
-      "seq": 12944,
+      "seq": 19806,
       "identity": "https://go.vansh.nyc/1F5?s=y|EP Wealth Advisors|Cybersecurity Intern|Torrance, CA|Nov 11#1"
     },
     "7b95c367c482": {
@@ -210896,6 +210896,30 @@
       "chat_id": 7582459199,
       "seq": 19802,
       "identity": "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283?utm_source=zapply|Intel|AI Software Engineering Summer Intern|US, Arizona, Phoenix|Summer 2027#1"
+    },
+    "a2fcb280d6ac": {
+      "company": "Blackstone",
+      "role": "Investment Data Science Analyst Intern",
+      "location": "New York, NY",
+      "term": "Dec 27",
+      "apply_url": "https://go.vansh.nyc/2bq?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 24049,
+      "chat_id": 7582459199,
+      "seq": 19803,
+      "identity": "https://go.vansh.nyc/2bq?s=y|Blackstone|Investment Data Science Analyst Intern|New York, NY|Dec 27#1"
+    },
+    "29b02ccd6542": {
+      "company": "Atlas Copco Group",
+      "role": "Applications Engineer Intern, AI",
+      "location": "Houston, TX",
+      "term": "Dec 11",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 24054,
+      "chat_id": 7582459199,
+      "seq": 19807,
+      "identity": "NOURL|Atlas Copco Group|Applications Engineer Intern, AI|Houston, TX|Dec 11#1"
     }
   },
   "applied": {
@@ -211263,10 +211287,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19802,
+  "seq": 19810,
   "health": {
     "last_heartbeat": "2026-12-28T17:20:24Z",
-    "last_ok_run": "2026-12-28T17:40:27Z",
+    "last_ok_run": "2026-12-28T17:45:43Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -211274,8 +211298,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-28T16:45:35Z",
-      "duplicate-hash": "2026-12-28T17:15:26Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-28T17:45:41Z",
+      "duplicate-hash": "2026-12-28T17:45:29Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
