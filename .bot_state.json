@@ -160600,9 +160600,9 @@
       "term": "Nov 19",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14881,
+      "message_id": 24041,
       "chat_id": 7582459199,
-      "seq": 12932,
+      "seq": 19796,
       "identity": "NOURL|Centene Corporation|Undergraduate Analytics Engineering Intern|Remote United States|Nov 19#1"
     },
     "35d4aa638d74": {
@@ -160612,9 +160612,9 @@
       "term": "Nov 17",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14882,
+      "message_id": 24042,
       "chat_id": 7582459199,
-      "seq": 12933,
+      "seq": 19797,
       "identity": "NOURL|Marvell|MS AI Infrastructure Engineer Intern|Santa Clara, CA|Nov 17#1"
     },
     "6a86a1dbb151": {
@@ -160624,9 +160624,9 @@
       "term": "Nov 05",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14883,
+      "message_id": 24044,
       "chat_id": 7582459199,
-      "seq": 12934,
+      "seq": 19798,
       "identity": "NOURL|Trilogy Innovations|Technical Intern \ud83c\uddfa\ud83c\uddf8|Remote United States|Nov 05#1"
     },
     "b57030a6afb7": {
@@ -160636,9 +160636,9 @@
       "term": "Nov 05",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14884,
+      "message_id": 24045,
       "chat_id": 7582459199,
-      "seq": 12935,
+      "seq": 19799,
       "identity": "NOURL|General Dynamics Information Technology|Cybersecurity Associate Intern \ud83c\uddfa\ud83c\uddf8|Bossier City, LA|Nov 05#1"
     },
     "18871729c2b8": {
@@ -160648,9 +160648,9 @@
       "term": "Oct 23",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14885,
+      "message_id": 24046,
       "chat_id": 7582459199,
-      "seq": 12936,
+      "seq": 19800,
       "identity": "NOURL|Aerospace Corporation|Defensive Cyber Operations Intern \ud83c\uddfa\ud83c\uddf8|El Segundo, CA|Oct 23#1"
     },
     "928550d69b24": {
@@ -160660,9 +160660,9 @@
       "term": "Oct 22",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14886,
+      "message_id": 24047,
       "chat_id": 7582459199,
-      "seq": 12937,
+      "seq": 19801,
       "identity": "NOURL|Westinghouse Electric Company|Software Engineering Intern|Warrendale, PA|Oct 22#1"
     },
     "b0dc1887a169": {
@@ -210872,6 +210872,18 @@
       "chat_id": 7582459199,
       "seq": 19794,
       "identity": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002570?utm_source=zapply|Trinzic|Software Application Developer Intern for GOES-R Series Satellites|Silver Spring Maryland|Summer 2027#1"
+    },
+    "67e7081cde5f": {
+      "company": "Saint-Gobain",
+      "role": "Manufacturing Data & Business Intelligence Intern",
+      "location": "New York, NY",
+      "term": "Dec 19",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 24040,
+      "chat_id": 7582459199,
+      "seq": 19795,
+      "identity": "NOURL|Saint-Gobain|Manufacturing Data & Business Intelligence Intern|New York, NY|Dec 19#1"
     }
   },
   "applied": {
@@ -211239,10 +211251,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19794,
+  "seq": 19801,
   "health": {
     "last_heartbeat": "2026-12-28T16:16:14Z",
-    "last_ok_run": "2026-12-28T17:10:22Z",
+    "last_ok_run": "2026-12-28T17:15:35Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -211251,7 +211263,7 @@
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-28T16:45:35Z",
-      "duplicate-hash": "2026-12-28T16:45:26Z",
+      "duplicate-hash": "2026-12-28T17:15:26Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
