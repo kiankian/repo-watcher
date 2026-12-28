@@ -159520,9 +159520,9 @@
       "term": "Nov 19",
       "apply_url": "https://go.vansh.nyc/1Eh?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 14755,
+      "message_id": 23971,
       "chat_id": 7582459199,
-      "seq": 12842,
+      "seq": 19736,
       "identity": "https://go.vansh.nyc/1Eh?s=y|NVIDIA|Finance AI Engineering Intern|Santa Clara, CA|Nov 19#1"
     },
     "f5b3e1bfbebb": {
@@ -159532,9 +159532,9 @@
       "term": "Nov 20",
       "apply_url": "https://go.vansh.nyc/1El?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 14759,
+      "message_id": 23970,
       "chat_id": 7582459199,
-      "seq": 12843,
+      "seq": 19735,
       "identity": "https://go.vansh.nyc/1El?s=y|Cadence|Software Engineering Intern|Boston, MA|Nov 20#1"
     },
     "838c81ebd16e": {
@@ -159544,9 +159544,9 @@
       "term": "Nov 18",
       "apply_url": "https://go.vansh.nyc/1Ek?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 14760,
+      "message_id": 23972,
       "chat_id": 7582459199,
-      "seq": 12844,
+      "seq": 19737,
       "identity": "https://go.vansh.nyc/1Ek?s=y|National Interstate Insurance|Data Engineer Developer Intern|Cincinnati, OH|Nov 18#1"
     },
     "7c9287068d13": {
@@ -159556,9 +159556,9 @@
       "term": "Nov 20",
       "apply_url": "https://go.vansh.nyc/1Em?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 14764,
+      "message_id": 23967,
       "chat_id": 7582459199,
-      "seq": 12845,
+      "seq": 19732,
       "identity": "https://go.vansh.nyc/1Em?s=y|Smule|Applied Research Scientist Intern|Salt Lake City, UT|Nov 20#1"
     },
     "f132aa6cabef": {
@@ -159568,9 +159568,9 @@
       "term": "Nov 20",
       "apply_url": "https://go.vansh.nyc/1En?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 14765,
+      "message_id": 23968,
       "chat_id": 7582459199,
-      "seq": 12846,
+      "seq": 19733,
       "identity": "https://go.vansh.nyc/1En?s=y|Smule|Machine Learning Engineer Intern|Salt Lake City, UT|Nov 20#1"
     },
     "8a94422cf84e": {
@@ -159580,9 +159580,9 @@
       "term": "Nov 20",
       "apply_url": "https://go.vansh.nyc/1Eo?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 14766,
+      "message_id": 23969,
       "chat_id": 7582459199,
-      "seq": 12847,
+      "seq": 19734,
       "identity": "https://go.vansh.nyc/1Eo?s=y|Smule|Research Engineer Intern|Salt Lake City, UT|Nov 20#1"
     },
     "ab5831c97e39": {
@@ -159592,9 +159592,9 @@
       "term": "Nov 20",
       "apply_url": "https://go.vansh.nyc/1Ep?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 14770,
+      "message_id": 23966,
       "chat_id": 7582459199,
-      "seq": 12848,
+      "seq": 19731,
       "identity": "https://go.vansh.nyc/1Ep?s=y|Wurl|Data Engineering Intern|Remote United States|Nov 20#1"
     },
     "02c6ce4140ef": {
@@ -210620,6 +210620,18 @@
       "chat_id": 7582459199,
       "seq": 19722,
       "identity": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9064?utm_source=zapply|Corsair|Site Reliability Engineering Intern|Milpitas, CA, United States|Summer 2027#1"
+    },
+    "ee93674580ba": {
+      "company": "DensityAI",
+      "role": "Technical Intern",
+      "location": "Mountain View, CA",
+      "term": "Dec 18",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 23973,
+      "chat_id": 7582459199,
+      "seq": 19738,
+      "identity": "NOURL|DensityAI|Technical Intern|Mountain View, CA|Dec 18#1"
     }
   },
   "applied": {
@@ -210987,10 +210999,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19730,
+  "seq": 19738,
   "health": {
     "last_heartbeat": "2026-12-28T04:10:22Z",
-    "last_ok_run": "2026-12-28T05:15:38Z",
+    "last_ok_run": "2026-12-28T05:20:32Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
