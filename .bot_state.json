@@ -210548,6 +210548,18 @@
       "chat_id": 7582459199,
       "seq": 19709,
       "identity": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171129228_1&requisitionId=9203171129228_1&utm_source=Simplify&ref=Simplify|RouteOne|Software Engineer Intern - Java|Farmington Hills, MI|Summer 2026#1"
+    },
+    "b3cb9cfddfa3": {
+      "company": "Milwaukee Bucks",
+      "role": "Digital Platforms Developer Intern",
+      "location": "Milwaukee, WI",
+      "term": "Summer 2026",
+      "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893806172_38&requisitionId=9201893806172_38&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 23941,
+      "chat_id": 7582459199,
+      "seq": 19710,
+      "identity": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893806172_38&requisitionId=9201893806172_38&utm_source=Simplify&ref=Simplify|Milwaukee Bucks|Digital Platforms Developer Intern|Milwaukee, WI|Summer 2026#1"
     }
   },
   "applied": {
@@ -210915,10 +210927,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19709,
+  "seq": 19710,
   "health": {
     "last_heartbeat": "2026-12-28T00:20:22Z",
-    "last_ok_run": "2026-12-28T00:30:27Z",
+    "last_ok_run": "2026-12-28T00:35:20Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
