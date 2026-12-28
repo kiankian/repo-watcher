@@ -159808,9 +159808,9 @@
       "term": "Nov 11",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14796,
+      "message_id": 23994,
       "chat_id": 7582459199,
-      "seq": 12866,
+      "seq": 19755,
       "identity": "NOURL|Farmers Mutual Hail|AI Intern|West Des Moines, IA|Nov 11#1"
     },
     "7deb0a6c4ba3": {
@@ -159820,9 +159820,9 @@
       "term": "Sep 21",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14797,
+      "message_id": 23997,
       "chat_id": 7582459199,
-      "seq": 12867,
+      "seq": 19758,
       "identity": "NOURL|Epic Games|Data Science Intern|Cary, NC|Sep 21#1"
     },
     "02f0676e09f6": {
@@ -159844,9 +159844,9 @@
       "term": "Nov 20",
       "apply_url": "https://go.vansh.nyc/1EE?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 14802,
+      "message_id": 23991,
       "chat_id": 7582459199,
-      "seq": 12869,
+      "seq": 19752,
       "identity": "https://go.vansh.nyc/1EE?s=y|The SilverLogic|AI Engineer/Consultant Intern|Boca Raton, FL|Nov 20#1"
     },
     "440194dc3f22": {
@@ -159856,9 +159856,9 @@
       "term": "Nov 20",
       "apply_url": "https://go.vansh.nyc/1EF?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 14803,
+      "message_id": 23992,
       "chat_id": 7582459199,
-      "seq": 12870,
+      "seq": 19753,
       "identity": "https://go.vansh.nyc/1EF?s=y|Illinois Tool Works|Software Engineering Intern|Appleton, WI|Nov 20#1"
     },
     "58bdd3eb80e0": {
@@ -159868,9 +159868,9 @@
       "term": "Nov 20",
       "apply_url": "https://go.vansh.nyc/1EG?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 14804,
+      "message_id": 23993,
       "chat_id": 7582459199,
-      "seq": 12871,
+      "seq": 19754,
       "identity": "https://go.vansh.nyc/1EG?s=y|Illinois Tool Works|Software Engineering Intern|Rogers, MN|Nov 20#1"
     },
     "77c7c5737461": {
@@ -159880,9 +159880,9 @@
       "term": "Oct 12",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 14805,
+      "message_id": 23996,
       "chat_id": 7582459199,
-      "seq": 12872,
+      "seq": 19757,
       "identity": "NOURL|DV Trading|Data Center Engineer Intern|Chicago, IL|Oct 12#1"
     },
     "48d0887c946b": {
@@ -210644,6 +210644,18 @@
       "chat_id": 7582459199,
       "seq": 19739,
       "identity": "https://go.vansh.nyc/2bn?s=y|Sargent & Lundy|Cyber Security Intern \ud83d\udec2|Chicago, IL|Dec 27#1"
+    },
+    "dc09524febae": {
+      "company": "The Mosaic Company",
+      "role": "Artificial Intelligence Co-op",
+      "location": "Tampa, FL",
+      "term": "Nov 03",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 23995,
+      "chat_id": 7582459199,
+      "seq": 19756,
+      "identity": "NOURL|The Mosaic Company|Artificial Intelligence Co-op|Tampa, FL|Nov 03#1"
     }
   },
   "applied": {
@@ -211011,10 +211023,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19751,
+  "seq": 19758,
   "health": {
     "last_heartbeat": "2026-12-28T10:10:37Z",
-    "last_ok_run": "2026-12-28T10:15:35Z",
+    "last_ok_run": "2026-12-28T10:20:36Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
