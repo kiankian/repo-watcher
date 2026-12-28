@@ -163252,9 +163252,9 @@
       "term": "Nov 18",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 15263,
+      "message_id": 24251,
       "chat_id": 7582459199,
-      "seq": 13153,
+      "seq": 19989,
       "identity": "NOURL|Snowflake|Software Engineer Intern, Database Engineering|Menlo Park, CA Bellevue, WA|Nov 18#1"
     },
     "0a787071c242": {
@@ -163264,9 +163264,9 @@
       "term": "Nov 18",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 15264,
+      "message_id": 24252,
       "chat_id": 7582459199,
-      "seq": 13154,
+      "seq": 19990,
       "identity": "NOURL|Snowflake|Software Engineer Intern, Core Infrastructure & Security|Menlo Park, CA Bellevue, WA|Nov 18#1"
     },
     "3fec563a0ed2": {
@@ -163276,9 +163276,9 @@
       "term": "Nov 18",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 15265,
+      "message_id": 24253,
       "chat_id": 7582459199,
-      "seq": 13155,
+      "seq": 19991,
       "identity": "NOURL|Snowflake|Software Engineer Intern, AI/ML|Menlo Park, CA Bellevue, WA|Nov 18#1"
     },
     "0ee56a20c159": {
@@ -163348,9 +163348,9 @@
       "term": "Nov 22",
       "apply_url": "https://go.vansh.nyc/1Hg?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 15273,
+      "message_id": 24250,
       "chat_id": 7582459199,
-      "seq": 13161,
+      "seq": 19988,
       "identity": "https://go.vansh.nyc/1Hg?s=y|Electric Power Engineers|Product Management Intern|Austin, TX|Nov 22#1"
     },
     "9cc657dc7912": {
@@ -163372,9 +163372,9 @@
       "term": "Nov 23",
       "apply_url": "https://go.vansh.nyc/1Hj?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 15276,
+      "message_id": 24248,
       "chat_id": 7582459199,
-      "seq": 13163,
+      "seq": 19987,
       "identity": "https://go.vansh.nyc/1Hj?s=y|Saab|Software Engineering Co-op \ud83c\uddfa\ud83c\uddf8|East Syracuse, NY|Nov 23#1"
     },
     "afb165a18bff": {
@@ -211592,6 +211592,42 @@
       "chat_id": 7582459199,
       "seq": 19976,
       "identity": "https://go.vansh.nyc/2c4?s=y|Codal|Full Stack Software Engineer Intern|Chicago, IL|Dec 27#1"
+    },
+    "53192867c3ef": {
+      "company": "Tyler Technologies",
+      "role": "DevOps Engineer Intern",
+      "location": "Plano, TX",
+      "term": "Dec 27",
+      "apply_url": "https://go.vansh.nyc/2c7?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 24245,
+      "chat_id": 7582459199,
+      "seq": 19984,
+      "identity": "https://go.vansh.nyc/2c7?s=y|Tyler Technologies|DevOps Engineer Intern|Plano, TX|Dec 27#1"
+    },
+    "b1e66ee092b0": {
+      "company": "Lennar",
+      "role": "AI Engineering Intern \ud83d\udec2",
+      "location": "Irving, TX",
+      "term": "Dec 26",
+      "apply_url": "https://go.vansh.nyc/2c5?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 24246,
+      "chat_id": 7582459199,
+      "seq": 19985,
+      "identity": "https://go.vansh.nyc/2c5?s=y|Lennar|AI Engineering Intern \ud83d\udec2|Irving, TX|Dec 26#1"
+    },
+    "efce491dbf0a": {
+      "company": "Lennar",
+      "role": "Security Engineer Intern \ud83d\udec2",
+      "location": "Irving, TX",
+      "term": "Dec 26",
+      "apply_url": "https://go.vansh.nyc/2c6?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 24247,
+      "chat_id": 7582459199,
+      "seq": 19986,
+      "identity": "https://go.vansh.nyc/2c6?s=y|Lennar|Security Engineer Intern \ud83d\udec2|Irving, TX|Dec 26#1"
     }
   },
   "applied": {
@@ -211959,10 +211995,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 19983,
+  "seq": 19991,
   "health": {
     "last_heartbeat": "2026-12-28T22:40:21Z",
-    "last_ok_run": "2026-12-28T23:10:22Z",
+    "last_ok_run": "2026-12-28T23:15:37Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -211971,7 +212007,7 @@
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
       "cap:vanshb03/Summer2027-Internships#summer": "2026-12-28T22:45:39Z",
-      "duplicate-hash": "2026-12-28T22:45:29Z",
+      "duplicate-hash": "2026-12-28T23:15:29Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
