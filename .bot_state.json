@@ -163480,9 +163480,9 @@
       "term": "Oct 15",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 15287,
+      "message_id": 24278,
       "chat_id": 7582459199,
-      "seq": 13172,
+      "seq": 20013,
       "identity": "NOURL|Ryan|Software Engineer Intern|Plano, TX|Oct 15#1"
     },
     "3b6052df3891": {
@@ -163504,9 +163504,9 @@
       "term": "Nov 23",
       "apply_url": "https://go.vansh.nyc/1Ho?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 15291,
+      "message_id": 24269,
       "chat_id": 7582459199,
-      "seq": 13174,
+      "seq": 20005,
       "identity": "https://go.vansh.nyc/1Ho?s=y|Jabil|IT Programmer Analyst Intern|Florence, KY|Nov 23#1"
     },
     "2abd217da7d9": {
@@ -163516,9 +163516,9 @@
       "term": "Nov 17",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 15292,
+      "message_id": 24274,
       "chat_id": 7582459199,
-      "seq": 13175,
+      "seq": 20009,
       "identity": "NOURL|GEI Consultants|Web Developer Intern|Rancho Cordova, CA|Nov 17#1"
     },
     "d3252a282745": {
@@ -163540,9 +163540,9 @@
       "term": "Nov 18",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 15295,
+      "message_id": 24273,
       "chat_id": 7582459199,
-      "seq": 13177,
+      "seq": 20008,
       "identity": "NOURL|Leidos|Software Developer Intern, AI Project \ud83c\uddfa\ud83c\uddf8|Colorado Springs, CO|Nov 18#1"
     },
     "6f53b944b708": {
@@ -163552,9 +163552,9 @@
       "term": "Oct 28",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 15296,
+      "message_id": 24277,
       "chat_id": 7582459199,
-      "seq": 13178,
+      "seq": 20012,
       "identity": "NOURL|Zoox|Autonomy and Geofence Expansion Intern|Foster City, CA|Oct 28#1"
     },
     "998f76c3116a": {
@@ -163564,9 +163564,9 @@
       "term": "Nov 12",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 15299,
+      "message_id": 24275,
       "chat_id": 7582459199,
-      "seq": 13179,
+      "seq": 20010,
       "identity": "NOURL|General Dynamics Information Technology|Professional Programmer Intern \ud83c\uddfa\ud83c\uddf8|Raleigh, NC|Nov 12#1"
     },
     "2b8437fbd6cf": {
@@ -163576,9 +163576,9 @@
       "term": "Nov 09",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 15300,
+      "message_id": 24276,
       "chat_id": 7582459199,
-      "seq": 13180,
+      "seq": 20011,
       "identity": "NOURL|UiPath|Software Engineer Intern|Bellevue, WA|Nov 09#1"
     },
     "5631cc5c9e18": {
@@ -163612,9 +163612,9 @@
       "term": "Nov 23",
       "apply_url": "https://go.vansh.nyc/1Hp?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 15304,
+      "message_id": 24271,
       "chat_id": 7582459199,
-      "seq": 13183,
+      "seq": 20006,
       "identity": "https://go.vansh.nyc/1Hp?s=y|Contoro Robotics|Robotics Software Engineer Intern, Autonomy & Automation|Austin, TX|Nov 23#1"
     },
     "12dbaefc2085": {
@@ -211676,6 +211676,42 @@
       "chat_id": 7582459199,
       "seq": 19995,
       "identity": "https://go.vansh.nyc/2c8?s=y|Mobius Logic|Computational Research & Autonomous Systems Intern|Remote United States|Dec 28#1"
+    },
+    "0bb0a56af6b8": {
+      "company": "Murata Americas",
+      "role": "Test Engineering Software Development Intern",
+      "location": "Nashua, NH",
+      "term": "Dec 28",
+      "apply_url": "https://go.vansh.nyc/2cb?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 24267,
+      "chat_id": 7582459199,
+      "seq": 20003,
+      "identity": "https://go.vansh.nyc/2cb?s=y|Murata Americas|Test Engineering Software Development Intern|Nashua, NH|Dec 28#1"
+    },
+    "e3ba96cb4255": {
+      "company": "J. Wagner",
+      "role": "Analytics and AI Intern",
+      "location": "Plymouth, MN",
+      "term": "Dec 28",
+      "apply_url": "https://go.vansh.nyc/2ca?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 24268,
+      "chat_id": 7582459199,
+      "seq": 20004,
+      "identity": "https://go.vansh.nyc/2ca?s=y|J. Wagner|Analytics and AI Intern|Plymouth, MN|Dec 28#1"
+    },
+    "95f93a656c44": {
+      "company": "Scout AI",
+      "role": "Embedded Software Engineer Intern",
+      "location": "Sunnyvale, CA",
+      "term": "Dec 08",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 24272,
+      "chat_id": 7582459199,
+      "seq": 20007,
+      "identity": "NOURL|Scout AI|Embedded Software Engineer Intern|Sunnyvale, CA|Dec 08#1"
     }
   },
   "applied": {
@@ -212043,10 +212079,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 20002,
+  "seq": 20013,
   "health": {
     "last_heartbeat": "2026-12-28T23:50:25Z",
-    "last_ok_run": "2026-12-29T00:40:23Z",
+    "last_ok_run": "2026-12-29T00:45:46Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -212054,8 +212090,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-28T23:45:52Z",
-      "duplicate-hash": "2026-12-28T23:45:41Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-29T00:45:44Z",
+      "duplicate-hash": "2026-12-29T00:45:30Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
