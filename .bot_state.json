@@ -212204,6 +212204,18 @@
       "chat_id": 7582459199,
       "seq": 20135,
       "identity": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620251?utm_source=zapply|SAIC|Junior Embedded Software Engineer Intern|Panama City Beach, FL, United...|Summer 2027#1"
+    },
+    "168312be6eb9": {
+      "company": "Altis",
+      "role": "Software Engineering Intern",
+      "location": "NYC",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.ashbyhq.com/altis/f791ece4-24ba-4c08-bdad-6f2e5a6c90d7/application?embed=true&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 24432,
+      "chat_id": 7582459199,
+      "seq": 20136,
+      "identity": "https://jobs.ashbyhq.com/altis/f791ece4-24ba-4c08-bdad-6f2e5a6c90d7/application?embed=true&utm_source=Simplify&ref=Simplify|Altis|Software Engineering Intern|NYC|Summer 2026#1"
     }
   },
   "applied": {
@@ -212571,10 +212583,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 20135,
+  "seq": 20136,
   "health": {
     "last_heartbeat": "2026-12-29T18:40:37Z",
-    "last_ok_run": "2026-12-29T19:30:29Z",
+    "last_ok_run": "2026-12-29T19:35:25Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
