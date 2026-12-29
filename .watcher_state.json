@@ -3817,15 +3817,8 @@
     "outbox": []
   },
   "vanshb03/Summer2027-Internships#summer": {
-    "last_sha": "2c3e85c95160a063529f4eb148a922e0b11cd48f",
+    "last_sha": "5d76d9954bbf1c0582ca0d2987e4f05c62a76ee9",
     "seen": [
-      "NOURL|Bandwidth Inc.|Software Engineer Intern|Raleigh, NC|Nov 24#1",
-      "NOURL|Bandwidth Inc.|Software Engineer Intern|Raleigh, NC|Nov 24#2",
-      "NOURL|Bandwidth Inc.|Software Engineer Intern|Raleigh, NC|Nov 24#3",
-      "https://go.vansh.nyc/1J1?s=y|L3Harris Technologies|Software Engineer Intern|Melbourne, FL|Nov 24#1",
-      "https://go.vansh.nyc/1J3?s=y|PatientPoint|Data Engineer Intern|Cincinnati, OH|Nov 24#1",
-      "https://go.vansh.nyc/1J2?s=y|Motorola|Software Engineering Intern|Salt Lake City, UT|Nov 23#1",
-      "NOURL|Marvell|Design for Test Intern|**4 locations**Morrisville, NC Santa Clara, CA Boise, ID Westborough, MA|Sep 03#1",
       "https://go.vansh.nyc/1J5?s=y|ConnectPrep|Data Analyst Intern|Washington, DC|Nov 24#1",
       "https://go.vansh.nyc/1J4?s=y|Artefact|AI Builder Intern|New York, NY|Nov 22#1",
       "NOURL|Northrop Grumman|Cyber Software Engineer Intern \ud83c\uddfa\ud83c\uddf8|San Antonio, TX|Oct 22#1",
@@ -8818,14 +8811,21 @@
       "https://go.vansh.nyc/2cw?s=y|Turner & Townsend|Digital Co-op|Toronto, Canada|Dec 29#1",
       "https://go.vansh.nyc/1IW?s=y|Bandwidth Inc.|Software Engineer Intern|Raleigh, NC|Nov 24#1",
       "NOURL|RosaicLabs|AI Accelerator Design Verification Engineer Intern|Austin, TX Santa Clara, CA|Oct 28#1",
-      "NOURL|Astreya|AI Infrastructure DC Design Intern|Remote (US)|Oct 14#2"
+      "NOURL|Astreya|AI Infrastructure DC Design Intern|Remote (US)|Oct 14#2",
+      "https://go.vansh.nyc/2cz?s=y|Redwire|Simulation Software Engineer Intern|Denver, CO|Dec 29#1",
+      "https://go.vansh.nyc/2cy?s=y|Altis|Software Engineering Intern|New York, NY|Dec 28#1",
+      "https://go.vansh.nyc/1J0?s=y|NVIDIA|Software Engineering Intern, Simulation Technology|Santa Clara, CA|Nov 24#1",
+      "https://go.vansh.nyc/2cA?s=y|Tenex|Software Engineer Intern|San Jose, CA|Nov 21#1",
+      "NOURL|Amtrak|System Engineer Intern|Wilmington, DE|Dec 16#1",
+      "NOURL|ConnectPrep|Data Analyst Intern|Remote United States|Oct 25#1",
+      "NOURL|EHC|Data Management Intern|Birmingham, AL|Sep 18#1"
     ],
     "seen_legacy_urls": [],
-    "last_row_count": 4664,
+    "last_row_count": 4667,
     "outbox": []
   },
   "zapplyjobs/Internships-2027#swe": {
-    "last_sha": "58bd3eb1606e7f3fe8c52eb93ab3cf4cf2d77286",
+    "last_sha": "2cb63d4d31a32c243ee87779433e336d3822103b",
     "seen": [
       "https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007|Anduril|2027 Software Engineer Intern|Atlanta, Georgia,...|Summer 2027#1",
       "https://boards.greenhouse.io/apptronik/jobs/5985132004?gh_jid=5985132004|Apptronik|Robotics Software Intern \u2013 Real-Time ...|Austin, TX|Summer 2027#1",
@@ -12402,7 +12402,7 @@
     "outbox": []
   },
   "speedyapply/2027-SWE-College-Jobs#faang": {
-    "last_sha": "03a8f77f7208b86fe1a22c8239062ab6800ae892",
+    "last_sha": "1768108d88f4dead70fc07ef4e8bfee5ab963def",
     "seen": [
       "https://boards.greenhouse.io/apptronik/jobs/6128057004?gh_jid=6128057004|Apptronik|Software Engineer Intern - ML Systems|Austin, TX|Other#1",
       "https://careers-sri.icims.com/jobs/6432/drexel-university-co-op%3a-software-engineering-full-stack-development/job|SRI International|Drexel University Co-op: Software Engineering/Full stack development|Princeton, NJ|Other#1",
@@ -12683,11 +12683,11 @@
       "https://www.google.com/about/careers/applications/jobs/results/95141459539174086",
       "https://www.metacareers.com/jobs/2160167211413098"
     ],
-    "last_row_count": 74,
+    "last_row_count": 73,
     "outbox": []
   },
   "speedyapply/2027-SWE-College-Jobs#quant": {
-    "last_sha": "03a8f77f7208b86fe1a22c8239062ab6800ae892",
+    "last_sha": "1768108d88f4dead70fc07ef4e8bfee5ab963def",
     "seen": [
       "https://boards.greenhouse.io/apptronik/jobs/6128057004?gh_jid=6128057004|Apptronik|Software Engineer Intern - ML Systems|Austin, TX|Other#1",
       "https://careers-sri.icims.com/jobs/6432/drexel-university-co-op%3a-software-engineering-full-stack-development/job|SRI International|Drexel University Co-op: Software Engineering/Full stack development|Princeton, NJ|Other#1",
@@ -12730,7 +12730,7 @@
     "outbox": []
   },
   "speedyapply/2027-SWE-College-Jobs#other": {
-    "last_sha": "03a8f77f7208b86fe1a22c8239062ab6800ae892",
+    "last_sha": "1768108d88f4dead70fc07ef4e8bfee5ab963def",
     "seen": [
       "https://boards.greenhouse.io/apptronik/jobs/6128057004?gh_jid=6128057004|Apptronik|Software Engineer Intern - ML Systems|Austin, TX|Other#1",
       "https://careers-sri.icims.com/jobs/6432/drexel-university-co-op%3a-software-engineering-full-stack-development/job|SRI International|Drexel University Co-op: Software Engineering/Full stack development|Princeton, NJ|Other#1",
@@ -15391,7 +15391,22 @@
       "https://selinc.wd1.myworkdayjobs.com/en-US/sel/job/Washington---Spokane-Valley/Software-Engineer-Intern_2026-21231|SEL|Software Engineer Intern|Spokane Valley, WA|Other#1",
       "https://aptiv.wd5.myworkdayjobs.com/en-US/aptiv_careers/job/USA-Home-Office---WR/Linux-Software-Development-Intern_J000704398|Aptiv|Linux Software Development Intern|USA|Other#1",
       "https://aptiv.wd5.myworkdayjobs.com/en-US/aptiv_careers/job/USA-Home-Office---WR/Linux-Software-Development-Intern_J000704399|Aptiv|Linux Software Development Intern - Hybrid San Antonio - TX|USA|Other#1",
-      "https://expedia.wd108.myworkdayjobs.com/en-US/private/job/Washington---Seattle-Campus/Software-Development-Engineering-Intern---2027---Austin--San-Jose--Seattle_R-110311|Expedia Group|Software Development Engineering Intern - 2027 - Austin - San Jose - Seattle|Seattle, WA +2|Other#1"
+      "https://expedia.wd108.myworkdayjobs.com/en-US/private/job/Washington---Seattle-Campus/Software-Development-Engineering-Intern---2027---Austin--San-Jose--Seattle_R-110311|Expedia Group|Software Development Engineering Intern - 2027 - Austin - San Jose - Seattle|Seattle, WA +2|Other#1",
+      "http://codal.jobs?gh_jid=5520773008|Codal|Full Stack Software Engineer Intern - Summer 2027 Internship|Chicago, IL|Other#1",
+      "https://jobs.lever.co/Xpansiv%20/08b36c40-254b-4579-b2f2-19463e6ed2c3|Xpansiv|DevOps Intern - February- April 2027|New York City, NY|Other#1",
+      "https://coxhealth.wd5.myworkdayjobs.com/en-US/coxhealth_external/job/Springfield-MO/General-Intern---IT-Software-Engineer_R21293-1|CoxHealth|General Intern - IT Software Engineer|Springfield, MO|Other#1",
+      "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283|Intel|AI Software Engineering Summer Intern|Phoenix, AZ|Other#1",
+      "https://app.dover.io/apply/job/0aa6a206-9884-4597-ad3b-f6b2e37e6af5/|Akeshya|Full Stack Developer Intern|USA|Other#1",
+      "https://app.dover.io/apply/job/db8a8cb8-0238-4f63-8408-1740fbefa088/|Akeshya|Flutter Developer Intern|USA|Other#1",
+      "https://app.dover.io/apply/job/f145ed7f-2a7f-4d60-8301-e3aa5be4ebcb/|Cirql Labs|Python Developer Intern|USA +1|Other#1",
+      "https://app.dover.io/apply/job/3fe57939-9964-48c4-a7eb-ce2ee0bb002c/|Holiday World|Software Engineer Internship - UNPAID|USA|Other#1",
+      "https://app.dover.io/apply/job/4dbd116b-f15f-473c-81c4-42e1b8d2e8d7/|Intelura|Backend Engineering & Security Intern|USA|Other#1",
+      "https://app.dover.io/apply/job/780e6c6d-900b-472b-a3df-52b16e110ef1/|Intelura|Mobile Application Developer Intern|USA|Other#1",
+      "https://app.dover.io/apply/job/c45bfc56-9c35-4c95-91a2-7b618adb0b19/|IRIX Solutions|Intern Software Enginner|USA +1|Other#1",
+      "https://app.dover.io/apply/job/6767df0a-4866-4806-aba3-2b533d3b5ad7/|SkillSecure X|Full Stack Web Developer Intern - Remote|USA|Other#1",
+      "https://app.dover.io/apply/job/13535740-728a-48b9-be27-a2c946442fb9/|Skylarq|Full-Stack Engineering Intern - Application-Layer AI|USA|Other#1",
+      "https://zotecpartners.applytojob.com/apply/kZD502wRCY/Software-Engineer-Intern-RCI-Summer-2027|Zotec Partners|Software Engineer Intern - RCI - Summer 2027|Carmel, IN|Other#1",
+      "https://zotecpartners.applytojob.com/apply/EGGe30UqYo/Software-Engineer-Intern-Summer-2027|Zotec Partners|Software Engineer Intern - Summer 2027|Carmel, IN|Other#1"
     ],
     "seen_legacy_urls": [
       "http://blackcape.applytojob.com/apply/7o6mmAYryt/US-Military-Skillbridge-Internship-Software-EngineerArlington-VA",
@@ -15535,7 +15550,7 @@
       "https://www.zipline.com/open-roles?gh_jid=7767667003",
       "https://www.zipline.com/open-roles?gh_jid=7787509003"
     ],
-    "last_row_count": 609,
+    "last_row_count": 612,
     "outbox": []
   }
 }
