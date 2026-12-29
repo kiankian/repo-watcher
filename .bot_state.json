@@ -165736,9 +165736,9 @@
       "term": "Nov 12",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 15547,
+      "message_id": 24398,
       "chat_id": 7582459199,
-      "seq": 13360,
+      "seq": 20109,
       "identity": "NOURL|Camping World|Software Engineer Intern|Chicago, IL|Nov 12#1"
     },
     "7909156e924d": {
@@ -165760,9 +165760,9 @@
       "term": "Nov 24",
       "apply_url": "https://go.vansh.nyc/1IA?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 15551,
+      "message_id": 24396,
       "chat_id": 7582459199,
-      "seq": 13362,
+      "seq": 20108,
       "identity": "https://go.vansh.nyc/1IA?s=y|Indie|Camera Host Tools Intern|San Jose, CA|Nov 24#1"
     },
     "fd7dfb7cac07": {
@@ -165772,9 +165772,9 @@
       "term": "Oct 22",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 15552,
+      "message_id": 24399,
       "chat_id": 7582459199,
-      "seq": 13363,
+      "seq": 20110,
       "identity": "NOURL|Quadric|RTL Intern|Burlingame, CA|Oct 22#1"
     },
     "86c10ab7ade6": {
@@ -165784,9 +165784,9 @@
       "term": "Oct 22",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 15553,
+      "message_id": 24400,
       "chat_id": 7582459199,
-      "seq": 13364,
+      "seq": 20111,
       "identity": "NOURL|Quadric|AI Kernel Engineer Intern|Burlingame, CA|Oct 22#1"
     },
     "cfba759932eb": {
@@ -165796,9 +165796,9 @@
       "term": "Sep 20",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 15554,
+      "message_id": 24401,
       "chat_id": 7582459199,
-      "seq": 13365,
+      "seq": 20112,
       "identity": "NOURL|CAE|Software Developer Intern, Content Creation Tools|Montreal, Canada|Sep 20#1"
     },
     "ba8c7ca388be": {
@@ -212024,6 +212024,18 @@
       "chat_id": 7582459199,
       "seq": 20098,
       "identity": "NOURL|Certa|Frontend Engineer Intern|San Francisco, CA|Oct 27#1"
+    },
+    "0f068938f9fc": {
+      "company": "Magma Space",
+      "role": "Embedded Software Engineering Intern",
+      "location": "Washington, DC",
+      "term": "Dec 29",
+      "apply_url": "https://go.vansh.nyc/2co?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 24395,
+      "chat_id": 7582459199,
+      "seq": 20107,
+      "identity": "https://go.vansh.nyc/2co?s=y|Magma Space|Embedded Software Engineering Intern|Washington, DC|Dec 29#1"
     }
   },
   "applied": {
@@ -212391,10 +212403,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 20106,
+  "seq": 20112,
   "health": {
     "last_heartbeat": "2026-12-29T12:40:26Z",
-    "last_ok_run": "2026-12-29T13:10:22Z",
+    "last_ok_run": "2026-12-29T13:15:34Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -212402,8 +212414,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-29T11:20:34Z",
-      "duplicate-hash": "2026-12-29T11:20:27Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-29T13:15:32Z",
+      "duplicate-hash": "2026-12-29T13:15:26Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
