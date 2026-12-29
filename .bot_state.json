@@ -212072,6 +212072,30 @@
       "chat_id": 7582459199,
       "seq": 20115,
       "identity": "https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296?utm_source=zapply|Woven by Toyota|Software Engineer, Tooling (Internship)|Ann Arbor, MI|Summer 2027#1"
+    },
+    "79c089758550": {
+      "company": "Jack Henry",
+      "role": "AI Platform Support Engineer Intern",
+      "location": "Allen, TX Springfield, MO",
+      "term": "Summer 2026",
+      "apply_url": "https://jackhenry.avature.net/careers/JobDetail/17712?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 24406,
+      "chat_id": 7582459199,
+      "seq": 20116,
+      "identity": "https://jackhenry.avature.net/careers/JobDetail/17712?utm_source=Simplify&ref=Simplify|Jack Henry|AI Platform Support Engineer Intern|Allen, TX Springfield, MO|Summer 2026#1"
+    },
+    "7e579247424f": {
+      "company": "Woven by Toyota",
+      "role": "Software Engineer, Embedded (Internship)",
+      "location": "Ann Arbor, MI",
+      "term": "Summer 2027",
+      "apply_url": "https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 24407,
+      "chat_id": 7582459199,
+      "seq": 20117,
+      "identity": "https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02?utm_source=zapply|Woven by Toyota|Software Engineer, Embedded (Internship)|Ann Arbor, MI|Summer 2027#1"
     }
   },
   "applied": {
@@ -212439,10 +212463,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 20115,
+  "seq": 20117,
   "health": {
     "last_heartbeat": "2026-12-29T15:15:30Z",
-    "last_ok_run": "2026-12-29T16:00:32Z",
+    "last_ok_run": "2026-12-29T16:05:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
