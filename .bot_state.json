@@ -165928,9 +165928,9 @@
       "term": "Nov 24",
       "apply_url": "https://go.vansh.nyc/1IP?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 15572,
+      "message_id": 24416,
       "chat_id": 7582459199,
-      "seq": 13376,
+      "seq": 20124,
       "identity": "https://go.vansh.nyc/1IP?s=y|Hewlett Packard Enterprise|Cloud Security Engagement Intern|Spring, TX|Nov 24#1"
     },
     "f242710c1ddb": {
@@ -165964,9 +165964,9 @@
       "term": "Nov 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 15575,
+      "message_id": 24417,
       "chat_id": 7582459199,
-      "seq": 13379,
+      "seq": 20125,
       "identity": "NOURL|Graco|Cybersecurity Intern|Dayton, MN|Nov 02#1"
     },
     "4ae26a31850b": {
@@ -212132,6 +212132,18 @@
       "chat_id": 7582459199,
       "seq": 20120,
       "identity": "https://go.vansh.nyc/2cp?s=y|Jack Henry|AI Platform Support Engineer Intern|Allen, TX Springfield, MO|Dec 29#1"
+    },
+    "f6baaf80474e": {
+      "company": "Co-operators",
+      "role": "Systems Developer Intern, Digital Technology",
+      "location": "Guelph, Canada",
+      "term": "Dec 29",
+      "apply_url": "https://go.vansh.nyc/2cs?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 24415,
+      "chat_id": 7582459199,
+      "seq": 20123,
+      "identity": "https://go.vansh.nyc/2cs?s=y|Co-operators|Systems Developer Intern, Digital Technology|Guelph, Canada|Dec 29#1"
     }
   },
   "applied": {
@@ -212499,10 +212511,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 20122,
+  "seq": 20125,
   "health": {
     "last_heartbeat": "2026-12-29T16:25:37Z",
-    "last_ok_run": "2026-12-29T16:40:24Z",
+    "last_ok_run": "2026-12-29T16:45:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
