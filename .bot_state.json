@@ -212180,6 +212180,30 @@
       "chat_id": 7582459199,
       "seq": 20130,
       "identity": "https://go.vansh.nyc/2cw?s=y|Turner & Townsend|Digital Co-op|Toronto, Canada|Dec 29#1"
+    },
+    "65e58c24f39d": {
+      "company": "Boston Dynamics",
+      "role": "Manufacturing Test Engineer Co-Op",
+      "location": "Waltham",
+      "term": "Summer 2027",
+      "apply_url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Manufacturing-Test-Engineer-Co-Op_R3562?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 24430,
+      "chat_id": 7582459199,
+      "seq": 20134,
+      "identity": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Manufacturing-Test-Engineer-Co-Op_R3562?utm_source=zapply|Boston Dynamics|Manufacturing Test Engineer Co-Op|Waltham|Summer 2027#1"
+    },
+    "c286e1db2a05": {
+      "company": "SAIC",
+      "role": "Junior Embedded Software Engineer Intern",
+      "location": "Panama City Beach, FL, United...",
+      "term": "Summer 2027",
+      "apply_url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620251?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 24431,
+      "chat_id": 7582459199,
+      "seq": 20135,
+      "identity": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620251?utm_source=zapply|SAIC|Junior Embedded Software Engineer Intern|Panama City Beach, FL, United...|Summer 2027#1"
     }
   },
   "applied": {
@@ -212547,10 +212571,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 20133,
+  "seq": 20135,
   "health": {
     "last_heartbeat": "2026-12-29T18:40:37Z",
-    "last_ok_run": "2026-12-29T19:20:24Z",
+    "last_ok_run": "2026-12-29T19:25:24Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
