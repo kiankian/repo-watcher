@@ -165976,9 +165976,9 @@
       "term": "Sep 12",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 15576,
+      "message_id": 24420,
       "chat_id": 7582459199,
-      "seq": 13380,
+      "seq": 20128,
       "identity": "NOURL|AnaVation|Computer Science Intern \ud83c\uddfa\ud83c\uddf8|Chantilly, VA|Sep 12#1"
     },
     "9bab9850e45e": {
@@ -165988,9 +165988,9 @@
       "term": "Sep 08",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 15577,
+      "message_id": 24422,
       "chat_id": 7582459199,
-      "seq": 13381,
+      "seq": 20129,
       "identity": "NOURL|AnaVation|Computer Science Intern \ud83c\uddfa\ud83c\uddf8|San Antonio, TX|Sep 08#1"
     },
     "c281c1d2a087": {
@@ -212144,6 +212144,30 @@
       "chat_id": 7582459199,
       "seq": 20123,
       "identity": "https://go.vansh.nyc/2cs?s=y|Co-operators|Systems Developer Intern, Digital Technology|Guelph, Canada|Dec 29#1"
+    },
+    "61b200bc9e09": {
+      "company": "GlobalFoundries",
+      "role": "Design Engineer Intern, CPU IP Engineering",
+      "location": "Santa Clara, CA",
+      "term": "Dec 28",
+      "apply_url": "https://go.vansh.nyc/2cv?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 24418,
+      "chat_id": 7582459199,
+      "seq": 20126,
+      "identity": "https://go.vansh.nyc/2cv?s=y|GlobalFoundries|Design Engineer Intern, CPU IP Engineering|Santa Clara, CA|Dec 28#1"
+    },
+    "893612bafeed": {
+      "company": "Huntington Ingalls Industries",
+      "role": "Software Engineer Intern",
+      "location": "Columbia, MD",
+      "term": "Dec 26",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 24419,
+      "chat_id": 7582459199,
+      "seq": 20127,
+      "identity": "NOURL|Huntington Ingalls Industries|Software Engineer Intern|Columbia, MD|Dec 26#1"
     }
   },
   "applied": {
@@ -212511,10 +212535,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 20125,
+  "seq": 20129,
   "health": {
     "last_heartbeat": "2026-12-29T17:40:24Z",
-    "last_ok_run": "2026-12-29T17:40:24Z",
+    "last_ok_run": "2026-12-29T17:45:30Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -212522,8 +212546,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-29T16:15:33Z",
-      "duplicate-hash": "2026-12-29T16:15:31Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-29T17:45:28Z",
+      "duplicate-hash": "2026-12-29T17:45:26Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
