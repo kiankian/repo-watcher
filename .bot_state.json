@@ -164992,9 +164992,9 @@
       "term": "Oct 12",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 15477,
+      "message_id": 24376,
       "chat_id": 7582459199,
-      "seq": 13298,
+      "seq": 20099,
       "identity": "NOURL|Wing|Execution & Topology Software Engineering Intern|Palo Alto, CA|Oct 12#1"
     },
     "800f7595d243": {
@@ -165016,9 +165016,9 @@
       "term": "Nov 24",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 15481,
+      "message_id": 24374,
       "chat_id": 7582459199,
-      "seq": 13300,
+      "seq": 20097,
       "identity": "NOURL|RF-SMART|Software Developer Intern|Highlands Ranch, CO Jacksonville, FL|Nov 24#1"
     },
     "2343e88977cd": {
@@ -165028,9 +165028,9 @@
       "term": "Sep 28",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 15482,
+      "message_id": 24377,
       "chat_id": 7582459199,
-      "seq": 13301,
+      "seq": 20100,
       "identity": "NOURL|Wellmark|Software Engineer Intern - Marketing and Digital Team|Des Moines, IA|Sep 28#1"
     },
     "5937143d68f8": {
@@ -165064,9 +165064,9 @@
       "term": "Nov 24",
       "apply_url": "https://go.vansh.nyc/1It?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 15487,
+      "message_id": 24372,
       "chat_id": 7582459199,
-      "seq": 13304,
+      "seq": 20096,
       "identity": "https://go.vansh.nyc/1It?s=y|Apex Technology, Inc.|Software Engineer Intern, Test Automation|Los Angeles, CA|Nov 24#1"
     },
     "054f57c1c006": {
@@ -165076,9 +165076,9 @@
       "term": "Sep 28",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 15488,
+      "message_id": 24378,
       "chat_id": 7582459199,
-      "seq": 13305,
+      "seq": 20101,
       "identity": "NOURL|Marvell|AI-Native Development Platform Engineer Intern|Santa Clara, CA|Sep 28#1"
     },
     "cbc1941a35e1": {
@@ -212012,6 +212012,18 @@
       "chat_id": 7582459199,
       "seq": 20074,
       "identity": "NOURL|American Family Insurance Group|Enterprise Data Intern, Enablement, Service & Support|Madison, WI|Oct 14#1"
+    },
+    "4abbaef5ef4a": {
+      "company": "Certa",
+      "role": "Frontend Engineer Intern",
+      "location": "San Francisco, CA",
+      "term": "Oct 27",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 24375,
+      "chat_id": 7582459199,
+      "seq": 20098,
+      "identity": "NOURL|Certa|Frontend Engineer Intern|San Francisco, CA|Oct 27#1"
     }
   },
   "applied": {
@@ -212379,10 +212391,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 20095,
+  "seq": 20101,
   "health": {
     "last_heartbeat": "2026-12-29T08:00:33Z",
-    "last_ok_run": "2026-12-29T08:10:22Z",
+    "last_ok_run": "2026-12-29T08:15:31Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -212390,8 +212402,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-29T06:15:49Z",
-      "duplicate-hash": "2026-12-29T06:15:36Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-29T08:15:30Z",
+      "duplicate-hash": "2026-12-29T08:15:22Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
