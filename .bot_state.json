@@ -212624,6 +212624,18 @@
       "chat_id": 7582459199,
       "seq": 20184,
       "identity": "NOURL|Leidos|Systems Integration and Software Engineer Intern|Atlantic City, NJ|Oct 07#1"
+    },
+    "a75ec236bcd3": {
+      "company": "Copart",
+      "role": "Software Engineering Intern",
+      "location": "Dallas, TX - Headquarters",
+      "term": "Summer 2027",
+      "apply_url": "https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 24490,
+      "chat_id": 7582459199,
+      "seq": 20190,
+      "identity": "https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572?utm_source=zapply|Copart|Software Engineering Intern|Dallas, TX - Headquarters|Summer 2027#1"
     }
   },
   "applied": {
@@ -212991,10 +213003,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 20189,
+  "seq": 20190,
   "health": {
     "last_heartbeat": "2026-12-29T20:50:23Z",
-    "last_ok_run": "2026-12-29T21:35:21Z",
+    "last_ok_run": "2026-12-29T21:40:24Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
