@@ -213440,6 +213440,18 @@
       "chat_id": 7582459199,
       "seq": 20446,
       "identity": "https://job-boards.greenhouse.io/rocketlab/jobs/8237280003?utm_source=Simplify&ref=Simplify|Rocket Lab Corporation|Information Systems Intern|Albuquerque, NM|Summer 2026#1"
+    },
+    "ebf10a45b58c": {
+      "company": "Skydio",
+      "role": "Embedded Software Engineer Intern - Fall 2027",
+      "location": "San Mateo, California, United...",
+      "term": "Summer 2027",
+      "apply_url": "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 24773,
+      "chat_id": 7582459199,
+      "seq": 20447,
+      "identity": "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260?utm_source=zapply|Skydio|Embedded Software Engineer Intern - Fall 2027|San Mateo, California, United...|Summer 2027#1"
     }
   },
   "applied": {
@@ -213807,10 +213819,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 20446,
+  "seq": 20447,
   "health": {
     "last_heartbeat": "2026-12-30T19:25:20Z",
-    "last_ok_run": "2026-12-30T19:35:24Z",
+    "last_ok_run": "2026-12-30T19:40:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
