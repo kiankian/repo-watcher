@@ -168724,9 +168724,9 @@
       "term": "Nov 23",
       "apply_url": "https://go.vansh.nyc/1L1?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 15972,
+      "message_id": 24645,
       "chat_id": 7582459199,
-      "seq": 13638,
+      "seq": 20330,
       "identity": "https://go.vansh.nyc/1L1?s=y|UMB|AI Intern|Kansas City, MO|Nov 23#1"
     },
     "79a424c50654": {
@@ -168736,9 +168736,9 @@
       "term": "Nov 23",
       "apply_url": "https://go.vansh.nyc/1L0?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 15973,
+      "message_id": 24647,
       "chat_id": 7582459199,
-      "seq": 13639,
+      "seq": 20331,
       "identity": "https://go.vansh.nyc/1L0?s=y|Genentech|Service Data and Analytics Intern|Indianapolis, IN|Nov 23#1"
     },
     "882f84535f52": {
@@ -168748,9 +168748,9 @@
       "term": "Nov 23",
       "apply_url": "https://go.vansh.nyc/1KV?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 15974,
+      "message_id": 24648,
       "chat_id": 7582459199,
-      "seq": 13640,
+      "seq": 20332,
       "identity": "https://go.vansh.nyc/1KV?s=y|Genentech|Software Engineer Intern, Robotics Lab Automation|South San Francisco, CA|Nov 23#1"
     },
     "6d0df9be4089": {
@@ -168760,9 +168760,9 @@
       "term": "Nov 23",
       "apply_url": "https://go.vansh.nyc/1KZ?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 15975,
+      "message_id": 24649,
       "chat_id": 7582459199,
-      "seq": 13641,
+      "seq": 20333,
       "identity": "https://go.vansh.nyc/1KZ?s=y|ASML|Data & AI Intern, Controls|San Diego, CA|Nov 23#1"
     },
     "f2f843533bbb": {
@@ -168772,9 +168772,9 @@
       "term": "Nov 16",
       "apply_url": "https://go.vansh.nyc/1KP?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 15976,
+      "message_id": 24650,
       "chat_id": 7582459199,
-      "seq": 13642,
+      "seq": 20334,
       "identity": "https://go.vansh.nyc/1KP?s=y|ICONIQ Capital|Engineering Intern|San Francisco, CA|Nov 16#1"
     },
     "79c5e64cf1e2": {
@@ -168784,9 +168784,9 @@
       "term": "Nov 15",
       "apply_url": "https://go.vansh.nyc/1KN?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 15977,
+      "message_id": 24651,
       "chat_id": 7582459199,
-      "seq": 13643,
+      "seq": 20335,
       "identity": "https://go.vansh.nyc/1KN?s=y|ICONIQ Capital|Data Science Intern|San Francisco, CA|Nov 15#1"
     },
     "742b2d19b071": {
@@ -168796,9 +168796,9 @@
       "term": "Nov 15",
       "apply_url": "https://go.vansh.nyc/1KO?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 15978,
+      "message_id": 24652,
       "chat_id": 7582459199,
-      "seq": 13644,
+      "seq": 20336,
       "identity": "https://go.vansh.nyc/1KO?s=y|ICONIQ Capital|Data & Analytics Intern|New York, NY|Nov 15#1"
     },
     "10bb20231a90": {
@@ -168808,9 +168808,9 @@
       "term": "Nov 13",
       "apply_url": "https://go.vansh.nyc/1KM?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 15979,
+      "message_id": 24653,
       "chat_id": 7582459199,
-      "seq": 13645,
+      "seq": 20337,
       "identity": "https://go.vansh.nyc/1KM?s=y|ICONIQ Capital|AI Engineer Intern|New York, NY|Nov 13#1"
     },
     "bb980520a03e": {
@@ -168820,9 +168820,9 @@
       "term": "Nov 03",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 15980,
+      "message_id": 24655,
       "chat_id": 7582459199,
-      "seq": 13646,
+      "seq": 20339,
       "identity": "NOURL|Baird|Software Developer Intern|Milwaukee, WI Madison, WI|Nov 03#1"
     },
     "f3de8b5d7519": {
@@ -213008,6 +213008,18 @@
       "chat_id": 7582459199,
       "seq": 20329,
       "identity": "https://zotecpartners.applytojob.com/apply/EGGe30UqYo/Software-Engineer-Intern-Summer-2027?utm_source=zapply|Zotec Partners|Software Engineer Intern - Summer 2027|Carmel, IN|Summer 2027#1"
+    },
+    "635e88b87bba": {
+      "company": "Pebl",
+      "role": "DevSecOps Intern",
+      "location": "Palo Alto, CA",
+      "term": "Nov 18",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 24654,
+      "chat_id": 7582459199,
+      "seq": 20338,
+      "identity": "NOURL|Pebl|DevSecOps Intern|Palo Alto, CA|Nov 18#1"
     }
   },
   "applied": {
@@ -213375,10 +213387,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 20329,
+  "seq": 20339,
   "health": {
     "last_heartbeat": "2026-12-30T13:50:22Z",
-    "last_ok_run": "2026-12-30T14:10:23Z",
+    "last_ok_run": "2026-12-30T14:16:02Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -213386,8 +213398,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-30T13:15:47Z",
-      "duplicate-hash": "2026-12-30T13:15:23Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2026-12-30T14:16:01Z",
+      "duplicate-hash": "2026-12-30T14:15:43Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
