@@ -213128,6 +213128,18 @@
       "chat_id": 7582459199,
       "seq": 20377,
       "identity": "NOURL|Blue Sky Innovators|DevSecOps and Cybersecurity Intern, CCI \ud83c\uddfa\ud83c\uddf8|Reston, VA|Dec 11#1"
+    },
+    "21955fe97666": {
+      "company": "Moog",
+      "role": "Intern, Software Engineering",
+      "location": "Torrance, CA",
+      "term": "Summer 2027",
+      "apply_url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Software-Engineering_R-26-22102?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 24712,
+      "chat_id": 7582459199,
+      "seq": 20390,
+      "identity": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Software-Engineering_R-26-22102?utm_source=zapply|Moog|Intern, Software Engineering|Torrance, CA|Summer 2027#1"
     }
   },
   "applied": {
@@ -213495,10 +213507,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 20389,
+  "seq": 20390,
   "health": {
     "last_heartbeat": "2026-12-30T16:00:36Z",
-    "last_ok_run": "2026-12-30T16:25:21Z",
+    "last_ok_run": "2026-12-30T16:30:29Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
