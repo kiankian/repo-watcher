@@ -212720,6 +212720,18 @@
       "chat_id": 7582459199,
       "seq": 20229,
       "identity": "https://ats.rippling.com/loop/jobs/16667b24-c2c9-4d08-813c-00a8339ae706?utm_source=Simplify&ref=Simplify|Loop|AI Software Engineer Intern|SF|Summer 2026#1"
+    },
+    "3f9a1790f23d": {
+      "company": "CrowdStrike",
+      "role": "Information Security Launch Intern (Summer 2027)",
+      "location": "USA - Sunnyvale, CA",
+      "term": "Summer 2027",
+      "apply_url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Information-Security-Launch-Intern--Summer-2027-_R30617?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 24533,
+      "chat_id": 7582459199,
+      "seq": 20230,
+      "identity": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Information-Security-Launch-Intern--Summer-2027-_R30617?utm_source=zapply|CrowdStrike|Information Security Launch Intern (Summer 2027)|USA - Sunnyvale, CA|Summer 2027#1"
     }
   },
   "applied": {
@@ -213087,10 +213099,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 20229,
+  "seq": 20230,
   "health": {
     "last_heartbeat": "2026-12-29T23:10:22Z",
-    "last_ok_run": "2026-12-29T23:55:23Z",
+    "last_ok_run": "2026-12-30T00:00:32Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
