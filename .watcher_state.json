@@ -12418,7 +12418,7 @@
     "outbox": []
   },
   "speedyapply/2027-SWE-College-Jobs#faang": {
-    "last_sha": "1768108d88f4dead70fc07ef4e8bfee5ab963def",
+    "last_sha": "8359c77980d0975e4e50f92e3416f18e2949be96",
     "seen": [
       "https://boards.greenhouse.io/apptronik/jobs/6128057004?gh_jid=6128057004|Apptronik|Software Engineer Intern - ML Systems|Austin, TX|Other#1",
       "https://careers-sri.icims.com/jobs/6432/drexel-university-co-op%3a-software-engineering-full-stack-development/job|SRI International|Drexel University Co-op: Software Engineering/Full stack development|Princeton, NJ|Other#1",
@@ -12673,7 +12673,8 @@
       "https://job-boards.greenhouse.io/doordashusa/jobs/8263774|DoorDash|Software Engineer - Intern - Labs - Summer 2027|San Francisco, CA|FAANG+#1",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2|Salesforce|Summer 2027 Intern - DevOps Engineer - Security & Government|San Francisco, CA +1|FAANG+#1",
       "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1|Salesforce|Summer 2027 Intern - Software Engineer - Security/Government|San Francisco, CA +1|FAANG+#1",
-      "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Software-Engineer_R171666|Adobe|2027 Intern - Software Engineer|San Jose, CA +5|FAANG+#1"
+      "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Software-Engineer_R171666|Adobe|2027 Intern - Software Engineer|San Jose, CA +5|FAANG+#1",
+      "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relations-Manager-Intern--CSP-Team---Summer-2027_JR2032048|NVIDIA|Developer Relations Manager Intern - CSP Team - Summer 2027|Santa Clara, CA|FAANG+#1"
     ],
     "seen_legacy_urls": [
       "https://jobs.apple.com/en-us/details/200664320-3810",
@@ -12699,11 +12700,11 @@
       "https://www.google.com/about/careers/applications/jobs/results/95141459539174086",
       "https://www.metacareers.com/jobs/2160167211413098"
     ],
-    "last_row_count": 73,
+    "last_row_count": 72,
     "outbox": []
   },
   "speedyapply/2027-SWE-College-Jobs#quant": {
-    "last_sha": "1768108d88f4dead70fc07ef4e8bfee5ab963def",
+    "last_sha": "8359c77980d0975e4e50f92e3416f18e2949be96",
     "seen": [
       "https://boards.greenhouse.io/apptronik/jobs/6128057004?gh_jid=6128057004|Apptronik|Software Engineer Intern - ML Systems|Austin, TX|Other#1",
       "https://careers-sri.icims.com/jobs/6432/drexel-university-co-op%3a-software-engineering-full-stack-development/job|SRI International|Drexel University Co-op: Software Engineering/Full stack development|Princeton, NJ|Other#1",
@@ -12746,7 +12747,7 @@
     "outbox": []
   },
   "speedyapply/2027-SWE-College-Jobs#other": {
-    "last_sha": "1768108d88f4dead70fc07ef4e8bfee5ab963def",
+    "last_sha": "8359c77980d0975e4e50f92e3416f18e2949be96",
     "seen": [
       "https://boards.greenhouse.io/apptronik/jobs/6128057004?gh_jid=6128057004|Apptronik|Software Engineer Intern - ML Systems|Austin, TX|Other#1",
       "https://careers-sri.icims.com/jobs/6432/drexel-university-co-op%3a-software-engineering-full-stack-development/job|SRI International|Drexel University Co-op: Software Engineering/Full stack development|Princeton, NJ|Other#1",
@@ -15422,7 +15423,25 @@
       "https://app.dover.io/apply/job/6767df0a-4866-4806-aba3-2b533d3b5ad7/|SkillSecure X|Full Stack Web Developer Intern - Remote|USA|Other#1",
       "https://app.dover.io/apply/job/13535740-728a-48b9-be27-a2c946442fb9/|Skylarq|Full-Stack Engineering Intern - Application-Layer AI|USA|Other#1",
       "https://zotecpartners.applytojob.com/apply/kZD502wRCY/Software-Engineer-Intern-RCI-Summer-2027|Zotec Partners|Software Engineer Intern - RCI - Summer 2027|Carmel, IN|Other#1",
-      "https://zotecpartners.applytojob.com/apply/EGGe30UqYo/Software-Engineer-Intern-Summer-2027|Zotec Partners|Software Engineer Intern - Summer 2027|Carmel, IN|Other#1"
+      "https://zotecpartners.applytojob.com/apply/EGGe30UqYo/Software-Engineer-Intern-Summer-2027|Zotec Partners|Software Engineer Intern - Summer 2027|Carmel, IN|Other#1",
+      "https://copart.wd12.myworkdayjobs.com/en-US/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572|Copart|Software Engineering Intern|Dallas, TX|Other#1",
+      "https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1085|Forj Medical|Design Software Engineering Intern - Summer 2027|Saint Paul, MN|Other#1",
+      "https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1073|Forj Medical|Software Engineering Intern - Summer 2027|Vadnais Heights, MN|Other#1",
+      "https://jobs.jobvite.com/imprivata/job/oZMgBfwm|Imprivata|Cloud Platform DevOps Co-op - January-June|Waltham, MA|Other#1",
+      "https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296|Woven by Toyota|Software Engineer - Tooling - Internship|Ann Arbor, MI|Other#1",
+      "https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02|Woven by Toyota|Software Engineer - Embedded - Internship|Ann Arbor, MI +1|Other#1",
+      "https://sierraspace.wd1.myworkdayjobs.com/en-US/sierra_space_external_career_site/job/Centennial-CO/XMLNAME-2027-Summer-Internship---Software-Engineering_R26560-1|Sierra Space|2027 Summer Internship - Software Engineering|Centennial, CO +4|Other#1",
+      "https://michaels.wd5.myworkdayjobs.com/en-US/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Digital-eCommerce-Engineering_R00328727|Michaels|Intern - Digital Software Engineering|Irving, TX|Other#1",
+      "https://michaels.wd5.myworkdayjobs.com/en-US/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Software-Engineering_R00328731|Michaels|Intern - Software Engineering|Irving, TX|Other#1",
+      "https://apply.workable.com/bask-health-1/j/9C2964C7CD/|Bask|Frontend Engineering Intern|USA +4|Other#1",
+      "https://apply.workable.com/bask-health-1/j/E81C7F7D3B/|Bask|Software Engineering Intern|USA +4|Other#1",
+      "https://apply.workable.com/bask-health-1/j/98DB106D88/|Bask|Backend Engineering Intern|USA +4|Other#1",
+      "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4646257|Enovation Controls|Embedded Machine Learning Engineering Intern - Summer 2027|Tulsa, OK|Other#1",
+      "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4648416|Enovation Controls|Manufacturing Software Engineering Intern - Summer 2027|Tulsa, OK|Other#1",
+      "https://jobs.lever.co/SimbeRobotics/d91f42b9-50b8-4b5f-8daf-00281d7dd61c|Simbe Robotics|Robot Software Engineer Intern \u2014 Summer 2027|San Francisco, CA|Other#1",
+      "https://aptiv.wd5.myworkdayjobs.com/en-US/aptiv_careers/job/USA-Home-Office---WR/Linux-Software-Development-Intern_J000704398|Aptiv|Linux Software Development Intern - Hybrid - San Antonio - TX|USA|Other#1",
+      "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Software-Engineering-PhD-Intern-New-2027_JR0287458-1|Intel|Software Engineering - PhD Intern|Hillsboro, OR|Other#1",
+      "https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Digital-Product--Software-Engineering_JR-202620546|General Motors|2027 Summer Intern - Digital Product: Software Engineering|Warren, MI +4|Other#1"
     ],
     "seen_legacy_urls": [
       "http://blackcape.applytojob.com/apply/7o6mmAYryt/US-Military-Skillbridge-Internship-Software-EngineerArlington-VA",
@@ -15566,7 +15585,7 @@
       "https://www.zipline.com/open-roles?gh_jid=7767667003",
       "https://www.zipline.com/open-roles?gh_jid=7787509003"
     ],
-    "last_row_count": 612,
+    "last_row_count": 596,
     "outbox": []
   }
 }
