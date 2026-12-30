@@ -213620,6 +213620,66 @@
       "chat_id": 7582459199,
       "seq": 20540,
       "identity": "NOURL|Schweitzer Engineering Laboratories|Software Engineer Intern|Spokane Valley, WA|Oct 12#1"
+    },
+    "dd3f9567c1c0": {
+      "company": "CAPITAL Services",
+      "role": "Software Development Intern",
+      "location": "Sioux Falls, SD",
+      "term": "Summer 2026",
+      "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=9201943634243_28&requisitionId=9201943634243_28&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 24878,
+      "chat_id": 7582459199,
+      "seq": 20543,
+      "identity": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=9201943634243_28&requisitionId=9201943634243_28&utm_source=Simplify&ref=Simplify|CAPITAL Services|Software Development Intern|Sioux Falls, SD|Summer 2026#1"
+    },
+    "de08568e36a4": {
+      "company": "Kinetic Vision",
+      "role": "Web and Cloud Co-op",
+      "location": "Cincinnati, OH",
+      "term": "Summer 2026",
+      "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321468788_1&requisitionId=9201321468788_1&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 24879,
+      "chat_id": 7582459199,
+      "seq": 20544,
+      "identity": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321468788_1&requisitionId=9201321468788_1&utm_source=Simplify&ref=Simplify|Kinetic Vision|Web and Cloud Co-op|Cincinnati, OH|Summer 2026#1"
+    },
+    "d5c42edf6aec": {
+      "company": "Kinetic Vision",
+      "role": "Interactive Applications Development Co-op",
+      "location": "Cincinnati, OH",
+      "term": "Summer 2026",
+      "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321461572_1&requisitionId=9201321461572_1&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 24880,
+      "chat_id": 7582459199,
+      "seq": 20545,
+      "identity": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321461572_1&requisitionId=9201321461572_1&utm_source=Simplify&ref=Simplify|Kinetic Vision|Interactive Applications Development Co-op|Cincinnati, OH|Summer 2026#1"
+    },
+    "09a61d6cb9d2": {
+      "company": "Kinetic Vision",
+      "role": "Engineering Applications Development Co-op",
+      "location": "Cincinnati, OH",
+      "term": "Summer 2026",
+      "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321134702_1&requisitionId=9201321134702_1&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 24881,
+      "chat_id": 7582459199,
+      "seq": 20546,
+      "identity": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321134702_1&requisitionId=9201321134702_1&utm_source=Simplify&ref=Simplify|Kinetic Vision|Engineering Applications Development Co-op|Cincinnati, OH|Summer 2026#1"
+    },
+    "0e2459c10485": {
+      "company": "Genmab",
+      "role": "Clinical Biomarker Data Analytics Intern",
+      "location": "Princeton, NJ",
+      "term": "Summer 2026",
+      "apply_url": "https://careers.genmab.com/global/en/job/R19035?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 24882,
+      "chat_id": 7582459199,
+      "seq": 20547,
+      "identity": "https://careers.genmab.com/global/en/job/R19035?utm_source=Simplify&ref=Simplify|Genmab|Clinical Biomarker Data Analytics Intern|Princeton, NJ|Summer 2026#1"
     }
   },
   "applied": {
@@ -213987,10 +214047,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 20542,
+  "seq": 20547,
   "health": {
     "last_heartbeat": "2026-12-30T22:45:20Z",
-    "last_ok_run": "2026-12-30T23:30:27Z",
+    "last_ok_run": "2026-12-30T23:35:38Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
