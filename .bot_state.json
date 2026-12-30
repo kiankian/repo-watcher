@@ -212828,6 +212828,30 @@
       "chat_id": 7582459199,
       "seq": 20266,
       "identity": "https://go.vansh.nyc/2cV?s=y|Amazon|Software Engineer Intern|San Francisco, CA|Dec 08#1"
+    },
+    "33a60dc41a02": {
+      "company": "Tesla",
+      "role": "Internship, Embedded Software Engineer, Silicon Development (Summer 2027)",
+      "location": "Palo Alto, CA, United States",
+      "term": "Summer 2027",
+      "apply_url": "https://www.tesla.com/careers/search/job/289496?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 24583,
+      "chat_id": 7582459199,
+      "seq": 20276,
+      "identity": "https://www.tesla.com/careers/search/job/289496?utm_source=zapply|Tesla|Internship, Embedded Software Engineer, Silicon Development (Summer 2027)|Palo Alto, CA, United States|Summer 2027#1"
+    },
+    "74f169bbf54b": {
+      "company": "Tesla",
+      "role": "Internship, Software Engineer, SI Reinforcement Learning (Summer 2027)",
+      "location": "Palo Alto, CA, United States",
+      "term": "Summer 2027",
+      "apply_url": "https://www.tesla.com/careers/search/job/289241?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 24584,
+      "chat_id": 7582459199,
+      "seq": 20277,
+      "identity": "https://www.tesla.com/careers/search/job/289241?utm_source=zapply|Tesla|Internship, Software Engineer, SI Reinforcement Learning (Summer 2027)|Palo Alto, CA, United States|Summer 2027#1"
     }
   },
   "applied": {
@@ -213195,10 +213219,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 20275,
+  "seq": 20277,
   "health": {
     "last_heartbeat": "2026-12-30T00:10:24Z",
-    "last_ok_run": "2026-12-30T01:05:20Z",
+    "last_ok_run": "2026-12-30T01:10:35Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
