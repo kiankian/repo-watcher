@@ -213452,6 +213452,42 @@
       "chat_id": 7582459199,
       "seq": 20447,
       "identity": "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260?utm_source=zapply|Skydio|Embedded Software Engineer Intern - Fall 2027|San Mateo, California, United...|Summer 2027#1"
+    },
+    "80fcff0a1ca2": {
+      "company": "United Airlines",
+      "role": "Digital Technology Intern",
+      "location": "Houston, TX Chicago, IL",
+      "term": "Summer 2026",
+      "apply_url": "https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Intern---Digital-Technology--Summer-2027-_WHQ00026602?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 24790,
+      "chat_id": 7582459199,
+      "seq": 20463,
+      "identity": "https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Intern---Digital-Technology--Summer-2027-_WHQ00026602?utm_source=Simplify&ref=Simplify|United Airlines|Digital Technology Intern|Houston, TX Chicago, IL|Summer 2026#1"
+    },
+    "6decb79f7a76": {
+      "company": "Terac",
+      "role": "Engineering Intern",
+      "location": "SF",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.ashbyhq.com/terac/5a7820f1-90f6-4c52-a749-d8b4a8fdf137/application?embed=true&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 24791,
+      "chat_id": 7582459199,
+      "seq": 20464,
+      "identity": "https://jobs.ashbyhq.com/terac/5a7820f1-90f6-4c52-a749-d8b4a8fdf137/application?embed=true&utm_source=Simplify&ref=Simplify|Terac|Engineering Intern|SF|Summer 2026#1"
+    },
+    "a2d233b45826": {
+      "company": "Haemonetics",
+      "role": "Software Development Intern - R&D",
+      "location": "Boston, MA",
+      "term": "Summer 2026",
+      "apply_url": "https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 24792,
+      "chat_id": 7582459199,
+      "seq": 20465,
+      "identity": "https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359?utm_source=Simplify&ref=Simplify|Haemonetics|Software Development Intern - R&D|Boston, MA|Summer 2026#1"
     }
   },
   "applied": {
@@ -213819,10 +213855,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 20462,
+  "seq": 20465,
   "health": {
     "last_heartbeat": "2026-12-30T19:25:20Z",
-    "last_ok_run": "2026-12-30T20:00:46Z",
+    "last_ok_run": "2026-12-30T20:05:27Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
