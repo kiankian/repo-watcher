@@ -3840,33 +3840,8 @@
     "outbox": []
   },
   "vanshb03/Summer2027-Internships#summer": {
-    "last_sha": "ffe7952fdb2b5a441c6fe3406bbcd46c59dbbaf4",
+    "last_sha": "849bb82b66bdfb2bd1a2352d7a6612e50f1b17f7",
     "seen": [
-      "https://go.vansh.nyc/1Nc?s=y|RTX|Software Engineering Intern \ud83c\uddfa\ud83c\uddf8|Portsmouth, RI|Nov 30#1",
-      "https://go.vansh.nyc/1Nd?s=y|Blue Cross and Blue Shield of Kansas|Cyber Security/IAM Intern|Topeka, KS|Nov 30#1",
-      "https://go.vansh.nyc/1Ne?s=y|Blue Cross and Blue Shield of Kansas|Cyber Security Intern|Topeka, KS|Nov 30#1",
-      "https://go.vansh.nyc/1Nf?s=y|Idaho National Laboratory|Digital Twin Development Intern|Idaho Falls, ID|Nov 29#1",
-      "NOURL|CrowdStrike|Insider Risk Engineering Intern|Arlington, VA Redmond, WA Sunnyvale, CA|Nov 13#1",
-      "https://go.vansh.nyc/1Nj?s=y|ByteDance|Software Engineer Intern, CIS|San Jose, CA|Nov 30#1",
-      "https://go.vansh.nyc/1Ni?s=y|Zebra Technologies|Product Management Intern, Gen AI|Holtsville, NY|Nov 29#1",
-      "NOURL|Formulary Financial|Software Engineer Intern|New York, NY|Nov 07#1",
-      "https://go.vansh.nyc/1Nl?s=y|RaceTrac|Software Development Intern|Atlanta, GA|Nov 30#1",
-      "https://go.vansh.nyc/1Nm?s=y|AutoNation|Security Architecture, Engineering and Operations Intern \ud83d\udec2|United States|Nov 30#1",
-      "NOURL|L3Harris Technologies|Software Engineer Intern|Melbourne, FL|Nov 24#1",
-      "NOURL|Alcon|Software, Data & AI Engineering Intern|**5 locations**Fort Worth, TX Lake Forest, CA Johns Creek, GA Houston, TX Goleta, CA|Nov 02#1",
-      "NOURL|TikTok|Data Scientist Project Intern, TikTok Integrity and Safety|San Jose, CA|Nov 01#1",
-      "NOURL|TikTok|Data Science Project Intern, Advertisement|San Jose, CA|Nov 01#1",
-      "NOURL|TikTok|Software Engineer Project Intern, Content AI Infrastructure|San Jose, CA|Nov 01#1",
-      "NOURL|TikTok|Software Engineer Project Intern, Lead Ads|San Jose, CA|Nov 01#1",
-      "NOURL|ByteDance|Machine Learning Engineer Project Intern, Security-Data|San Jose, CA|Nov 01#1",
-      "NOURL|ByteDance|Security Software Engineer Project Intern, Network Security|San Jose, CA|Nov 01#1",
-      "NOURL|ByteDance|Software Engineer Project Intern, Security-Data|San Jose, CA|Nov 01#1",
-      "NOURL|TikTok|Security Software Engineer Project Intern, Product Security|San Jose, CA|Oct 18#1",
-      "NOURL|Shopify|Software Engineer Intern|Montreal, Canada Toronto, Canada Ottawa, Canada|Nov 16#1",
-      "NOURL|Shopify|Applied Machine Learning Engineer Intern|Montreal, Canada Toronto, Canada Ottawa, Canada|Nov 16#1",
-      "NOURL|Aerospace Corporation|Signal Processing and RF Engineering Intern \ud83c\uddfa\ud83c\uddf8|El Segundo, CA|Oct 21#1",
-      "https://go.vansh.nyc/1No?s=y|Microsoft|Software Engineer Intern, Fullstack Product (Web + Services)|Redmond, WA|Dec 01#1",
-      "https://go.vansh.nyc/1Nn?s=y|Caterpillar|Information Technology Intern|Nashville, TN|Nov 30#1",
       "NOURL|Ameren|Robotics, AI, OT, Software Development Intern|St. Louis, MO|Nov 24#1",
       "NOURL|State Street|Data Scientist Intern|Boston, MA|Nov 17#1",
       "NOURL|Shopify|Data Intern|**4 locations**Montreal, Canada Toronto, Canada New York, NY Ottawa, Canada|Nov 16#1",
@@ -8841,14 +8816,106 @@
       "NOURL|Papa John's|Digital Development Intern|Atlanta, GA|Oct 08#1",
       "NOURL|Nelnet|IT Software Engineer Intern|Lincoln, NE|Oct 01#1",
       "NOURL|Flint|Engineering Intern|San Francisco, CA|Sep 25#1",
-      "NOURL|AArete|Data Architecture and Engineering Intern|Chicago, IL|Sep 08#1"
+      "NOURL|AArete|Data Architecture and Engineering Intern|Chicago, IL|Sep 08#1",
+      "https://go.vansh.nyc/2dE?s=y|\u00e2\u0086\u00b3|Technology Solutions Intern|Plano, TX|Dec 30#1",
+      "https://go.vansh.nyc/2dD?s=y|Sweetwater|Data Products Intern|Fort Wayne, IN|Dec 30#1",
+      "https://go.vansh.nyc/2dF?s=y|Tucson Electric Power|Enterprise Data & Analytics Intern, Information Systems|Tucson, AZ|Dec 29#1",
+      "https://go.vansh.nyc/2dH?s=y|Marvell|Digital IC Design Co-op|Ottawa, Canada|Dec 08#1",
+      "https://go.vansh.nyc/2dG?s=y|RTX|Engineer Intern, Agile Software Development|East Hartford, CT|Dec 01#1",
+      "https://go.vansh.nyc/1ML?s=y|University Corporation for Atmospheric Research|Undergraduate Program for Engineering Research (SUPER) Intern, Benchmark Application Programming Interface (API) for Weather Radar Products|Boulder, CO|Nov 30#1",
+      "https://go.vansh.nyc/1Na?s=y|Solidigm|AI Software Engineer Intern|San Jose, CA|Nov 30#1",
+      "https://go.vansh.nyc/1MS?s=y|Ralliant|Software Platform Engineer Intern|Beaverton, OR|Nov 30#1",
+      "https://go.vansh.nyc/1MT?s=y|Qualcomm|Embedded Software Engineering Intern, Systems|Markham, Canada|Nov 30#1",
+      "https://go.vansh.nyc/1N5?s=y|PatientPoint|Data Governance Engineer Intern|Cincinnati, OH|Nov 30#1",
+      "https://go.vansh.nyc/1MU?s=y|Paccar|Advanced Controls Intern, Automated Vehicle Diagnostics|Mount Vernon, WA|Nov 30#1",
+      "https://go.vansh.nyc/1MQ?s=y|KPMG|AI Builder Co-op|**4 locations**Montreal, Canada Toronto, Canada Calgary, Canada Vancouver, Canada|Nov 30#1",
+      "https://go.vansh.nyc/1MR?s=y|Keysight Technologies|Applied AI Intern, RAG & Agents|Santa Rosa, CA|Nov 30#1",
+      "https://go.vansh.nyc/1MC?s=y|AT&T|Cybersecurity Intern \ud83d\udec2|Middletown, NJ Dallas, TX Charlotte, NC|Nov 30#1",
+      "https://go.vansh.nyc/1N0?s=y|RTX|Software Engineer Intern|El Segundo, CA|Nov 29#1",
+      "https://go.vansh.nyc/1N2?s=y|Netic|Software Engineer Intern|San Francisco, CA|Nov 29#1",
+      "https://go.vansh.nyc/1MV?s=y|Member Solutions|Software Engineer Intern|Remote United States|Nov 29#1",
+      "https://go.vansh.nyc/1N3?s=y|KLA|Engineering AI Analytics for Robotics Intern|Milpitas, CA|Nov 29#1",
+      "https://go.vansh.nyc/1MJ?s=y|Honeywell|Software Engineer Intern \ud83c\uddfa\ud83c\uddf8|Des Moines, IA|Nov 29#1",
+      "https://go.vansh.nyc/1N1?s=y|Bank of Montreal|Global Markets Technical Analyst Intern|New York, NY|Nov 29#1",
+      "https://go.vansh.nyc/1N4?s=y|Bank of Montreal|Data Science Analyst Co-op, Audit AI & Analytics|Toronto, Canada|Nov 29#1",
+      "NOURL|Siemens|Software Engineer Intern|United States|Nov 25#1",
+      "NOURL|Siemens|Agentic Analytics & Data Intern|United States|Nov 25#1",
+      "NOURL|Micron Technology|Advanced Modeling and AI Solutions Intern|Boise, ID|Nov 23#1",
+      "NOURL|Garmin|Software Engineering Intern|Montgomery, TX|Nov 22#1"
     ],
     "seen_legacy_urls": [],
-    "last_row_count": 4714,
-    "outbox": []
+    "last_row_count": 4719,
+    "outbox": [
+      [
+        [
+          "Mom's Meals",
+          "Data Analytics Intern",
+          "Ankeny, IA",
+          "Nov 20",
+          ""
+        ],
+        "NOURL|Mom's Meals|Data Analytics Intern|Ankeny, IA|Nov 20#1",
+        1
+      ],
+      [
+        [
+          "Shield",
+          "Software Test Automation Intern",
+          "Dallas, TX",
+          "Nov 06",
+          ""
+        ],
+        "NOURL|Shield|Software Test Automation Intern|Dallas, TX|Nov 06#1",
+        1
+      ],
+      [
+        [
+          "Invesco",
+          "Real Estate Intern, Data Science",
+          "Dallas, TX",
+          "Nov 06",
+          ""
+        ],
+        "NOURL|Invesco|Real Estate Intern, Data Science|Dallas, TX|Nov 06#1",
+        1
+      ],
+      [
+        [
+          "Metova Federal",
+          "AI Intern",
+          "Orlando, FL",
+          "Oct 28",
+          ""
+        ],
+        "NOURL|Metova Federal|AI Intern|Orlando, FL|Oct 28#1",
+        1
+      ],
+      [
+        [
+          "Interstates",
+          "Cyber Security Intern",
+          "Sioux Falls, SD",
+          "Oct 14",
+          ""
+        ],
+        "NOURL|Interstates|Cyber Security Intern|Sioux Falls, SD|Oct 14#1",
+        1
+      ],
+      [
+        [
+          "Jane Street",
+          "Sales and Trading Intern",
+          "New York, NY",
+          "Jul 24",
+          ""
+        ],
+        "NOURL|Jane Street|Sales and Trading Intern|New York, NY|Jul 24#1",
+        1
+      ]
+    ]
   },
   "zapplyjobs/Internships-2027#swe": {
-    "last_sha": "d869cb8461b1f9e32a3ffb370d4b4d98c7d1082d",
+    "last_sha": "5927a25d1c28985fee91bbabee304fd0f58c7695",
     "seen": [
       "https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007|Anduril|2027 Software Engineer Intern|Atlanta, Georgia,...|Summer 2027#1",
       "https://boards.greenhouse.io/apptronik/jobs/5985132004?gh_jid=5985132004|Apptronik|Robotics Software Intern \u2013 Real-Time ...|Austin, TX|Summer 2027#1",
