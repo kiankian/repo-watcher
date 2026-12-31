@@ -3842,8 +3842,6 @@
   "vanshb03/Summer2027-Internships#summer": {
     "last_sha": "d639ef1e5582dbb87eef58b2df2b9232e819c043",
     "seen": [
-      "https://go.vansh.nyc/1QU?s=y|MITRE|TECH Futures Intern|McLean, VA|Nov 22#1",
-      "https://go.vansh.nyc/1QS?s=y|Shield|Human Machine Teaming Intern \ud83c\uddfa\ud83c\uddf8|Arlington, VA|Nov 20#1",
       "https://go.vansh.nyc/1QP?s=y|Park National Bank|Data Engineering/Data Science Intern|Newark, OH Columbus, OH|Nov 20#1",
       "https://go.vansh.nyc/1QR?s=y|Calamos Investments|Information Technology Research and Development Intern|Naperville, IL|Nov 20#1",
       "https://go.vansh.nyc/1QM?s=y|Ralliant|System Level Verification Engineer Intern|Remote United States|Nov 19#1",
@@ -8841,34 +8839,13 @@
       "https://go.vansh.nyc/hN?s=y|Microsoft|Software Engineer Intern, Security & Identity|United States|Oct 23#1",
       "NOURL|ViaSat|Embedded Software Engineer Intern, Government \ud83c\uddfa\ud83c\uddf8|Tempe, AZ|Nov 23#1",
       "NOURL|Johns Hopkins Applied Physics Laboratory|Reverse Engineer Intern, Offensive Cyber Capabilities|United States|Nov 11#1",
-      "NOURL|Penn Engineering|AI & Data Intern|United States|Nov 10#1"
+      "NOURL|Penn Engineering|AI & Data Intern|United States|Nov 10#1",
+      "NOURL|Inversion Space|AI & Internal Tools Software Engineer Intern|Playa Vista, CA|Oct 19#1",
+      "NOURL|Zoox|Freeways Data Evaluation Intern|Foster City, CA|Oct 14#1"
     ],
     "seen_legacy_urls": [],
     "last_row_count": 4723,
-    "outbox": [
-      [
-        [
-          "Inversion Space",
-          "AI & Internal Tools Software Engineer Intern",
-          "Playa Vista, CA",
-          "Oct 19",
-          ""
-        ],
-        "NOURL|Inversion Space|AI & Internal Tools Software Engineer Intern|Playa Vista, CA|Oct 19#1",
-        1
-      ],
-      [
-        [
-          "Zoox",
-          "Freeways Data Evaluation Intern",
-          "Foster City, CA",
-          "Oct 14",
-          ""
-        ],
-        "NOURL|Zoox|Freeways Data Evaluation Intern|Foster City, CA|Oct 14#1",
-        1
-      ]
-    ]
+    "outbox": []
   },
   "zapplyjobs/Internships-2027#swe": {
     "last_sha": "b18641bacce6244b48503900fbe61ab60d279456",
