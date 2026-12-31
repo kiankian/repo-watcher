@@ -8848,7 +8848,7 @@
     "outbox": []
   },
   "zapplyjobs/Internships-2027#swe": {
-    "last_sha": "d3fe96bb5cd0f7d416b7ee110b7998afed9636ac",
+    "last_sha": "bbc6b120bf1ecfd7b1abf02a3c7303b5050c8a34",
     "seen": [
       "https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007|Anduril|2027 Software Engineer Intern|Atlanta, Georgia,...|Summer 2027#1",
       "https://boards.greenhouse.io/apptronik/jobs/5985132004?gh_jid=5985132004|Apptronik|Robotics Software Intern \u2013 Real-Time ...|Austin, TX|Summer 2027#1",
@@ -15538,7 +15538,9 @@
       "https://job-boards.greenhouse.io/fspco-op012325/jobs/8783960002|Flagship Pioneering|Pioneering Intelligence: Data Science Co-Op - Embedded Science Team|Cambridge, MA|Other#1",
       "https://jobs.ashbyhq.com/Fab2/15020e6e-be1c-4455-95a3-aa798474cec4|Fab2|Embedded Software Engineering Intern - Summer|San Francisco, CA|Other#1",
       "https://jobs.ashbyhq.com/Fab2/602d73a8-d190-4fc1-97e9-99b7f5fa7475|Fab2|Automation Software Engineering Intern - Summer|Austin, TX +1|Other#1",
-      "https://jobs.ashbyhq.com/Fab2/36ab33ab-82e7-4cc4-8137-f451fd6036a0|Fab2|Fab Software Engineering Intern - Summer|Austin, TX +1|Other#1"
+      "https://jobs.ashbyhq.com/Fab2/36ab33ab-82e7-4cc4-8137-f451fd6036a0|Fab2|Fab Software Engineering Intern - Summer|Austin, TX +1|Other#1",
+      "https://jobs.ashbyhq.com/Fab2/53f3fe23-9d2d-4eef-bd28-968d011f86c7|Fab2|Infrastructure Software Engineering Intern - Summer|Austin, TX +1|Other#1",
+      "https://jobs.ashbyhq.com/Fab2/2b0ab443-c7d8-4547-9766-111747f0b361|Fab2|Rust Software Engineering Intern - Chip Design Tools - Summer|Austin, TX +1|Other#1"
     ],
     "seen_legacy_urls": [
       "http://blackcape.applytojob.com/apply/7o6mmAYryt/US-Military-Skillbridge-Internship-Software-EngineerArlington-VA",
@@ -15683,29 +15685,6 @@
       "https://www.zipline.com/open-roles?gh_jid=7787509003"
     ],
     "last_row_count": 647,
-    "outbox": [
-      [
-        [
-          "Fab2",
-          "Infrastructure Software Engineering Intern - Summer",
-          "Austin, TX +1",
-          "Other",
-          "https://jobs.ashbyhq.com/Fab2/53f3fe23-9d2d-4eef-bd28-968d011f86c7"
-        ],
-        "https://jobs.ashbyhq.com/Fab2/53f3fe23-9d2d-4eef-bd28-968d011f86c7|Fab2|Infrastructure Software Engineering Intern - Summer|Austin, TX +1|Other#1",
-        1
-      ],
-      [
-        [
-          "Fab2",
-          "Rust Software Engineering Intern - Chip Design Tools - Summer",
-          "Austin, TX +1",
-          "Other",
-          "https://jobs.ashbyhq.com/Fab2/2b0ab443-c7d8-4547-9766-111747f0b361"
-        ],
-        "https://jobs.ashbyhq.com/Fab2/2b0ab443-c7d8-4547-9766-111747f0b361|Fab2|Rust Software Engineering Intern - Chip Design Tools - Summer|Austin, TX +1|Other#1",
-        1
-      ]
-    ]
+    "outbox": []
   }
 }
