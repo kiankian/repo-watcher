@@ -214040,6 +214040,18 @@
       "chat_id": 7582459199,
       "seq": 20647,
       "identity": "https://go.vansh.nyc/2dI?s=y|Bloomberg Industry Group|Engineer Intern, AI Enablement|Arlington, VA|Dec 01#1"
+    },
+    "2d47898a3c72": {
+      "company": "Nuro",
+      "role": "2027 Summer Intern, Embedded Software Engineer",
+      "location": "Mountain View, California (",
+      "term": "Summer 2027",
+      "apply_url": "https://nuro.ai/careersitem?gh_jid=8470421&utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 25018,
+      "chat_id": 7582459199,
+      "seq": 20676,
+      "identity": "https://nuro.ai/careersitem?gh_jid=8470421&utm_source=zapply|Nuro|2027 Summer Intern, Embedded Software Engineer|Mountain View, California (|Summer 2027#1"
     }
   },
   "applied": {
@@ -214407,10 +214419,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 20675,
+  "seq": 20676,
   "health": {
     "last_heartbeat": "2026-12-31T01:10:24Z",
-    "last_ok_run": "2026-12-31T01:20:36Z",
+    "last_ok_run": "2026-12-31T01:25:24Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
