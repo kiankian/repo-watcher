@@ -3842,15 +3842,6 @@
   "vanshb03/Summer2027-Internships#summer": {
     "last_sha": "2ee9ed4b85c13856080ffac15db054b2315f86c3",
     "seen": [
-      "NOURL|Garmin|Software Engineer Intern|Olathe, KS|Aug 24#1",
-      "NOURL|Johns Hopkins Applied Physics Laboratory|Engineer/Analyst Intern, ISRT and BMC2 Applications|Laurel, MD|Nov 30#1",
-      "https://go.vansh.nyc/1Pq?s=y|NVIDIA|Software Engineering Intern, AI Inference Systems|Toronto, Canada|Dec 02#1",
-      "https://go.vansh.nyc/1Pp?s=y|Ericsson|Cybersecurity Intern \ud83d\udec2|Plano, TX|Dec 02#1",
-      "https://go.vansh.nyc/1Pn?s=y|Eaton|Software Quality Assurance Intern|Brossard, Canada|Dec 02#1",
-      "https://go.vansh.nyc/1Po?s=y|Eaton|Software Development Intern|Brossard, Canada|Dec 02#1",
-      "NOURL|Reach Labs|Hardware Prototyping Intern|Redwood City, CA|Nov 24#1",
-      "NOURL|Navy Federal|Associate Data Engineer Intern|Vienna, VA|Sep 08#1",
-      "https://go.vansh.nyc/1Pt?s=y|Garmin International|Software Engineer Intern|Olathe, KS|Dec 02#1",
       "NOURL|Zoox|Freeways Data Evaluation Intern|Foster City, CA|Oct 14#1",
       "NOURL|Johns Hopkins Applied Physics Laboratory|Reverse Engineer Intern, Offensive Cyber Capabilities|United States|Nov 11#1",
       "https://go.vansh.nyc/1Pw?s=y|Synopsys|R&D Intern, Hav|Sunnyvale, CA|Dec 02#1",
@@ -8841,111 +8832,20 @@
       "https://go.vansh.nyc/1OJ?s=y|Koch Industries|Molex Digital Intern|Lisle, IL|Nov 30#1",
       "https://go.vansh.nyc/1OI?s=y|Schneider Electric|Digital Security Intern|Boston, MA|Nov 29#1",
       "NOURL|Neros Technologies|Firmware/Embedded Software Engineer Intern|Torrance, CA|Nov 21#1",
-      "NOURL|Neros Technologies|Autonomy Intern|Torrance, CA|Nov 20#1"
+      "NOURL|Neros Technologies|Autonomy Intern|Torrance, CA|Nov 20#1",
+      "NOURL|NBCUniversal|Digital Transformation AR/VR Intern|Universal City, CA|Nov 16#1",
+      "NOURL|Cintas|IT OT Software Engineer Intern|Mason, OH|Nov 12#1",
+      "NOURL|Avary.ai|Quality Assurance (QA) Intern|United States|Nov 10#1",
+      "NOURL|Syntiant|DevOps Machine Learning Infrastructure Intern|Irvine, CA|Oct 28#1",
+      "NOURL|JPMorganChase|Machine Learning Intern, NLP|New York, NY|Oct 20#1",
+      "NOURL|AMCA|Software Engineer Intern|El Segundo, CA|Sep 29#1",
+      "NOURL|Navy Federal|Security Workflow Engineer Intern|Vienna, VA|Sep 09#1",
+      "NOURL|Navy Federal|Associate Intern, Security Automation|Vienna, VA|Sep 09#1",
+      "NOURL|Navy Federal|Associate Information Security Analyst Intern|Vienna, VA|Sep 08#1"
     ],
     "seen_legacy_urls": [],
     "last_row_count": 4723,
-    "outbox": [
-      [
-        [
-          "NBCUniversal",
-          "Digital Transformation AR/VR Intern",
-          "Universal City, CA",
-          "Nov 16",
-          ""
-        ],
-        "NOURL|NBCUniversal|Digital Transformation AR/VR Intern|Universal City, CA|Nov 16#1",
-        1
-      ],
-      [
-        [
-          "Cintas",
-          "IT OT Software Engineer Intern",
-          "Mason, OH",
-          "Nov 12",
-          ""
-        ],
-        "NOURL|Cintas|IT OT Software Engineer Intern|Mason, OH|Nov 12#1",
-        1
-      ],
-      [
-        [
-          "Avary.ai",
-          "Quality Assurance (QA) Intern",
-          "United States",
-          "Nov 10",
-          ""
-        ],
-        "NOURL|Avary.ai|Quality Assurance (QA) Intern|United States|Nov 10#1",
-        1
-      ],
-      [
-        [
-          "Syntiant",
-          "DevOps Machine Learning Infrastructure Intern",
-          "Irvine, CA",
-          "Oct 28",
-          ""
-        ],
-        "NOURL|Syntiant|DevOps Machine Learning Infrastructure Intern|Irvine, CA|Oct 28#1",
-        1
-      ],
-      [
-        [
-          "JPMorganChase",
-          "Machine Learning Intern, NLP",
-          "New York, NY",
-          "Oct 20",
-          ""
-        ],
-        "NOURL|JPMorganChase|Machine Learning Intern, NLP|New York, NY|Oct 20#1",
-        1
-      ],
-      [
-        [
-          "AMCA",
-          "Software Engineer Intern",
-          "El Segundo, CA",
-          "Sep 29",
-          ""
-        ],
-        "NOURL|AMCA|Software Engineer Intern|El Segundo, CA|Sep 29#1",
-        1
-      ],
-      [
-        [
-          "Navy Federal",
-          "Security Workflow Engineer Intern",
-          "Vienna, VA",
-          "Sep 09",
-          ""
-        ],
-        "NOURL|Navy Federal|Security Workflow Engineer Intern|Vienna, VA|Sep 09#1",
-        1
-      ],
-      [
-        [
-          "Navy Federal",
-          "Associate Intern, Security Automation",
-          "Vienna, VA",
-          "Sep 09",
-          ""
-        ],
-        "NOURL|Navy Federal|Associate Intern, Security Automation|Vienna, VA|Sep 09#1",
-        1
-      ],
-      [
-        [
-          "Navy Federal",
-          "Associate Information Security Analyst Intern",
-          "Vienna, VA",
-          "Sep 08",
-          ""
-        ],
-        "NOURL|Navy Federal|Associate Information Security Analyst Intern|Vienna, VA|Sep 08#1",
-        1
-      ]
-    ]
+    "outbox": []
   },
   "zapplyjobs/Internships-2027#swe": {
     "last_sha": "6dc0fb7b9ccf2af3a85cd62c2c6b8386a885537a",

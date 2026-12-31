@@ -175420,9 +175420,9 @@
       "term": "Oct 28",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 16822,
+      "message_id": 25153,
       "chat_id": 7582459199,
-      "seq": 14196,
+      "seq": 20805,
       "identity": "NOURL|Syntiant|DevOps Machine Learning Infrastructure Intern|Irvine, CA|Oct 28#1"
     },
     "6ea4c3b79b30": {
@@ -175432,9 +175432,9 @@
       "term": "Sep 29",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 16823,
+      "message_id": 25155,
       "chat_id": 7582459199,
-      "seq": 14197,
+      "seq": 20807,
       "identity": "NOURL|AMCA|Software Engineer Intern|El Segundo, CA|Sep 29#1"
     },
     "055ebd7319af": {
@@ -175576,9 +175576,9 @@
       "term": "Nov 12",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 16848,
+      "message_id": 25151,
       "chat_id": 7582459199,
-      "seq": 14209,
+      "seq": 20803,
       "identity": "NOURL|Cintas|IT OT Software Engineer Intern|Mason, OH|Nov 12#1"
     },
     "4df63b156258": {
@@ -175768,9 +175768,9 @@
       "term": "Nov 16",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 16870,
+      "message_id": 25150,
       "chat_id": 7582459199,
-      "seq": 14225,
+      "seq": 20802,
       "identity": "NOURL|NBCUniversal|Digital Transformation AR/VR Intern|Universal City, CA|Nov 16#1"
     },
     "99e65b0c22ea": {
@@ -214184,6 +214184,66 @@
       "chat_id": 7582459199,
       "seq": 20777,
       "identity": "https://go.vansh.nyc/2dM?s=y|Marvell|Legal AI Enablement Intern|Santa Clara, CA|Dec 08#1"
+    },
+    "b92d290c1384": {
+      "company": "Avary.ai",
+      "role": "Quality Assurance (QA) Intern",
+      "location": "United States",
+      "term": "Nov 10",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 25152,
+      "chat_id": 7582459199,
+      "seq": 20804,
+      "identity": "NOURL|Avary.ai|Quality Assurance (QA) Intern|United States|Nov 10#1"
+    },
+    "3264ce29664b": {
+      "company": "JPMorganChase",
+      "role": "Machine Learning Intern, NLP",
+      "location": "New York, NY",
+      "term": "Oct 20",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 25154,
+      "chat_id": 7582459199,
+      "seq": 20806,
+      "identity": "NOURL|JPMorganChase|Machine Learning Intern, NLP|New York, NY|Oct 20#1"
+    },
+    "a39d8fccc37f": {
+      "company": "Navy Federal",
+      "role": "Security Workflow Engineer Intern",
+      "location": "Vienna, VA",
+      "term": "Sep 09",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 25156,
+      "chat_id": 7582459199,
+      "seq": 20808,
+      "identity": "NOURL|Navy Federal|Security Workflow Engineer Intern|Vienna, VA|Sep 09#1"
+    },
+    "490395d5d6be": {
+      "company": "Navy Federal",
+      "role": "Associate Intern, Security Automation",
+      "location": "Vienna, VA",
+      "term": "Sep 09",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 25157,
+      "chat_id": 7582459199,
+      "seq": 20809,
+      "identity": "NOURL|Navy Federal|Associate Intern, Security Automation|Vienna, VA|Sep 09#1"
+    },
+    "820da3e8d047": {
+      "company": "Navy Federal",
+      "role": "Associate Information Security Analyst Intern",
+      "location": "Vienna, VA",
+      "term": "Sep 08",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 25158,
+      "chat_id": 7582459199,
+      "seq": 20810,
+      "identity": "NOURL|Navy Federal|Associate Information Security Analyst Intern|Vienna, VA|Sep 08#1"
     }
   },
   "applied": {
@@ -214551,10 +214611,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 20801,
+  "seq": 20810,
   "health": {
     "last_heartbeat": "2026-12-31T04:25:19Z",
-    "last_ok_run": "2026-12-31T05:16:07Z",
+    "last_ok_run": "2026-12-31T05:20:34Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
