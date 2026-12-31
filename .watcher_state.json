@@ -3840,24 +3840,8 @@
     "outbox": []
   },
   "vanshb03/Summer2027-Internships#summer": {
-    "last_sha": "34369cc2280f54786c78ab4c102bff2e7223bb6f",
+    "last_sha": "95f7f5a01ceab97393772df93b4c91f78eaecb2c",
     "seen": [
-      "https://go.vansh.nyc/hA?s=y|Amazon|ASIC Engineer Intern|Seattle, WA Austin, TX Cupertino, CA|Oct 22#1",
-      "https://go.vansh.nyc/gF?s=y|Amazon|ASIC Engineer Intern|Sunnyvale, CA|Oct 22#1",
-      "https://go.vansh.nyc/gJ?s=y|Amazon|Software Engineer Intern, AWS Database|United States|Oct 22#1",
-      "https://go.vansh.nyc/gL?s=y|Amazon|Cloud Hardware Development Engineer Intern|Austin, TX Cupertino, CA|Oct 22#1",
-      "https://go.vansh.nyc/eL?s=y|Amazon|Frontier AI & Robotics Intern|San Francisco, CA|Oct 22#1",
-      "https://go.vansh.nyc/hw?s=y|Altera|IP Design Intern|Toronto, Canada|Oct 22#1",
-      "https://go.vansh.nyc/dZ?s=y|Walrus|Full Stack Developer Intern|NYC|Oct 21#1",
-      "https://go.vansh.nyc/eo?s=y|Uline|Software Developer Intern|**5 locations**Waukegan, IL Milwaukee, WI Glenview, IL Pleasant Prairie, WI Kenosha, WI|Oct 21#1",
-      "https://go.vansh.nyc/dQ?s=y|Safran|Software Engineering Intern|Bedford, NH|Oct 21#1",
-      "https://go.vansh.nyc/gA?s=y|Rockwell Automation|Firmware Engineer Intern|Mequon, WI Eden Prairie, MN|Oct 21#1",
-      "https://go.vansh.nyc/ek?s=y|Qualcomm|Camera Design Implementation Intern|Markham, ON, Canada|Oct 21#1",
-      "https://go.vansh.nyc/el?s=y|Qualcomm|Applied AI Engineer Intern|Markham, ON, Canada|Oct 21#1",
-      "https://go.vansh.nyc/dX?s=y|Qualcomm|Display Systems Engineer Intern|Markham, ON, Canada|Oct 21#1",
-      "https://go.vansh.nyc/dY?s=y|Qualcomm|Edge AI and Display Hardware Architecture Intern|Markham, ON, Canada|Oct 21#1",
-      "https://go.vansh.nyc/e6?s=y|Microsoft|Software Engineer Intern, Security & Identity|Cambridge, MA|Oct 21#1",
-      "https://go.vansh.nyc/dT?s=y|Metalenz|Camera Software Intern|Boston, MA|Oct 21#1",
       "https://go.vansh.nyc/1R6?s=y|Andersen Corporation|IT Intern|Oak Park Heights, MN|Nov 06#1",
       "https://go.vansh.nyc/ea?s=y|Leidos|Network Site Design Intern|Remote in USA|Oct 21#1",
       "https://go.vansh.nyc/dR?s=y|L3Harris Technologies|Software Engineer Intern|Salt Lake City, UT|Oct 21#1",
@@ -8841,14 +8825,30 @@
       "https://go.vansh.nyc/fL?s=y|Insperity|Rotational Technology Intern|Kingwood, TX|Oct 22#1",
       "https://go.vansh.nyc/fM?s=y|Insperity|Rotational AI Intern|Kingwood, TX|Oct 22#1",
       "https://go.vansh.nyc/eP?s=y|InfiniteQuant|Quantitative Researcher Intern|New York, NY|Oct 22#1",
-      "https://go.vansh.nyc/hl?s=y|GlobalFoundries|Tapeout Engineer Intern, Tapeout Operations|Essex Junction, VT|Oct 22#1"
+      "https://go.vansh.nyc/hl?s=y|GlobalFoundries|Tapeout Engineer Intern, Tapeout Operations|Essex Junction, VT|Oct 22#1",
+      "https://go.vansh.nyc/2dT?s=y|TRYP Hotels|Information Technology Intern|Orlando, FL|Dec 22#1",
+      "https://go.vansh.nyc/1R5?s=y|Rockwell Automation|Firmware and Software Test Development Intern \ud83d\udec2|Mequon, WI Milwaukee, WI|Oct 27#1",
+      "https://go.vansh.nyc/1R2?s=y|Highmark Health|Enterprise Data Warehouse Systems enGen Undergraduate Intern|Pittsburgh, PA|Oct 26#1",
+      "https://go.vansh.nyc/1R3?s=y|Booz Allen Hamilton|Software Developer Intern, Games|Albuquerque, NM|Oct 26#1",
+      "https://go.vansh.nyc/1R4?s=y|Genuine Parts Company|Microsoft SQL Server DBA Intern|Birmingham, AL|Oct 25#1",
+      "https://go.vansh.nyc/eO?s=y|General Dynamics Mission Systems|Software Engineer Intern \ud83c\uddfa\ud83c\uddf8|Scottsdale, AZ|Oct 22#1",
+      "https://go.vansh.nyc/eE?s=y|Copart|SDET Intern|Dallas, TX|Oct 22#1",
+      "https://go.vansh.nyc/hq?s=y|Citi|Technology Analyst Intern, Application Development|Tampa, FL|Oct 22#1",
+      "https://go.vansh.nyc/hr?s=y|Citi|Technology Analyst Intern, Application Development|Irving, TX|Oct 22#1",
+      "https://go.vansh.nyc/hs?s=y|Citi|Technology Analyst Intern, Production Support|Tampa, FL|Oct 22#1",
+      "https://go.vansh.nyc/gV?s=y|C.H. Robinson|Cyber Security Intern|Eden Prairie, MN|Oct 22#1",
+      "https://go.vansh.nyc/i0?s=y|Aptiv|Engineering Intern|Kanata, Canada Ottawa, Canada|Oct 22#1",
+      "https://go.vansh.nyc/eM?s=y|Aptiv|Linux Engineering Intern|Kanata, Canada|Oct 22#1",
+      "https://go.vansh.nyc/eN?s=y|Aptiv|Linux Intern|Kanata, Canada|Oct 22#1",
+      "https://go.vansh.nyc/hR?s=y|Amazon|Software Development Engineer Intern, Amazon Leo \ud83c\uddfa\ud83c\uddf8|Redmond, WA|Oct 22#1",
+      "NOURL|Emerson Electric|Software Engineering Intern \ud83d\udec2|Austin, TX|Oct 29#1"
     ],
     "seen_legacy_urls": [],
-    "last_row_count": 4727,
+    "last_row_count": 4728,
     "outbox": []
   },
   "zapplyjobs/Internships-2027#swe": {
-    "last_sha": "771457cfd67a16000009065714e056f0cfc87baf",
+    "last_sha": "65ac620c5ec5f8c054aeb61be78ba0e9e0718385",
     "seen": [
       "https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007|Anduril|2027 Software Engineer Intern|Atlanta, Georgia,...|Summer 2027#1",
       "https://boards.greenhouse.io/apptronik/jobs/5985132004?gh_jid=5985132004|Apptronik|Robotics Software Intern \u2013 Real-Time ...|Austin, TX|Summer 2027#1",
@@ -12440,7 +12440,7 @@
     "outbox": []
   },
   "speedyapply/2027-SWE-College-Jobs#faang": {
-    "last_sha": "8359c77980d0975e4e50f92e3416f18e2949be96",
+    "last_sha": "ac2823fe3c80821b4ea9bdd6e4f3e3e69ab517b1",
     "seen": [
       "https://boards.greenhouse.io/apptronik/jobs/6128057004?gh_jid=6128057004|Apptronik|Software Engineer Intern - ML Systems|Austin, TX|Other#1",
       "https://careers-sri.icims.com/jobs/6432/drexel-university-co-op%3a-software-engineering-full-stack-development/job|SRI International|Drexel University Co-op: Software Engineering/Full stack development|Princeton, NJ|Other#1",
@@ -12726,7 +12726,7 @@
     "outbox": []
   },
   "speedyapply/2027-SWE-College-Jobs#quant": {
-    "last_sha": "8359c77980d0975e4e50f92e3416f18e2949be96",
+    "last_sha": "ac2823fe3c80821b4ea9bdd6e4f3e3e69ab517b1",
     "seen": [
       "https://boards.greenhouse.io/apptronik/jobs/6128057004?gh_jid=6128057004|Apptronik|Software Engineer Intern - ML Systems|Austin, TX|Other#1",
       "https://careers-sri.icims.com/jobs/6432/drexel-university-co-op%3a-software-engineering-full-stack-development/job|SRI International|Drexel University Co-op: Software Engineering/Full stack development|Princeton, NJ|Other#1",
@@ -12769,7 +12769,7 @@
     "outbox": []
   },
   "speedyapply/2027-SWE-College-Jobs#other": {
-    "last_sha": "8359c77980d0975e4e50f92e3416f18e2949be96",
+    "last_sha": "ac2823fe3c80821b4ea9bdd6e4f3e3e69ab517b1",
     "seen": [
       "https://boards.greenhouse.io/apptronik/jobs/6128057004?gh_jid=6128057004|Apptronik|Software Engineer Intern - ML Systems|Austin, TX|Other#1",
       "https://careers-sri.icims.com/jobs/6432/drexel-university-co-op%3a-software-engineering-full-stack-development/job|SRI International|Drexel University Co-op: Software Engineering/Full stack development|Princeton, NJ|Other#1",
@@ -15463,7 +15463,32 @@
       "https://jobs.lever.co/SimbeRobotics/d91f42b9-50b8-4b5f-8daf-00281d7dd61c|Simbe Robotics|Robot Software Engineer Intern \u2014 Summer 2027|San Francisco, CA|Other#1",
       "https://aptiv.wd5.myworkdayjobs.com/en-US/aptiv_careers/job/USA-Home-Office---WR/Linux-Software-Development-Intern_J000704398|Aptiv|Linux Software Development Intern - Hybrid - San Antonio - TX|USA|Other#1",
       "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Software-Engineering-PhD-Intern-New-2027_JR0287458-1|Intel|Software Engineering - PhD Intern|Hillsboro, OR|Other#1",
-      "https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Digital-Product--Software-Engineering_JR-202620546|General Motors|2027 Summer Intern - Digital Product: Software Engineering|Warren, MI +4|Other#1"
+      "https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Digital-Product--Software-Engineering_JR-202620546|General Motors|2027 Summer Intern - Digital Product: Software Engineering|Warren, MI +4|Other#1",
+      "https://app.dover.io/apply/job/f1cf1075-41dc-413b-bf24-eee80a9a17b0/|Avary.ai|Full-Stack Software Engineer Intern|USA|Other#1",
+      "https://nuro.ai/careersitem?gh_jid=8470421|Nuro|2027 Summer Intern - Embedded Software Engineer|Mountain View, CA|Other#1",
+      "https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd|Woven by Toyota|Software Engineer - Full Stack - Internship|Ann Arbor, MI|Other#1",
+      "https://app.dover.io/apply/job/a55e79fc-1450-4b6b-966b-512c65eeaca3/|Zingage|\ud83c\udff4\u200d\u2620\ufe0f Software Engineer - Intern or Co-Op|New York City, NY|Other#1",
+      "https://haemonetics.wd5.myworkdayjobs.com/en-US/hae/job/Boston-MA/Internship---DevOps--Hybrid--Boston-_R11353|Haemonetics|Internship - DevOps - Hybrid - Boston|Boston, MA|Other#1",
+      "https://haemonetics.wd5.myworkdayjobs.com/en-US/hae/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359|Haemonetics|Internship - R&D Software Development - Hybrid - Boston|Boston, MA|Other#1",
+      "https://moog.wd5.myworkdayjobs.com/en-US/moog_external_career_site/job/Torrance-CA/Intern--Software-Engineering_R-26-22102|Moog|Intern - Software Engineering|Torrance, CA|Other#1",
+      "https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9|Cologix|Summer Internship - Data Center AI and Software Development|Columbus, OH|Other#1",
+      "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620251|SAIC|Junior Embedded Software Engineer Intern|Panama City Beach, FL|Other#1",
+      "https://jobs.ashbyhq.com/Beli/6650a9e5-30e8-4742-979c-7bc3efe0845b|Beli|Software Engineer Intern - Summer 2027|New York City, NY|Other#1",
+      "https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957|Hologic|Co-op - Software Engineer|Marlborough, MA|Other#1",
+      "https://jobs.ashbyhq.com/primordiant/947178f1-64d1-461c-a494-92557c7e3538|Primordiant|Intern - Robot Software|Menlo Park, CA|Other#1",
+      "https://jobs.smartrecruiters.com/Veolia/744000168774989-manufacturing-software-engineer-intern?oga=true|Veolia|Manufacturing Software Engineer Intern|Boulder, CO|Other#1",
+      "https://apply.workable.com/infleqtion/j/EB77DE8198/|Infleqtion|Summer 2027 Internship - Quantum Software - QSW|Chicago, IL|Other#1",
+      "https://jobs.smartrecruiters.com/AbbVie/3743990017553036-2027-business-technology-solutions-intern-data-software-engineering-undergraduate-?oga=true|AbbVie|2027 Business Technology Solutions Intern - Data & Software Engineering - Undergraduate|North Chicago, IL|Other#1",
+      "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067|Corsair|Software Engineering Intern: Web Platform|Milpitas, CA|Other#1",
+      "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069|Corsair|Software Engineering Intern|Milpitas, CA|Other#1",
+      "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065|Corsair|Software Engineering: eCommerce Platform Intern|Milpitas, CA|Other#1",
+      "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042|Corsair|Jr. Front-End Developer Intern|Milpitas, CA|Other#1",
+      "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9064|Corsair|Site Reliability Engineering Intern|Milpitas, CA|Other#1",
+      "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496|General Motors Financial Company|Intern - Software Development Engineer|Irving, TX|Other#1",
+      "https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009|Farm Credit Bank of Texas|Data Engineer Intern - Cloud Data Platform - ML & AI|Austin, TX|Other#1",
+      "https://apply.workable.com/infleqtion/j/08C5925B21/|Infleqtion|Summer 2027 Embedded Systems Intern - Time-Sensitive Networks|Louisville, CO +2|Other#1",
+      "https://apply.workable.com/infleqtion/j/27D1E1EC6A/|Infleqtion|Summer 2027 Embedded Systems Intern - Distributed Online Decoders|Louisville, CO +2|Other#1",
+      "https://apply.workable.com/infleqtion/j/C9C9A6A200/|Infleqtion|Summer 2027 Software Engineering Intern|Boulder, CO|Other#1"
     ],
     "seen_legacy_urls": [
       "http://blackcape.applytojob.com/apply/7o6mmAYryt/US-Military-Skillbridge-Internship-Software-EngineerArlington-VA",
@@ -15607,7 +15632,580 @@
       "https://www.zipline.com/open-roles?gh_jid=7767667003",
       "https://www.zipline.com/open-roles?gh_jid=7787509003"
     ],
-    "last_row_count": 596,
-    "outbox": []
+    "last_row_count": 647,
+    "outbox": [
+      [
+        [
+          "Infleqtion",
+          "Summer 2027 Embedded Systems Intern - Hardware Acceleration for QEC",
+          "Louisville, CO +2",
+          "Other",
+          "https://apply.workable.com/infleqtion/j/588EF5FDD7/"
+        ],
+        "https://apply.workable.com/infleqtion/j/588EF5FDD7/|Infleqtion|Summer 2027 Embedded Systems Intern - Hardware Acceleration for QEC|Louisville, CO +2|Other#1",
+        1
+      ],
+      [
+        [
+          "Starkey",
+          "Software Engineering Intern",
+          "Eden Prairie, MN",
+          "Other",
+          "https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=cc2cedc6-691e-44b7-8e24-b950320792f7"
+        ],
+        "https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=cc2cedc6-691e-44b7-8e24-b950320792f7|Starkey|Software Engineering Intern|Eden Prairie, MN|Other#1",
+        1
+      ],
+      [
+        [
+          "Charta Health",
+          "Software Engineer - FDE / Platform - Intern",
+          "San Francisco, CA +1",
+          "Other",
+          "https://jobs.ashbyhq.com/chartahealth/0c76d54d-0ca8-4ab6-b360-c2dbae7b17cf"
+        ],
+        "https://jobs.ashbyhq.com/chartahealth/0c76d54d-0ca8-4ab6-b360-c2dbae7b17cf|Charta Health|Software Engineer - FDE / Platform - Intern|San Francisco, CA +1|Other#1",
+        1
+      ],
+      [
+        [
+          "Nokia",
+          "Optical Sensing Hardware Dev Co-Op",
+          "USA",
+          "Other",
+          "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217"
+        ],
+        "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217|Nokia|Optical Sensing Hardware Dev Co-Op|USA|Other#1",
+        1
+      ],
+      [
+        [
+          "Emerson",
+          "Cloud Software Engineering Intern",
+          "Austin, TX",
+          "Other",
+          "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995"
+        ],
+        "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995|Emerson|Cloud Software Engineering Intern|Austin, TX|Other#1",
+        1
+      ],
+      [
+        [
+          "Williams International",
+          "Intern - Full Stack Developer - Summer 2027",
+          "Pontiac, MI",
+          "Other",
+          "https://recruiting.ultipro.com/wil1006wi/JobBoard/b5d9d0d6-a149-4636-95d5-8dfede315cab/OpportunityDetail?opportunityId=85f3c1c1-2222-4aad-913e-782cf9c14ef5"
+        ],
+        "https://recruiting.ultipro.com/wil1006wi/JobBoard/b5d9d0d6-a149-4636-95d5-8dfede315cab/OpportunityDetail?opportunityId=85f3c1c1-2222-4aad-913e-782cf9c14ef5|Williams International|Intern - Full Stack Developer - Summer 2027|Pontiac, MI|Other#1",
+        1
+      ],
+      [
+        [
+          "Tactile Medical",
+          "Digital Firmware Engineer Intern",
+          "Minneapolis, MN",
+          "Other",
+          "https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009"
+        ],
+        "https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009|Tactile Medical|Digital Firmware Engineer Intern|Minneapolis, MN|Other#1",
+        1
+      ],
+      [
+        [
+          "Tactile Medical",
+          "Salesforce Software Engineer Intern",
+          "Minneapolis, MN",
+          "Other",
+          "https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009"
+        ],
+        "https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009|Tactile Medical|Salesforce Software Engineer Intern|Minneapolis, MN|Other#1",
+        1
+      ],
+      [
+        [
+          "E-gineering",
+          "Summer 2027 Software Development Intern",
+          "Indianapolis, IN",
+          "Other",
+          "https://job-boards.greenhouse.io/eginterns/jobs/8770427002"
+        ],
+        "https://job-boards.greenhouse.io/eginterns/jobs/8770427002|E-gineering|Summer 2027 Software Development Intern|Indianapolis, IN|Other#1",
+        1
+      ],
+      [
+        [
+          "Oceaneering",
+          "2027 Software Engineering Intern",
+          "Hanover, MD",
+          "Other",
+          "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11988"
+        ],
+        "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11988|Oceaneering|2027 Software Engineering Intern|Hanover, MD|Other#1",
+        1
+      ],
+      [
+        [
+          "Lunar Outpost",
+          "DevOps Intern - Summer 2027",
+          "Golden, CO",
+          "Other",
+          "https://lunaroutpost.bamboohr.com/careers/420"
+        ],
+        "https://lunaroutpost.bamboohr.com/careers/420|Lunar Outpost|DevOps Intern - Summer 2027|Golden, CO|Other#1",
+        1
+      ],
+      [
+        [
+          "Martin Marietta",
+          "Intern - Software Data Integration Engineer",
+          "Raleigh, NC",
+          "Other",
+          "https://martinmarietta.wd5.myworkdayjobs.com/en-US/martin_marietta_careers/job/Raleigh-NC/Intern--Software-Data-Integration-Engineer_JR024146"
+        ],
+        "https://martinmarietta.wd5.myworkdayjobs.com/en-US/martin_marietta_careers/job/Raleigh-NC/Intern--Software-Data-Integration-Engineer_JR024146|Martin Marietta|Intern - Software Data Integration Engineer|Raleigh, NC|Other#1",
+        1
+      ],
+      [
+        [
+          "Shield AI",
+          "Summer 2027 - Software Engineer Intern",
+          "San Diego, CA +3",
+          "Other",
+          "https://jobs.ashbyhq.com/shield/db04c516-d21a-449c-8bfd-1cf830eafb5a"
+        ],
+        "https://jobs.ashbyhq.com/shield/db04c516-d21a-449c-8bfd-1cf830eafb5a|Shield AI|Summer 2027 - Software Engineer Intern|San Diego, CA +3|Other#1",
+        1
+      ],
+      [
+        [
+          "Vertiv",
+          "Software Engineering Intern - Graduate - Summer 2027",
+          "Huntsville, AL",
+          "Other",
+          "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284817"
+        ],
+        "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284817|Vertiv|Software Engineering Intern - Graduate - Summer 2027|Huntsville, AL|Other#1",
+        1
+      ],
+      [
+        [
+          "ICCU",
+          "Software Development Intern",
+          "Meridian, ID",
+          "Other",
+          "https://recruiting.ultipro.com/ida1000/JobBoard/26bbbd4e-7790-a471-7482-a40a1f3f8f25/OpportunityDetail?opportunityId=602951ff-db67-4966-a074-cafd1ec6f76b"
+        ],
+        "https://recruiting.ultipro.com/ida1000/JobBoard/26bbbd4e-7790-a471-7482-a40a1f3f8f25/OpportunityDetail?opportunityId=602951ff-db67-4966-a074-cafd1ec6f76b|ICCU|Software Development Intern|Meridian, ID|Other#1",
+        1
+      ],
+      [
+        [
+          "ICCU",
+          "Software Development Intern",
+          "Chubbuck, ID",
+          "Other",
+          "https://recruiting.ultipro.com/ida1000/JobBoard/26bbbd4e-7790-a471-7482-a40a1f3f8f25/OpportunityDetail?opportunityId=b195a139-b611-4674-8005-f858619dc686"
+        ],
+        "https://recruiting.ultipro.com/ida1000/JobBoard/26bbbd4e-7790-a471-7482-a40a1f3f8f25/OpportunityDetail?opportunityId=b195a139-b611-4674-8005-f858619dc686|ICCU|Software Development Intern|Chubbuck, ID|Other#1",
+        1
+      ],
+      [
+        [
+          "Shield AI",
+          "2027 Summer Intern - Hardware Test - Software Engineering #6342",
+          "Seattle, WA",
+          "Other",
+          "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29"
+        ],
+        "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29|Shield AI|2027 Summer Intern - Hardware Test - Software Engineering #6342|Seattle, WA|Other#1",
+        1
+      ],
+      [
+        [
+          "Legrand",
+          "Firmware Engineering Intern",
+          "Reno, NV",
+          "Other",
+          "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1809"
+        ],
+        "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1809|Legrand|Firmware Engineering Intern|Reno, NV|Other#1",
+        1
+      ],
+      [
+        [
+          "Shield AI",
+          "June 2027 Co-Op - Software Engineer Intern",
+          "Dallas, TX",
+          "Other",
+          "https://jobs.ashbyhq.com/shield/a28e047a-ee12-452c-883b-ecd995d1b6b2"
+        ],
+        "https://jobs.ashbyhq.com/shield/a28e047a-ee12-452c-883b-ecd995d1b6b2|Shield AI|June 2027 Co-Op - Software Engineer Intern|Dallas, TX|Other#1",
+        1
+      ],
+      [
+        [
+          "MiTek",
+          "Software Engineering Intern - MiTek Structure",
+          "Greenwood Village, CO",
+          "Other",
+          "https://mii.wd5.myworkdayjobs.com/en-US/mitekinterns/job/Greenwood-Village-CO-USA/Software-Engineering-Intern--MiTek-Structure-_R06668-1"
+        ],
+        "https://mii.wd5.myworkdayjobs.com/en-US/mitekinterns/job/Greenwood-Village-CO-USA/Software-Engineering-Intern--MiTek-Structure-_R06668-1|MiTek|Software Engineering Intern - MiTek Structure|Greenwood Village, CO|Other#1",
+        1
+      ],
+      [
+        [
+          "MiTek",
+          "Software Engineering Intern - MiTek Production",
+          "Chesterfield, MO",
+          "Other",
+          "https://mii.wd5.myworkdayjobs.com/en-US/mitekinterns/job/Chesterfield-MO-USA/Software-Engineering-Intern--MiTek-Production-_R06669-6"
+        ],
+        "https://mii.wd5.myworkdayjobs.com/en-US/mitekinterns/job/Chesterfield-MO-USA/Software-Engineering-Intern--MiTek-Production-_R06669-6|MiTek|Software Engineering Intern - MiTek Production|Chesterfield, MO|Other#1",
+        1
+      ],
+      [
+        [
+          "Mayo Clinic",
+          "Graduate Engineering Intern - Software Development",
+          "Rochester, MN",
+          "Other",
+          "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/392190"
+        ],
+        "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/392190|Mayo Clinic|Graduate Engineering Intern - Software Development|Rochester, MN|Other#1",
+        1
+      ],
+      [
+        [
+          "Integrate",
+          "Software Engineering Intern - Summer 2027",
+          "Seattle, WA",
+          "Other",
+          "https://jobs.ashbyhq.com/integrate/7681f59b-70c0-414b-96d9-ae8925cc2ed3"
+        ],
+        "https://jobs.ashbyhq.com/integrate/7681f59b-70c0-414b-96d9-ae8925cc2ed3|Integrate|Software Engineering Intern - Summer 2027|Seattle, WA|Other#1",
+        1
+      ],
+      [
+        [
+          "indie",
+          "Applications Software Development Intern",
+          "Aliso Viejo, CA",
+          "Other",
+          "https://www.indie.inc/careers/internships/current-internship-openings/?gh_jid=5265696007"
+        ],
+        "https://www.indie.inc/careers/internships/current-internship-openings/?gh_jid=5265696007|indie|Applications Software Development Intern|Aliso Viejo, CA|Other#1",
+        1
+      ],
+      [
+        [
+          "Oceaneering",
+          "C++ Robotics Algorithm Developer Intern",
+          "Austin, TX",
+          "Other",
+          "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11713"
+        ],
+        "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11713|Oceaneering|C++ Robotics Algorithm Developer Intern|Austin, TX|Other#1",
+        1
+      ],
+      [
+        [
+          "Badger Meter",
+          "Software Engineering Intern",
+          "Escondido, CA +1",
+          "Other",
+          "https://badgermeter.wd5.myworkdayjobs.com/en-US/us_careersite/job/US----CA---Escondido-Facility/Software-Engineering-Intern_4645"
+        ],
+        "https://badgermeter.wd5.myworkdayjobs.com/en-US/us_careersite/job/US----CA---Escondido-Facility/Software-Engineering-Intern_4645|Badger Meter|Software Engineering Intern|Escondido, CA +1|Other#1",
+        1
+      ],
+      [
+        [
+          "Oceaneering",
+          "Azure AKS DevOps Intern",
+          "Houston, TX",
+          "Other",
+          "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11636"
+        ],
+        "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11636|Oceaneering|Azure AKS DevOps Intern|Houston, TX|Other#1",
+        1
+      ],
+      [
+        [
+          "Daycos",
+          "Software Engineer Intern",
+          "Norfolk, NE",
+          "Other",
+          "https://daycos.bamboohr.com/careers/32"
+        ],
+        "https://daycos.bamboohr.com/careers/32|Daycos|Software Engineer Intern|Norfolk, NE|Other#1",
+        1
+      ],
+      [
+        [
+          "Overland AI",
+          "Internship - Software Engineering",
+          "Seattle, WA",
+          "Other",
+          "https://ats.rippling.com/overland-ai/jobs/37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e"
+        ],
+        "https://ats.rippling.com/overland-ai/jobs/37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e|Overland AI|Internship - Software Engineering|Seattle, WA|Other#1",
+        1
+      ],
+      [
+        [
+          "CarGurus",
+          "Software Development Engineer Intern - Full Stack",
+          "Boston, MA",
+          "Other",
+          "https://job-boards.greenhouse.io/ecjobb/jobs/8230763"
+        ],
+        "https://job-boards.greenhouse.io/ecjobb/jobs/8230763|CarGurus|Software Development Engineer Intern - Full Stack|Boston, MA|Other#1",
+        1
+      ],
+      [
+        [
+          "CarGurus",
+          "Software Development Engineer Intern",
+          "Boston, MA",
+          "Other",
+          "https://job-boards.greenhouse.io/ecjobb/jobs/8231504"
+        ],
+        "https://job-boards.greenhouse.io/ecjobb/jobs/8231504|CarGurus|Software Development Engineer Intern|Boston, MA|Other#1",
+        1
+      ],
+      [
+        [
+          "CarGurus",
+          "Software Development Engineer Intern - Full Stack",
+          "Boston, MA",
+          "Other",
+          "https://job-boards.greenhouse.io/ecjobb/jobs/8230777"
+        ],
+        "https://job-boards.greenhouse.io/ecjobb/jobs/8230777|CarGurus|Software Development Engineer Intern - Full Stack|Boston, MA|Other#1",
+        1
+      ],
+      [
+        [
+          "Ricoh",
+          "SW Engineer - Microservice Developer Intern",
+          "Boulder, CO",
+          "Other",
+          "https://cbha.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8580"
+        ],
+        "https://cbha.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8580|Ricoh|SW Engineer - Microservice Developer Intern|Boulder, CO|Other#1",
+        1
+      ],
+      [
+        [
+          "Mach Industries",
+          "Summer 2027 Engineering Internship - Software/GNC",
+          "Huntington Beach, CA +1",
+          "Other",
+          "https://job-boards.greenhouse.io/machindustries/jobs/4420626009"
+        ],
+        "https://job-boards.greenhouse.io/machindustries/jobs/4420626009|Mach Industries|Summer 2027 Engineering Internship - Software/GNC|Huntington Beach, CA +1|Other#1",
+        1
+      ],
+      [
+        [
+          "Oceaneering",
+          "C++ Software Intern",
+          "Austin, TX +1",
+          "Other",
+          "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11514"
+        ],
+        "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11514|Oceaneering|C++ Software Intern|Austin, TX +1|Other#1",
+        1
+      ],
+      [
+        [
+          "Propio",
+          "Software Engineering Intern",
+          "Overland Park, KS",
+          "Other",
+          "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4527240"
+        ],
+        "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4527240|Propio|Software Engineering Intern|Overland Park, KS|Other#1",
+        1
+      ],
+      [
+        [
+          "Lunar Outpost",
+          "Ground Software Engineering Intern - Summer 2027",
+          "Golden, CO",
+          "Other",
+          "https://lunaroutpost.bamboohr.com/careers/398"
+        ],
+        "https://lunaroutpost.bamboohr.com/careers/398|Lunar Outpost|Ground Software Engineering Intern - Summer 2027|Golden, CO|Other#1",
+        1
+      ],
+      [
+        [
+          "Applied Research Associates",
+          "Software Quality Assurance Intern",
+          "Baton Rouge, LA",
+          "Other",
+          "https://recruiting.ultipro.com/app1010arai/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=bdbeeabf-bf21-41d9-9034-d01be04c59f6"
+        ],
+        "https://recruiting.ultipro.com/app1010arai/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=bdbeeabf-bf21-41d9-9034-d01be04c59f6|Applied Research Associates|Software Quality Assurance Intern|Baton Rouge, LA|Other#1",
+        1
+      ],
+      [
+        [
+          "Applied Research Associates",
+          "Software Engineer Intern",
+          "Baton Rouge, LA",
+          "Other",
+          "https://recruiting.ultipro.com/app1010arai/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=0e5ea52f-9c4b-45f8-9a60-86678d8e3fd8"
+        ],
+        "https://recruiting.ultipro.com/app1010arai/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=0e5ea52f-9c4b-45f8-9a60-86678d8e3fd8|Applied Research Associates|Software Engineer Intern|Baton Rouge, LA|Other#1",
+        1
+      ],
+      [
+        [
+          "Lunar Outpost",
+          "Embedded Software Engineering Intern - Summer 2027",
+          "Golden, CO",
+          "Other",
+          "https://lunaroutpost.bamboohr.com/careers/392"
+        ],
+        "https://lunaroutpost.bamboohr.com/careers/392|Lunar Outpost|Embedded Software Engineering Intern - Summer 2027|Golden, CO|Other#1",
+        1
+      ],
+      [
+        [
+          "TCOM",
+          "Software Engineering Intern",
+          "Sioux Falls, SD",
+          "Other",
+          "https://recruiting.ultipro.com/tco1001tcom/JobBoard/74e57e92-4355-44d7-8471-3c6eecfda9ef/OpportunityDetail?opportunityId=e8df2c4d-5bfd-4b2c-9dc2-d1f4713497f5"
+        ],
+        "https://recruiting.ultipro.com/tco1001tcom/JobBoard/74e57e92-4355-44d7-8471-3c6eecfda9ef/OpportunityDetail?opportunityId=e8df2c4d-5bfd-4b2c-9dc2-d1f4713497f5|TCOM|Software Engineering Intern|Sioux Falls, SD|Other#1",
+        1
+      ],
+      [
+        [
+          "C Spire",
+          "Software Development Internship",
+          "Ridgeland, MS",
+          "Other",
+          "https://cspire-telapex.wd12.myworkdayjobs.com/en-US/internships/job/Ridgeland-MS/Software-Development-Internship_R0001223"
+        ],
+        "https://cspire-telapex.wd12.myworkdayjobs.com/en-US/internships/job/Ridgeland-MS/Software-Development-Internship_R0001223|C Spire|Software Development Internship|Ridgeland, MS|Other#1",
+        1
+      ],
+      [
+        [
+          "Emerson",
+          "Software Engineering Co-Op - Jan-Aug 2027",
+          "Eden Prairie, MN",
+          "Other",
+          "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010048"
+        ],
+        "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010048|Emerson|Software Engineering Co-Op - Jan-Aug 2027|Eden Prairie, MN|Other#1",
+        1
+      ],
+      [
+        [
+          "Emerson",
+          "Software Engineering Co-op - Jun-Dec 2027",
+          "Eden Prairie, MN",
+          "Other",
+          "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010738"
+        ],
+        "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010738|Emerson|Software Engineering Co-op - Jun-Dec 2027|Eden Prairie, MN|Other#1",
+        1
+      ],
+      [
+        [
+          "MiTek",
+          "Software Engineering Intern - MiTek Production",
+          "Chesterfield, MO",
+          "Other",
+          "https://mii.wd5.myworkdayjobs.com/en-US/csm/job/Chesterfield-MO-USA/Software-Engineering-Intern--MiTek-Production-_R06669-3"
+        ],
+        "https://mii.wd5.myworkdayjobs.com/en-US/csm/job/Chesterfield-MO-USA/Software-Engineering-Intern--MiTek-Production-_R06669-3|MiTek|Software Engineering Intern - MiTek Production|Chesterfield, MO|Other#1",
+        1
+      ],
+      [
+        [
+          "MiTek",
+          "Software Engineering Intern - MiTek Structure",
+          "Greenwood Village, CO",
+          "Other",
+          "https://mii.wd5.myworkdayjobs.com/en-US/csm/job/Greenwood-Village-CO-USA/Software-Engineering-Intern_R06668-2"
+        ],
+        "https://mii.wd5.myworkdayjobs.com/en-US/csm/job/Greenwood-Village-CO-USA/Software-Engineering-Intern_R06668-2|MiTek|Software Engineering Intern - MiTek Structure|Greenwood Village, CO|Other#1",
+        1
+      ],
+      [
+        [
+          "Flagship Pioneering",
+          "Pioneering Intelligence: Data Science Co-Op - Embedded Science Team",
+          "Cambridge, MA",
+          "Other",
+          "https://job-boards.greenhouse.io/fspco-op012325/jobs/8783960002"
+        ],
+        "https://job-boards.greenhouse.io/fspco-op012325/jobs/8783960002|Flagship Pioneering|Pioneering Intelligence: Data Science Co-Op - Embedded Science Team|Cambridge, MA|Other#1",
+        1
+      ],
+      [
+        [
+          "Fab2",
+          "Embedded Software Engineering Intern - Summer",
+          "San Francisco, CA",
+          "Other",
+          "https://jobs.ashbyhq.com/Fab2/15020e6e-be1c-4455-95a3-aa798474cec4"
+        ],
+        "https://jobs.ashbyhq.com/Fab2/15020e6e-be1c-4455-95a3-aa798474cec4|Fab2|Embedded Software Engineering Intern - Summer|San Francisco, CA|Other#1",
+        1
+      ],
+      [
+        [
+          "Fab2",
+          "Automation Software Engineering Intern - Summer",
+          "Austin, TX +1",
+          "Other",
+          "https://jobs.ashbyhq.com/Fab2/602d73a8-d190-4fc1-97e9-99b7f5fa7475"
+        ],
+        "https://jobs.ashbyhq.com/Fab2/602d73a8-d190-4fc1-97e9-99b7f5fa7475|Fab2|Automation Software Engineering Intern - Summer|Austin, TX +1|Other#1",
+        1
+      ],
+      [
+        [
+          "Fab2",
+          "Fab Software Engineering Intern - Summer",
+          "Austin, TX +1",
+          "Other",
+          "https://jobs.ashbyhq.com/Fab2/36ab33ab-82e7-4cc4-8137-f451fd6036a0"
+        ],
+        "https://jobs.ashbyhq.com/Fab2/36ab33ab-82e7-4cc4-8137-f451fd6036a0|Fab2|Fab Software Engineering Intern - Summer|Austin, TX +1|Other#1",
+        1
+      ],
+      [
+        [
+          "Fab2",
+          "Infrastructure Software Engineering Intern - Summer",
+          "Austin, TX +1",
+          "Other",
+          "https://jobs.ashbyhq.com/Fab2/53f3fe23-9d2d-4eef-bd28-968d011f86c7"
+        ],
+        "https://jobs.ashbyhq.com/Fab2/53f3fe23-9d2d-4eef-bd28-968d011f86c7|Fab2|Infrastructure Software Engineering Intern - Summer|Austin, TX +1|Other#1",
+        1
+      ],
+      [
+        [
+          "Fab2",
+          "Rust Software Engineering Intern - Chip Design Tools - Summer",
+          "Austin, TX +1",
+          "Other",
+          "https://jobs.ashbyhq.com/Fab2/2b0ab443-c7d8-4547-9766-111747f0b361"
+        ],
+        "https://jobs.ashbyhq.com/Fab2/2b0ab443-c7d8-4547-9766-111747f0b361|Fab2|Rust Software Engineering Intern - Chip Design Tools - Summer|Austin, TX +1|Other#1",
+        1
+      ]
+    ]
   }
 }
