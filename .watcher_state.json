@@ -3842,12 +3842,6 @@
   "vanshb03/Summer2027-Internships#summer": {
     "last_sha": "ffe7952fdb2b5a441c6fe3406bbcd46c59dbbaf4",
     "seen": [
-      "https://go.vansh.nyc/1N1?s=y|Bank of Montreal|Global Markets Technical Analyst Intern|New York, NY|Nov 29#1",
-      "https://go.vansh.nyc/1N4?s=y|Bank of Montreal|Data Science Analyst Co-op, Audit AI & Analytics|Toronto, Canada|Nov 29#1",
-      "https://go.vansh.nyc/1N8?s=y|Zynga|Software Engineering Intern|Toronto, Canada|Nov 25#1",
-      "https://go.vansh.nyc/1N9?s=y|Zynga|Product Management Intern|Toronto, Canada|Nov 25#1",
-      "https://go.vansh.nyc/1N7?s=y|Zynga|Software Engineer Intern|Toronto, Canada|Nov 24#1",
-      "https://go.vansh.nyc/1Nb?s=y|Uber Freight|Software Engineer Intern|Chicago, IL|Nov 30#1",
       "https://go.vansh.nyc/1Nc?s=y|RTX|Software Engineering Intern \ud83c\uddfa\ud83c\uddf8|Portsmouth, RI|Nov 30#1",
       "https://go.vansh.nyc/1Nd?s=y|Blue Cross and Blue Shield of Kansas|Cyber Security/IAM Intern|Topeka, KS|Nov 30#1",
       "https://go.vansh.nyc/1Ne?s=y|Blue Cross and Blue Shield of Kansas|Cyber Security Intern|Topeka, KS|Nov 30#1",
@@ -8841,78 +8835,17 @@
       "NOURL|Johns Hopkins Applied Physics Laboratory|Reverse Engineer Intern, Systems Exploitation|United States|Nov 11#1",
       "NOURL|Rockefeller Capital Management|Analyst Intern, Information Security|New York, NY|Nov 06#1",
       "NOURL|Trace3|Data and Analytics Engineer Intern|Irvine, CA|Oct 21#1",
-      "NOURL|National Information Solutions Cooperative|Application Analyst Intern, Financials Software|Mandan, ND|Oct 19#1"
+      "NOURL|National Information Solutions Cooperative|Application Analyst Intern, Financials Software|Mandan, ND|Oct 19#1",
+      "NOURL|Electronic Arts|Gameplay Software Engineer Co-op|Vancouver, Canada|Oct 09#1",
+      "NOURL|Papa John's|Data Science Intern|Atlanta, GA|Oct 08#1",
+      "NOURL|Papa John's|Digital Development Intern|Atlanta, GA|Oct 08#1",
+      "NOURL|Nelnet|IT Software Engineer Intern|Lincoln, NE|Oct 01#1",
+      "NOURL|Flint|Engineering Intern|San Francisco, CA|Sep 25#1",
+      "NOURL|AArete|Data Architecture and Engineering Intern|Chicago, IL|Sep 08#1"
     ],
     "seen_legacy_urls": [],
     "last_row_count": 4714,
-    "outbox": [
-      [
-        [
-          "Electronic Arts",
-          "Gameplay Software Engineer Co-op",
-          "Vancouver, Canada",
-          "Oct 09",
-          ""
-        ],
-        "NOURL|Electronic Arts|Gameplay Software Engineer Co-op|Vancouver, Canada|Oct 09#1",
-        1
-      ],
-      [
-        [
-          "Papa John's",
-          "Data Science Intern",
-          "Atlanta, GA",
-          "Oct 08",
-          ""
-        ],
-        "NOURL|Papa John's|Data Science Intern|Atlanta, GA|Oct 08#1",
-        1
-      ],
-      [
-        [
-          "Papa John's",
-          "Digital Development Intern",
-          "Atlanta, GA",
-          "Oct 08",
-          ""
-        ],
-        "NOURL|Papa John's|Digital Development Intern|Atlanta, GA|Oct 08#1",
-        1
-      ],
-      [
-        [
-          "Nelnet",
-          "IT Software Engineer Intern",
-          "Lincoln, NE",
-          "Oct 01",
-          ""
-        ],
-        "NOURL|Nelnet|IT Software Engineer Intern|Lincoln, NE|Oct 01#1",
-        1
-      ],
-      [
-        [
-          "Flint",
-          "Engineering Intern",
-          "San Francisco, CA",
-          "Sep 25",
-          ""
-        ],
-        "NOURL|Flint|Engineering Intern|San Francisco, CA|Sep 25#1",
-        1
-      ],
-      [
-        [
-          "AArete",
-          "Data Architecture and Engineering Intern",
-          "Chicago, IL",
-          "Sep 08",
-          ""
-        ],
-        "NOURL|AArete|Data Architecture and Engineering Intern|Chicago, IL|Sep 08#1",
-        1
-      ]
-    ]
+    "outbox": []
   },
   "zapplyjobs/Internships-2027#swe": {
     "last_sha": "c05d03f82617abbcda7bb06c07117789fc4ab259",
