@@ -3842,9 +3842,6 @@
   "vanshb03/Summer2027-Internships#summer": {
     "last_sha": "e1d2ebfdb5560b91ea4050754393ee9ea16b40b2",
     "seen": [
-      "https://go.vansh.nyc/1Qk?s=y|Rural King|IT Intern|Mattoon, IL|Nov 06#1",
-      "https://go.vansh.nyc/1Qq?s=y|Republic Finance|React Developer Intern|Plano, TX|Nov 06#1",
-      "https://go.vansh.nyc/1Qj?s=y|PPL|Information Technology Intern|Allentown, PA|Nov 06#1",
       "https://go.vansh.nyc/1Qf?s=y|Lennox|AI & Analytics Intern|Richardson, TX|Nov 06#1",
       "https://go.vansh.nyc/1Qg?s=y|Corning|Image Analysis Intern|Corning, NY|Nov 06#1",
       "https://go.vansh.nyc/1Qd?s=y|Raft Company Website|AI/ML Intern \ud83c\uddfa\ud83c\uddf8|McLean, VA|Nov 05#1",
@@ -8841,45 +8838,14 @@
       "https://go.vansh.nyc/eF?s=y|Uline|Database Administrator Intern|**5 locations**Pleasant Prairie, WI Milwaukee, WI Waukegan, IL Glenview, IL Kenosha, WI|Oct 22#1",
       "NOURL|Design Ready Controls|Software Developer Intern|Brooklyn Park, MN|Dec 26#1",
       "NOURL|ViaSat|Embedded Software Engineer Intern|Tempe, AZ|Nov 23#1",
-      "NOURL|Idaho National Laboratory|PSION Development Intern|Idaho Falls, ID|Nov 18#1"
+      "NOURL|Idaho National Laboratory|PSION Development Intern|Idaho Falls, ID|Nov 18#1",
+      "NOURL|Airbnb|Software Engineering Intern|San Francisco, CA|Nov 17#1",
+      "NOURL|Uplimit|Software Engineer Intern|United States|Nov 10#1",
+      "NOURL|Strada|Software Engineer Intern|San Francisco, CA|Oct 07#1"
     ],
     "seen_legacy_urls": [],
     "last_row_count": 4724,
-    "outbox": [
-      [
-        [
-          "Airbnb",
-          "Software Engineering Intern",
-          "San Francisco, CA",
-          "Nov 17",
-          ""
-        ],
-        "NOURL|Airbnb|Software Engineering Intern|San Francisco, CA|Nov 17#1",
-        1
-      ],
-      [
-        [
-          "Uplimit",
-          "Software Engineer Intern",
-          "United States",
-          "Nov 10",
-          ""
-        ],
-        "NOURL|Uplimit|Software Engineer Intern|United States|Nov 10#1",
-        1
-      ],
-      [
-        [
-          "Strada",
-          "Software Engineer Intern",
-          "San Francisco, CA",
-          "Oct 07",
-          ""
-        ],
-        "NOURL|Strada|Software Engineer Intern|San Francisco, CA|Oct 07#1",
-        1
-      ]
-    ]
+    "outbox": []
   },
   "zapplyjobs/Internships-2027#swe": {
     "last_sha": "25f3e1cdef8bab9cd645c5adc661bdcc23acbb3b",
