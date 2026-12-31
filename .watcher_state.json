@@ -3842,12 +3842,6 @@
   "vanshb03/Summer2027-Internships#summer": {
     "last_sha": "849bb82b66bdfb2bd1a2352d7a6612e50f1b17f7",
     "seen": [
-      "NOURL|Ameren|Robotics, AI, OT, Software Development Intern|St. Louis, MO|Nov 24#1",
-      "NOURL|State Street|Data Scientist Intern|Boston, MA|Nov 17#1",
-      "NOURL|Shopify|Data Intern|**4 locations**Montreal, Canada Toronto, Canada New York, NY Ottawa, Canada|Nov 16#1",
-      "https://go.vansh.nyc/1Np?s=y|Robinhood|Software Engineering Intern, iOS|Menlo Park, CA|Dec 01#1",
-      "NOURL|Nintendo|IT Platform Engineer Intern|Redmond, WA|Nov 22#1",
-      "NOURL|Nintendo|Business Intelligence Intern|Redmond, WA|Oct 19#1",
       "NOURL|Nintendo|IT Software Engineer Intern|Redmond, WA|Oct 18#1",
       "NOURL|State Street|Quantitative Analyst Intern|Boston, MA|Nov 19#1",
       "https://go.vansh.nyc/1Nr?s=y|Microsoft|UX Engineer Intern|Redmond, WA|Dec 01#1",
@@ -8841,78 +8835,17 @@
       "NOURL|Siemens|Software Engineer Intern|United States|Nov 25#1",
       "NOURL|Siemens|Agentic Analytics & Data Intern|United States|Nov 25#1",
       "NOURL|Micron Technology|Advanced Modeling and AI Solutions Intern|Boise, ID|Nov 23#1",
-      "NOURL|Garmin|Software Engineering Intern|Montgomery, TX|Nov 22#1"
+      "NOURL|Garmin|Software Engineering Intern|Montgomery, TX|Nov 22#1",
+      "NOURL|Mom's Meals|Data Analytics Intern|Ankeny, IA|Nov 20#1",
+      "NOURL|Shield|Software Test Automation Intern|Dallas, TX|Nov 06#1",
+      "NOURL|Invesco|Real Estate Intern, Data Science|Dallas, TX|Nov 06#1",
+      "NOURL|Metova Federal|AI Intern|Orlando, FL|Oct 28#1",
+      "NOURL|Interstates|Cyber Security Intern|Sioux Falls, SD|Oct 14#1",
+      "NOURL|Jane Street|Sales and Trading Intern|New York, NY|Jul 24#1"
     ],
     "seen_legacy_urls": [],
     "last_row_count": 4719,
-    "outbox": [
-      [
-        [
-          "Mom's Meals",
-          "Data Analytics Intern",
-          "Ankeny, IA",
-          "Nov 20",
-          ""
-        ],
-        "NOURL|Mom's Meals|Data Analytics Intern|Ankeny, IA|Nov 20#1",
-        1
-      ],
-      [
-        [
-          "Shield",
-          "Software Test Automation Intern",
-          "Dallas, TX",
-          "Nov 06",
-          ""
-        ],
-        "NOURL|Shield|Software Test Automation Intern|Dallas, TX|Nov 06#1",
-        1
-      ],
-      [
-        [
-          "Invesco",
-          "Real Estate Intern, Data Science",
-          "Dallas, TX",
-          "Nov 06",
-          ""
-        ],
-        "NOURL|Invesco|Real Estate Intern, Data Science|Dallas, TX|Nov 06#1",
-        1
-      ],
-      [
-        [
-          "Metova Federal",
-          "AI Intern",
-          "Orlando, FL",
-          "Oct 28",
-          ""
-        ],
-        "NOURL|Metova Federal|AI Intern|Orlando, FL|Oct 28#1",
-        1
-      ],
-      [
-        [
-          "Interstates",
-          "Cyber Security Intern",
-          "Sioux Falls, SD",
-          "Oct 14",
-          ""
-        ],
-        "NOURL|Interstates|Cyber Security Intern|Sioux Falls, SD|Oct 14#1",
-        1
-      ],
-      [
-        [
-          "Jane Street",
-          "Sales and Trading Intern",
-          "New York, NY",
-          "Jul 24",
-          ""
-        ],
-        "NOURL|Jane Street|Sales and Trading Intern|New York, NY|Jul 24#1",
-        1
-      ]
-    ]
+    "outbox": []
   },
   "zapplyjobs/Internships-2027#swe": {
     "last_sha": "5927a25d1c28985fee91bbabee304fd0f58c7695",
