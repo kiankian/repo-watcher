@@ -3842,13 +3842,6 @@
   "vanshb03/Summer2027-Internships#summer": {
     "last_sha": "1a9d6c4851227c9953afe8d31fb0062dfb5ed0ad",
     "seen": [
-      "NOURL|Intercontinental Exchange|Software Engineer Intern|Jacksonville, FL|Oct 23#1",
-      "NOURL|Micron Technology|Next-Generation HBM Architecture Intern|Folsom, CA|Oct 04#1",
-      "https://go.vansh.nyc/1NG?s=y|CME Group|Cyber Defense Monitoring Intern \ud83d\udec2|Chicago, IL|Dec 01#1",
-      "NOURL|Johns Hopkins Applied Physics Laboratory|Cyber Physical Systems Intern|Laurel, MD|Nov 24#1",
-      "NOURL|GlobalFoundries|AI/ML Analytics Intern, Digital Manufacturing|New York, NY Malta, NY|Nov 20#1",
-      "NOURL|OpenArt AI|Early Adopter & Product Builder Intern, Creative AI|San Carlos, CA|Oct 21#1",
-      "https://go.vansh.nyc/1NH?s=y|PricewaterhouseCoopers (PwC)|Data Engineering Intern, State and Local Tax (SALT)|**6 locations**Rosemont, IL Dallas, TX Chicago, IL Washington, DC New York, NY Houston, TX|Dec 01#1",
       "NOURL|Horizon Industries|Appian Intern|Vienna, VA|Oct 19#1",
       "NOURL|Veolia|Field Engineering Intern \ud83d\udec2|Lincoln, NE|Oct 10#1",
       "https://go.vansh.nyc/1NI?s=y|CACI|Digital Signal Processing Intern|Sterling, VA|Dec 01#1",
@@ -8841,89 +8834,18 @@
       "NOURL|Alcon|Software, Data & AI Engineering Intern|**5 locations**Fort Worth, TX Lake Forest, CA Johns Creek, GA Houston, TX Goleta, CA|Nov 02#1",
       "NOURL|TikTok|Data Scientist Project Intern, TikTok Integrity and Safety|San Jose, CA|Nov 01#1",
       "NOURL|TikTok|Data Science Project Intern, Advertisement|San Jose, CA|Nov 01#1",
-      "NOURL|TikTok|Software Engineer Project Intern, Content AI Infrastructure|San Jose, CA|Nov 01#1"
+      "NOURL|TikTok|Software Engineer Project Intern, Content AI Infrastructure|San Jose, CA|Nov 01#1",
+      "NOURL|TikTok|Software Engineer Project Intern, Lead Ads|San Jose, CA|Nov 01#1",
+      "NOURL|ByteDance|Machine Learning Engineer Project Intern, Security-Data|San Jose, CA|Nov 01#1",
+      "NOURL|ByteDance|Security Software Engineer Project Intern, Network Security|San Jose, CA|Nov 01#1",
+      "NOURL|ByteDance|Software Engineer Project Intern, Security-Data|San Jose, CA|Nov 01#1",
+      "NOURL|Aerospace Corporation|Signal Processing and RF Engineering Intern \ud83c\uddfa\ud83c\uddf8|El Segundo, CA|Oct 21#1",
+      "NOURL|Nintendo|Business Intelligence Intern|Redmond, WA|Oct 19#1",
+      "NOURL|TikTok|Security Software Engineer Project Intern, Product Security|San Jose, CA|Oct 18#1"
     ],
     "seen_legacy_urls": [],
     "last_row_count": 4721,
-    "outbox": [
-      [
-        [
-          "TikTok",
-          "Software Engineer Project Intern, Lead Ads",
-          "San Jose, CA",
-          "Nov 01",
-          ""
-        ],
-        "NOURL|TikTok|Software Engineer Project Intern, Lead Ads|San Jose, CA|Nov 01#1",
-        1
-      ],
-      [
-        [
-          "ByteDance",
-          "Machine Learning Engineer Project Intern, Security-Data",
-          "San Jose, CA",
-          "Nov 01",
-          ""
-        ],
-        "NOURL|ByteDance|Machine Learning Engineer Project Intern, Security-Data|San Jose, CA|Nov 01#1",
-        1
-      ],
-      [
-        [
-          "ByteDance",
-          "Security Software Engineer Project Intern, Network Security",
-          "San Jose, CA",
-          "Nov 01",
-          ""
-        ],
-        "NOURL|ByteDance|Security Software Engineer Project Intern, Network Security|San Jose, CA|Nov 01#1",
-        1
-      ],
-      [
-        [
-          "ByteDance",
-          "Software Engineer Project Intern, Security-Data",
-          "San Jose, CA",
-          "Nov 01",
-          ""
-        ],
-        "NOURL|ByteDance|Software Engineer Project Intern, Security-Data|San Jose, CA|Nov 01#1",
-        1
-      ],
-      [
-        [
-          "Aerospace Corporation",
-          "Signal Processing and RF Engineering Intern \ud83c\uddfa\ud83c\uddf8",
-          "El Segundo, CA",
-          "Oct 21",
-          ""
-        ],
-        "NOURL|Aerospace Corporation|Signal Processing and RF Engineering Intern \ud83c\uddfa\ud83c\uddf8|El Segundo, CA|Oct 21#1",
-        1
-      ],
-      [
-        [
-          "Nintendo",
-          "Business Intelligence Intern",
-          "Redmond, WA",
-          "Oct 19",
-          ""
-        ],
-        "NOURL|Nintendo|Business Intelligence Intern|Redmond, WA|Oct 19#1",
-        1
-      ],
-      [
-        [
-          "TikTok",
-          "Security Software Engineer Project Intern, Product Security",
-          "San Jose, CA",
-          "Oct 18",
-          ""
-        ],
-        "NOURL|TikTok|Security Software Engineer Project Intern, Product Security|San Jose, CA|Oct 18#1",
-        1
-      ]
-    ]
+    "outbox": []
   },
   "zapplyjobs/Internships-2027#swe": {
     "last_sha": "9503e33982551c5f20bb2ea8f4d40a7aca37ecc9",
