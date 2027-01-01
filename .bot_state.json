@@ -99172,9 +99172,9 @@
       "term": "Oct 13",
       "apply_url": "https://go.vansh.nyc/8t?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 17710,
+      "message_id": 25740,
       "chat_id": 7582459199,
-      "seq": 14845,
+      "seq": 21348,
       "identity": "https://go.vansh.nyc/8t?s=y|Aptiv|Cloud Software Engineer Intern|CAN Kanata, ON|Oct 13#1"
     },
     "5c1342cb70bb": {
@@ -215996,6 +215996,18 @@
       "chat_id": 7582459199,
       "seq": 21346,
       "identity": "https://dickssportinggoods.wd1.myworkdayjobs.com/en-US/dsg/job/Customer-Support-Center/Software-Engineering---Summer-2027-Corporate-Internship_202608792-1|DICK'S Sporting Goods|Software Engineering - Summer 2027 Corporate Internship|USA|Other#1"
+    },
+    "485b02b2b1d0": {
+      "company": "Applied Technical Services",
+      "role": "Cyber Security Intern",
+      "location": "Colorado Springs, CO",
+      "term": "Dec 31",
+      "apply_url": "https://go.vansh.nyc/2e9?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 25739,
+      "chat_id": 7582459199,
+      "seq": 21347,
+      "identity": "https://go.vansh.nyc/2e9?s=y|Applied Technical Services|Cyber Security Intern|Colorado Springs, CO|Dec 31#1"
     }
   },
   "applied": {
@@ -216363,10 +216375,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 21346,
+  "seq": 21348,
   "health": {
     "last_heartbeat": "2027-01-01T19:45:20Z",
-    "last_ok_run": "2027-01-01T20:40:37Z",
+    "last_ok_run": "2027-01-01T20:45:21Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -216374,8 +216386,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2027-01-01T19:15:43Z",
-      "duplicate-hash": "2027-01-01T19:15:19Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2027-01-01T20:45:20Z",
+      "duplicate-hash": "2027-01-01T20:45:19Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
