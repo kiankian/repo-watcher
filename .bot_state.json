@@ -98968,9 +98968,9 @@
       "term": "Oct 13",
       "apply_url": "https://go.vansh.nyc/gg?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 17667,
+      "message_id": 25706,
       "chat_id": 7582459199,
-      "seq": 14809,
+      "seq": 21314,
       "identity": "https://go.vansh.nyc/gg?s=y|Tenstorrent|Systems Intern, Validation, Software, Design, Architecture & Packaging|Austin, TX Santa Clara, CA|Oct 13#1"
     },
     "175246904a58": {
@@ -98980,9 +98980,9 @@
       "term": "Oct 13",
       "apply_url": "https://go.vansh.nyc/8O?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 17668,
+      "message_id": 25707,
       "chat_id": 7582459199,
-      "seq": 14810,
+      "seq": 21315,
       "identity": "https://go.vansh.nyc/8O?s=y|SOTI|Software Developer Intern, SOTI MobiControl Apple HQ|Mississauga, ON|Oct 13#1"
     },
     "dcc57216e7a6": {
@@ -99016,9 +99016,9 @@
       "term": "Oct 13",
       "apply_url": "https://go.vansh.nyc/8I?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 17676,
+      "message_id": 25708,
       "chat_id": 7582459199,
-      "seq": 14816,
+      "seq": 21316,
       "identity": "https://go.vansh.nyc/8I?s=y|Mary Free Bed Rehabilitation Hospital|IT Intern|Grand Rapids, MI|Oct 13#1"
     },
     "352d8536a366": {
@@ -99028,9 +99028,9 @@
       "term": "Oct 13",
       "apply_url": "https://go.vansh.nyc/8H?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 17677,
+      "message_id": 25709,
       "chat_id": 7582459199,
-      "seq": 14817,
+      "seq": 21317,
       "identity": "https://go.vansh.nyc/8H?s=y|Marsh|Intern|Dallas, TX|Oct 13#1"
     },
     "b288abe2f138": {
@@ -180496,9 +180496,9 @@
       "term": "Nov 16",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 17669,
+      "message_id": 25711,
       "chat_id": 7582459199,
-      "seq": 14811,
+      "seq": 21319,
       "identity": "NOURL|Lean TECHniques|Software Engineer Intern|Johnston, IA|Nov 16#1"
     },
     "f75fd58c556b": {
@@ -180712,9 +180712,9 @@
       "term": "Dec 04",
       "apply_url": "https://go.vansh.nyc/1SN?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 17696,
+      "message_id": 25703,
       "chat_id": 7582459199,
-      "seq": 14832,
+      "seq": 21311,
       "identity": "https://go.vansh.nyc/1SN?s=y|Tactile Medical|Salesforce Software Engineer Intern|Minneapolis, MN|Dec 04#1"
     },
     "0a09d470499b": {
@@ -180724,9 +180724,9 @@
       "term": "Dec 04",
       "apply_url": "https://go.vansh.nyc/1SK?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 17697,
+      "message_id": 25704,
       "chat_id": 7582459199,
-      "seq": 14833,
+      "seq": 21312,
       "identity": "https://go.vansh.nyc/1SK?s=y|Tactile Medical|Digital Firmware Engineer Intern|Minneapolis, MN|Dec 04#1"
     },
     "5f5ae12572e9": {
@@ -180736,9 +180736,9 @@
       "term": "Dec 04",
       "apply_url": "https://go.vansh.nyc/1SR?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 17698,
+      "message_id": 25705,
       "chat_id": 7582459199,
-      "seq": 14834,
+      "seq": 21313,
       "identity": "https://go.vansh.nyc/1SR?s=y|North Carolina's Electric Cooperatives|Cybersecurity Intern|Raleigh, NC|Dec 04#1"
     },
     "5599e36dce80": {
@@ -215720,6 +215720,18 @@
       "chat_id": 7582459199,
       "seq": 21294,
       "identity": "NOURL|CohnReznick|Front-End Developer Intern \ud83c\uddfa\ud83c\uddf8|Austin, TX Dallas, TX|Dec 15#1"
+    },
+    "b97e178347d2": {
+      "company": "DC Water",
+      "role": "LFDC Inventory Data Intern",
+      "location": "Washington, DC",
+      "term": "Dec 30",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 25710,
+      "chat_id": 7582459199,
+      "seq": 21318,
+      "identity": "NOURL|DC Water|LFDC Inventory Data Intern|Washington, DC|Dec 30#1"
     }
   },
   "applied": {
@@ -216087,10 +216099,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 21310,
+  "seq": 21319,
   "health": {
     "last_heartbeat": "2027-01-01T18:45:20Z",
-    "last_ok_run": "2027-01-01T19:20:19Z",
+    "last_ok_run": "2027-01-01T19:25:31Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
