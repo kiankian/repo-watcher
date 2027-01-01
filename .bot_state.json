@@ -98056,9 +98056,9 @@
       "term": "Oct 16",
       "apply_url": "https://go.vansh.nyc/aT?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 17473,
+      "message_id": 25613,
       "chat_id": 7582459199,
-      "seq": 14691,
+      "seq": 21232,
       "identity": "https://go.vansh.nyc/aT?s=y|John Deere|Software Engineering Intern, Technology|Ames, IA|Oct 16#1"
     },
     "0e60877328bd": {
@@ -98176,9 +98176,9 @@
       "term": "Oct 16",
       "apply_url": "https://go.vansh.nyc/b1?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 17485,
+      "message_id": 25614,
       "chat_id": 7582459199,
-      "seq": 14696,
+      "seq": 21233,
       "identity": "https://go.vansh.nyc/b1?s=y|Eaton|C++ Developer Intern, Research & Development Engineering|Brossard, QC, Canada|Oct 16#1"
     },
     "b7a2ebc5961a": {
@@ -98212,9 +98212,9 @@
       "term": "Oct 16",
       "apply_url": "https://go.vansh.nyc/b2?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 17506,
+      "message_id": 25615,
       "chat_id": 7582459199,
-      "seq": 14702,
+      "seq": 21234,
       "identity": "https://go.vansh.nyc/b2?s=y|Boston Scientific|AI/Data Science Intern|Maple Grove, MN|Oct 16#1"
     },
     "ff65879ed181": {
@@ -98248,9 +98248,9 @@
       "term": "Oct 16",
       "apply_url": "https://go.vansh.nyc/b4?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 17518,
+      "message_id": 25616,
       "chat_id": 7582459199,
-      "seq": 14710,
+      "seq": 21235,
       "identity": "https://go.vansh.nyc/b4?s=y|AGCO|Embedded Software Engineer Intern|Hesston, KS Jackson, MN|Oct 16#1"
     },
     "e4c7cdc9fed4": {
@@ -179524,9 +179524,9 @@
       "term": "Dec 03",
       "apply_url": "https://go.vansh.nyc/1S0?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 17476,
+      "message_id": 25610,
       "chat_id": 7582459199,
-      "seq": 14692,
+      "seq": 21230,
       "identity": "https://go.vansh.nyc/1S0?s=y|Synopsys|Research and Development Intern|Marlborough, MA|Dec 03#1"
     },
     "cfad3cb44e52": {
@@ -179572,9 +179572,9 @@
       "term": "Nov 10",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 17497,
+      "message_id": 25621,
       "chat_id": 7582459199,
-      "seq": 14699,
+      "seq": 21240,
       "identity": "NOURL|DP World|AI & Analytics Intern, Talent Management|Charlotte, NC|Nov 10#1"
     },
     "bc95f420615a": {
@@ -179584,9 +179584,9 @@
       "term": "Dec 02",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 17501,
+      "message_id": 25618,
       "chat_id": 7582459199,
-      "seq": 14700,
+      "seq": 21237,
       "identity": "NOURL|Qualitest|AI & Data Center of Excellence Intern|Santa Clara, CA|Dec 02#1"
     },
     "9a5226937b14": {
@@ -179596,9 +179596,9 @@
       "term": "Nov 03",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 17502,
+      "message_id": 25622,
       "chat_id": 7582459199,
-      "seq": 14701,
+      "seq": 21241,
       "identity": "NOURL|GM Financial|Cloud Engineer Intern|Irving, TX|Nov 03#1"
     },
     "b540a453d9b3": {
@@ -179608,9 +179608,9 @@
       "term": "Nov 19",
       "apply_url": "",
       "source": "Vansh Summer Repo",
-      "message_id": 17508,
+      "message_id": 25620,
       "chat_id": 7582459199,
-      "seq": 14703,
+      "seq": 21239,
       "identity": "NOURL|Idaho National Laboratory|Spatial Computing Intern|Idaho Falls, ID|Nov 19#1"
     },
     "0b7663ad8a80": {
@@ -179680,9 +179680,9 @@
       "term": "Dec 03",
       "apply_url": "https://go.vansh.nyc/1Sa?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 17517,
+      "message_id": 25612,
       "chat_id": 7582459199,
-      "seq": 14709,
+      "seq": 21231,
       "identity": "https://go.vansh.nyc/1Sa?s=y|Amazon|Software Engineering Intern|San Francisco, CA|Dec 03#1"
     },
     "db0e3e593c89": {
@@ -215600,6 +215600,30 @@
       "chat_id": 7582459199,
       "seq": 21227,
       "identity": "NOURL|Idaho National Laboratory|Automated Spectrum Test System Development (ASPECT 2.0) Intern|Idaho Falls, ID|Dec 16#1"
+    },
+    "3993e38045bc": {
+      "company": "Gallo",
+      "role": "Geospatial Data Science Intern",
+      "location": "Modesto, CA",
+      "term": "Dec 28",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 25617,
+      "chat_id": 7582459199,
+      "seq": 21236,
+      "identity": "NOURL|Gallo|Geospatial Data Science Intern|Modesto, CA|Dec 28#1"
+    },
+    "4f01cc043bd7": {
+      "company": "Robinhood",
+      "role": "Software Engineering Intern, iOS",
+      "location": "Menlo Park, CA",
+      "term": "Dec 01",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 25619,
+      "chat_id": 7582459199,
+      "seq": 21238,
+      "identity": "NOURL|Robinhood|Software Engineering Intern, iOS|Menlo Park, CA|Dec 01#1"
     }
   },
   "applied": {
@@ -215967,10 +215991,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 21229,
+  "seq": 21241,
   "health": {
     "last_heartbeat": "2027-01-01T08:55:23Z",
-    "last_ok_run": "2027-01-01T09:10:18Z",
+    "last_ok_run": "2027-01-01T09:15:43Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -215978,8 +216002,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2027-01-01T07:15:50Z",
-      "duplicate-hash": "2027-01-01T07:15:29Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2027-01-01T09:15:42Z",
+      "duplicate-hash": "2027-01-01T09:15:19Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
