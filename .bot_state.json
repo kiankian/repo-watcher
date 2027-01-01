@@ -215624,6 +215624,18 @@
       "chat_id": 7582459199,
       "seq": 21238,
       "identity": "NOURL|Robinhood|Software Engineering Intern, iOS|Menlo Park, CA|Dec 01#1"
+    },
+    "cd9c6968bfdc": {
+      "company": "Northrop Grumman",
+      "role": "2027 Quality Engineering Intern - Sunnyvale CA",
+      "location": "United States-California-Sunnyvale",
+      "term": "Summer 2027",
+      "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/XMLNAME-2027-Quality-Engineering-Intern---Sunnyvale-CA_R10264071?utm_source=zapply",
+      "source": "Zapply Summer Repo",
+      "message_id": 25624,
+      "chat_id": 7582459199,
+      "seq": 21242,
+      "identity": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/XMLNAME-2027-Quality-Engineering-Intern---Sunnyvale-CA_R10264071?utm_source=zapply|Northrop Grumman|2027 Quality Engineering Intern - Sunnyvale CA|United States-California-Sunnyvale|Summer 2027#1"
     }
   },
   "applied": {
@@ -215991,10 +216003,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 21241,
+  "seq": 21242,
   "health": {
     "last_heartbeat": "2027-01-01T08:55:23Z",
-    "last_ok_run": "2027-01-01T09:35:17Z",
+    "last_ok_run": "2027-01-01T09:40:26Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
