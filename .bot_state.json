@@ -215660,6 +215660,18 @@
       "chat_id": 7582459199,
       "seq": 21244,
       "identity": "https://go.vansh.nyc/2e3?s=y|Adidas|AI & Automation Engineering Intern, Software Engineering|Portland, OR|Jan 01#1"
+    },
+    "dcbcbdd5dde2": {
+      "company": "The Church of Jesus Christ of Latter-day Saints",
+      "role": "Software Engineer Technical Intern",
+      "location": "Riverton, UT Lehi, UT",
+      "term": "Summer 2026",
+      "apply_url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 25640,
+      "chat_id": 7582459199,
+      "seq": 21256,
+      "identity": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280?utm_source=Simplify&ref=Simplify|The Church of Jesus Christ of Latter-day Saints|Software Engineer Technical Intern|Riverton, UT Lehi, UT|Summer 2026#1"
     }
   },
   "applied": {
@@ -216027,10 +216039,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 21255,
+  "seq": 21256,
   "health": {
     "last_heartbeat": "2027-01-01T11:10:18Z",
-    "last_ok_run": "2027-01-01T12:00:27Z",
+    "last_ok_run": "2027-01-01T12:05:16Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
