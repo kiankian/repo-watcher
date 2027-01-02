@@ -216008,6 +216008,18 @@
       "chat_id": 7582459199,
       "seq": 21347,
       "identity": "https://go.vansh.nyc/2e9?s=y|Applied Technical Services|Cyber Security Intern|Colorado Springs, CO|Dec 31#1"
+    },
+    "83c0f32d6773": {
+      "company": "CLO Virtual Fashion",
+      "role": "R&D Intern \ud83c\udf93",
+      "location": "United States",
+      "term": "Summer 2026",
+      "apply_url": "https://jobs.lever.co/clovirtualfashion/1e8133b5-68e8-422e-b9b2-696d29f24731/apply?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify Summer Repo",
+      "message_id": 25743,
+      "chat_id": 7582459199,
+      "seq": 21349,
+      "identity": "https://jobs.lever.co/clovirtualfashion/1e8133b5-68e8-422e-b9b2-696d29f24731/apply?utm_source=Simplify&ref=Simplify|CLO Virtual Fashion|R&D Intern \ud83c\udf93|United States|Summer 2026#1"
     }
   },
   "applied": {
@@ -216375,10 +216387,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 21348,
+  "seq": 21349,
   "health": {
     "last_heartbeat": "2027-01-01T23:10:32Z",
-    "last_ok_run": "2027-01-02T00:00:27Z",
+    "last_ok_run": "2027-01-02T00:05:18Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
