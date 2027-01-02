@@ -99328,9 +99328,9 @@
       "term": "Oct 12",
       "apply_url": "https://go.vansh.nyc/aD?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 17728,
+      "message_id": 25757,
       "chat_id": 7582459199,
-      "seq": 14861,
+      "seq": 21359,
       "identity": "https://go.vansh.nyc/aD?s=y|Databricks|Software Engineering Intern|**4 locations**Bellevue, WA Mountain View, CA San Francisco, CA Vancouver, BC|Oct 12#1"
     },
     "7b40843f8b45": {
@@ -180964,9 +180964,9 @@
       "term": "Dec 04",
       "apply_url": "https://go.vansh.nyc/1T1?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 17732,
+      "message_id": 25755,
       "chat_id": 7582459199,
-      "seq": 14863,
+      "seq": 21358,
       "identity": "https://go.vansh.nyc/1T1?s=y|Amazon|Software Engineer Intern|San Francisco, CA|Dec 04#1"
     },
     "8444776a50c3": {
@@ -216044,6 +216044,42 @@
       "chat_id": 7582459199,
       "seq": 21353,
       "identity": "https://go.vansh.nyc/2ea?s=y|Greenheck Group|Data Analyst Co-op|Schofield, WI|Nov 19#1"
+    },
+    "8c450f833ee3": {
+      "company": "Textron",
+      "role": "Data Analyst Intern, Sales",
+      "location": "Wichita, KS",
+      "term": "Dec 31",
+      "apply_url": "https://go.vansh.nyc/2ed?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 25754,
+      "chat_id": 7582459199,
+      "seq": 21357,
+      "identity": "https://go.vansh.nyc/2ed?s=y|Textron|Data Analyst Intern, Sales|Wichita, KS|Dec 31#1"
+    },
+    "2efbba36c8d9": {
+      "company": "MIT Lincoln Laboratory",
+      "role": "Research Program Intern, AI & Machine Learning Researcher",
+      "location": "Lexington, MA",
+      "term": "Dec 26",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 25758,
+      "chat_id": 7582459199,
+      "seq": 21360,
+      "identity": "NOURL|MIT Lincoln Laboratory|Research Program Intern, AI & Machine Learning Researcher|Lexington, MA|Dec 26#1"
+    },
+    "7ef4067cf4ca": {
+      "company": "Multiply Labs",
+      "role": "Software Intern",
+      "location": "San Francisco, CA",
+      "term": "Oct 23",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 25759,
+      "chat_id": 7582459199,
+      "seq": 21361,
+      "identity": "NOURL|Multiply Labs|Software Intern|San Francisco, CA|Oct 23#1"
     }
   },
   "applied": {
@@ -216411,10 +216447,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 21356,
+  "seq": 21361,
   "health": {
     "last_heartbeat": "2027-01-02T08:15:18Z",
-    "last_ok_run": "2027-01-02T09:10:19Z",
+    "last_ok_run": "2027-01-02T09:15:28Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -216422,8 +216458,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2027-01-02T00:15:26Z",
-      "duplicate-hash": "2027-01-02T00:45:23Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2027-01-02T09:15:26Z",
+      "duplicate-hash": "2027-01-02T09:15:21Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
