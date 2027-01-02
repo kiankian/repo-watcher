@@ -180916,9 +180916,9 @@
       "term": "Dec 03",
       "apply_url": "https://go.vansh.nyc/1SV?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 17722,
+      "message_id": 25745,
       "chat_id": 7582459199,
-      "seq": 14855,
+      "seq": 21351,
       "identity": "https://go.vansh.nyc/1SV?s=y|W J Deutsch & Sons|Cybersecurity Intern|Stamford, CT|Dec 03#1"
     },
     "871aba78db4a": {
@@ -180928,9 +180928,9 @@
       "term": "Dec 03",
       "apply_url": "https://go.vansh.nyc/1SW?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 17723,
+      "message_id": 25747,
       "chat_id": 7582459199,
-      "seq": 14856,
+      "seq": 21352,
       "identity": "https://go.vansh.nyc/1SW?s=y|Teza Technologies|Quantitative Research Intern|Austin, TX|Dec 03#1"
     },
     "7a39f06df5e5": {
@@ -216020,6 +216020,30 @@
       "chat_id": 7582459199,
       "seq": 21349,
       "identity": "https://jobs.lever.co/clovirtualfashion/1e8133b5-68e8-422e-b9b2-696d29f24731/apply?utm_source=Simplify&ref=Simplify|CLO Virtual Fashion|R&D Intern \ud83c\udf93|United States|Summer 2026#1"
+    },
+    "d1df80be5732": {
+      "company": "Great American Insurance Group",
+      "role": "Technical Analyst Intern",
+      "location": "Cincinnati, OH",
+      "term": "Dec 17",
+      "apply_url": "https://go.vansh.nyc/2eb?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 25744,
+      "chat_id": 7582459199,
+      "seq": 21350,
+      "identity": "https://go.vansh.nyc/2eb?s=y|Great American Insurance Group|Technical Analyst Intern|Cincinnati, OH|Dec 17#1"
+    },
+    "38983c7f3e2d": {
+      "company": "Greenheck Group",
+      "role": "Data Analyst Co-op",
+      "location": "Schofield, WI",
+      "term": "Nov 19",
+      "apply_url": "https://go.vansh.nyc/2ea?s=y",
+      "source": "Vansh Summer Repo",
+      "message_id": 25748,
+      "chat_id": 7582459199,
+      "seq": 21353,
+      "identity": "https://go.vansh.nyc/2ea?s=y|Greenheck Group|Data Analyst Co-op|Schofield, WI|Nov 19#1"
     }
   },
   "applied": {
@@ -216387,10 +216411,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 21349,
+  "seq": 21353,
   "health": {
     "last_heartbeat": "2027-01-01T23:10:32Z",
-    "last_ok_run": "2027-01-02T00:10:19Z",
+    "last_ok_run": "2027-01-02T00:15:28Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -216398,8 +216422,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2027-01-01T20:45:20Z",
-      "duplicate-hash": "2027-01-01T20:45:19Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2027-01-02T00:15:26Z",
+      "duplicate-hash": "2027-01-02T00:15:23Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
