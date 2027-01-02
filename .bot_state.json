@@ -99364,9 +99364,9 @@
       "term": "Oct 12",
       "apply_url": "https://go.vansh.nyc/86?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 17734,
+      "message_id": 25762,
       "chat_id": 7582459199,
-      "seq": 14865,
+      "seq": 21363,
       "identity": "https://go.vansh.nyc/86?s=y|Bosch|Robotics Research Intern|Sunnyvale, CA|Oct 12#1"
     },
     "dcaf8774a706": {
@@ -99388,9 +99388,9 @@
       "term": "Oct 11",
       "apply_url": "https://go.vansh.nyc/ge?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 17735,
+      "message_id": 25764,
       "chat_id": 7582459199,
-      "seq": 14866,
+      "seq": 21364,
       "identity": "https://go.vansh.nyc/ge?s=y|Hex Technologies|AI Engineer Intern|San Francisco, CA|Oct 11#1"
     },
     "0a86e9b4840b": {
@@ -99436,9 +99436,9 @@
       "term": "Oct 10",
       "apply_url": "https://go.vansh.nyc/7U?s=y",
       "source": "Vansh Summer Repo",
-      "message_id": 17736,
+      "message_id": 25765,
       "chat_id": 7582459199,
-      "seq": 14867,
+      "seq": 21365,
       "identity": "https://go.vansh.nyc/7U?s=y|Affirm|IT Engineer Intern|San Francisco, CA|Oct 10#1"
     },
     "4c423adee386": {
@@ -216092,6 +216092,18 @@
       "chat_id": 7582459199,
       "seq": 21362,
       "identity": "https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3048?utm_source=Simplify&ref=Simplify|WoodmenLife|Software Engineer Intern|Omaha, NE|Summer 2026#1"
+    },
+    "85598fae5576": {
+      "company": "Headstarter",
+      "role": "Software Engineering Intern, Agents & FE",
+      "location": "New York, NY",
+      "term": "Nov 10",
+      "apply_url": "",
+      "source": "Vansh Summer Repo",
+      "message_id": 25766,
+      "chat_id": 7582459199,
+      "seq": 21366,
+      "identity": "NOURL|Headstarter|Software Engineering Intern, Agents & FE|New York, NY|Nov 10#1"
     }
   },
   "applied": {
@@ -216459,10 +216471,10 @@
       "applied_at": "2026-06-19T00:41:25Z"
     }
   },
-  "seq": 21362,
+  "seq": 21366,
   "health": {
     "last_heartbeat": "2027-01-02T16:15:32Z",
-    "last_ok_run": "2027-01-02T17:15:18Z",
+    "last_ok_run": "2027-01-02T17:20:23Z",
     "alarms": {
       "fetch-failed:zapplyjobs/Internships-2027#swe": "2026-08-17T14:46:25Z",
       "zero-rows:zapplyjobs/Internships-2027#swe": "2026-08-18T13:35:13Z",
@@ -216470,8 +216482,8 @@
       "outbox-overflow:vanshb03/Summer2027-Internships#summer": "2026-10-25T09:01:02Z",
       "send-failed:Vansh Summer Repo": "2026-10-26T13:48:13Z",
       "shrink:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:35:24Z",
-      "cap:vanshb03/Summer2027-Internships#summer": "2027-01-02T09:15:26Z",
-      "duplicate-hash": "2027-01-02T09:15:21Z",
+      "cap:vanshb03/Summer2027-Internships#summer": "2027-01-02T17:20:22Z",
+      "duplicate-hash": "2027-01-02T17:20:17Z",
       "zero-rows:speedyapply/2027-SWE-College-Jobs#quant": "2026-12-18T17:30:41Z"
     }
   }
